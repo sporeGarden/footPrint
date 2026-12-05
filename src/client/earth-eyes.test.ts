@@ -5,11 +5,11 @@ import { _earthEyesDefaults } from './earth-eyes.js';
 import { HOUSE1_BR, LAN2_CROSS_TARGET, findNorthMarker } from '../shared/gate-eye-spots.js';
 
 describe('earth-eyes RGB triad inside house', () => {
-  it('R=Polaris SOUTH · G=eastGate EAST · B=biomeGate WEST with different pane rotations', () => {
+  it('R=Polaris SOUTH · G=eastGate EAST · B=biomeGate WEST — face seats only (ONE NORTH stays UP)', () => {
     const { left, center, right } = _earthEyesDefaults;
     expect(left.rgb).toBe('R');
     expect(left.cardinal).toBe('S');
-    expect(left.viewRotationDeg).toBe(180);
+    expect(left.viewRotationDeg).toBe(180); // face metadata — pane no longer cants
     expect(left.gate).toContain('POLARIS');
     expect(center.rgb).toBe('G');
     expect(center.cardinal).toBe('E');

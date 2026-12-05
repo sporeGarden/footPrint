@@ -1,0 +1,199 @@
+/* EDGE CHROME — menus + search STATIC on the window frame.
+ * Toolbar / search = TOP · status = BOTTOM · layers = LEFT · props = RIGHT.
+ * Stage (map / globe / orrery) lives in the inset — never letterbox the chrome. */
+
+:root {
+  --fp-edge-top: var(--toolbar-h, 48px);
+  --fp-edge-bottom: 26px;
+  --fp-edge-left: 240px;
+  --fp-edge-right: 0px;
+}
+
+/* ── TOP: toolbar + search — full window width ───────────────── */
+#toolbar {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  z-index: 4000;
+  background: rgba(12, 18, 28, 0.96);
+  border-bottom: 1px solid var(--border, #2a2a4a);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Aspect stage must NOT letterbox the toolbar into a floating island */
+body.fp-aspect-landscape #toolbar,
+body.fp-aspect-portrait #toolbar,
+body.fp-aspect-desktop #toolbar,
+body.fp-aspect-mobile #toolbar {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* ── BOTTOM: status — full window width ──────────────────────── */
+#status-bar {
+  position: fixed !important;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  z-index: 4000;
+  height: var(--fp-edge-bottom);
+  box-sizing: border-box;
+}
+
+body.fp-aspect-landscape #status-bar,
+body.fp-aspect-portrait #status-bar,
+body.fp-aspect-desktop #status-bar,
+body.fp-aspect-mobile #status-bar {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+}
+
+/* ── APP shell fills between top/bottom edges ────────────────── */
+#app {
+  position: fixed;
+  top: var(--fp-edge-top);
+  bottom: var(--fp-edge-bottom);
+  left: 0;
+  right: 0;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  max-height: none !important;
+  margin: 0 !important;
+  z-index: 1;
+}
+
+body.fp-aspect-landscape #app,
+body.fp-aspect-portrait #app,
+body.fp-aspect-desktop #app,
+body.fp-aspect-mobile #app {
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  max-height: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* ── Globe / solar stage = inset between edge chrome ─────────── */
+body.fp-member-globe #globe-trackball,
+body.fp-member-solar #globe-trackball,
+body.fp-member-galaxy #globe-trackball {
+  top: var(--fp-edge-top) !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: var(--fp-edge-bottom) !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+}
+
+body.fp-member-globe.fp-aspect-landscape #globe-trackball,
+body.fp-member-solar.fp-aspect-landscape #globe-trackball,
+body.fp-member-galaxy.fp-aspect-landscape #globe-trackball,
+body.fp-member-globe.fp-aspect-portrait #globe-trackball,
+body.fp-member-solar.fp-aspect-portrait #globe-trackball,
+body.fp-member-galaxy.fp-aspect-portrait #globe-trackball,
+body.fp-member-globe.fp-aspect-desktop #globe-trackball,
+body.fp-member-solar.fp-aspect-desktop #globe-trackball,
+body.fp-member-galaxy.fp-aspect-desktop #globe-trackball,
+body.fp-member-globe.fp-aspect-mobile #globe-trackball,
+body.fp-member-solar.fp-aspect-mobile #globe-trackball,
+body.fp-member-galaxy.fp-aspect-mobile #globe-trackball {
+  left: 0 !important;
+  top: var(--fp-edge-top) !important;
+  right: 0 !important;
+  bottom: var(--fp-edge-bottom) !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+/* ── LEFT rail: layers / places / sources — STATIC ───────────── */
+body.fp-member-globe #layer-panel.fp-hud-dock,
+body.fp-member-solar #layer-panel.fp-hud-dock,
+body.fp-member-galaxy #layer-panel.fp-hud-dock {
+  top: var(--fp-edge-top) !important;
+  left: 0 !important;
+  bottom: var(--fp-edge-bottom) !important;
+  right: auto !important;
+  width: var(--fp-edge-left) !important;
+  min-width: var(--fp-edge-left) !important;
+  max-width: var(--fp-edge-left) !important;
+  max-height: none !important;
+  height: auto !important;
+  border-radius: 0 !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  border-left: none !important;
+  box-shadow: 4px 0 18px rgba(0, 0, 0, 0.35) !important;
+}
+
+body.fp-member-globe #layer-panel.fp-hud-dock.fp-hud-collapsed,
+body.fp-member-solar #layer-panel,
+body.fp-member-galaxy #layer-panel {
+  max-height: 40px !important;
+  bottom: auto !important;
+  height: 40px !important;
+}
+
+/* ── RIGHT rail: properties — STATIC ─────────────────────────── */
+body.fp-member-globe #props-panel.fp-hud-dock,
+body.fp-member-solar #props-panel.fp-hud-dock,
+body.fp-member-galaxy #props-panel.fp-hud-dock {
+  top: var(--fp-edge-top) !important;
+  right: 0 !important;
+  left: auto !important;
+  bottom: var(--fp-edge-bottom) !important;
+  width: 260px !important;
+  max-height: none !important;
+  height: auto !important;
+  border-radius: 0 !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  border-right: none !important;
+  margin: 0 !important;
+  box-shadow: -4px 0 18px rgba(0, 0, 0, 0.35) !important;
+}
+
+body.fp-member-globe #props-panel.fp-hud-dock.fp-hud-collapsed,
+body.fp-member-solar #props-panel,
+body.fp-member-galaxy #props-panel {
+  max-height: 40px !important;
+  bottom: auto !important;
+  height: 40px !important;
+}
+
+/* Hide free-drag affordance — edges are law */
+body.fp-member-globe .fp-hud-chrome,
+body.fp-member-solar .fp-hud-chrome,
+body.fp-member-galaxy .fp-hud-chrome {
+  cursor: default;
+}
+body.fp-member-globe .fp-hud-snap-guide,
+body.fp-member-solar .fp-hud-snap-guide,
+body.fp-member-galaxy .fp-hud-snap-guide {
+  display: none !important;
+}
+
+/* Re-open chips sit under the static toolbar, centered */
+#fp-hud-reopen {
+  top: calc(var(--fp-edge-top) + 8px);
+}
+
+/* Orient dock clears the left rail */
+body.fp-member-globe #fp-orient-dock,
+body.fp-member-solar #fp-orient-dock,
+body.fp-member-galaxy #fp-orient-dock {
+  left: calc(var(--fp-edge-left) + 10px);
+}

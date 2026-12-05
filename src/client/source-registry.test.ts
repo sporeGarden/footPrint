@@ -62,6 +62,21 @@ vi.mock('./sources/larvae-er.js', () => ({ registerLarvaeErSources: vi.fn() }));
 vi.mock('./sources/globe-plates.js', () => ({ registerGlobePlateSources: vi.fn() }));
 vi.mock('./sources/hydrosphere-globe.js', () => ({ registerHydrosphereGlobeSource: vi.fn() }));
 vi.mock('./sources/biomes-desert-tundra.js', () => ({ registerBiomesDesertTundraSource: vi.fn() }));
+vi.mock('./sources/planet-surfaces.js', () => ({
+  registerPlanetSurfacesSource: vi.fn(),
+  hookPlanetSurfaceMap: vi.fn(),
+  divePlanetSurface: vi.fn(),
+  diveSkelligSunDancer: vi.fn(),
+}));
+vi.mock('./sources/solar-moons-gis.js', () => ({
+  registerSolarMoonsGisSource: vi.fn(),
+  hookSolarMoonsMap: vi.fn(),
+  diveMoon: vi.fn(),
+  diveGanymedeKenshi: vi.fn(),
+}));
+vi.mock('./sources/intergalactic.js', () => ({ registerIntergalacticSource: vi.fn() }));
+vi.mock('./sources/milky-way-stars.js', () => ({ registerMilkyWayStarsSource: vi.fn() }));
+vi.mock('./sources/upper-mesh-willis.js', () => ({ registerUpperMeshWillisSource: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -105,6 +120,11 @@ import { registerEurasiaDeeptimeSource } from './sources/eurasia-deeptime.js';
 import { registerGlobePlateSources } from './sources/globe-plates.js';
 import { registerHydrosphereGlobeSource } from './sources/hydrosphere-globe.js';
 import { registerBiomesDesertTundraSource } from './sources/biomes-desert-tundra.js';
+import { registerPlanetSurfacesSource } from './sources/planet-surfaces.js';
+import { registerSolarMoonsGisSource } from './sources/solar-moons-gis.js';
+import { registerIntergalacticSource } from './sources/intergalactic.js';
+import { registerMilkyWayStarsSource } from './sources/milky-way-stars.js';
+import { registerUpperMeshWillisSource } from './sources/upper-mesh-willis.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -152,6 +172,11 @@ beforeEach(() => {
   vi.mocked(registerGlobePlateSources).mockClear();
   vi.mocked(registerHydrosphereGlobeSource).mockClear();
   vi.mocked(registerBiomesDesertTundraSource).mockClear();
+  vi.mocked(registerPlanetSurfacesSource).mockClear();
+  vi.mocked(registerSolarMoonsGisSource).mockClear();
+  vi.mocked(registerIntergalacticSource).mockClear();
+  vi.mocked(registerMilkyWayStarsSource).mockClear();
+  vi.mocked(registerUpperMeshWillisSource).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -200,6 +225,11 @@ describe('registerAllSources', () => {
     expect(registerGlobePlateSources).toHaveBeenCalledTimes(1);
     expect(registerHydrosphereGlobeSource).toHaveBeenCalledTimes(1);
     expect(registerBiomesDesertTundraSource).toHaveBeenCalledTimes(1);
+    expect(registerPlanetSurfacesSource).toHaveBeenCalledTimes(1);
+    expect(registerSolarMoonsGisSource).toHaveBeenCalledTimes(1);
+    expect(registerIntergalacticSource).toHaveBeenCalledTimes(1);
+    expect(registerMilkyWayStarsSource).toHaveBeenCalledTimes(1);
+    expect(registerUpperMeshWillisSource).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

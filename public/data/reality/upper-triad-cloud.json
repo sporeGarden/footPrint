@@ -1,30 +1,58 @@
 {
-  "ts": "2026-12-02T11:59:11Z",
+  "ts": "2026-12-05T18:00:00Z",
   "wave": "upper-triad-cloud",
-  "principle": "UPPER triad looks DOWN and IN \u2014 spatial depth from cloud \u2192 air \u2192 wire \u2192 ground \u2192 private LAN CAD",
+  "principle": "UPPER triad looks DOWN and IN — spatial depth from cloud → air → wire → ground → private LAN CAD",
+  "cloud_layer": {
+    "id": "willis-vps-circle",
+    "name": "VPS Willis circle",
+    "law": "if ANY path blocks, flow reroutes — no single mouth",
+    "id_pin": {
+      "name": "syd.relay.primals.eco",
+      "ip": "170.64.190.68",
+      "role": "hbbs ID server · cloud mouth",
+      "http": "200",
+      "rtt_ms": 210,
+      "status": "ALIVE"
+    },
+    "relay_ring": [
+      { "ip": "170.64.190.68", "rtt_ms": 210, "role": "SYD · ID pin", "status": "ALIVE" },
+      { "ip": "2.28.141.35", "rtt_ms": 130, "status": "RING" },
+      { "ip": "155.138.203.137", "rtt_ms": 29.2, "status": "RING" },
+      { "ip": "108.160.128.29", "rtt_ms": 198, "status": "RING" },
+      { "ip": "40.160.96.29", "rtt_ms": 32.8, "status": "RING" }
+    ],
+    "plate": "upper-mesh-willis.geojson",
+    "note": "Cloud layer for UPPER mesh · eastGate stays source · VPS mirrors only"
+  },
   "live": {
     "hud": {
       "url": "https://hud.primals.eco/",
       "http": "200",
       "lan": "192.168.4.248",
-      "wan_A": [
-        "primals.eco.",
-        "192.168.4.248"
-      ],
       "status": "ALIVE"
     },
+    "footprint": {
+      "url": "https://footprint.primals.eco/",
+      "http": "200",
+      "lan": "192.168.4.248",
+      "cf": ["104.21.65.179", "172.67.165.73"],
+      "status": "ALIVE",
+      "note": "orrery → Oort → Milky Way → galaxy · UPPER GIS desk"
+    },
     "vps_relay": {
-      "status": "NOT_LANDED",
-      "note": "Polaris VPS front still pending hostname/IP \u2014 house WAN door is Cloudflare\u2192eastGate; ATT public IPv4 passthrough .148 currently dark from LAN1",
-      "public_ipv4_probe": "162.226.225.148",
-      "public_ipv4_up": false,
-      "plan": "dromedary + Forgejo mirror + zola outer \u00b7 nothing unique on VPS \u00b7 eastGate source"
+      "status": "LANDED · Willis circle",
+      "cloud_layer": "willis-vps-circle",
+      "id_pin": "syd.relay.primals.eco",
+      "public_ipv4_probe": "170.64.190.68",
+      "public_ipv4_up": true,
+      "plan": "Willis multi-A remoting ring · nothing unique on VPS · eastGate source"
     },
     "osint_public": {
       "status": "PLATES_READY",
       "plates": [
         "osint-tri-beacons.geojson",
-        "lansing-privacy-triad.geojson"
+        "lansing-privacy-triad.geojson",
+        "upper-mesh-willis.geojson"
       ]
     }
   },
@@ -33,71 +61,67 @@
       "id": "hud",
       "name": "hud.primals.eco",
       "url": "https://hud.primals.eco/",
-      "role": "UPPER CIS anchor \u00b7 look-down desk",
+      "role": "UPPER CIS anchor · look-down desk",
       "lan_resolve": "192.168.4.248",
-      "wan_resolve_sample": [
-        "primals.eco.",
-        "192.168.4.248"
-      ],
-      "surfaces": [
-        "/senses",
-        "/#sphere",
-        "litho desk",
-        "geode crust",
-        "kenshi-reborn"
-      ],
+      "surfaces": ["/senses", "/#sphere", "litho desk", "geode crust", "kenshi-reborn"],
       "live_http": "200"
     },
     {
-      "id": "vps-relay",
-      "name": "Polaris / northGate cloud VPS front",
-      "role": "outer relay \u00b7 fallback when house IP is the only door \u00b7 triangulate UP then back DOWN",
-      "plan_from_polaris": "dromedary + Forgejo mirror + zola outer sites + musl primals \u00b7 nothing unique lives there \u00b7 eastGate stays source",
-      "budget_note": "~$200/mo VPS front (Polaris wire Nov 26)",
-      "mesh_notes": [
-        "tunnel_door.py",
-        "gaia-node-profile",
-        "Cloudflare tunnel gaia-mesh exists \u00b7 not fully routed yet"
-      ],
-      "status": "NOT_LANDED \u2014 Cloudflare is current WAN face; Polar VPS IP/hostname still open"
+      "id": "footprint",
+      "name": "footprint.primals.eco",
+      "url": "https://footprint.primals.eco/",
+      "role": "UPPER GIS desk · Oort · MW · galaxy continuum",
+      "lan_resolve": "192.168.4.248",
+      "live_http": "200"
     },
     {
-      "id": "osint-public",
-      "name": "OSINT triangulation mesh",
-      "plate": "osint-tri-beacons.geojson",
-      "role": "public UP beacons \u00b7 neighborhood \u2192 metro \u2192 world",
-      "privacy": "home_scrubbed \u00b7 houses stay on private plates"
+      "id": "vps-willis-cloud",
+      "name": "Willis VPS circle",
+      "role": "CLOUD layer · grey multi-A remoting · triangulate UP then back DOWN",
+      "id_pin": "syd.relay.primals.eco",
+      "status": "ALIVE",
+      "mesh_notes": [
+        "syd.relay.primals.eco ID pin",
+        "relay.primals.eco ring",
+        "house hbbs FORBIDDEN second signal"
+      ]
     }
   ],
   "look_down_stack": [
     {
+      "z": 5,
+      "layer": "CLOUD",
+      "media": "Willis VPS circle",
+      "see": "syd.relay + grey multi-A · remoting arteries"
+    },
+    {
       "z": 4,
       "layer": "UPPER",
-      "media": "hud + VPS + OSINT",
-      "see": "organism face \u00b7 world beacons"
+      "media": "hud + footprint + OSINT",
+      "see": "organism face · world beacons · GIS/CIS desks"
     },
     {
       "z": 3,
       "layer": "AIR",
-      "media": "radio Flint hops ATT1\u2194\u2026\u2194ATT2",
+      "media": "radio Flint hops ATT1↔…↔ATT2",
       "see": "fog latency vs wire"
     },
     {
       "z": 2,
       "layer": "WIRE",
       "media": "copper+fiber through midbrain",
-      "see": "Tik\u2192Flint7\u2192milk\u2192Omada"
+      "see": "Tik→Flint7→milk→Omada"
     },
     {
       "z": 1,
       "layer": "GROUND",
-      "media": "land \u00b7 utilities \u00b7 property",
-      "see": "walks \u00b7 poles \u00b7 BWL stubs"
+      "media": "land · utilities · property",
+      "see": "walks · poles · BWL stubs"
     },
     {
       "z": 0,
       "layer": "PRIVATE CAD",
-      "media": "brain-triad-lan \u00b7 house-inner-tri",
+      "media": "brain-triad-lan · house-inner-tri",
       "see": "signal INSIDE vs WAN relays",
       "publish": false
     }
@@ -111,12 +135,15 @@
     "outside_osint": [
       "osint-tri-beacons.geojson",
       "lansing-privacy-triad.geojson",
+      "upper-mesh-willis.geojson",
       "website-atlas",
       "lithosphere"
     ]
   },
   "answer": {
     "hud_primals_eco_is_upper_anchor": true,
-    "detail": "hud.primals.eco is the CIS UPPER face: look down into lithosphere, geode, senses, mesh. On LAN DNS it is eastGate (.248). On WAN it is Cloudflare (104.21 / 172.67). From there you look INTO the three brains."
+    "footprint_primals_eco_is_upper_gis": true,
+    "willis_vps_is_cloud_layer": true,
+    "detail": "hud + footprint are the UPPER face. Willis VPS circle is the CLOUD layer above them — look UP to cloud, look DOWN into three brains. eastGate stays source."
   }
 }

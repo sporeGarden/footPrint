@@ -1,30 +1,19 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * HUD docks — Layers / Properties float above the full-sky canvas.
- * Close · collapse · drag · snap to corners. Persists per panel.
+ * HUD docks — Layers / Properties as STATIC edge rails above the stage.
+ * Close · collapse. Edges are law (no free-float over the globe).
  */
 import './hud-dock.css';
+import './edge-chrome.css';
 
-const STORE_KEY = 'fp_hud_docks_v1';
+const STORE_KEY = 'fp_hud_docks_v2';
 
-type Corner = 'tl' | 'tr' | 'bl' | 'br';
 type DockState = {
   hidden: boolean;
   collapsed: boolean;
-  x: number;
-  y: number;
-  corner?: Corner;
 };
 
 type DockLayout = Record<string, DockState>;
-
-const CORNER_PAD = 12;
-const TOOLBAR_H = () => {
-  const raw = getComputedStyle(document.documentElement).getPropertyValue('--toolbar-h');
-  const n = parseInt(raw, 10);
-  return Number.isFinite(n) ? n : 48;
-};
-const STATUS_H = 28;
 
 function loadLayout(): DockLayout {
   try {
@@ -44,50 +33,12 @@ function saveLayout(layout: DockLayout): void {
   }
 }
 
-function clamp(n: number, lo: number, hi: number): number {
-  return Math.max(lo, Math.min(hi, n));
-}
-
-function cornerPos(corner: Corner, w: number, h: number): { x: number; y: number } {
-  const vw = window.innerWidth;
-  const vh = window.innerHeight;
-  const top = TOOLBAR_H() + CORNER_PAD;
-  const bottom = vh - STATUS_H - CORNER_PAD - h;
-  const left = CORNER_PAD;
-  const right = vw - CORNER_PAD - w;
-  switch (corner) {
-    case 'tl':
-      return { x: left, y: top };
-    case 'tr':
-      return { x: right, y: top };
-    case 'bl':
-      return { x: left, y: bottom };
-    case 'br':
-      return { x: right, y: bottom };
-  }
-}
-
-function nearestCorner(x: number, y: number, w: number, h: number): Corner {
-  const spots: { c: Corner; d: number }[] = (['tl', 'tr', 'bl', 'br'] as Corner[]).map((c) => {
-    const p = cornerPos(c, w, h);
-    return { c, d: Math.hypot(p.x - x, p.y - y) };
-  });
-  spots.sort((a, b) => a.d - b.d);
-  return spots[0]!.c;
-}
-
-function applyPos(el: HTMLElement, x: number, y: number): void {
-  el.style.left = `${Math.round(x)}px`;
-  el.style.top = `${Math.round(y)}px`;
-  el.style.right = 'auto';
-  el.style.bottom = 'auto';
-}
-
 type DockOpts = {
   id: string;
   el: HTMLElement;
   title: string;
-  defaultCorner: Corner;
+  /** @deprecated edges are CSS-static; kept for call-site clarity */
+  defaultCorner: 'tl' | 'tr' | 'bl' | 'br';
 };
 
 const docks = new Map<string, { el: HTMLElement; chrome: HTMLElement }>();
@@ -124,17 +75,10 @@ function refreshReopen(): void {
 }
 
 function persist(id: string, el: HTMLElement): void {
-  const st = layout[id] ?? {
-    hidden: false,
-    collapsed: false,
-    x: 12,
-    y: TOOLBAR_H() + 10,
+  layout[id] = {
+    hidden: el.classList.contains('fp-hud-hidden'),
+    collapsed: el.classList.contains('fp-hud-collapsed'),
   };
-  st.hidden = el.classList.contains('fp-hud-hidden');
-  st.collapsed = el.classList.contains('fp-hud-collapsed');
-  st.x = parseFloat(el.style.left) || st.x;
-  st.y = parseFloat(el.style.top) || st.y;
-  layout[id] = st;
   saveLayout(layout);
 }
 
@@ -157,69 +101,15 @@ function setCollapsed(id: string, collapsed: boolean): void {
   persist(id, d.el);
 }
 
-function wireDrag(id: string, el: HTMLElement, chrome: HTMLElement): void {
-  let dragging = false;
-  let ox = 0;
-  let oy = 0;
-
-  const onMove = (e: PointerEvent): void => {
-    if (!dragging) return;
-    const w = el.offsetWidth;
-    const h = el.offsetHeight;
-    let x = e.clientX - ox;
-    let y = e.clientY - oy;
-    x = clamp(x, 0, window.innerWidth - w);
-    y = clamp(y, TOOLBAR_H(), window.innerHeight - STATUS_H - 40);
-    applyPos(el, x, y);
-
-    const corner = nearestCorner(x, y, w, h);
-    const snap = cornerPos(corner, w, h);
-    const near = Math.hypot(snap.x - x, snap.y - y) < 56;
-    if (snapGuide) {
-      snapGuide.classList.toggle('show', near);
-      if (near) {
-        snapGuide.style.left = `${snap.x}px`;
-        snapGuide.style.top = `${snap.y}px`;
-        snapGuide.style.width = `${w}px`;
-        snapGuide.style.height = `${Math.min(h, 120)}px`;
-      }
-    }
-  };
-
-  const onUp = (e: PointerEvent): void => {
-    if (!dragging) return;
-    dragging = false;
-    el.classList.remove('fp-hud-dragging');
-    chrome.releasePointerCapture(e.pointerId);
-    snapGuide?.classList.remove('show');
-    const w = el.offsetWidth;
-    const h = el.offsetHeight;
-    let x = parseFloat(el.style.left) || 0;
-    let y = parseFloat(el.style.top) || 0;
-    const corner = nearestCorner(x, y, w, h);
-    const snap = cornerPos(corner, w, h);
-    if (Math.hypot(snap.x - x, snap.y - y) < 72) {
-      x = snap.x;
-      y = snap.y;
-      applyPos(el, x, y);
-      if (layout[id]) layout[id]!.corner = corner;
-    }
-    persist(id, el);
-    window.removeEventListener('pointermove', onMove);
-    window.removeEventListener('pointerup', onUp);
-  };
-
-  chrome.addEventListener('pointerdown', (e) => {
-    if ((e.target as HTMLElement).closest('button')) return;
-    dragging = true;
-    el.classList.add('fp-hud-dragging');
-    const rect = el.getBoundingClientRect();
-    ox = e.clientX - rect.left;
-    oy = e.clientY - rect.top;
-    chrome.setPointerCapture(e.pointerId);
-    window.addEventListener('pointermove', onMove);
-    window.addEventListener('pointerup', onUp);
-  });
+/** Edges are law — no free-drag over the stage. */
+function wireDrag(_id: string, el: HTMLElement, chrome: HTMLElement): void {
+  chrome.style.cursor = 'default';
+  chrome.title = 'STATIC edge rail · collapse / close only';
+  // Clear any legacy free-float inline coords so CSS edge rails win
+  el.style.left = '';
+  el.style.top = '';
+  el.style.right = '';
+  el.style.bottom = '';
 }
 
 function mountDock(opts: DockOpts): void {
@@ -305,22 +195,17 @@ function mountDock(opts: DockOpts): void {
   docks.set(id, { el, chrome });
   wireDrag(id, el, chrome);
 
+  // STATIC edges — CSS owns position; only restore hide/collapse
   const saved = layout[id];
-  const w = el.offsetWidth || 260;
-  const h = Math.min(el.offsetHeight || 320, 200);
-  if (saved && Number.isFinite(saved.x) && Number.isFinite(saved.y)) {
-    applyPos(el, saved.x, saved.y);
-    if (saved.hidden) el.classList.add('fp-hud-hidden');
-    if (saved.collapsed) setCollapsed(id, true);
-  } else {
-    const p = cornerPos(defaultCorner, w, h);
-    applyPos(el, p.x, p.y);
-  }
+  if (saved?.hidden) el.classList.add('fp-hud-hidden');
+  if (saved?.collapsed) setCollapsed(id, true);
+  void defaultCorner;
 }
 
 function enable(): void {
   if (active) {
     refreshReopen();
+    syncToolbarEdgeHeight();
     return;
   }
   active = true;
@@ -337,6 +222,7 @@ function enable(): void {
     mountDock({ id: 'props', el: props, title: 'Properties', defaultCorner: 'tr' });
   }
   refreshReopen();
+  syncToolbarEdgeHeight();
 }
 
 function disable(): void {
@@ -369,7 +255,7 @@ function disable(): void {
 }
 
 /** Sync docks when member mode changes (globe/solar = float, mercator = docked flex). */
-export function syncHudDocks(member: 'mercator' | 'globe' | 'solar'): void {
+export function syncHudDocks(member: 'mercator' | 'globe' | 'solar' | 'galaxy'): void {
   if (member === 'mercator') disable();
   else enable();
 }
@@ -377,10 +263,12 @@ export function syncHudDocks(member: 'mercator' | 'globe' | 'solar'): void {
 export function initHudDocks(): void {
   layout = loadLayout();
   ensureChrome();
+  syncToolbarEdgeHeight();
   // If already in globe (earth=1), enable after DOM ready
   if (
     document.body.classList.contains('fp-member-globe') ||
-    document.body.classList.contains('fp-member-solar')
+    document.body.classList.contains('fp-member-solar') ||
+    document.body.classList.contains('fp-member-galaxy')
   ) {
     enable();
   }
@@ -393,16 +281,22 @@ export function initHudDocks(): void {
   });
   window.addEventListener('resize', () => {
     if (!active) return;
-    for (const [id, { el }] of docks) {
-      if (el.classList.contains('fp-hud-hidden')) continue;
-      const w = el.offsetWidth;
-      const h = el.offsetHeight;
-      let x = parseFloat(el.style.left) || CORNER_PAD;
-      let y = parseFloat(el.style.top) || TOOLBAR_H() + CORNER_PAD;
-      x = clamp(x, 0, window.innerWidth - w);
-      y = clamp(y, TOOLBAR_H(), window.innerHeight - STATUS_H - 40);
-      applyPos(el, x, y);
-      persist(id, el);
+    // Keep rails edge-static — clear any stray inline coords
+    for (const [, { el }] of docks) {
+      el.style.left = '';
+      el.style.top = '';
+      el.style.right = '';
+      el.style.bottom = '';
     }
+    syncToolbarEdgeHeight();
   });
+}
+
+/** Measure real toolbar height (wraps on narrow) → drive edge inset. */
+export function syncToolbarEdgeHeight(): void {
+  const tb = document.getElementById('toolbar');
+  if (!(tb instanceof HTMLElement)) return;
+  const h = Math.max(40, Math.round(tb.getBoundingClientRect().height));
+  document.documentElement.style.setProperty('--toolbar-h', `${String(h)}px`);
+  document.documentElement.style.setProperty('--fp-edge-top', `${String(h)}px`);
 }

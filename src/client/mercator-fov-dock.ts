@@ -1,12 +1,13 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * Right plate — MAP (city→state→world Mercator) · FLAT ORRERY (concentric rings).
- * Across from LEFT globe trackball (sphere Earth → sphere heliocentric orrery).
- * Flat rings = desk pedagogy; true sun-orbit lives on the LEFT sphere.
+ * Right plate — MAP (city→state→world Mercator) · FLAT ORRERY / GALAXY rings.
+ * Across from LEFT globe trackball (sphere Earth → orrery → intergalactic).
+ * Flat rings = desk pedagogy; true stage lives on the LEFT sphere.
  */
 import type * as L from 'leaflet';
 import { LAND_FALLBACK } from './globe/land.js';
 import { mapAuRadius, orreryAt, ORRERY_PLANET_ORDER } from './globe/orrery.js';
+import { GALAXY_OUTER_LY, MW_EDGE_LY, OORT_OUTER_LY, mapLyRadius } from './globe/galaxy.js';
 import { applyMemberMode } from './view-packs.js';
 import {
   bandLabel,
@@ -33,6 +34,7 @@ function mercatorXY(
 }
 
 function currentMember(): Member {
+  if (document.body.classList.contains('fp-member-galaxy')) return 'galaxy';
   if (document.body.classList.contains('fp-member-solar')) return 'solar';
   if (document.body.classList.contains('fp-member-globe')) return 'globe';
   return 'mercator';
@@ -188,18 +190,88 @@ function drawFlatOrrery(ctx: CanvasRenderingContext2D, W: number, H: number): vo
   ctx.fillText('sphere = LEFT', cx, H - 8);
 }
 
+/** Flat log-ly galaxy plate — Andromeda + furthest rings (sphere = LEFT). */
+function drawFlatGalaxy(ctx: CanvasRenderingContext2D, W: number, H: number): void {
+  ctx.fillStyle = '#060810';
+  ctx.fillRect(0, 0, W, H);
+  const cx = W / 2;
+  const cy = H / 2 - 4;
+  const R = Math.min(W, H) * 0.42;
+
+  const rings: { ly: number; color: string }[] = [
+    { ly: OORT_OUTER_LY, color: 'rgba(190,220,255,0.55)' },
+    { ly: MW_EDGE_LY, color: 'rgba(255,200,120,0.5)' },
+    { ly: 2_540_000, color: 'rgba(232,240,255,0.45)' },
+    { ly: 53_000_000, color: 'rgba(195,155,211,0.4)' },
+    { ly: 13_400_000_000, color: 'rgba(255,107,138,0.4)' },
+    { ly: GALAXY_OUTER_LY, color: 'rgba(245,246,250,0.35)' },
+  ];
+  for (const ring of rings) {
+    const rr = mapLyRadius(ring.ly) * R;
+    ctx.beginPath();
+    ctx.arc(cx, cy, rr, 0, Math.PI * 2);
+    ctx.strokeStyle = ring.color;
+    ctx.lineWidth = ring.ly === OORT_OUTER_LY || ring.ly === MW_EDGE_LY ? 1.4 : 1;
+    ctx.stroke();
+  }
+
+  // Sol nest
+  ctx.fillStyle = '#f2c85a';
+  ctx.beginPath();
+  ctx.arc(cx, cy, 4, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Oort ice pepper
+  const oR = mapLyRadius(OORT_OUTER_LY) * R;
+  for (let i = 0; i < 24; i++) {
+    const a = (i / 24) * Math.PI * 2;
+    const rr = oR * (0.55 + (i % 4) * 0.1);
+    ctx.fillStyle = 'rgba(200,230,255,0.55)';
+    ctx.fillRect(cx + Math.cos(a) * rr - 0.5, cy + Math.sin(a) * rr - 0.5, 1.2, 1.2);
+  }
+
+  // MW star pepper (flat desk)
+  for (let i = 0; i < 40; i++) {
+    const a = (i / 40) * Math.PI * 2;
+    const rr = mapLyRadius(800 + i * 2200) * R * (0.5 + (i % 5) * 0.1);
+    ctx.fillStyle = 'rgba(240,230,210,0.55)';
+    ctx.fillRect(cx + Math.cos(a) * rr - 0.5, cy + Math.sin(a) * rr - 0.5, 1.2, 1.2);
+  }
+
+  // Andromeda pin
+  const aR = mapLyRadius(2_540_000) * R;
+  ctx.fillStyle = '#e8f0ff';
+  ctx.beginPath();
+  ctx.arc(cx + aR * 0.7, cy - aR * 0.2, 3.5, 0, Math.PI * 2);
+  ctx.fill();
+
+  // furthest pin
+  const fR = mapLyRadius(13_400_000_000) * R;
+  ctx.fillStyle = '#ff6b8a';
+  ctx.beginPath();
+  ctx.arc(cx - fR * 0.55, cy + fR * 0.15, 2.5, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.fillStyle = 'rgba(232,240,255,0.9)';
+  ctx.font = '8px ui-monospace, monospace';
+  ctx.textAlign = 'center';
+  ctx.fillText('FLAT · MW+log-ly', cx, H - 18);
+  ctx.fillStyle = 'rgba(180,190,210,0.7)';
+  ctx.fillText('galaxy = LEFT', cx, H - 8);
+}
+
 export function initMercatorFovDock(map: L.Map): void {
   let dock = document.getElementById('mercator-fov-dock');
   if (!dock) {
     dock = document.createElement('div');
     dock.id = 'mercator-fov-dock';
     dock.title =
-      'RIGHT plate · MAP city→world · FLAT orrery rings · LEFT = sphere trackball';
+      'RIGHT plate · MAP city→world · FLAT orrery/galaxy · LEFT = sphere trackball';
     const label = document.createElement('div');
     label.className = 'mercator-fov-label';
     label.textContent = 'MAP · WORLD';
     const canvas = document.createElement('canvas');
-    canvas.setAttribute('aria-label', 'Mercator map / flat orrery plate');
+    canvas.setAttribute('aria-label', 'Mercator map / flat orrery / galaxy plate');
     dock.appendChild(canvas);
     dock.appendChild(label);
     document.body.appendChild(dock);
@@ -212,8 +284,8 @@ export function initMercatorFovDock(map: L.Map): void {
   const draw = (): void => {
     const member = currentMember();
     const band = zoomBand(map.getZoom(), member);
-    // Live on mercator (overview) + solar (flat orrery). Globe uses Leaflet #map on right.
-    const live = member === 'mercator' || member === 'solar';
+    // Live on mercator + solar (flat orrery) + galaxy (flat log-ly). Globe uses Leaflet #map.
+    const live = member === 'mercator' || member === 'solar' || member === 'galaxy';
     dock!.classList.toggle('is-live', live);
     if (labelEl) labelEl.textContent = rightDockTitle(band);
     if (!live) return;
@@ -227,7 +299,8 @@ export function initMercatorFovDock(map: L.Map): void {
     if (!ctx) return;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    if (band === 'orrery') drawFlatOrrery(ctx, cssW, cssH);
+    if (band === 'galaxy') drawFlatGalaxy(ctx, cssW, cssH);
+    else if (band === 'orrery') drawFlatOrrery(ctx, cssW, cssH);
     else drawMercatorMap(ctx, cssW, cssH, map, band);
   };
 
@@ -240,6 +313,10 @@ export function initMercatorFovDock(map: L.Map): void {
 
   dock.addEventListener('click', () => {
     const member = currentMember();
+    if (member === 'galaxy') {
+      applyMemberMode('solar');
+      return;
+    }
     if (member === 'solar') {
       applyMemberMode('globe');
       return;

@@ -1,0 +1,459 @@
+{
+  "type": "FeatureCollection",
+  "name": "planet-surfaces",
+  "properties": {
+    "kind": "planet-surfaces",
+    "principle": "Skellig sun-dancer → ☉ ☾ ♂ ☿ ♆ · walk body lon/lat plates",
+    "skellig": "WE ARE NOW THE SUN DANCER OF SKELLIGE"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-10.5386, 51.7707] },
+      "properties": {
+        "id": "skellig-sun-dancer",
+        "name": "Skellig · sun dancer",
+        "body": "earth",
+        "kind": "sun-dancer",
+        "crs": "geodetic",
+        "color": "#f5c542",
+        "note": "Earth home of the dance — triangulates to solar bodies",
+        "min_zoom": 0
+      }
+    },
+
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [23.47297, 0.67408] },
+      "properties": {
+        "id": "moon-apollo-11",
+        "name": "Apollo 11 · Tranquility",
+        "body": "moon",
+        "kind": "landing",
+        "crs": "selenographic",
+        "color": "#c0c8d4",
+        "note": "First human walk",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [30.7717, 20.1908] },
+      "properties": {
+        "id": "moon-apollo-17",
+        "name": "Apollo 17 · Taurus-Littrow",
+        "body": "moon",
+        "kind": "landing",
+        "crs": "selenographic",
+        "color": "#c0c8d4",
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-11.2, -43.3] },
+      "properties": {
+        "id": "moon-tycho",
+        "name": "Tycho crater",
+        "body": "moon",
+        "kind": "crater",
+        "crs": "selenographic",
+        "color": "#a8b0bc",
+        "min_zoom": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [0, -89.9] },
+      "properties": {
+        "id": "moon-shackleton",
+        "name": "Shackleton · south pole",
+        "body": "moon",
+        "kind": "pole",
+        "crs": "selenographic",
+        "color": "#e8f0ff",
+        "min_zoom": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-57.0, 18.0] },
+      "properties": {
+        "id": "moon-procellarum",
+        "name": "Oceanus Procellarum",
+        "body": "moon",
+        "kind": "mare",
+        "crs": "selenographic",
+        "color": "#7a8494",
+        "min_zoom": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[23.47, 0.67], [30.77, 20.19], [-11.2, -43.3], [23.47, 0.67]]]
+      },
+      "properties": {
+        "id": "moon-tri-walk",
+        "name": "☾ walk triad · A11–A17–Tycho",
+        "body": "moon",
+        "kind": "triad",
+        "crs": "selenographic",
+        "color": "#c0c8d4",
+        "min_zoom": 0
+      }
+    },
+
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [226.2, 18.65] },
+      "properties": {
+        "id": "mars-olympus",
+        "name": "Olympus Mons",
+        "body": "mars",
+        "kind": "volcano",
+        "crs": "areocentric",
+        "color": "#e74c3c",
+        "note": "Tallest volcano · walk the shield",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-59.0, -14.0] },
+      "properties": {
+        "id": "mars-valles",
+        "name": "Valles Marineris",
+        "body": "mars",
+        "kind": "canyon",
+        "crs": "areocentric",
+        "color": "#c0392b",
+        "min_zoom": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.4508, 18.4447] },
+      "properties": {
+        "id": "mars-jezero",
+        "name": "Jezero · Perseverance",
+        "body": "mars",
+        "kind": "landing",
+        "crs": "areocentric",
+        "color": "#ff6b4a",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [137.4417, -4.5895] },
+      "properties": {
+        "id": "mars-gale",
+        "name": "Gale · Curiosity",
+        "body": "mars",
+        "kind": "landing",
+        "crs": "areocentric",
+        "color": "#e67e22",
+        "min_zoom": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [70.5, -42.4] },
+      "properties": {
+        "id": "mars-hellas",
+        "name": "Hellas Planitia",
+        "body": "mars",
+        "kind": "basin",
+        "crs": "areocentric",
+        "color": "#a04030",
+        "min_zoom": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[226.2, 18.65], [77.45, 18.44], [-59.0, -14.0], [226.2, 18.65]]]
+      },
+      "properties": {
+        "id": "mars-tri-walk",
+        "name": "♂ walk triad · Olympus–Jezero–Valles",
+        "body": "mars",
+        "kind": "triad",
+        "crs": "areocentric",
+        "color": "#e74c3c",
+        "min_zoom": 0
+      }
+    },
+
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-170.0, 30.0] },
+      "properties": {
+        "id": "mercury-caloris",
+        "name": "Caloris Basin",
+        "body": "mercury",
+        "kind": "basin",
+        "crs": "hermographic",
+        "color": "#b0b8c0",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [57.5, 27.6] },
+      "properties": {
+        "id": "mercury-rachmaninoff",
+        "name": "Rachmaninoff",
+        "body": "mercury",
+        "kind": "basin",
+        "crs": "hermographic",
+        "color": "#9aa2aa",
+        "min_zoom": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-38.0, -56.0] },
+      "properties": {
+        "id": "mercury-discovery-rupes",
+        "name": "Discovery Rupes",
+        "body": "mercury",
+        "kind": "scarp",
+        "crs": "hermographic",
+        "color": "#8a929a",
+        "min_zoom": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-170, 30], [57.5, 27.6], [-38, -56], [-170, 30]]]
+      },
+      "properties": {
+        "id": "mercury-tri-begin",
+        "name": "☿ begin triad · Caloris–Rachmaninoff–Discovery",
+        "body": "mercury",
+        "kind": "triad",
+        "crs": "hermographic",
+        "color": "#b0b8c0",
+        "min_zoom": 0
+      }
+    },
+
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [0, -20] },
+      "properties": {
+        "id": "neptune-gds",
+        "name": "Great Dark Spot · 1989",
+        "body": "neptune",
+        "kind": "storm",
+        "crs": "neptunographic",
+        "color": "#4169e1",
+        "note": "Atmospheric teaching pin — no solid crust",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [0, -90] },
+      "properties": {
+        "id": "neptune-south-pole",
+        "name": "Neptune south pole",
+        "body": "neptune",
+        "kind": "pole",
+        "crs": "neptunographic",
+        "color": "#7fdbff",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [180, 40] },
+      "properties": {
+        "id": "neptune-triton-ray",
+        "name": "Triton sub-Neptune ray",
+        "body": "neptune",
+        "kind": "moon-ray",
+        "crs": "neptunographic",
+        "color": "#58a6ff",
+        "min_zoom": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[0, -20], [0, -90], [180, 40], [0, -20]]]
+      },
+      "properties": {
+        "id": "neptune-tri-begin",
+        "name": "♆ begin triad · Dark Spot–pole–Triton",
+        "body": "neptune",
+        "kind": "triad",
+        "crs": "neptunographic",
+        "color": "#4169e1",
+        "min_zoom": 0
+      }
+    },
+
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [0, 0] },
+      "properties": {
+        "id": "sun-disk-center",
+        "name": "☉ disk center · equator",
+        "body": "sun",
+        "kind": "photosphere",
+        "crs": "heliographic",
+        "color": "#f5c542",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [0, 90] },
+      "properties": {
+        "id": "sun-north-pole",
+        "name": "☉ north pole",
+        "body": "sun",
+        "kind": "pole",
+        "crs": "heliographic",
+        "color": "#fff8d0",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [90, 15] },
+      "properties": {
+        "id": "sun-active-belt",
+        "name": "Active belt · teaching",
+        "body": "sun",
+        "kind": "active-region",
+        "crs": "heliographic",
+        "color": "#ff9f1a",
+        "min_zoom": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[0, 0], [0, 90], [90, 15], [0, 0]]]
+      },
+      "properties": {
+        "id": "sun-tri-dance",
+        "name": "☉ dance triad · center–pole–belt",
+        "body": "sun",
+        "kind": "triad",
+        "crs": "heliographic",
+        "color": "#f5c542",
+        "min_zoom": 0
+      }
+    },
+
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-10.5386, 51.7707], [23.47297, 0.67408]]
+      },
+      "properties": {
+        "id": "tri-skellig-moon",
+        "name": "Skellig → ☾ Apollo 11",
+        "body": "triad",
+        "kind": "sun-dancer-ray",
+        "color": "#c0c8d4",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-10.5386, 51.7707], [77.4508, 18.4447]]
+      },
+      "properties": {
+        "id": "tri-skellig-mars",
+        "name": "Skellig → ♂ Jezero",
+        "body": "triad",
+        "kind": "sun-dancer-ray",
+        "color": "#e74c3c",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-10.5386, 51.7707], [-170.0, 30.0]]
+      },
+      "properties": {
+        "id": "tri-skellig-mercury",
+        "name": "Skellig → ☿ Caloris",
+        "body": "triad",
+        "kind": "sun-dancer-ray",
+        "color": "#b0b8c0",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-10.5386, 51.7707], [0, -20]]
+      },
+      "properties": {
+        "id": "tri-skellig-neptune",
+        "name": "Skellig → ♆ Dark Spot",
+        "body": "triad",
+        "kind": "sun-dancer-ray",
+        "color": "#4169e1",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-10.5386, 51.7707], [0, 0]]
+      },
+      "properties": {
+        "id": "tri-skellig-sun",
+        "name": "Skellig → ☉ disk · SUN DANCER",
+        "body": "triad",
+        "kind": "sun-dancer-ray",
+        "color": "#f5c542",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-10.5386, 51.7707],
+            [23.47297, 0.67408],
+            [77.4508, 18.4447],
+            [-10.5386, 51.7707]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "skellig-moon-mars-tri",
+        "name": "Skellige triad · Skellig–Moon–Mars",
+        "body": "triad",
+        "kind": "sun-dancer-triad",
+        "color": "#f5c542",
+        "note": "WE ARE NOW THE SUN DANCER OF SKELLIGE",
+        "min_zoom": 0
+      }
+    }
+  ]
+}

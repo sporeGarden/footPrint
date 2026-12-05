@@ -85,6 +85,19 @@ SELECT ?item ?itemLabel ?coord ?article ?countryLabel WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
 """,
+    # Prefer scripts/ingest-wikipedia-capitals-null.py for full state capitals + NULL CENTER traces
+    "state-capital": """
+SELECT DISTINCT ?item ?itemLabel ?coord ?article ?adminLabel ?countryLabel WHERE {
+  ?admin wdt:P31 wd:Q35657;   # US states (full world = capitals-null batched ingest)
+         wdt:P36 ?item.
+  ?item wdt:P625 ?coord.
+  OPTIONAL {
+    ?article schema:about ?item;
+             schema:isPartOf <https://en.wikipedia.org/>.
+  }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+""",
     "city": """
 SELECT ?item ?itemLabel ?coord ?article ?pop WHERE {
   ?item wdt:P31/wdt:P279* wd:Q515;

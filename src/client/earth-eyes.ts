@@ -13,11 +13,12 @@ import {
   cardinalBearingDeg,
   cardinalEndpoint,
   findNorthMarker,
-  type Cardinal,
   type EyeRole,
 } from '../shared/gate-eye-spots.js';
 import { enableLanIlluminatePack } from './earth-chrome.js';
 import { destinationPoint } from './astro.js';
+import { reorientNorthUp } from './orient-screen.js';
+import { ONE_NORTH } from './shared-north.js';
 
 type EyeState = {
   id: string;
@@ -112,45 +113,23 @@ export function initEarthEyes(map: L.Map): void {
   window.setTimeout(applySpot, 1100);
   badge(role, globalEarth ? 'EARTH · rgb→1' : spot.label);
 
-  // Rotate THIS pane so the eye's cardinal faces UP — three different orientations.
-  // MAP NORTH stays geographic; HUD rose tracks it (not canted mesh).
-  // Global Earth = no cant — Google-Earth-style north-up planet.
+  // ONE NORTH — never cant the map pane for eye seats.
+  // Eyes own face seats (R=S · G=E · B=W) as annotations; they do NOT redefine NORTH.
   const applyOrientation = (): void => {
     const el = map.getContainer();
     el.style.transformOrigin = 'center center';
-    if (globalEarth) {
-      el.style.transform = '';
-      el.dataset['eyeOrientation'] = 'N';
-      el.dataset['viewRotationDeg'] = '0';
-    } else {
-      el.style.transform = `rotate(${String(spot.viewRotationDeg)}deg)`;
-      el.dataset['eyeOrientation'] = spot.cardinal;
-      el.dataset['viewRotationDeg'] = String(spot.viewRotationDeg);
-    }
+    el.style.transform = ''; // kill competing eye cants
+    el.dataset['eyeOrientation'] = ONE_NORTH.label;
+    el.dataset['viewRotationDeg'] = '0';
+    el.dataset['eyeFace'] = spot.cardinal; // face seat only
     map.invalidateSize({ animate: false });
+    reorientNorthUp(globalEarth ? 'EARTH' : spot.label);
   };
   applyOrientation();
-  window.setTimeout(applyOrientation, 1200);
+  window.setTimeout(applyOrientation, 400);
 
-  // Fixed screen HUD — MAP NORTH needle (points to geographic north on the rotated map)
-  let rose = document.getElementById('fp-map-north-rose');
-  if (!rose) {
-    rose = document.createElement('div');
-    rose.id = 'fp-map-north-rose';
-    rose.style.cssText =
-      'position:fixed;top:86px;right:14px;z-index:1200;width:56px;height:56px;' +
-      'border-radius:50%;background:rgba(8,12,18,0.88);border:1px solid #f5f6fa;' +
-      'display:flex;align-items:center;justify-content:center;' +
-      'font:10px ui-monospace,monospace;color:#f5f6fa;';
-    document.body.appendChild(rose);
-  }
-  rose.innerHTML =
-    `<div style="transform:rotate(${String(spot.viewRotationDeg)}deg);text-align:center;line-height:1.1">` +
-    `<div style="color:#fff;font-weight:700">N</div>` +
-    `<div style="font-size:9px;opacity:0.85">MAP</div>` +
-    `<div style="margin-top:2px;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:12px solid #fff;margin-left:auto;margin-right:auto"></div>` +
-    `</div>`;
-  rose.title = `MAP NORTH · pane rotated ${String(spot.viewRotationDeg)}° so ${spot.cardinal} faces up`;
+  // Remove duplicate MAP-NORTH rose — ONE NORTH lives in #fp-orient-dock only
+  document.getElementById('fp-map-north-rose')?.remove();
 
   const pane = new URLSearchParams(location.search).get('pane') === '1';
   if (pane || isDesktopShell()) {
@@ -197,7 +176,7 @@ export function initEarthEyes(map: L.Map): void {
       { color: ray.color, weight: 2, opacity: 0.55, dashArray: '4 6' },
     )
       .bindPopup(
-        `<b>FACE ${ray.rgb}</b> · ${ray.gate}<br>${ray.face} @ ${String(ray.faceBearingDeg)}° · pane rot ${String(ray.viewRotationDeg)}°`,
+        `<b>FACE ${ray.rgb}</b> · ${ray.gate}<br>${ray.face} @ ${String(ray.faceBearingDeg)}° · ONE NORTH stays UP`,
       )
       .addTo(group);
 

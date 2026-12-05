@@ -58,12 +58,16 @@ body.fp-aspect-mobile #status-bar {
 /* Globe / solar stage box */
 body.fp-member-globe.fp-aspect-landscape #globe-trackball,
 body.fp-member-solar.fp-aspect-landscape #globe-trackball,
+body.fp-member-galaxy.fp-aspect-landscape #globe-trackball,
 body.fp-member-globe.fp-aspect-portrait #globe-trackball,
 body.fp-member-solar.fp-aspect-portrait #globe-trackball,
+body.fp-member-galaxy.fp-aspect-portrait #globe-trackball,
 body.fp-member-globe.fp-aspect-desktop #globe-trackball,
 body.fp-member-solar.fp-aspect-desktop #globe-trackball,
+body.fp-member-galaxy.fp-aspect-desktop #globe-trackball,
 body.fp-member-globe.fp-aspect-mobile #globe-trackball,
-body.fp-member-solar.fp-aspect-mobile #globe-trackball {
+body.fp-member-solar.fp-aspect-mobile #globe-trackball,
+body.fp-member-galaxy.fp-aspect-mobile #globe-trackball {
   left: var(--fp-stage-left) !important;
   top: var(--fp-stage-top) !important;
   right: auto !important;
@@ -74,12 +78,16 @@ body.fp-member-solar.fp-aspect-mobile #globe-trackball {
 
 body.fp-member-globe.fp-aspect-landscape #globe-trackball canvas,
 body.fp-member-solar.fp-aspect-landscape #globe-trackball canvas,
+body.fp-member-galaxy.fp-aspect-landscape #globe-trackball canvas,
 body.fp-member-globe.fp-aspect-portrait #globe-trackball canvas,
 body.fp-member-solar.fp-aspect-portrait #globe-trackball canvas,
+body.fp-member-galaxy.fp-aspect-portrait #globe-trackball canvas,
 body.fp-member-globe.fp-aspect-desktop #globe-trackball canvas,
 body.fp-member-solar.fp-aspect-desktop #globe-trackball canvas,
+body.fp-member-galaxy.fp-aspect-desktop #globe-trackball canvas,
 body.fp-member-globe.fp-aspect-mobile #globe-trackball canvas,
-body.fp-member-solar.fp-aspect-mobile #globe-trackball canvas {
+body.fp-member-solar.fp-aspect-mobile #globe-trackball canvas,
+body.fp-member-galaxy.fp-aspect-mobile #globe-trackball canvas {
   width: 100% !important;
   height: 100% !important;
 }

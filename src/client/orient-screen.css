@@ -82,7 +82,8 @@ body.fp-orient-load #map .leaflet-control-container {
 }
 
 body.fp-member-globe #fp-orient-dock,
-body.fp-member-solar #fp-orient-dock {
+body.fp-member-solar #fp-orient-dock,
+body.fp-member-galaxy #fp-orient-dock {
   top: calc(var(--toolbar-h, 48px) + 10px);
   left: 12px;
 }

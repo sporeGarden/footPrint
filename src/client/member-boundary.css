@@ -12,7 +12,8 @@ body.fp-member-mercator #mercator-fov-dock.is-live {
 
 /* ── globe: full-stage sphere · Leaflet MAP mini = bottom RIGHT ─ */
 body.fp-member-globe #map,
-body.fp-member-solar #map {
+body.fp-member-solar #map,
+body.fp-member-galaxy #map {
   position: fixed !important;
   left: auto;
   right: 16px;
@@ -29,17 +30,20 @@ body.fp-member-solar #map {
   margin: 0 !important;
 }
 /* Solar: Leaflet yields the right corner to FLAT orrery canvas */
-body.fp-member-solar #map {
+body.fp-member-solar #map,
+body.fp-member-galaxy #map {
   display: none !important;
 }
 body.fp-member-globe #map .leaflet-control-container,
-body.fp-member-solar #map .leaflet-control-container {
+body.fp-member-solar #map .leaflet-control-container,
+body.fp-member-galaxy #map .leaflet-control-container {
   display: none;
 }
 
 /* Canvas fills the stage — stars edge-to-edge; chrome floats above */
 body.fp-member-globe #globe-trackball,
-body.fp-member-solar #globe-trackball {
+body.fp-member-solar #globe-trackball,
+body.fp-member-galaxy #globe-trackball {
   position: fixed;
   left: 0;
   top: 0;
@@ -54,7 +58,8 @@ body.fp-member-solar #globe-trackball {
   display: block;
 }
 body.fp-member-globe #globe-trackball canvas,
-body.fp-member-solar #globe-trackball canvas {
+body.fp-member-solar #globe-trackball canvas,
+body.fp-member-galaxy #globe-trackball canvas {
   position: absolute;
   inset: 0;
   width: 100% !important;
@@ -65,16 +70,20 @@ body.fp-member-solar #globe-trackball canvas {
 }
 body.fp-member-globe .globe-trackball-badge,
 body.fp-member-solar .globe-trackball-badge,
+body.fp-member-galaxy .globe-trackball-badge,
 body.fp-member-globe .globe-trackball-hint,
 body.fp-member-solar .globe-trackball-hint,
+body.fp-member-galaxy .globe-trackball-hint,
 body.fp-member-globe .globe-trackball-time,
-body.fp-member-solar .globe-trackball-time {
+body.fp-member-solar .globe-trackball-time,
+body.fp-member-galaxy .globe-trackball-time {
   position: relative;
   z-index: 1300;
   pointer-events: auto;
 }
 body.fp-member-globe .globe-trackball-badge,
-body.fp-member-solar .globe-trackball-badge {
+body.fp-member-solar .globe-trackball-badge,
+body.fp-member-galaxy .globe-trackball-badge {
   position: fixed;
   left: 50%;
   bottom: 72px;
@@ -87,7 +96,8 @@ body.fp-member-solar .globe-trackball-badge {
   padding: 4px 12px;
 }
 body.fp-member-globe .globe-trackball-hint,
-body.fp-member-solar .globe-trackball-hint {
+body.fp-member-solar .globe-trackball-hint,
+body.fp-member-galaxy .globe-trackball-hint {
   position: fixed;
   left: 50%;
   bottom: 54px;
@@ -96,7 +106,8 @@ body.fp-member-solar .globe-trackball-hint {
   padding: 2px 8px;
 }
 body.fp-member-globe .globe-trackball-when,
-body.fp-member-solar .globe-trackball-when {
+body.fp-member-solar .globe-trackball-when,
+body.fp-member-galaxy .globe-trackball-when {
   position: fixed;
   left: 50%;
   bottom: 28px;
@@ -108,7 +119,8 @@ body.fp-member-solar .globe-trackball-when {
   padding: 4px 10px;
 }
 body.fp-member-globe .globe-trackball-time:not(.globe-trackball-when),
-body.fp-member-solar .globe-trackball-time:not(.globe-trackball-when) {
+body.fp-member-solar .globe-trackball-time:not(.globe-trackball-when),
+body.fp-member-galaxy .globe-trackball-time:not(.globe-trackball-when) {
   position: fixed;
   left: 50%;
   bottom: 6px;
@@ -119,7 +131,8 @@ body.fp-member-solar .globe-trackball-time:not(.globe-trackball-when) {
   border: 1px solid #2a3340;
   padding: 4px 10px;
 }
-body.fp-member-solar #globe-trackball {
+body.fp-member-solar #globe-trackball,
+body.fp-member-galaxy #globe-trackball {
   box-shadow: none;
 }
 
@@ -151,7 +164,8 @@ body.fp-member-solar #globe-trackball {
 
 /* Globe stage: reality HUD above lower-LEFT (sphere owns stage; map is RIGHT) */
 body.fp-member-globe #fp-reality-lock,
-body.fp-member-solar #fp-reality-lock {
+body.fp-member-solar #fp-reality-lock,
+body.fp-member-galaxy #fp-reality-lock {
   bottom: 16px;
   left: 16px;
   max-width: min(360px, 42vw);
@@ -159,15 +173,18 @@ body.fp-member-solar #fp-reality-lock {
 
 body.fp-member-globe #toolbar,
 body.fp-member-solar #toolbar,
+body.fp-member-galaxy #toolbar,
 body.fp-member-globe #status-bar,
-body.fp-member-solar #status-bar {
+body.fp-member-solar #status-bar,
+body.fp-member-galaxy #status-bar {
   z-index: 3000;
   position: relative;
 }
 
 @media (max-width: 720px) {
   body.fp-member-globe #map,
-  body.fp-member-solar #map {
+  body.fp-member-solar #map,
+  body.fp-member-galaxy #map {
     width: 96px !important;
     height: 96px !important;
     right: 10px;

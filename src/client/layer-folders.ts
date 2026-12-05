@@ -34,6 +34,8 @@ const OSINT_IDS = new Set([
   'hydrothermal-earth',
   'yellowstone-taq',
   'solar-celestial-triad',
+  'planet-surfaces',
+  'solar-moons',
   'antarctica-south-pole',
   'real-coasts-targets',
   'national-parks-world',

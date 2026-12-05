@@ -1,0 +1,177 @@
+{
+  "type": "FeatureCollection",
+  "name": "upper-mesh-willis",
+  "properties": {
+    "kind": "upper-mesh-willis",
+    "principle": "UPPER mesh · hud + footprint look DOWN · VPS Willis circle = cloud layer",
+    "updated": "2026-12-05T18:00:00Z",
+    "cloud_layer": "willis-vps-circle",
+    "id_pin": "syd.relay.primals.eco",
+    "law": "if ANY path blocks, flow reroutes · no single mouth",
+    "water_lock": "OSINT/cloud pours IN · private LAN stays OFF this plate"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5432722, 42.68860425] },
+      "properties": {
+        "id": "upper-hud",
+        "name": "hud.primals.eco",
+        "kind": "upper-anchor",
+        "layer": "UPPER",
+        "role": "CIS look-down desk",
+        "url": "https://hud.primals.eco/",
+        "lan": "192.168.4.248",
+        "status": "ALIVE",
+        "note": "UPPER CIS · litho · senses · sphere"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.543208, 42.6885563] },
+      "properties": {
+        "id": "upper-footprint",
+        "name": "footprint.primals.eco",
+        "kind": "upper-anchor",
+        "layer": "UPPER",
+        "role": "sovereign GIS desk · orrery→Oort→MW→galaxy",
+        "url": "https://footprint.primals.eco/",
+        "lan": "192.168.4.248",
+        "status": "ALIVE",
+        "note": "FootPrint face · same organism as HUD"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [151.2093, -33.8688] },
+      "properties": {
+        "id": "willis-syd",
+        "name": "syd.relay.primals.eco",
+        "kind": "willis-cloud",
+        "layer": "CLOUD",
+        "role": "Willis ID pin · hbbs mouth",
+        "url": "https://syd.relay.primals.eco/",
+        "ip": "170.64.190.68",
+        "rtt_ms": 210,
+        "status": "ALIVE",
+        "note": "VPS Willis circle · cloud layer for UPPER mesh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.1276, 51.5072] },
+      "properties": {
+        "id": "willis-relay-2",
+        "name": "Willis relay · 2.28.141.35",
+        "kind": "willis-cloud",
+        "layer": "CLOUD",
+        "role": "grey multi-A remoting ring",
+        "ip": "2.28.141.35",
+        "rtt_ms": 130,
+        "status": "RING"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.4194, 37.7749] },
+      "properties": {
+        "id": "willis-relay-3",
+        "name": "Willis relay · 155.138.203.137",
+        "kind": "willis-cloud",
+        "layer": "CLOUD",
+        "role": "grey multi-A remoting ring",
+        "ip": "155.138.203.137",
+        "rtt_ms": 29.2,
+        "status": "RING"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.2437, 34.0522] },
+      "properties": {
+        "id": "willis-relay-4",
+        "name": "Willis relay · 108.160.128.29",
+        "kind": "willis-cloud",
+        "layer": "CLOUD",
+        "role": "grey multi-A remoting ring",
+        "ip": "108.160.128.29",
+        "rtt_ms": 198,
+        "status": "RING"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-77.0369, 38.9072] },
+      "properties": {
+        "id": "willis-relay-5",
+        "name": "Willis relay · 40.160.96.29",
+        "kind": "willis-cloud",
+        "layer": "CLOUD",
+        "role": "grey multi-A remoting ring",
+        "ip": "40.160.96.29",
+        "rtt_ms": 32.8,
+        "status": "RING"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [151.2093, -33.8688],
+          [-0.1276, 51.5072],
+          [-77.0369, 38.9072],
+          [-122.4194, 37.7749],
+          [-118.2437, 34.0522],
+          [151.2093, -33.8688]
+        ]
+      },
+      "properties": {
+        "id": "willis-circle-ring",
+        "name": "Willis VPS circle · cloud layer",
+        "kind": "willis-ring",
+        "layer": "CLOUD",
+        "role": "communicating arteries · pick any live node",
+        "status": "ALIVE",
+        "note": "If one VPS dies, session reroutes — UPPER cloud law"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.5432722, 42.68860425],
+          [151.2093, -33.8688]
+        ]
+      },
+      "properties": {
+        "id": "upper-to-cloud",
+        "name": "HUD/FootPrint → Willis cloud",
+        "kind": "upper-uplink",
+        "layer": "UPPER",
+        "role": "look UP to cloud · look DOWN into organism",
+        "status": "WIRED",
+        "note": "eastGate source · VPS mirror only · nothing unique on cloud"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.543208, 42.6885563],
+          [-84.5432722, 42.68860425]
+        ]
+      },
+      "properties": {
+        "id": "hud-footprint-bond",
+        "name": "HUD ↔ FootPrint bond",
+        "kind": "upper-bond",
+        "layer": "UPPER",
+        "role": "CIS desk ↔ GIS desk · same organism",
+        "status": "ALIVE"
+      }
+    }
+  ]
+}

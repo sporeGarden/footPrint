@@ -2,14 +2,41 @@
 /**
  * Orrery member paint — ☉ · ☾ · 9 planets (Schlyter = HUD gaiaSky).
  * Log-AU stage so Mercury…Pluto share one desk. Enmesh target: hud.primals.eco.
+ * Focus ring = walkable body (☾ ♂ ☿ ♆ ☉) — Skellig sun-dancer dive.
  */
 import { moonAltAz, moonPhase, sunAltAz } from '../astro.js';
 import { HOME } from './constants.js';
 import { mapAuRadius, orreryAt, type OrreryBody } from './orrery.js';
+import { getFocusedBody, isWalkBody } from './planet-bodies.js';
+import {
+  moonAngle,
+  moonCountByParent,
+  moonRingScale,
+  moonsOf,
+  SOLAR_MOONS,
+  type MoonParent,
+} from './solar-moons.js';
 import type { GlobePaintBag } from './paint-types.js';
 
 const OUTER_AU = 40;
 const FORESHORT = 0.88;
+
+/** Last orrery pin screen positions (CSS px) for click hit-tests. */
+let lastPins = new Map<string, { x: number; y: number; r: number }>();
+let lastBodies: OrreryBody[] = [];
+let lastDpr = 1;
+
+export function lastOrreryPins(): ReadonlyMap<string, { x: number; y: number; r: number }> {
+  return lastPins;
+}
+
+export function lastOrreryBodies(): readonly OrreryBody[] {
+  return lastBodies;
+}
+
+export function lastOrreryDpr(): number {
+  return lastDpr;
+}
 
 function bodyRadiusPx(id: OrreryBody['id'], stageR: number): number {
   switch (id) {
@@ -43,10 +70,14 @@ export function drawSolar(g: GlobePaintBag): void {
   const { canvas, dust, lookAz } = g;
   const W = canvas.width;
   const H = canvas.height;
+  const dpr = Math.max(1, W / Math.max(1, parseFloat(canvas.style.width) || W));
+  lastDpr = dpr;
   const cx = W / 2;
   const cy = H / 2 - 8;
   const R = Math.min(W, H) * 0.42;
   ctx.clearRect(0, 0, W, H);
+  const focus = getFocusedBody();
+  const pinBuf = new Map<string, { x: number; y: number; r: number }>();
 
   const spaceGrad = ctx.createRadialGradient(cx, cy, R * 0.05, cx, cy, R * 1.45);
   spaceGrad.addColorStop(0, '#1a1208');
@@ -64,6 +95,7 @@ export function drawSolar(g: GlobePaintBag): void {
 
   const now = new Date();
   const bodies = orreryAt(now);
+  lastBodies = bodies;
   const spin = (lookAz * Math.PI) / 180;
   const phase = moonPhase(now);
   const sunLocal = sunAltAz(HOME.lat, HOME.lon, now);
@@ -112,6 +144,14 @@ export function drawSolar(g: GlobePaintBag): void {
 
   // Sun
   const sunR = bodyRadiusPx('sun', R);
+  pinBuf.set('sun', { x: cx / dpr, y: cy / dpr, r: sunR / dpr });
+  if (focus === 'sun') {
+    ctx.strokeStyle = 'rgba(245,197,66,0.95)';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(cx, cy, sunR * 2.9, 0, Math.PI * 2);
+    ctx.stroke();
+  }
   const sg = ctx.createRadialGradient(cx, cy, 0, cx, cy, sunR * 2.6);
   sg.addColorStop(0, '#fff8d0');
   sg.addColorStop(0.35, '#f5c542');
@@ -127,7 +167,7 @@ export function drawSolar(g: GlobePaintBag): void {
   ctx.fillStyle = '#fff8e0';
   ctx.font = `${Math.round(R * 0.045)}px ui-monospace, monospace`;
   ctx.textAlign = 'center';
-  ctx.fillText('☉ Sun', cx, cy - sunR - 6);
+  ctx.fillText(focus === 'sun' ? '☉ Sun · WALK' : '☉ Sun', cx, cy - sunR - 6);
 
   // Planets (not moon — drawn on Earth)
   const planetIds: OrreryBody['id'][] = [
@@ -146,6 +186,17 @@ export function drawSolar(g: GlobePaintBag): void {
     if (!b) continue;
     const p = toXY(b.xAu, b.yAu);
     const rPin = bodyRadiusPx(id, R);
+    pinBuf.set(id, { x: p.x / dpr, y: p.y / dpr, r: rPin / dpr });
+
+    if (focus && id === focus) {
+      ctx.strokeStyle = b.color;
+      ctx.lineWidth = 2.5;
+      ctx.globalAlpha = 0.95;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, rPin * 2.4, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+    }
 
     if (id === 'saturn') {
       ctx.strokeStyle = 'rgba(240,208,144,0.65)';
@@ -179,39 +230,110 @@ export function drawSolar(g: GlobePaintBag): void {
     ctx.fillStyle = b.color;
     ctx.font = `${Math.max(9, Math.round(R * 0.032))}px ui-monospace, monospace`;
     ctx.textAlign = 'center';
-    ctx.fillText(`${b.glyph} ${b.name}`, p.x, p.y + rPin + 12);
+    const walkTag = isWalkBody(id) && focus === id ? ' · WALK' : isWalkBody(id) ? ' · tap' : '';
+    ctx.fillText(`${b.glyph} ${b.name}${walkTag}`, p.x, p.y + rPin + 12);
     ctx.fillStyle = 'rgba(200,210,220,0.65)';
     ctx.font = `${Math.max(8, Math.round(R * 0.026))}px ui-monospace, monospace`;
     ctx.fillText(`${b.au.toFixed(b.au < 2 ? 2 : 1)} AU`, p.x, p.y + rPin + 24);
   }
 
-  // Moon — exaggerated local orbit around Earth so ☾ is visible on log stage
-  {
-    const e = toXY(earth.xAu, earth.yAu);
-    const eR = bodyRadiusPx('earth', R);
-    const moonOrbit = Math.max(eR + 10, mapAuRadius(0.15, OUTER_AU) * R * 0.12);
-    const mAng = Math.atan2(moon.yAu - earth.yAu, moon.xAu - earth.xAu) + spin;
-    const mx = e.x + Math.cos(mAng) * moonOrbit;
-    const my = e.y + Math.sin(mAng) * moonOrbit * FORESHORT;
-    ctx.strokeStyle = 'rgba(192,200,212,0.45)';
-    ctx.lineWidth = 1;
-    ctx.beginPath();
-    ctx.ellipse(e.x, e.y, moonOrbit, moonOrbit * FORESHORT, 0, 0, Math.PI * 2);
-    ctx.stroke();
-    const mR = bodyRadiusPx('moon', R);
-    ctx.fillStyle = '#c0c8d4';
-    ctx.beginPath();
-    ctx.arc(mx, my, mR, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = 'rgba(8,10,16,0.8)';
-    ctx.beginPath();
-    ctx.arc(mx + (0.5 - phase.fraction) * mR * 2, my, mR, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = 'rgba(192,200,212,0.9)';
-    ctx.font = `${Math.max(8, Math.round(R * 0.026))}px ui-monospace, monospace`;
-    ctx.textAlign = 'center';
-    ctx.fillText(`☾ ${phase.emoji}`, mx, my - mR - 4);
+  // ── ALL moons as exaggerated broods around parents ──
+  // LUNA first (true Schlyter angle) · Galileans · Titan · Triton · Charon · named rest
+  const tMs = now.getTime();
+  const parentKeys: MoonParent[] = [
+    'earth',
+    'mars',
+    'jupiter',
+    'saturn',
+    'uranus',
+    'neptune',
+    'pluto',
+  ];
+  for (const parent of parentKeys) {
+    const pb = byId.get(parent);
+    if (!pb) continue;
+    const pp = toXY(pb.xAu, pb.yAu);
+    const pR = bodyRadiusPx(parent, R);
+    const brood = moonsOf(parent);
+    // faint outer swarm ring for irregulars
+    if (brood.length > 4) {
+      const swarmR = pR * (2.2 + Math.min(4, brood.length / 20));
+      ctx.strokeStyle = `${pb.color}33`;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.ellipse(pp.x, pp.y, swarmR * 1.35, swarmR * 1.35 * FORESHORT, 0, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    for (const m of brood) {
+      const scale = moonRingScale(m.orbitKm, parent);
+      let ang: number;
+      let orbitPx: number;
+      if (m.id === 'moon') {
+        // LUNA — keep Schlyter relative angle
+        ang = Math.atan2(moon.yAu - earth.yAu, moon.xAu - earth.xAu) + spin;
+        orbitPx = Math.max(pR + 10, mapAuRadius(0.15, OUTER_AU) * R * 0.12);
+      } else {
+        ang = moonAngle(m.id, tMs) + spin;
+        orbitPx = Math.max(pR + 6, pR * scale);
+      }
+      const mx = pp.x + Math.cos(ang) * orbitPx;
+      const my = pp.y + Math.sin(ang) * orbitPx * FORESHORT;
+      const mR = m.walkable
+        ? Math.max(2.4, Math.min(pR * 0.55, 2 + Math.log10(m.radiusKm + 1) * 1.4))
+        : Math.max(1.1, 1 + Math.log10(m.radiusKm + 1) * 0.55);
+      pinBuf.set(m.id, { x: mx / dpr, y: my / dpr, r: mR / dpr });
+
+      if (m.walkable || brood.indexOf(m) < 6) {
+        ctx.strokeStyle = `${m.color}55`;
+        ctx.lineWidth = 0.8;
+        ctx.beginPath();
+        ctx.ellipse(pp.x, pp.y, orbitPx, orbitPx * FORESHORT, 0, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      if (focus === m.id) {
+        ctx.strokeStyle = m.color;
+        ctx.lineWidth = 2.4;
+        ctx.beginPath();
+        ctx.arc(mx, my, mR * 2.5, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      ctx.fillStyle = m.color;
+      ctx.beginPath();
+      ctx.arc(mx, my, mR, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Luna phase bite
+      if (m.id === 'moon') {
+        ctx.fillStyle = 'rgba(8,10,16,0.8)';
+        ctx.beginPath();
+        ctx.arc(mx + (0.5 - phase.fraction) * mR * 2, my, mR, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // labels: walkable + Ganymede Kenshi always
+      if (m.walkable || m.id === 'ganymede' || focus === m.id) {
+        ctx.fillStyle = m.id === 'ganymede' ? '#f2c85a' : m.color;
+        ctx.font = `${Math.max(7, Math.round(R * (m.id === 'ganymede' ? 0.028 : 0.022)))}px ui-monospace, monospace`;
+        ctx.textAlign = 'center';
+        const label =
+          m.id === 'moon'
+            ? focus === 'moon'
+              ? `☾ LUNA WALK ${phase.emoji}`
+              : `☾ LUNA ${phase.emoji}`
+            : m.id === 'ganymede'
+              ? focus === 'ganymede'
+                ? 'Ganymede · Kenshi.Reborn · WALK'
+                : 'Ganymede · Kenshi.Reborn'
+              : focus === m.id
+                ? `${m.name} · WALK`
+                : m.name;
+        ctx.fillText(label, mx, my - mR - 3);
+      }
+    }
   }
+  lastPins = pinBuf;
 
   // Earth–Moon true-ratio inset
   const insetCx = cx - R * 0.78;
@@ -245,19 +367,37 @@ export function drawSolar(g: GlobePaintBag): void {
   ctx.fillText('60.3 R⊕ true', insetCx + 28, insetCy + 6);
   ctx.fillText(`${phase.emoji} ${(phase.fraction * 100).toFixed(0)}%`, insetCx + 28, insetCy + 22);
 
-  // Legend strip — 9 planets
+  // Legend strip
+  const counts = moonCountByParent();
   const legendY = cy + R * 1.08;
   ctx.fillStyle = 'rgba(242,200,90,0.95)';
-  ctx.font = `${Math.round(R * 0.036)}px ui-monospace, monospace`;
+  ctx.font = `${Math.round(R * 0.034)}px ui-monospace, monospace`;
   ctx.textAlign = 'center';
-  ctx.fillText('ORRERY · ☉ ☾ · 9 planets · Schlyter = HUD gaiaSky', cx, legendY);
+  const focusLabel = focus
+    ? ` · focus ${focus} · scroll-in WALK`
+    : ' · tap LUNA · Ganymede(Kenshi) · moons';
+  ctx.fillText(`ORRERY · ${SOLAR_MOONS.length} moons · Skellig sun-dancer${focusLabel}`, cx, legendY);
   ctx.fillStyle = 'rgba(230,225,215,0.85)';
-  ctx.font = `${Math.round(R * 0.03)}px ui-monospace, monospace`;
+  ctx.font = `${Math.round(R * 0.026)}px ui-monospace, monospace`;
   ctx.fillText(
-    `log-AU → ♇ ${OUTER_AU} · Lansing ☉ ${sunLocal.altDeg.toFixed(0)}° ☾ ${moonLocal.altDeg.toFixed(0)}° · ${phase.name} · → hud.primals.eco`,
+    `⊕${counts.earth} ♂${counts.mars} ♃${counts.jupiter} ♄${counts.saturn} ♅${counts.uranus} ♆${counts.neptune} ♇${counts.pluto} · Lansing ☉ ${sunLocal.altDeg.toFixed(0)}° ☾ ${moonLocal.altDeg.toFixed(0)}° · ${phase.name}`,
     cx,
-    legendY + R * 0.08,
+    legendY + R * 0.075,
   );
+
+  // Ghost rim — next zoom-out is Oort Cloud then Milky Way
+  const rim = R * 0.98;
+  ctx.beginPath();
+  ctx.ellipse(cx, cy, rim, rim * FORESHORT, 0, 0, Math.PI * 2);
+  ctx.strokeStyle = 'rgba(190,220,255,0.28)';
+  ctx.lineWidth = 1.2;
+  ctx.setLineDash([6, 8]);
+  ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = 'rgba(190,220,255,0.75)';
+  ctx.font = `${Math.max(9, Math.round(R * 0.028))}px ui-monospace, monospace`;
+  ctx.textAlign = 'center';
+  ctx.fillText('scroll-out → OORT CLOUD · MILKY WAY', cx, cy + rim * FORESHORT + R * 0.12);
 
   void sun;
 }

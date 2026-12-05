@@ -51,7 +51,7 @@ function cardinalScreenAxes(
   return { nx, ny, ex, ey, ok: true };
 }
 
-/** Axis poles — GEO straight · MAG bent toward Greenland · Polaris out. */
+/** Axis poles — ONE NORTH (geo) · mag cant → Greenland · ★ Polaris along N (not a 2nd north). */
 function drawAxisPoles(lon0: number, lat0: number, cx: number, cy: number, r: number): void {
   const ctx = g.ctx;
   if (!ctx) return;
@@ -93,7 +93,7 @@ function drawAxisPoles(lon0: number, lat0: number, cx: number, cy: number, r: nu
     ctx.setLineDash([]);
   }
 
-  // Polaris ray — out from GEO N along the geo axis (Little Dipper / true sky north)
+  // ★ Polaris — far along ONE NORTH (same ray; not a competing north)
   if (nPole.front) {
     let dx = nPole.sx - (sPole.front ? sPole.sx : cx);
     let dy = nPole.sy - (sPole.front ? sPole.sy : cy);
@@ -115,7 +115,7 @@ function drawAxisPoles(lon0: number, lat0: number, cx: number, cy: number, r: nu
     ctx.fillStyle = 'rgba(200,220,255,0.95)';
     ctx.font = '9px ui-monospace, monospace';
     ctx.textAlign = 'center';
-    ctx.fillText('Polaris', px + dx * 16, py + dy * 16);
+    ctx.fillText('★ far N', px + dx * 16, py + dy * 16);
   }
 
   if (nPole.front && home.front) {
@@ -165,14 +165,14 @@ function drawAxisPoles(lon0: number, lat0: number, cx: number, cy: number, r: nu
     ctx.fillText(label, p.sx + dx * 24, p.sy + dy * 24);
   };
 
-  pin(nPole, sPole, 'GEO N', '#f2c85a');
-  pin(sPole, nPole, 'GEO S', '#a8d4ff');
-  pin(magN, magS.front ? magS : nPole, 'MAG N', '#ff6b8a', 4.2);
+  pin(nPole, sPole, 'N', '#f2c85a');
+  pin(sPole, nPole, 'S', '#a8d4ff');
+  pin(magN, magS.front ? magS : nPole, 'mag', '#ff6b8a', 4.2);
   if (magN.front) {
     ctx.fillStyle = 'rgba(255,140,160,0.9)';
     ctx.font = '8px ui-monospace, monospace';
     ctx.textAlign = 'center';
-    ctx.fillText('→ Greenland', magN.sx, magN.sy + 18);
+    ctx.fillText('cant · not N', magN.sx, magN.sy + 18);
   }
 }
 

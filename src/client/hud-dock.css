@@ -156,30 +156,36 @@
 /* Globe/solar: chrome always above sky */
 body.fp-member-globe #toolbar,
 body.fp-member-solar #toolbar,
+body.fp-member-galaxy #toolbar,
 body.fp-member-globe #status-bar,
-body.fp-member-solar #status-bar {
+body.fp-member-solar #status-bar,
+body.fp-member-galaxy #status-bar {
   position: relative;
   z-index: 3000;
 }
 body.fp-member-globe #agent-panel,
-body.fp-member-solar #agent-panel {
+body.fp-member-solar #agent-panel,
+body.fp-member-galaxy #agent-panel {
   z-index: 2700 !important;
 }
 body.fp-member-globe #globe-trackball,
-body.fp-member-solar #globe-trackball {
+body.fp-member-solar #globe-trackball,
+body.fp-member-galaxy #globe-trackball {
   z-index: 20;
 }
 
 /* Default dock corners when undocked from flex */
 body.fp-member-globe #layer-panel.fp-hud-dock,
-body.fp-member-solar #layer-panel.fp-hud-dock {
+body.fp-member-solar #layer-panel.fp-hud-dock,
+body.fp-member-galaxy #layer-panel.fp-hud-dock {
   top: calc(var(--toolbar-h, 48px) + 10px);
   left: 12px;
   bottom: auto;
   right: auto;
 }
 body.fp-member-globe #props-panel.fp-hud-dock,
-body.fp-member-solar #props-panel.fp-hud-dock {
+body.fp-member-solar #props-panel.fp-hud-dock,
+body.fp-member-galaxy #props-panel.fp-hud-dock {
   top: calc(var(--toolbar-h, 48px) + 10px);
   right: 12px;
   left: auto;
@@ -187,7 +193,8 @@ body.fp-member-solar #props-panel.fp-hud-dock {
   margin-right: 0 !important;
 }
 body.fp-member-globe #props-panel.fp-hud-dock.collapsed:not(.fp-hud-hidden),
-body.fp-member-solar #props-panel.fp-hud-dock.collapsed:not(.fp-hud-hidden) {
+body.fp-member-solar #props-panel.fp-hud-dock.collapsed:not(.fp-hud-hidden),
+body.fp-member-galaxy #props-panel.fp-hud-dock.collapsed:not(.fp-hud-hidden) {
   /* keep dock visible — ignore mercator slide-away */
   max-height: none;
   margin-right: 0 !important;
@@ -196,7 +203,8 @@ body.fp-member-solar #props-panel.fp-hud-dock.collapsed:not(.fp-hud-hidden) {
 
 /* Toolbar hamburger still reaches above sky */
 body.fp-member-globe .sidebar-toggle,
-body.fp-member-solar .sidebar-toggle {
+body.fp-member-solar .sidebar-toggle,
+body.fp-member-galaxy .sidebar-toggle {
   position: relative;
   z-index: 3001;
 }

@@ -8,12 +8,17 @@ import { enableSource, getAllSources, listEnabledSourceIds } from './datasources
 import { isDesktopShell } from './desktop-bridge.js';
 import { PRIVATE_SOURCE_IDS } from './osint-defaults.js';
 import {
+  applyMemberMode,
   applyViewPack,
   highlightViewPackButtons,
   loadSavedViewPack,
   type ViewPackId,
 } from './view-packs.js';
 import { diveYellowstoneTaq } from './sources/yellowstone-taq.js';
+import { setFocusedBody, type WalkBodyId } from './globe/planet-bodies.js';
+import { divePlanetSurface, diveSkelligSunDancer, hookPlanetSurfaceMap } from './sources/planet-surfaces.js';
+import { diveGanymedeKenshi, hookSolarMoonsMap } from './sources/solar-moons-gis.js';
+import { SOLAR_MOONS } from './globe/solar-moons.js';
 import './earth-chrome.css';
 
 export { DEFAULT_OSINT_SOURCE_IDS, PRIVATE_SOURCE_IDS } from './osint-defaults.js';
@@ -80,9 +85,9 @@ const LEGEND: readonly { title: string; rows: readonly LegendRow[] }[] = [
   {
     title: 'Desk globe',
     rows: [
-      { color: '#f2c85a', label: 'GEO N/S axis (spin)', kind: 'line' },
-      { color: '#ff6b8a', label: 'MAG N · bent → Greenland', kind: 'line' },
-      { color: '#e8f0ff', label: 'Polaris ray (Little Dipper)', kind: 'point' },
+      { color: '#f2c85a', label: 'ONE NORTH · N/S spin axis', kind: 'line' },
+      { color: '#ff6b8a', label: 'mag cant → Greenland (not N)', kind: 'line' },
+      { color: '#e8f0ff', label: '★ Polaris · far along NORTH', kind: 'point' },
       { color: '#f2c85a', label: 'equator · lon/lat', kind: 'line' },
       { color: '#e8b450', label: 'gold FOV · Mercator plate (BR dock)', kind: 'fill' },
       { color: '#e74c3c', label: 'home pin', kind: 'point' },
@@ -103,6 +108,19 @@ const LEGEND: readonly { title: string; rows: readonly LegendRow[] }[] = [
       { color: '#7ec8e0', label: '♅ Uranus', kind: 'point' },
       { color: '#4169e1', label: '♆ Neptune', kind: 'point' },
       { color: '#c4a882', label: '♇ Pluto', kind: 'point' },
+    ],
+  },
+  {
+    title: 'Planet walk · Skellig sun-dancer',
+    rows: [
+      { color: '#f5c542', label: 'Skellig · sun dancer (Earth home)', kind: 'point' },
+      { color: '#c0c8d4', label: '☾ LUNA · selenographic walk', kind: 'fill' },
+      { color: '#f2c85a', label: 'Ganymede · Kenshi.Reborn', kind: 'point' },
+      { color: '#f0c040', label: 'Io · Europa · Callisto (Galileans)', kind: 'point' },
+      { color: '#d4a060', label: 'Titan · Enceladus · Iapetus', kind: 'point' },
+      { color: '#d0e0f0', label: 'Triton · Charon', kind: 'point' },
+      { color: '#e74c3c', label: '♂ Mars + Phobos/Deimos', kind: 'fill' },
+      { color: '#f5c542', label: `ALL named moons · ${String(SOLAR_MOONS.length)} catalog`, kind: 'line' },
     ],
   },
   {
@@ -156,13 +174,16 @@ const CONTROLS_HTML = `
   <li><b>Alt-drag globe</b> — look UP at stars</li>
   <li><b>Globe wheel</b> — zoom · or pitch into sky</li>
   <li><b>Globe dbl-click</b> — snap home / leave sky</li>
+  <li><b>Orrery tap</b> — focus ☾ ♂ ☿ ♆ ☉ · scroll-in walks surface</li>
   <li><b>Draw tools</b> — left Leaflet toolbar (polygon, line…)</li>
 </ul>
 <h3>Keyboard</h3>
 <ul>
   <li><b>?</b> or <b>H</b> — this controls guide</li>
   <li><b>L</b> — legend on / off</li>
-  <li><b>1</b> — Local pack · <b>2</b> / <b>O</b> — World GIS · <b>3</b> — Globe</li>
+  <li><b>1</b> — Local pack · <b>2</b>/<b>O</b> World · <b>3</b> Globe</li>
+  <li>zoom continuum · <b>LOCAL → CITY → STATE</b> → world → globe → orrery</li>
+  <li><b>4</b> — Orrery · <b>M</b> LUNA · <b>G</b> Ganymede/Kenshi · <b>R</b> Mars · <b>K</b> Skellig</li>
   <li><b>I</b> — illuminate LAN gates + IoT (private)</li>
   <li><b>B</b> — basemap cycle (satellite ↔ street)</li>
   <li><b>Ctrl/Cmd+S</b> — save project</li>
@@ -178,7 +199,7 @@ const CONTROLS_HTML = `
   <li><b>Local / World / Globe</b> — view packs (member + layers)</li>
   <li><b>Legend / Keys / OSINT / Pack</b> — Earth chrome + offline tile pack</li>
   <li><b>Y</b> — Yellowstone dive · colors → <i>Thermus aquaticus</i> → Taq polymerase</li>
-  <li><b>N</b> (upper-left) — reorient · North up · Polaris = far north star</li>
+  <li><b>N</b> (upper-left) — ONE NORTH · ★ Polaris far along N (MAP·GLOBE·ORRERY)</li>
   <li><b>Aspect chip</b> — landscape 16:9 ↔ portrait 9:16 (phone OR monitor)</li>
   <li><b>First local home</b> — MSU Campus · then find yours → reorient</li>
   <li><b>Places / Rec / Play / Stop</b> — bookmarks + tours</li>
@@ -322,9 +343,16 @@ export function initEarthChrome(map: L.Map): void {
   setNetStatus(isBrowserOnline());
   const netBtn = document.getElementById('btn-net');
   if (netBtn) netBtn.textContent = isBrowserOnline() ? 'Online' : 'Offline';
+  hookPlanetSurfaceMap(map);
+  hookSolarMoonsMap(map);
 
   const legend = ensurePanel('earth-legend', 'Map legend', legendBody());
   const keys = ensurePanel('earth-keys', 'Controls — keyboard & mouse', CONTROLS_HTML);
+
+  const walk = (id: WalkBodyId, label: string): void => {
+    divePlanetSurface(id);
+    toast(`${label} · body lon/lat walk`);
+  };
 
   const toggle = (panel: HTMLElement): void => {
     const open = panel.classList.contains('hidden');
@@ -340,6 +368,19 @@ export function initEarthChrome(map: L.Map): void {
   });
   document.getElementById('btn-taq')?.addEventListener('click', () => {
     void diveYellowstoneTaq(map).then(() => toast('Yellowstone · zoom to Taq'));
+  });
+  document.getElementById('btn-walk-moon')?.addEventListener('click', () => walk('moon', '☾ LUNA'));
+  document.getElementById('btn-walk-ganymede')?.addEventListener('click', () => {
+    diveGanymedeKenshi();
+    toast(`Ganymede · Kenshi.Reborn · ${SOLAR_MOONS.length} moons catalog`);
+  });
+  document.getElementById('btn-walk-mars')?.addEventListener('click', () => walk('mars', '♂ Mars'));
+  document.getElementById('btn-walk-mercury')?.addEventListener('click', () => walk('mercury', '☿ Mercury'));
+  document.getElementById('btn-walk-neptune')?.addEventListener('click', () => walk('neptune', '♆ Neptune'));
+  document.getElementById('btn-walk-sun')?.addEventListener('click', () => walk('sun', '☉ Sun'));
+  document.getElementById('btn-skellig')?.addEventListener('click', () => {
+    diveSkelligSunDancer();
+    toast('Skellig · SUN DANCER OF SKELLIGE');
   });
   const bindPack = (id: ViewPackId, label: string): void => {
     document.getElementById(`btn-view-${id}`)?.addEventListener('click', () => {
@@ -388,6 +429,25 @@ export function initEarthChrome(map: L.Map): void {
     } else if (e.key === '3' && !e.ctrlKey && !e.metaKey && !e.altKey) {
       e.preventDefault();
       void applyViewPack('globe').then((n) => toast(`Globe pack · ${String(n)} layers`));
+    } else if (e.key === '4' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      setFocusedBody(null);
+      applyMemberMode('solar');
+      toast('ORRERY · tap a body · scroll-in walks');
+    } else if ((e.key === 'm' || e.key === 'M') && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      walk('moon', '☾ LUNA');
+    } else if ((e.key === 'g' || e.key === 'G') && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      diveGanymedeKenshi();
+      toast('Ganymede · Kenshi.Reborn');
+    } else if ((e.key === 'r' || e.key === 'R') && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      walk('mars', '♂ Mars');
+    } else if ((e.key === 'k' || e.key === 'K') && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      diveSkelligSunDancer();
+      toast('Skellig · SUN DANCER OF SKELLIGE');
     } else if (e.key === 'i' || e.key === 'I') {
       e.preventDefault();
       void enableLanIlluminatePack().then((n) => toast(`LAN illuminate · ${String(n)} layers on`));

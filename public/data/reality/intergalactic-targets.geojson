@@ -1,0 +1,370 @@
+{
+  "type": "FeatureCollection",
+  "name": "intergalactic-targets",
+  "properties": {
+    "kind": "intergalactic-targets",
+    "updated": "2026-12-05T17:21:17.777078+00:00",
+    "principle": "Orrery → GALAXY · Andromeda + furthest Wikipedia/OSINT points",
+    "scale": "log light-years from Sol",
+    "home": "Sol · Milky Way",
+    "count": 14,
+    "osint": [
+      "Wikidata",
+      "English Wikipedia",
+      "NASA/ESA catalog names"
+    ],
+    "water_lock": "OSINT pours IN · local paint · nothing seeps out"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          266.4168,
+          -29.0078
+        ]
+      },
+      "properties": {
+        "id": "igal-sgr-a",
+        "qid": "Q193645",
+        "name": "Sagittarius A*",
+        "kind": "intergalactic-target",
+        "igal_class": "mw-center",
+        "dist_ly": 26000,
+        "dist_mly": 0.026,
+        "ra": 266.4168,
+        "dec": -29.0078,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/Sagittarius_A*",
+        "note": "Milky Way barycenter · home galaxy core"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.8942,
+          -69.7561
+        ]
+      },
+      "properties": {
+        "id": "igal-lmc",
+        "qid": "Q11901",
+        "name": "Large Magellanic Cloud",
+        "kind": "intergalactic-target",
+        "igal_class": "local-group",
+        "dist_ly": 163000,
+        "dist_mly": 0.163,
+        "ra": 80.8942,
+        "dec": -69.7561,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/Large_Magellanic_Cloud"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1866,
+          -72.8286
+        ]
+      },
+      "properties": {
+        "id": "igal-smc",
+        "qid": "Q12067",
+        "name": "Small Magellanic Cloud",
+        "kind": "intergalactic-target",
+        "igal_class": "local-group",
+        "dist_ly": 200000,
+        "dist_mly": 0.2,
+        "ra": 13.1866,
+        "dec": -72.8286,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/Small_Magellanic_Cloud"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6847,
+          41.269
+        ]
+      },
+      "properties": {
+        "id": "igal-m31",
+        "qid": "Q2469",
+        "name": "Andromeda Galaxy · M31",
+        "kind": "intergalactic-target",
+        "igal_class": "andromeda",
+        "dist_ly": 2674479.1999999997,
+        "dist_mly": 2.674,
+        "ra": 10.6847,
+        "dec": 41.269,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+        "note": "Nearest major spiral · Local Group twin",
+        "size_deg": 3.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.4621,
+          30.6599
+        ]
+      },
+      "properties": {
+        "id": "igal-m33",
+        "qid": "Q2467",
+        "name": "Triangulum Galaxy · M33",
+        "kind": "intergalactic-target",
+        "igal_class": "local-group",
+        "dist_ly": 2730000,
+        "dist_mly": 2.73,
+        "ra": 23.4621,
+        "dec": 30.6599,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/Triangulum_Galaxy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.8882,
+          69.0653
+        ]
+      },
+      "properties": {
+        "id": "igal-m81",
+        "qid": "Q13954",
+        "name": "Bode's Galaxy · M81",
+        "kind": "intergalactic-target",
+        "igal_class": "nearby",
+        "dist_ly": 12000000,
+        "dist_mly": 12.0,
+        "ra": 148.8882,
+        "dec": 69.0653,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/Messier_81"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          202.4696,
+          47.1952
+        ]
+      },
+      "properties": {
+        "id": "igal-m51",
+        "qid": "Q14325",
+        "name": "Whirlpool Galaxy · M51",
+        "kind": "intergalactic-target",
+        "igal_class": "nearby",
+        "dist_ly": 23000000,
+        "dist_mly": 23.0,
+        "ra": 202.4696,
+        "dec": 47.1952,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/Whirlpool_Galaxy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          187.7059,
+          12.3911
+        ]
+      },
+      "properties": {
+        "id": "igal-m87",
+        "qid": "Q13935",
+        "name": "Messier 87 · Virgo A",
+        "kind": "intergalactic-target",
+        "igal_class": "cluster",
+        "dist_ly": 53000000,
+        "dist_mly": 53.0,
+        "ra": 187.7059,
+        "dec": 12.3911,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/Messier_87",
+        "note": "Virgo Cluster · Event Horizon Telescope black hole"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          194.953,
+          27.9807
+        ]
+      },
+      "properties": {
+        "id": "igal-coma",
+        "qid": "Q745250",
+        "name": "Coma Cluster",
+        "kind": "intergalactic-target",
+        "igal_class": "cluster",
+        "dist_ly": 320000000,
+        "dist_mly": 320.0,
+        "ra": 194.953,
+        "dec": 27.9807,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/Coma_Cluster"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          189.2173,
+          62.2159
+        ]
+      },
+      "properties": {
+        "id": "igal-gnz11",
+        "qid": "Q18613073",
+        "name": "GN-z11",
+        "kind": "intergalactic-target",
+        "igal_class": "furthest",
+        "dist_ly": 13400000000,
+        "dist_mly": 13400.0,
+        "ra": 189.2173,
+        "dec": 62.2159,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/GN-z11",
+        "redshift": 10.6,
+        "note": "One of the most distant known galaxies"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.9765,
+          2.1081
+        ]
+      },
+      "properties": {
+        "id": "igal-hd1",
+        "qid": "Q110291152",
+        "name": "HD1",
+        "kind": "intergalactic-target",
+        "igal_class": "furthest",
+        "dist_ly": 13400000000,
+        "dist_mly": 13400.0,
+        "ra": 149.9765,
+        "dec": 2.1081,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/HD1",
+        "redshift": 13.27,
+        "note": "Candidate earliest galaxy · Wikipedia OSINT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.257,
+          -18.072
+        ]
+      },
+      "properties": {
+        "id": "igal-j0313",
+        "qid": "Q105099234",
+        "name": "J0313−1806",
+        "kind": "intergalactic-target",
+        "igal_class": "furthest",
+        "dist_ly": 13000000000,
+        "dist_mly": 13000.0,
+        "ra": 48.257,
+        "dec": -18.072,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/J0313%E2%88%921806",
+        "redshift": 7.64,
+        "note": "Furthest known quasar (at discovery)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.356,
+          -49.381
+        ]
+      },
+      "properties": {
+        "id": "igal-earendel",
+        "qid": "Q111025483",
+        "name": "Earendel · WHL0137-LS",
+        "kind": "intergalactic-target",
+        "igal_class": "furthest",
+        "dist_ly": 12800000000,
+        "dist_mly": 12800.0,
+        "ra": 24.356,
+        "dec": -49.381,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/WHL0137-LS",
+        "redshift": 6.2,
+        "note": "Furthest known individual star"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "igal-cmb",
+        "qid": "Q164071",
+        "name": "CMB last-scattering surface",
+        "kind": "intergalactic-target",
+        "igal_class": "horizon",
+        "dist_ly": 46500000000,
+        "dist_mly": 46500.0,
+        "ra": 0.0,
+        "dec": 0.0,
+        "source": "Wikidata SPARQL + English Wikipedia · curated seed",
+        "updated": "2026-12-05T17:21:17.777078+00:00",
+        "wikipedia": "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
+        "redshift": 1089,
+        "note": "Observable-universe edge · OSINT horizon"
+      }
+    }
+  ]
+}

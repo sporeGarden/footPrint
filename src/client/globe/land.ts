@@ -2,6 +2,8 @@
 /**
  * Globe land plates — eaten maps, Pangaea morph, equator mirror, tri-web load.
  */
+import { getAndersonPerm } from '../anderson-perm.js';
+import { globeWikiClassesAllowed, knnCellDeg } from '../wiki-null-perm.js';
 import { MAX_ARCS } from './constants.js';
 
 /** Fallback coarse continents if map-eat plate missing. */
@@ -304,13 +306,25 @@ export async function loadTriWeb(): Promise<{ arcs: Arc[]; pins: GlobePin[] }> {
             mode === 'pole-station' ||
             mode === 'research-station' ||
             mode === 'volcanic-peak' ||
-            // Globe pins: US NPS + wiki null-core countries/capitals/continents
+            // Globe pins: US NPS + wiki null-core (Anderson-QS permeable classes only)
             (mode === 'national-park' && String(p['park_tier'] ?? '') === 'us-nps') ||
             (mode === 'wikipedia-place' &&
-              ['country', 'capital', 'continent'].includes(String(p['wiki_class'] ?? ''))))
+              globeWikiClassesAllowed('globe', getAndersonPerm()).has(
+                String(p['wiki_class'] ?? ''),
+              )))
         ) {
           const c = g.coordinates as number[];
           if (typeof c[0] !== 'number' || typeof c[1] !== 'number') continue;
+          // KNN cell thin by type — Anderson SOFT/HARD cell size
+          if (mode === 'wikipedia-place') {
+            const wc = String(p['wiki_class'] ?? '');
+            if (wc !== 'null-center') {
+              const cell = knnCellDeg('globe', getAndersonPerm());
+              const keyCell = `${wc}:${Math.floor((c[0] + 180) / cell)}:${Math.floor((c[1]! + 90) / cell)}`;
+              if (seenPin.has(keyCell)) continue;
+              seenPin.add(keyCell);
+            }
+          }
           const key = `${c[0].toFixed(3)},${c[1].toFixed(3)}`;
           if (seenPin.has(key)) continue;
           seenPin.add(key);
@@ -333,11 +347,15 @@ export async function loadTriWeb(): Promise<{ arcs: Arc[]; pins: GlobePin[] }> {
                           ? '#2ecc71'
                           : '#27ae60'
                         : kind === 'wikipedia-place'
-                          ? String(p['wiki_class'] ?? '') === 'country'
-                            ? '#f2c85a'
-                            : String(p['wiki_class'] ?? '') === 'capital'
-                              ? '#e67e22'
-                              : '#2ecc71'
+                          ? String(p['wiki_class'] ?? '') === 'null-center'
+                            ? '#ffffff'
+                            : String(p['wiki_class'] ?? '') === 'country'
+                              ? '#f2c85a'
+                              : String(p['wiki_class'] ?? '') === 'capital'
+                                ? '#e67e22'
+                                : String(p['wiki_class'] ?? '') === 'state-capital'
+                                  ? '#f5b041'
+                                  : '#2ecc71'
                           : kind.startsWith('volcanic')
                             ? '#c0392b'
                             : ringColor(ring);
@@ -346,19 +364,24 @@ export async function loadTriWeb(): Promise<{ arcs: Arc[]; pins: GlobePin[] }> {
             lat: c[1],
             color,
             r:
-              kind === 'south-pole' || kind === 'pole-station'
-                ? 5.5
-                : kind === 'research-station'
-                  ? 3.8
-                  : kind === 'trench-deep'
-                ? 5
-                : kind === 'geyser' || family === 'vent'
-                  ? 4.2
-                  : kind === 'wall' || kind === 'cuneiform'
-                    ? 4.5
-                    : kind === 'home'
-                      ? 3.5
-                      : 3.2,
+              kind === 'wikipedia-place' && String(p['wiki_class'] ?? '') === 'null-center'
+                ? 7
+                : kind === 'south-pole' || kind === 'pole-station'
+                  ? 5.5
+                  : kind === 'research-station'
+                    ? 3.8
+                    : kind === 'trench-deep'
+                      ? 5
+                      : kind === 'geyser' || family === 'vent'
+                        ? 4.2
+                        : kind === 'wall' || kind === 'cuneiform'
+                          ? 4.5
+                          : kind === 'home'
+                            ? 3.5
+                            : kind === 'wikipedia-place' &&
+                                ['capital', 'state-capital'].includes(String(p['wiki_class'] ?? ''))
+                              ? 4.0
+                              : 3.2,
             label: String(p['name'] ?? ''),
           });
           continue;
@@ -377,6 +400,38 @@ export async function loadTriWeb(): Promise<{ arcs: Arc[]; pins: GlobePin[] }> {
               color: '#8e44ad',
               weight: 2.6,
             });
+          }
+          continue;
+        }
+
+        // Wikipedia NULL CENTER spokes — only permeable national capitals (Anderson)
+        if (
+          g.type === 'LineString' &&
+          (String(p['kind'] ?? '') === 'wikipedia-null-trace' ||
+            String(p['wiki_class'] ?? '') === 'null-trace')
+        ) {
+          const perm = getAndersonPerm();
+          if (perm === 'null') continue;
+          const from = String(p['from_class'] ?? 'capital');
+          // Globe: national capital spokes only (state traces stay under-layer)
+          if (from !== 'capital') continue;
+          const coords = g.coordinates as number[][];
+          if (coords.length >= 2 && arcs.length < MAX_ARCS) {
+            const a = coords[0]!;
+            const b = coords[coords.length - 1]!;
+            if (typeof a[0] === 'number' && typeof b[0] === 'number') {
+              const cell = knnCellDeg('globe', perm);
+              const key = `null:${Math.floor((a[0] + 180) / cell)}:${Math.floor((a[1]! + 90) / cell)}`;
+              if (!seen.has(key)) {
+                seen.add(key);
+                arcs.push({
+                  a: [a[0], a[1]!],
+                  b: [b[0]!, b[1]!],
+                  color: 'rgba(230,126,34,0.4)',
+                  weight: perm === 'hard' ? 1.5 : 1.1,
+                });
+              }
+            }
           }
           continue;
         }

@@ -29,6 +29,12 @@ body.fp-member-solar #mercator-fov-dock.is-live {
   height: 168px;
   border-color: #e0a86a;
 }
+body.fp-member-galaxy #mercator-fov-dock.is-live {
+  display: block !important;
+  width: 168px;
+  height: 168px;
+  border-color: #e8f0ff;
+}
 #mercator-fov-dock canvas {
   display: block;
   width: 100%;
@@ -52,6 +58,9 @@ body.fp-member-solar #mercator-fov-dock.is-live {
 body.fp-member-solar #mercator-fov-dock .mercator-fov-label {
   color: #e0a86a;
 }
+body.fp-member-galaxy #mercator-fov-dock .mercator-fov-label {
+  color: #e8f0ff;
+}
 #mercator-fov-dock:hover {
   border-color: #ffe08a;
   box-shadow: 0 8px 32px rgba(242, 200, 90, 0.35);
@@ -59,7 +68,8 @@ body.fp-member-solar #mercator-fov-dock .mercator-fov-label {
 
 @media (max-width: 720px) {
   #mercator-fov-dock,
-  body.fp-member-solar #mercator-fov-dock.is-live {
+  body.fp-member-solar #mercator-fov-dock.is-live,
+  body.fp-member-galaxy #mercator-fov-dock.is-live {
     width: 112px;
     height: 112px;
     right: 10px;

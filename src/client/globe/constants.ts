@@ -2,13 +2,14 @@
 /**
  * Globe trackball constants — BR lock + member floors.
  */
-export type Member = 'mercator' | 'globe' | 'solar';
+export type Member = 'mercator' | 'globe' | 'solar' | 'galaxy';
 export type Mode = 'earth' | 'sky';
 
 /** Zoom at/below which Mercator yields the stage to the globe. */
 export const MERCATOR_FLOOR = 3;
 export const HOME = { lat: 42.68860425, lon: -84.5432722 } as const; // BR lock · Lansing house
-export const MAX_ARCS = 420;
+/** Cap arcs on globe — raised for Wikipedia capital→NULL CENTER spokes. */
+export const MAX_ARCS = 2400;
 
 /**
  * Geographic poles — straight spin axis.

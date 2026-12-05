@@ -61,17 +61,25 @@ import type { SourceRegistry } from '../types/source.js';
 import { modalPrompt } from './modal.js';
 import { initWelcome } from './welcome.js';
 import { initTutorial } from './tutorial.js';
-import { initHudDocks } from './hud-dock.js';
+import { initHudDocks, syncToolbarEdgeHeight } from './hud-dock.js';
 import { initAspectStage } from './aspect-stage.js';
 import { initOrientScreen } from './orient-screen.js';
+import { initAndersonPerm } from './anderson-perm.js';
+import { bindWikipediaNullCoreZoom } from './sources/wikipedia-null-core.js';
+import './edge-chrome.css';
 
 initAspectStage();
+initAndersonPerm();
+syncToolbarEdgeHeight();
 const map = initMap();
 initOrientScreen(map);
 initGlobeTrackball(map);
 initMercatorFovDock(map);
 bindYellowstoneTaqZoom(map);
+bindWikipediaNullCoreZoom(map);
 initHudDocks();
+syncToolbarEdgeHeight();
+window.addEventListener('resize', () => syncToolbarEdgeHeight());
 void initDesktopBridge(map);
 
 // Responsive sidebar toggle · globe docks use fp-hud-hidden instead of panel-open

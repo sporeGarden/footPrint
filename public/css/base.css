@@ -61,14 +61,10 @@ input:focus, select:focus, textarea:focus {
   border-color: var(--accent);
 }
 
-/* ── Main Layout ──────────────────────────────── */
+/* ── Main Layout — edge chrome owns top/bottom; #app fills inset ── */
 #app {
   display: flex;
-}
-
-/* ── Adjust main layout for status bar + agent panel ── */
-#app {
-  height: calc(100vh - var(--toolbar-h) - 26px);
+  /* position/size owned by edge-chrome.css (fixed inset) */
 }
 
 /* ── Scrollbar ────────────────────────────────── */

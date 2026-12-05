@@ -1,20 +1,21 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * Screen orientation — GLOBE + MAP first, then Polaris as FAR NORTH STAR.
- *
- * Load: geographic NORTH sits at the UPPER-RIGHT corner of the screen (45° CW).
- * Find local home (MSU first) → reorient; Polaris remains the far-sky north.
- * Upper-LEFT dock = directionality HUD.
+ * ONE NORTH — unify MAP · GLOBE · ORRERY · eyes into a single geographic N = screen UP.
+ * Polaris = far-sky ray along that same NORTH (not a second north).
+ * MAG = dipole cant annotation only. Pi-eyes look; they do not redefine N.
  */
 import type * as L from 'leaflet';
+import { ONE_NORTH, northLawLine } from './shared-north.js';
 import './orient-screen.css';
 
-/** Load bearing: north toward upper-right (clockwise from screen-up). */
-export const LOAD_NORTH_BEARING_DEG = 45;
-/** After home lock — classic north-up. */
-export const HOME_NORTH_BEARING_DEG = 0;
+/** ONE NORTH — screen UP. Was 45° load cant; that was the wrong way. */
+export const SHARED_NORTH_BEARING_DEG = ONE_NORTH.bearingDeg;
+/** @deprecated use SHARED_NORTH_BEARING_DEG */
+export const LOAD_NORTH_BEARING_DEG = SHARED_NORTH_BEARING_DEG;
+/** @deprecated use SHARED_NORTH_BEARING_DEG */
+export const HOME_NORTH_BEARING_DEG = SHARED_NORTH_BEARING_DEG;
 
-export type OrientMode = 'load' | 'home' | 'custom';
+export type OrientMode = 'shared' | 'home' | 'custom';
 
 type OrientState = {
   bearingDeg: number;
@@ -24,8 +25,8 @@ type OrientState = {
 
 let mapRef: L.Map | null = null;
 let state: OrientState = {
-  bearingDeg: LOAD_NORTH_BEARING_DEG,
-  mode: 'load',
+  bearingDeg: SHARED_NORTH_BEARING_DEG,
+  mode: 'shared',
   homeName: null,
 };
 
@@ -33,8 +34,10 @@ function applyCssBearing(deg: number): void {
   const root = document.documentElement;
   root.style.setProperty('--fp-map-bearing', `${String(deg)}deg`);
   root.dataset['fpOrient'] = state.mode;
-  document.body.classList.toggle('fp-orient-load', state.mode === 'load');
+  document.body.classList.toggle('fp-orient-shared', state.mode === 'shared' || state.mode === 'home');
   document.body.classList.toggle('fp-orient-home', state.mode === 'home');
+  document.body.classList.toggle('fp-orient-load', false); // kill old cant class
+  document.body.classList.toggle('fp-orient-custom', state.mode === 'custom');
 }
 
 function syncHud(): void {
@@ -43,11 +46,11 @@ function syncHud(): void {
     dock = document.createElement('div');
     dock.id = 'fp-orient-dock';
     dock.innerHTML =
-      `<button type="button" id="fp-orient-n" class="fp-orient-n" title="Reorient · North up">N</button>` +
+      `<button type="button" id="fp-orient-n" class="fp-orient-n" title="ONE NORTH · Polaris far along N">N</button>` +
       `<div class="fp-orient-meta">` +
-      `<div class="fp-orient-title">DIRECTION</div>` +
-      `<div class="fp-orient-line" id="fp-orient-line">GLOBE · MAP</div>` +
-      `<div class="fp-orient-polaris" id="fp-orient-polaris">★ POLARIS · far N</div>` +
+      `<div class="fp-orient-title">ONE NORTH</div>` +
+      `<div class="fp-orient-line" id="fp-orient-line">${northLawLine()}</div>` +
+      `<div class="fp-orient-polaris" id="fp-orient-polaris">★ Polaris · far along NORTH</div>` +
       `<div class="fp-orient-home" id="fp-orient-home">home · MSU first</div>` +
       `</div>`;
     document.body.appendChild(dock);
@@ -55,25 +58,28 @@ function syncHud(): void {
       reorientNorthUp('manual');
     });
   }
+  const title = dock.querySelector('.fp-orient-title');
+  if (title) title.textContent = 'ONE NORTH';
   const nBtn = dock.querySelector('#fp-orient-n');
   if (nBtn instanceof HTMLElement) {
+    // N glyph always points to geographic north on screen
     nBtn.style.transform = `rotate(${String(-state.bearingDeg)}deg)`;
     nBtn.dataset['bearing'] = String(state.bearingDeg);
   }
   const line = document.getElementById('fp-orient-line');
   if (line) {
     line.textContent =
-      state.mode === 'load'
-        ? `N → upper-right · ${String(state.bearingDeg)}°`
-        : state.mode === 'home'
-          ? `N UP · ${state.homeName ?? 'home'}`
-          : `bearing ${String(state.bearingDeg)}°`;
+      state.mode === 'custom'
+        ? `bearing ${String(state.bearingDeg)}° · tap N = ONE NORTH`
+        : `${northLawLine()} · ${state.homeName ?? 'shared'}`;
   }
+  const polaris = document.getElementById('fp-orient-polaris');
+  if (polaris) polaris.textContent = '★ Polaris · far along NORTH';
   const home = document.getElementById('fp-orient-home');
   if (home) {
     home.textContent = state.homeName
       ? `home · ${state.homeName}`
-      : 'home · find MSU / yours → reorient';
+      : 'home · find MSU / yours → lock';
   }
 }
 
@@ -81,39 +87,58 @@ export function getMapBearingDeg(): number {
   return state.bearingDeg;
 }
 
+/** True shared north — screen UP. */
+export function isSharedNorth(): boolean {
+  return state.bearingDeg === SHARED_NORTH_BEARING_DEG;
+}
+
 export function setMapBearing(deg: number, mode: OrientMode = 'custom'): void {
   state = { ...state, bearingDeg: ((deg % 360) + 360) % 360, mode };
   applyCssBearing(state.bearingDeg);
   syncHud();
   window.dispatchEvent(
-    new CustomEvent('footprint:orient-changed', { detail: { ...state } }),
+    new CustomEvent('footprint:orient-changed', {
+      detail: { ...state, sharedNorth: isSharedNorth(), polaris: 'far-N' },
+    }),
   );
   mapRef?.invalidateSize({ animate: false });
 }
 
-/** Load posture — north at UPPER-RIGHT. */
+/** Boot / reset — SHARED NORTH · SHARED POLARIS (no cant). */
 export function applyLoadOrientation(): void {
-  state = { bearingDeg: LOAD_NORTH_BEARING_DEG, mode: 'load', homeName: state.homeName };
-  applyCssBearing(state.bearingDeg);
-  syncHud();
-}
-
-/** After user finds local home — reorient screen north-up. */
-export function reorientNorthUp(homeName = 'home'): void {
   state = {
-    bearingDeg: HOME_NORTH_BEARING_DEG,
-    mode: 'home',
-    homeName: homeName === 'manual' ? state.homeName : homeName,
+    bearingDeg: SHARED_NORTH_BEARING_DEG,
+    mode: 'shared',
+    homeName: state.homeName,
   };
   applyCssBearing(state.bearingDeg);
   syncHud();
   window.dispatchEvent(
-    new CustomEvent('footprint:orient-changed', { detail: { ...state } }),
+    new CustomEvent('footprint:orient-changed', {
+      detail: { ...state, sharedNorth: true, polaris: 'far-N' },
+    }),
+  );
+}
+
+/** Lock shared north-up (Polaris = far sky north). */
+export function reorientNorthUp(homeName = 'home'): void {
+  const nextHome = homeName === 'manual' ? state.homeName : homeName;
+  state = {
+    bearingDeg: SHARED_NORTH_BEARING_DEG,
+    mode: nextHome ? 'home' : 'shared',
+    homeName: nextHome,
+  };
+  applyCssBearing(state.bearingDeg);
+  syncHud();
+  window.dispatchEvent(
+    new CustomEvent('footprint:orient-changed', {
+      detail: { ...state, sharedNorth: true, polaris: 'far-N' },
+    }),
   );
   mapRef?.invalidateSize({ animate: false });
 }
 
-/** Lock a local home (MSU first) and reorient. */
+/** Lock a local home (MSU first) and keep SHARED NORTH. */
 export function lockLocalHome(name: string, map: L.Map, center: L.LatLngExpression, zoom: number): void {
   map.setView(center, zoom, { animate: true });
   reorientNorthUp(name);
@@ -122,7 +147,6 @@ export function lockLocalHome(name: string, map: L.Map, center: L.LatLngExpressi
 export function initOrientScreen(map: L.Map): void {
   mapRef = map;
   applyLoadOrientation();
-  // Location picker / geocode / Local pack → reorient north-up (Polaris = far N)
   window.addEventListener('footprint:home-found', ((e: CustomEvent<{ name?: string }>) => {
     reorientNorthUp(e.detail?.name ?? 'home');
   }) as EventListener);

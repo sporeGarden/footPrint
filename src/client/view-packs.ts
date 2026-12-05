@@ -3,6 +3,7 @@
  * View packs — Local · World-GIS · Globe — member swap + curated source enables.
  */
 import type { Member } from './globe/constants.js';
+import { ZOOM_LOCAL_HOME } from './globe/zoom-bands.js';
 import { catalogIdsForPack, GLOBE_PLATE_IDS, type ViewPackId } from './layer-catalog.js';
 
 export type { ViewPackId } from './layer-catalog.js';
@@ -133,7 +134,7 @@ export async function applyViewPack(id: ViewPackId): Promise<number> {
 
   memberApplier?.(pack.member);
 
-  // Local pack → MSU first home + reorient north-up
+  // Local pack → mid-band zoom (BETWEEN city zoom-in & map projection) + MSU home
   if (id === 'local' && typeof window !== 'undefined') {
     window.dispatchEvent(
       new CustomEvent('footprint:home-found', { detail: { name: 'MSU Campus', id: 'msu-campus' } }),
@@ -142,7 +143,13 @@ export async function applyViewPack(id: ViewPackId): Promise<number> {
     if (msu) {
       window.dispatchEvent(
         new CustomEvent('footprint:fly-home', {
-          detail: { center: msu.center, zoom: msu.zoom, name: msu.name },
+          detail: {
+            center: msu.center,
+            // LOCAL band — not city CAD (17) and not world projection
+            zoom: ZOOM_LOCAL_HOME,
+            name: msu.name,
+            band: 'local',
+          },
         }),
       );
     }

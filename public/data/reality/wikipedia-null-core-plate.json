@@ -1,16 +1,22 @@
 {
   "kind": "wikipedia-null-core-plate",
-  "updated": "2026-12-05T12:56:52.030983+00:00",
-  "count": 4520,
+  "updated": "2026-12-05T17:09:59.711363+00:00",
+  "count": 11862,
   "by_class": {
-    "country": 208,
-    "capital": 219,
-    "city": 566,
-    "heritage": 2238,
+    "country": 205,
+    "capital": 222,
+    "state-capital": 3651,
+    "city": 394,
+    "heritage": 2227,
     "mountain": 608,
     "continent": 9,
-    "unesco-bridge": 672
+    "unesco-bridge": 672,
+    "null-center": 1,
+    "null-trace": 3873
   },
-  "hud": "NULL CORE \u00b7 Wikipedia names \u00b7 cultural heritage \u00b7 t=0",
-  "law": "Every GIS name grounds in enwiki when known"
+  "national_capitals": 222,
+  "state_capitals": 3651,
+  "null_traces": 3873,
+  "hud": "NULL CENTER \u00b7 Wikipedia @ Earth core \u00b7 capitals TRACE IN",
+  "law": "Wikipedia is the NULL SPACE at the CENTER CORE of the Earth"
 }

@@ -55,6 +55,11 @@ import { registerLarvaeErSources } from './sources/larvae-er.js';
 import { registerGlobePlateSources } from './sources/globe-plates.js';
 import { registerHydrosphereGlobeSource } from './sources/hydrosphere-globe.js';
 import { registerBiomesDesertTundraSource } from './sources/biomes-desert-tundra.js';
+import { registerPlanetSurfacesSource } from './sources/planet-surfaces.js';
+import { registerSolarMoonsGisSource } from './sources/solar-moons-gis.js';
+import { registerIntergalacticSource } from './sources/intergalactic.js';
+import { registerMilkyWayStarsSource } from './sources/milky-way-stars.js';
+import { registerUpperMeshWillisSource } from './sources/upper-mesh-willis.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -114,6 +119,11 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerGlobePlateSources, endpointKeys: [], always: true },
   { register: registerHydrosphereGlobeSource, endpointKeys: [], always: true },
   { register: registerBiomesDesertTundraSource, endpointKeys: [], always: true },
+  { register: registerPlanetSurfacesSource, endpointKeys: [], always: true },
+  { register: registerSolarMoonsGisSource, endpointKeys: [], always: true },
+  { register: registerIntergalacticSource, endpointKeys: [], always: true },
+  { register: registerMilkyWayStarsSource, endpointKeys: [], always: true },
+  { register: registerUpperMeshWillisSource, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;

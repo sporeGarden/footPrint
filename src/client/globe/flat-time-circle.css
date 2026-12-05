@@ -1,0 +1,78 @@
+/* ONE FLAT CIRCLE OF TIME — amalgamates TIME + WHEN */
+.fp-flat-time {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 4px;
+  gap: 1px;
+  user-select: none;
+}
+
+.fp-flat-time-canvas {
+  display: block;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  cursor: grab;
+  touch-action: none;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.45));
+}
+
+.fp-flat-time-dragging .fp-flat-time-canvas,
+.fp-flat-time-canvas:active {
+  cursor: grabbing;
+}
+
+.fp-flat-time-read {
+  font-family: 'Consolas', 'Fira Code', ui-monospace, monospace;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(242, 200, 90, 0.95);
+  font-variant-numeric: tabular-nums;
+  min-height: 12px;
+}
+
+.fp-flat-time-read[data-kind='deep'] {
+  color: rgba(142, 199, 255, 0.95);
+}
+
+.fp-flat-time-read[data-kind='future'] {
+  color: rgba(196, 160, 232, 0.95);
+}
+
+.fp-flat-time-read[data-kind='now'] {
+  color: rgba(245, 246, 250, 0.95);
+}
+
+.fp-flat-time-sub {
+  font-family: 'Consolas', 'Fira Code', ui-monospace, monospace;
+  font-size: 7px;
+  letter-spacing: 0.06em;
+  color: rgba(180, 190, 210, 0.5);
+  text-transform: uppercase;
+}
+
+/* Full-stage globe/orrery: park the circle bottom-center */
+body.fp-member-globe .fp-flat-time,
+body.fp-member-solar .fp-flat-time,
+body.fp-member-galaxy .fp-flat-time {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--fp-edge-bottom, 26px) + 10px);
+  transform: translateX(-50%);
+  z-index: 1300;
+  margin-top: 0;
+  padding: 6px 10px 4px;
+  background: rgba(6, 10, 16, 0.88);
+  border: 1px solid #2a3340;
+  border-radius: 12px;
+  pointer-events: auto;
+}
+
+body.fp-member-globe .fp-flat-time-canvas,
+body.fp-member-solar .fp-flat-time-canvas,
+body.fp-member-galaxy .fp-flat-time-canvas {
+  width: 112px;
+  height: 112px;
+}

@@ -20,8 +20,8 @@ export type GateEyeSpot = {
   /** This eye's owned direction — used to FIND north on the map. */
   cardinal: Cardinal;
   /**
-   * CSS/map clockwise rotation (deg) so this eye's cardinal faces TOP of pane.
-   * S→180 · E→-90 · W→90. MAP NORTH is still geographic; HUD rose tracks it.
+   * Face-seat bearing metadata only (S→180 · E→-90 · W→90).
+   * Does NOT rotate the map — ONE NORTH stays screen UP always.
    */
   viewRotationDeg: number;
 };
@@ -169,7 +169,7 @@ export type SharedCompassRay = {
  *   R/Polaris face S → BACK N  (stem ↑ when north-aligned)
  *   G/eastGate face E → BACK W (left arm)
  *   B/biomeGate face W → BACK E (right arm)
- * Rotate until stem = MAP NORTH → that figure IS the shared compass.
+ * Stem already = ONE NORTH (screen UP) — eyes annotate faces; they do not redefine N.
  */
 export function sharedCompassRays(): SharedCompassRay[] {
   return (Object.keys(GATE_EYE_SPOTS) as EyeRole[]).map((role) => {
@@ -217,7 +217,7 @@ export function analyzeSharedCompass(): SharedCompassAnalysis {
   return {
     shape: 'peace-birdfoot',
     law:
-      'Overlay 3 eyes as-is · BACK vectors = peace/birdfoot · rotate until R-back stem = MAP NORTH · that is the shared compass',
+      'Overlay 3 eyes · BACK = peace/birdfoot · R-stem = ONE NORTH (screen UP) · eyes do not redefine N',
     rays,
     faceAnglesDeg: {
       rg: bearingDeltaDeg(r.faceBearingDeg, g.faceBearingDeg),

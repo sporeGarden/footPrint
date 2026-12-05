@@ -1,0 +1,3579 @@
+{
+  "type": "FeatureCollection",
+  "name": "solar-moons",
+  "properties": {
+    "kind": "solar-moons",
+    "principle": "LUNA first · Ganymede=Kenshi.Reborn · ALL named moons",
+    "count": 152
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.47,
+          0.67
+        ]
+      },
+      "properties": {
+        "id": "moon-moon",
+        "name": "Luna · The Moon",
+        "body": "moon",
+        "parent": "earth",
+        "kind": "moon-walk",
+        "crs": "selenographic",
+        "color": "#c0c8d4",
+        "designation": "Earth I",
+        "alias": "The Moon",
+        "note": "LUNA — first moon · Apollo walk · Skellig looks here",
+        "radius_km": 1737.4,
+        "orbit_km": 384399,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-phobos",
+        "name": "Phobos",
+        "body": "phobos",
+        "parent": "mars",
+        "kind": "moon-walk",
+        "crs": "phobocentric",
+        "color": "#c08070",
+        "designation": "Mars I",
+        "note": "Fear · Stickney crater",
+        "radius_km": 11.3,
+        "orbit_km": 9376,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-deimos",
+        "name": "Deimos",
+        "body": "deimos",
+        "parent": "mars",
+        "kind": "moon-walk",
+        "crs": "deimocentric",
+        "color": "#a09080",
+        "designation": "Mars II",
+        "note": "Dread · outer potato",
+        "radius_km": 6.2,
+        "orbit_km": 23463,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-io",
+        "name": "Io",
+        "body": "io",
+        "parent": "jupiter",
+        "kind": "moon-walk",
+        "crs": "ionian",
+        "color": "#f0c040",
+        "designation": "Jupiter I",
+        "note": "Volcano moon · Loki · Pele",
+        "radius_km": 1821.6,
+        "orbit_km": 421700,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-europa",
+        "name": "Europa",
+        "body": "europa",
+        "parent": "jupiter",
+        "kind": "moon-walk",
+        "crs": "europan",
+        "color": "#e8dcc8",
+        "designation": "Jupiter II",
+        "note": "Ice shell · possible ocean",
+        "radius_km": 1560.8,
+        "orbit_km": 671034,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          180,
+          30
+        ]
+      },
+      "properties": {
+        "id": "moon-ganymede",
+        "name": "Ganymede · Kenshi.Reborn",
+        "body": "ganymede",
+        "parent": "jupiter",
+        "kind": "moon-walk",
+        "crs": "ganymedean",
+        "color": "#b8a090",
+        "designation": "Jupiter III",
+        "alias": "Kenshi.Reborn",
+        "note": "KENSHI.REBORN — largest moon · own magnetic field",
+        "radius_km": 2634.1,
+        "orbit_km": 1070412,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-callisto",
+        "name": "Callisto",
+        "body": "callisto",
+        "parent": "jupiter",
+        "kind": "moon-walk",
+        "crs": "callistoan",
+        "color": "#6a6058",
+        "designation": "Jupiter IV",
+        "note": "Scarred ancient ice",
+        "radius_km": 2410.3,
+        "orbit_km": 1882709,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121,
+          48
+        ]
+      },
+      "properties": {
+        "id": "moon-amalthea",
+        "name": "Amalthea",
+        "body": "amalthea",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "amalthean",
+        "color": "#c06040",
+        "designation": "Jupiter V",
+        "radius_km": 83.5,
+        "orbit_km": 181366,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41,
+          -64
+        ]
+      },
+      "properties": {
+        "id": "moon-himalia",
+        "name": "Himalia",
+        "body": "himalia",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "himalian",
+        "color": "#e0a86a",
+        "designation": "Jupiter VI",
+        "radius_km": 85,
+        "orbit_km": 11461000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169,
+          28
+        ]
+      },
+      "properties": {
+        "id": "moon-elara",
+        "name": "Elara",
+        "body": "elara",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "elaran",
+        "color": "#e0a86a",
+        "designation": "Jupiter VII",
+        "radius_km": 43,
+        "orbit_km": 11741000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137,
+          30
+        ]
+      },
+      "properties": {
+        "id": "moon-pasiphae",
+        "name": "Pasiphae",
+        "body": "pasiphae",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "pasiphaean",
+        "color": "#e0a86a",
+        "designation": "Jupiter VIII",
+        "radius_km": 30,
+        "orbit_km": 23624000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130,
+          -11
+        ]
+      },
+      "properties": {
+        "id": "moon-sinope",
+        "name": "Sinope",
+        "body": "sinope",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "sinopan",
+        "color": "#e0a86a",
+        "designation": "Jupiter IX",
+        "radius_km": 19,
+        "orbit_km": 23939000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119,
+          -26
+        ]
+      },
+      "properties": {
+        "id": "moon-lysithea",
+        "name": "Lysithea",
+        "body": "lysithea",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "lysithean",
+        "color": "#e0a86a",
+        "designation": "Jupiter X",
+        "radius_km": 18,
+        "orbit_km": 11717000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -28,
+          67
+        ]
+      },
+      "properties": {
+        "id": "moon-carme",
+        "name": "Carme",
+        "body": "carme",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "carmean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XI",
+        "radius_km": 23,
+        "orbit_km": 23404000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122,
+          17
+        ]
+      },
+      "properties": {
+        "id": "moon-ananke",
+        "name": "Ananke",
+        "body": "ananke",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "anankean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XII",
+        "radius_km": 14,
+        "orbit_km": 21276000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158,
+          57
+        ]
+      },
+      "properties": {
+        "id": "moon-leda",
+        "name": "Leda",
+        "body": "leda",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "ledan",
+        "color": "#e0a86a",
+        "designation": "Jupiter XIII",
+        "radius_km": 10,
+        "orbit_km": 11165000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68,
+          -1
+        ]
+      },
+      "properties": {
+        "id": "moon-thebe",
+        "name": "Thebe",
+        "body": "thebe",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "thebean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XIV",
+        "radius_km": 49,
+        "orbit_km": 221889,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169,
+          -48
+        ]
+      },
+      "properties": {
+        "id": "moon-adrastea",
+        "name": "Adrastea",
+        "body": "adrastea",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "adrastean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XV",
+        "radius_km": 8.2,
+        "orbit_km": 129000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70,
+          -15
+        ]
+      },
+      "properties": {
+        "id": "moon-metis",
+        "name": "Metis",
+        "body": "metis",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "metisian",
+        "color": "#e0a86a",
+        "designation": "Jupiter XVI",
+        "radius_km": 21.5,
+        "orbit_km": 128000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119,
+          32
+        ]
+      },
+      "properties": {
+        "id": "moon-callirrhoe",
+        "name": "Callirrhoe",
+        "body": "callirrhoe",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "callirrhoean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XVII",
+        "radius_km": 4.3,
+        "orbit_km": 24102000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          161,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-themisto",
+        "name": "Themisto",
+        "body": "themisto",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "themistian",
+        "color": "#e0a86a",
+        "designation": "Jupiter XVIII",
+        "radius_km": 4,
+        "orbit_km": 7507000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73,
+          -10
+        ]
+      },
+      "properties": {
+        "id": "moon-megaclite",
+        "name": "Megaclite",
+        "body": "megaclite",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "megaclitean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XIX",
+        "radius_km": 2.7,
+        "orbit_km": 23806000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135,
+          10
+        ]
+      },
+      "properties": {
+        "id": "moon-taygete",
+        "name": "Taygete",
+        "body": "taygete",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "taygeteian",
+        "color": "#e0a86a",
+        "designation": "Jupiter XX",
+        "radius_km": 2.5,
+        "orbit_km": 23360000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -136,
+          35
+        ]
+      },
+      "properties": {
+        "id": "moon-chaldene",
+        "name": "Chaldene",
+        "body": "chaldene",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "chaldean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXI",
+        "radius_km": 1.9,
+        "orbit_km": 23179000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59,
+          24
+        ]
+      },
+      "properties": {
+        "id": "moon-harpalyke",
+        "name": "Harpalyke",
+        "body": "harpalyke",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "harpalykean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXII",
+        "radius_km": 2.2,
+        "orbit_km": 21105000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109,
+          8
+        ]
+      },
+      "properties": {
+        "id": "moon-kalyke",
+        "name": "Kalyke",
+        "body": "kalyke",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "kalykean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXIII",
+        "radius_km": 2.6,
+        "orbit_km": 23566000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132,
+          -25
+        ]
+      },
+      "properties": {
+        "id": "moon-iocaste",
+        "name": "Iocaste",
+        "body": "iocaste",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "iocastean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXIV",
+        "radius_km": 2.6,
+        "orbit_km": 21269000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53,
+          -62
+        ]
+      },
+      "properties": {
+        "id": "moon-erinome",
+        "name": "Erinome",
+        "body": "erinome",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "erinomean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXV",
+        "radius_km": 1.6,
+        "orbit_km": 23279000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79,
+          -8
+        ]
+      },
+      "properties": {
+        "id": "moon-isonoe",
+        "name": "Isonoe",
+        "body": "isonoe",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "isonoean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXVI",
+        "radius_km": 1.9,
+        "orbit_km": 23217000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149,
+          -12
+        ]
+      },
+      "properties": {
+        "id": "moon-praxidike",
+        "name": "Praxidike",
+        "body": "praxidike",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "praxidikean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXVII",
+        "radius_km": 3.5,
+        "orbit_km": 21147000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71,
+          -54
+        ]
+      },
+      "properties": {
+        "id": "moon-autonoe",
+        "name": "Autonoe",
+        "body": "autonoe",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "autonoean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXVIII",
+        "radius_km": 2,
+        "orbit_km": 23039000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          163,
+          -62
+        ]
+      },
+      "properties": {
+        "id": "moon-thyone",
+        "name": "Thyone",
+        "body": "thyone",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "thyonean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXIX",
+        "radius_km": 2,
+        "orbit_km": 20940000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50,
+          -67
+        ]
+      },
+      "properties": {
+        "id": "moon-hermippe",
+        "name": "Hermippe",
+        "body": "hermippe",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "hermippean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXX",
+        "radius_km": 2,
+        "orbit_km": 21131000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77,
+          -68
+        ]
+      },
+      "properties": {
+        "id": "moon-aitne",
+        "name": "Aitne",
+        "body": "aitne",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "aitnean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXXI",
+        "radius_km": 1.5,
+        "orbit_km": 23315000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58,
+          -3
+        ]
+      },
+      "properties": {
+        "id": "moon-eurydome",
+        "name": "Eurydome",
+        "body": "eurydome",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "eurydomean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXXII",
+        "radius_km": 1.5,
+        "orbit_km": 22865000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2,
+          -35
+        ]
+      },
+      "properties": {
+        "id": "moon-euanthe",
+        "name": "Euanthe",
+        "body": "euanthe",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "euanthean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXXIII",
+        "radius_km": 1.5,
+        "orbit_km": 20799000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85,
+          -24
+        ]
+      },
+      "properties": {
+        "id": "moon-euporie",
+        "name": "Euporie",
+        "body": "euporie",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "euporiean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXXIV",
+        "radius_km": 1,
+        "orbit_km": 19302000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57,
+          36
+        ]
+      },
+      "properties": {
+        "id": "moon-orthosie",
+        "name": "Orthosie",
+        "body": "orthosie",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "orthosiean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXXV",
+        "radius_km": 1,
+        "orbit_km": 20721000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131,
+          56
+        ]
+      },
+      "properties": {
+        "id": "moon-sponde",
+        "name": "Sponde",
+        "body": "sponde",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "spondean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXXVI",
+        "radius_km": 1,
+        "orbit_km": 24785000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137,
+          -8
+        ]
+      },
+      "properties": {
+        "id": "moon-kale",
+        "name": "Kale",
+        "body": "kale",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "kalean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXXVII",
+        "radius_km": 1,
+        "orbit_km": 23217000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103,
+          -30
+        ]
+      },
+      "properties": {
+        "id": "moon-pasithee",
+        "name": "Pasithee",
+        "body": "pasithee",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "pasitheean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXXVIII",
+        "radius_km": 1,
+        "orbit_km": 23096000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172,
+          -33
+        ]
+      },
+      "properties": {
+        "id": "moon-hegemone",
+        "name": "Hegemone",
+        "body": "hegemone",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "hegemonean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XXXIX",
+        "radius_km": 1.5,
+        "orbit_km": 23947000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154,
+          13
+        ]
+      },
+      "properties": {
+        "id": "moon-mneme",
+        "name": "Mneme",
+        "body": "mneme",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "mnemean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XL",
+        "radius_km": 1,
+        "orbit_km": 21069000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46,
+          -67
+        ]
+      },
+      "properties": {
+        "id": "moon-aoede",
+        "name": "Aoede",
+        "body": "aoede",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "aoedean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XLI",
+        "radius_km": 2,
+        "orbit_km": 23981000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68,
+          -49
+        ]
+      },
+      "properties": {
+        "id": "moon-thelxinoe",
+        "name": "Thelxinoe",
+        "body": "thelxinoe",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "thelxinoean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XLII",
+        "radius_km": 1,
+        "orbit_km": 21162000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121,
+          -22
+        ]
+      },
+      "properties": {
+        "id": "moon-arche",
+        "name": "Arche",
+        "body": "arche",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "archean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XLIII",
+        "radius_km": 1.5,
+        "orbit_km": 22931000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86,
+          -23
+        ]
+      },
+      "properties": {
+        "id": "moon-kallichore",
+        "name": "Kallichore",
+        "body": "kallichore",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "kallichorean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XLIV",
+        "radius_km": 1,
+        "orbit_km": 24043000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86,
+          37
+        ]
+      },
+      "properties": {
+        "id": "moon-helike",
+        "name": "Helike",
+        "body": "helike",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "helikean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XLV",
+        "radius_km": 2,
+        "orbit_km": 21263000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81,
+          24
+        ]
+      },
+      "properties": {
+        "id": "moon-carpo",
+        "name": "Carpo",
+        "body": "carpo",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "carpoan",
+        "color": "#e0a86a",
+        "designation": "Jupiter XLVI",
+        "radius_km": 1.5,
+        "orbit_km": 16989000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76,
+          -5
+        ]
+      },
+      "properties": {
+        "id": "moon-eukelade",
+        "name": "Eukelade",
+        "body": "eukelade",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "eukeladean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XLVII",
+        "radius_km": 2,
+        "orbit_km": 23328000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128,
+          -9
+        ]
+      },
+      "properties": {
+        "id": "moon-cyllene",
+        "name": "Cyllene",
+        "body": "cyllene",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "cyllenean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XLVIII",
+        "radius_km": 1,
+        "orbit_km": 24349000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101,
+          44
+        ]
+      },
+      "properties": {
+        "id": "moon-kore",
+        "name": "Kore",
+        "body": "kore",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "korean",
+        "color": "#e0a86a",
+        "designation": "Jupiter XLIX",
+        "radius_km": 1,
+        "orbit_km": 24543000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -37,
+          30
+        ]
+      },
+      "properties": {
+        "id": "moon-herse",
+        "name": "Herse",
+        "body": "herse",
+        "parent": "jupiter",
+        "kind": "moon-pin",
+        "crs": "hersean",
+        "color": "#e0a86a",
+        "designation": "Jupiter L",
+        "radius_km": 1,
+        "orbit_km": 23405000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-mimas",
+        "name": "Mimas",
+        "body": "mimas",
+        "parent": "saturn",
+        "kind": "moon-walk",
+        "crs": "mimantean",
+        "color": "#d0c8b8",
+        "designation": "Saturn I",
+        "note": "Herschel crater · Death Star",
+        "radius_km": 198.2,
+        "orbit_km": 185539,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          -55
+        ]
+      },
+      "properties": {
+        "id": "moon-enceladus",
+        "name": "Enceladus",
+        "body": "enceladus",
+        "parent": "saturn",
+        "kind": "moon-walk",
+        "crs": "enceladean",
+        "color": "#f0f4ff",
+        "designation": "Saturn II",
+        "note": "Tiger stripes · plumes",
+        "radius_km": 252.1,
+        "orbit_km": 237948,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-tethys",
+        "name": "Tethys",
+        "body": "tethys",
+        "parent": "saturn",
+        "kind": "moon-walk",
+        "crs": "tethyan",
+        "color": "#e8e0d0",
+        "designation": "Saturn III",
+        "radius_km": 531.1,
+        "orbit_km": 294619,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-dione",
+        "name": "Dione",
+        "body": "dione",
+        "parent": "saturn",
+        "kind": "moon-walk",
+        "crs": "dionean",
+        "color": "#d8d0c0",
+        "designation": "Saturn IV",
+        "radius_km": 561.4,
+        "orbit_km": 377396,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-rhea",
+        "name": "Rhea",
+        "body": "rhea",
+        "parent": "saturn",
+        "kind": "moon-walk",
+        "crs": "rhean",
+        "color": "#c8c0b0",
+        "designation": "Saturn V",
+        "radius_km": 763.8,
+        "orbit_km": 527108,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          180,
+          -10
+        ]
+      },
+      "properties": {
+        "id": "moon-titan",
+        "name": "Titan",
+        "body": "titan",
+        "parent": "saturn",
+        "kind": "moon-walk",
+        "crs": "titanographic",
+        "color": "#d4a060",
+        "designation": "Saturn VI",
+        "note": "Thick air · lakes of methane",
+        "radius_km": 2574.7,
+        "orbit_km": 1221870,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -134,
+          -19
+        ]
+      },
+      "properties": {
+        "id": "moon-hyperion",
+        "name": "Hyperion",
+        "body": "hyperion",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "hyperionian",
+        "color": "#c0a080",
+        "designation": "Saturn VII",
+        "radius_km": 135,
+        "orbit_km": 1500933,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-iapetus",
+        "name": "Iapetus",
+        "body": "iapetus",
+        "parent": "saturn",
+        "kind": "moon-walk",
+        "crs": "iapetian",
+        "color": "#4a4038",
+        "designation": "Saturn VIII",
+        "note": "Two-tone · equatorial ridge",
+        "radius_km": 734.5,
+        "orbit_km": 3560820,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55,
+          -50
+        ]
+      },
+      "properties": {
+        "id": "moon-phoebe",
+        "name": "Phoebe",
+        "body": "phoebe",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "phoebian",
+        "color": "#505050",
+        "designation": "Saturn IX",
+        "radius_km": 106.5,
+        "orbit_km": 12947780,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61,
+          -16
+        ]
+      },
+      "properties": {
+        "id": "moon-janus",
+        "name": "Janus",
+        "body": "janus",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "janian",
+        "color": "#f0d090",
+        "designation": "Saturn X",
+        "radius_km": 89.5,
+        "orbit_km": 151460,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155,
+          -40
+        ]
+      },
+      "properties": {
+        "id": "moon-epimetheus",
+        "name": "Epimetheus",
+        "body": "epimetheus",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "epimethean",
+        "color": "#f0d090",
+        "designation": "Saturn XI",
+        "radius_km": 58.1,
+        "orbit_km": 151410,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149,
+          -24
+        ]
+      },
+      "properties": {
+        "id": "moon-helene",
+        "name": "Helene",
+        "body": "helene",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "helenian",
+        "color": "#f0d090",
+        "designation": "Saturn XII",
+        "radius_km": 17.6,
+        "orbit_km": 377396,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44,
+          -53
+        ]
+      },
+      "properties": {
+        "id": "moon-telesto",
+        "name": "Telesto",
+        "body": "telesto",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "telestoan",
+        "color": "#f0d090",
+        "designation": "Saturn XIII",
+        "radius_km": 12.4,
+        "orbit_km": 294619,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -129,
+          -18
+        ]
+      },
+      "properties": {
+        "id": "moon-calypso",
+        "name": "Calypso",
+        "body": "calypso",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "calypsoan",
+        "color": "#f0d090",
+        "designation": "Saturn XIV",
+        "radius_km": 10.7,
+        "orbit_km": 294619,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23,
+          -48
+        ]
+      },
+      "properties": {
+        "id": "moon-atlas",
+        "name": "Atlas",
+        "body": "atlas",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "atlantean",
+        "color": "#f0d090",
+        "designation": "Saturn XV",
+        "radius_km": 15.1,
+        "orbit_km": 137670,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8,
+          -49
+        ]
+      },
+      "properties": {
+        "id": "moon-prometheus",
+        "name": "Prometheus",
+        "body": "prometheus",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "promethean",
+        "color": "#f0d090",
+        "designation": "Saturn XVI",
+        "radius_km": 43.1,
+        "orbit_km": 139380,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33,
+          -4
+        ]
+      },
+      "properties": {
+        "id": "moon-pandora",
+        "name": "Pandora",
+        "body": "pandora",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "pandoran",
+        "color": "#f0d090",
+        "designation": "Saturn XVII",
+        "radius_km": 40.7,
+        "orbit_km": 141720,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179,
+          58
+        ]
+      },
+      "properties": {
+        "id": "moon-pan",
+        "name": "Pan",
+        "body": "pan",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "panian",
+        "color": "#f0d090",
+        "designation": "Saturn XVIII",
+        "radius_km": 14.1,
+        "orbit_km": 133584,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3,
+          12
+        ]
+      },
+      "properties": {
+        "id": "moon-ymir",
+        "name": "Ymir",
+        "body": "ymir",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "ymirian",
+        "color": "#f0d090",
+        "designation": "Saturn XIX",
+        "radius_km": 9,
+        "orbit_km": 23040000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37,
+          68
+        ]
+      },
+      "properties": {
+        "id": "moon-paaliaq",
+        "name": "Paaliaq",
+        "body": "paaliaq",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "paaliaqian",
+        "color": "#f0d090",
+        "designation": "Saturn XX",
+        "radius_km": 11,
+        "orbit_km": 15200000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147,
+          -30
+        ]
+      },
+      "properties": {
+        "id": "moon-tarvos",
+        "name": "Tarvos",
+        "body": "tarvos",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "tarvosian",
+        "color": "#f0d090",
+        "designation": "Saturn XXI",
+        "radius_km": 7.5,
+        "orbit_km": 17980000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124,
+          -33
+        ]
+      },
+      "properties": {
+        "id": "moon-ijiraq",
+        "name": "Ijiraq",
+        "body": "ijiraq",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "ijiraqian",
+        "color": "#f0d090",
+        "designation": "Saturn XXII",
+        "radius_km": 6,
+        "orbit_km": 11320000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88,
+          39
+        ]
+      },
+      "properties": {
+        "id": "moon-suttungr",
+        "name": "Suttungr",
+        "body": "suttungr",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "suttungrian",
+        "color": "#f0d090",
+        "designation": "Saturn XXIII",
+        "radius_km": 3.5,
+        "orbit_km": 19460000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35,
+          56
+        ]
+      },
+      "properties": {
+        "id": "moon-kiviuq",
+        "name": "Kiviuq",
+        "body": "kiviuq",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "kiviuqian",
+        "color": "#f0d090",
+        "designation": "Saturn XXIV",
+        "radius_km": 8,
+        "orbit_km": 11330000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71,
+          -38
+        ]
+      },
+      "properties": {
+        "id": "moon-mundilfari",
+        "name": "Mundilfari",
+        "body": "mundilfari",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "mundilfarian",
+        "color": "#f0d090",
+        "designation": "Saturn XXV",
+        "radius_km": 3.5,
+        "orbit_km": 18690000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118,
+          -35
+        ]
+      },
+      "properties": {
+        "id": "moon-albiorix",
+        "name": "Albiorix",
+        "body": "albiorix",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "albiorixian",
+        "color": "#f0d090",
+        "designation": "Saturn XXVI",
+        "radius_km": 16,
+        "orbit_km": 16180000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176,
+          -13
+        ]
+      },
+      "properties": {
+        "id": "moon-skathi",
+        "name": "Skathi",
+        "body": "skathi",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "skathian",
+        "color": "#f0d090",
+        "designation": "Saturn XXVII",
+        "radius_km": 4,
+        "orbit_km": 15640000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71,
+          -54
+        ]
+      },
+      "properties": {
+        "id": "moon-erriapus",
+        "name": "Erriapus",
+        "body": "erriapus",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "erriapian",
+        "color": "#f0d090",
+        "designation": "Saturn XXVIII",
+        "radius_km": 5,
+        "orbit_km": 17600000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21,
+          -30
+        ]
+      },
+      "properties": {
+        "id": "moon-siarnaq",
+        "name": "Siarnaq",
+        "body": "siarnaq",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "siarnaqian",
+        "color": "#f0d090",
+        "designation": "Saturn XXIX",
+        "radius_km": 20,
+        "orbit_km": 18020000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46,
+          -39
+        ]
+      },
+      "properties": {
+        "id": "moon-thrymr",
+        "name": "Thrymr",
+        "body": "thrymr",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "thrymrian",
+        "color": "#f0d090",
+        "designation": "Saturn XXX",
+        "radius_km": 3.5,
+        "orbit_km": 20470000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84,
+          47
+        ]
+      },
+      "properties": {
+        "id": "moon-narvi",
+        "name": "Narvi",
+        "body": "narvi",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "narvian",
+        "color": "#f0d090",
+        "designation": "Saturn XXXI",
+        "radius_km": 3.5,
+        "orbit_km": 19280000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100,
+          -13
+        ]
+      },
+      "properties": {
+        "id": "moon-methone",
+        "name": "Methone",
+        "body": "methone",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "methonean",
+        "color": "#f0d090",
+        "designation": "Saturn XXXII",
+        "radius_km": 1.6,
+        "orbit_km": 194440,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131,
+          -36
+        ]
+      },
+      "properties": {
+        "id": "moon-pallene",
+        "name": "Pallene",
+        "body": "pallene",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "pallenean",
+        "color": "#f0d090",
+        "designation": "Saturn XXXIII",
+        "radius_km": 2.2,
+        "orbit_km": 212280,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121,
+          -64
+        ]
+      },
+      "properties": {
+        "id": "moon-polydeuces",
+        "name": "Polydeuces",
+        "body": "polydeuces",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "polydeucean",
+        "color": "#f0d090",
+        "designation": "Saturn XXXIV",
+        "radius_km": 1.3,
+        "orbit_km": 377396,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149,
+          -58
+        ]
+      },
+      "properties": {
+        "id": "moon-daphnis",
+        "name": "Daphnis",
+        "body": "daphnis",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "daphnian",
+        "color": "#f0d090",
+        "designation": "Saturn XXXV",
+        "radius_km": 3.8,
+        "orbit_km": 136505,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60,
+          31
+        ]
+      },
+      "properties": {
+        "id": "moon-aegir",
+        "name": "Aegir",
+        "body": "aegir",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "aegirian",
+        "color": "#f0d090",
+        "designation": "Saturn XXXVI",
+        "radius_km": 3,
+        "orbit_km": 20750000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169,
+          64
+        ]
+      },
+      "properties": {
+        "id": "moon-bebhionn",
+        "name": "Bebhionn",
+        "body": "bebhionn",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "bebhionnian",
+        "color": "#f0d090",
+        "designation": "Saturn XXXVII",
+        "radius_km": 3,
+        "orbit_km": 17120000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109,
+          -48
+        ]
+      },
+      "properties": {
+        "id": "moon-bergelmir",
+        "name": "Bergelmir",
+        "body": "bergelmir",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "bergelmirian",
+        "color": "#f0d090",
+        "designation": "Saturn XXXVIII",
+        "radius_km": 3,
+        "orbit_km": 19340000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65,
+          26
+        ]
+      },
+      "properties": {
+        "id": "moon-bestla",
+        "name": "Bestla",
+        "body": "bestla",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "bestlan",
+        "color": "#f0d090",
+        "designation": "Saturn XXXIX",
+        "radius_km": 3.5,
+        "orbit_km": 20190000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170,
+          -11
+        ]
+      },
+      "properties": {
+        "id": "moon-farbauti",
+        "name": "Farbauti",
+        "body": "farbauti",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "farbautian",
+        "color": "#f0d090",
+        "designation": "Saturn XL",
+        "radius_km": 2.5,
+        "orbit_km": 20390000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42,
+          21
+        ]
+      },
+      "properties": {
+        "id": "moon-fenrir",
+        "name": "Fenrir",
+        "body": "fenrir",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "fenririan",
+        "color": "#f0d090",
+        "designation": "Saturn XLI",
+        "radius_km": 2,
+        "orbit_km": 22450000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98,
+          -51
+        ]
+      },
+      "properties": {
+        "id": "moon-fornjot",
+        "name": "Fornjot",
+        "body": "fornjot",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "fornjotian",
+        "color": "#f0d090",
+        "designation": "Saturn XLII",
+        "radius_km": 3,
+        "orbit_km": 25150000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -126,
+          -67
+        ]
+      },
+      "properties": {
+        "id": "moon-hati",
+        "name": "Hati",
+        "body": "hati",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "hatian",
+        "color": "#f0d090",
+        "designation": "Saturn XLIII",
+        "radius_km": 3,
+        "orbit_km": 19850000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21,
+          28
+        ]
+      },
+      "properties": {
+        "id": "moon-hyrrokkin",
+        "name": "Hyrrokkin",
+        "body": "hyrrokkin",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "hyrrokkian",
+        "color": "#f0d090",
+        "designation": "Saturn XLIV",
+        "radius_km": 4,
+        "orbit_km": 18440000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21,
+          -62
+        ]
+      },
+      "properties": {
+        "id": "moon-kari",
+        "name": "Kari",
+        "body": "kari",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "karian",
+        "color": "#f0d090",
+        "designation": "Saturn XLV",
+        "radius_km": 3,
+        "orbit_km": 22120000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35,
+          -54
+        ]
+      },
+      "properties": {
+        "id": "moon-loge",
+        "name": "Loge",
+        "body": "loge",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "logeian",
+        "color": "#f0d090",
+        "designation": "Saturn XLVI",
+        "radius_km": 3,
+        "orbit_km": 23060000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135,
+          60
+        ]
+      },
+      "properties": {
+        "id": "moon-skoll",
+        "name": "Skoll",
+        "body": "skoll",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "skollian",
+        "color": "#f0d090",
+        "designation": "Saturn XLVII",
+        "radius_km": 3,
+        "orbit_km": 17670000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7,
+          8
+        ]
+      },
+      "properties": {
+        "id": "moon-surtur",
+        "name": "Surtur",
+        "body": "surtur",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "surturian",
+        "color": "#f0d090",
+        "designation": "Saturn XLVIII",
+        "radius_km": 3,
+        "orbit_km": 22710000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76,
+          23
+        ]
+      },
+      "properties": {
+        "id": "moon-anthe",
+        "name": "Anthe",
+        "body": "anthe",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "anthean",
+        "color": "#f0d090",
+        "designation": "Saturn XLIX",
+        "radius_km": 0.9,
+        "orbit_km": 197700,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100,
+          -1
+        ]
+      },
+      "properties": {
+        "id": "moon-jarnsaxa",
+        "name": "Jarnsaxa",
+        "body": "jarnsaxa",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "jarnsaxan",
+        "color": "#f0d090",
+        "designation": "Saturn L",
+        "radius_km": 3,
+        "orbit_km": 18810000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67,
+          -38
+        ]
+      },
+      "properties": {
+        "id": "moon-greip",
+        "name": "Greip",
+        "body": "greip",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "greipian",
+        "color": "#f0d090",
+        "designation": "Saturn LI",
+        "radius_km": 3,
+        "orbit_km": 18210000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130,
+          9
+        ]
+      },
+      "properties": {
+        "id": "moon-tarqeq",
+        "name": "Tarqeq",
+        "body": "tarqeq",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "tarqeqian",
+        "color": "#f0d090",
+        "designation": "Saturn LII",
+        "radius_km": 3,
+        "orbit_km": 18010000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100,
+          63
+        ]
+      },
+      "properties": {
+        "id": "moon-aegaeon",
+        "name": "Aegaeon",
+        "body": "aegaeon",
+        "parent": "saturn",
+        "kind": "moon-pin",
+        "crs": "aegaeonian",
+        "color": "#f0d090",
+        "designation": "Saturn LIII",
+        "radius_km": 0.3,
+        "orbit_km": 167500,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-ariel",
+        "name": "Ariel",
+        "body": "ariel",
+        "parent": "uranus",
+        "kind": "moon-walk",
+        "crs": "arielian",
+        "color": "#c8d8e0",
+        "designation": "Uranus I",
+        "radius_km": 578.9,
+        "orbit_km": 190900,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-umbriel",
+        "name": "Umbriel",
+        "body": "umbriel",
+        "parent": "uranus",
+        "kind": "moon-walk",
+        "crs": "umbrielian",
+        "color": "#586068",
+        "designation": "Uranus II",
+        "radius_km": 584.7,
+        "orbit_km": 266000,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-titania",
+        "name": "Titania",
+        "body": "titania",
+        "parent": "uranus",
+        "kind": "moon-walk",
+        "crs": "titanian",
+        "color": "#a8b8c0",
+        "designation": "Uranus III",
+        "radius_km": 788.9,
+        "orbit_km": 436300,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-oberon",
+        "name": "Oberon",
+        "body": "oberon",
+        "parent": "uranus",
+        "kind": "moon-walk",
+        "crs": "oberonian",
+        "color": "#889098",
+        "designation": "Uranus IV",
+        "radius_km": 761.4,
+        "orbit_km": 583500,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          -30
+        ]
+      },
+      "properties": {
+        "id": "moon-miranda",
+        "name": "Miranda",
+        "body": "miranda",
+        "parent": "uranus",
+        "kind": "moon-walk",
+        "crs": "mirandan",
+        "color": "#d0d8e0",
+        "designation": "Uranus V",
+        "note": "Coronae · cliffs",
+        "radius_km": 235.8,
+        "orbit_km": 129900,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119,
+          2
+        ]
+      },
+      "properties": {
+        "id": "moon-cordelia",
+        "name": "Cordelia",
+        "body": "cordelia",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "cordelian",
+        "color": "#7ec8e0",
+        "designation": "Uranus VI",
+        "radius_km": 20,
+        "orbit_km": 49800,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6,
+          5
+        ]
+      },
+      "properties": {
+        "id": "moon-ophelia",
+        "name": "Ophelia",
+        "body": "ophelia",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "ophelian",
+        "color": "#7ec8e0",
+        "designation": "Uranus VII",
+        "radius_km": 21,
+        "orbit_km": 53800,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38,
+          -63
+        ]
+      },
+      "properties": {
+        "id": "moon-bianca",
+        "name": "Bianca",
+        "body": "bianca",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "biancan",
+        "color": "#7ec8e0",
+        "designation": "Uranus VIII",
+        "radius_km": 27,
+        "orbit_km": 59200,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158,
+          33
+        ]
+      },
+      "properties": {
+        "id": "moon-cressida",
+        "name": "Cressida",
+        "body": "cressida",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "cressidan",
+        "color": "#7ec8e0",
+        "designation": "Uranus IX",
+        "radius_km": 40,
+        "orbit_km": 61800,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4,
+          -49
+        ]
+      },
+      "properties": {
+        "id": "moon-desdemona",
+        "name": "Desdemona",
+        "body": "desdemona",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "desdemonan",
+        "color": "#7ec8e0",
+        "designation": "Uranus X",
+        "radius_km": 32,
+        "orbit_km": 62700,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65,
+          -16
+        ]
+      },
+      "properties": {
+        "id": "moon-juliet",
+        "name": "Juliet",
+        "body": "juliet",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "julietan",
+        "color": "#7ec8e0",
+        "designation": "Uranus XI",
+        "radius_km": 47,
+        "orbit_km": 64400,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75,
+          -30
+        ]
+      },
+      "properties": {
+        "id": "moon-portia",
+        "name": "Portia",
+        "body": "portia",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "portian",
+        "color": "#7ec8e0",
+        "designation": "Uranus XII",
+        "radius_km": 70,
+        "orbit_km": 66100,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120,
+          -5
+        ]
+      },
+      "properties": {
+        "id": "moon-rosalind",
+        "name": "Rosalind",
+        "body": "rosalind",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "rosalindan",
+        "color": "#7ec8e0",
+        "designation": "Uranus XIII",
+        "radius_km": 36,
+        "orbit_km": 69900,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1,
+          4
+        ]
+      },
+      "properties": {
+        "id": "moon-cupid",
+        "name": "Cupid",
+        "body": "cupid",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "cupidian",
+        "color": "#7ec8e0",
+        "designation": "Uranus XXVII",
+        "radius_km": 9,
+        "orbit_km": 74800,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125,
+          18
+        ]
+      },
+      "properties": {
+        "id": "moon-belinda",
+        "name": "Belinda",
+        "body": "belinda",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "belindan",
+        "color": "#7ec8e0",
+        "designation": "Uranus XIV",
+        "radius_km": 45,
+        "orbit_km": 75300,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111,
+          -68
+        ]
+      },
+      "properties": {
+        "id": "moon-perita",
+        "name": "Perdita",
+        "body": "perita",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "perditan",
+        "color": "#7ec8e0",
+        "designation": "Uranus XXV",
+        "radius_km": 15,
+        "orbit_km": 76400,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71,
+          -66
+        ]
+      },
+      "properties": {
+        "id": "moon-puck",
+        "name": "Puck",
+        "body": "puck",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "puckian",
+        "color": "#7ec8e0",
+        "designation": "Uranus XV",
+        "radius_km": 81,
+        "orbit_km": 86000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140,
+          -69
+        ]
+      },
+      "properties": {
+        "id": "moon-mab",
+        "name": "Mab",
+        "body": "mab",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "mabian",
+        "color": "#7ec8e0",
+        "designation": "Uranus XXVI",
+        "radius_km": 12,
+        "orbit_km": 97700,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          158,
+          13
+        ]
+      },
+      "properties": {
+        "id": "moon-caliban",
+        "name": "Caliban",
+        "body": "caliban",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "calibanian",
+        "color": "#7ec8e0",
+        "designation": "Uranus XVI",
+        "radius_km": 36,
+        "orbit_km": 7231000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59,
+          -24
+        ]
+      },
+      "properties": {
+        "id": "moon-sycorax",
+        "name": "Sycorax",
+        "body": "sycorax",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "sycoraxian",
+        "color": "#7ec8e0",
+        "designation": "Uranus XVII",
+        "radius_km": 75,
+        "orbit_km": 12179000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -162,
+          -7
+        ]
+      },
+      "properties": {
+        "id": "moon-prospero",
+        "name": "Prospero",
+        "body": "prospero",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "prosperian",
+        "color": "#7ec8e0",
+        "designation": "Uranus XVIII",
+        "radius_km": 25,
+        "orbit_km": 16256000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79,
+          -68
+        ]
+      },
+      "properties": {
+        "id": "moon-setebos",
+        "name": "Setebos",
+        "body": "setebos",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "setebosian",
+        "color": "#7ec8e0",
+        "designation": "Uranus XIX",
+        "radius_km": 24,
+        "orbit_km": 17418000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90,
+          25
+        ]
+      },
+      "properties": {
+        "id": "moon-stephano",
+        "name": "Stephano",
+        "body": "stephano",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "stephanian",
+        "color": "#7ec8e0",
+        "designation": "Uranus XX",
+        "radius_km": 16,
+        "orbit_km": 8004000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52,
+          -25
+        ]
+      },
+      "properties": {
+        "id": "moon-trinculo",
+        "name": "Trinculo",
+        "body": "trinculo",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "trinculan",
+        "color": "#7ec8e0",
+        "designation": "Uranus XXI",
+        "radius_km": 9,
+        "orbit_km": 8504000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44,
+          11
+        ]
+      },
+      "properties": {
+        "id": "moon-francisco",
+        "name": "Francisco",
+        "body": "francisco",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "franciscan",
+        "color": "#7ec8e0",
+        "designation": "Uranus XXII",
+        "radius_km": 11,
+        "orbit_km": 4276000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -41,
+          46
+        ]
+      },
+      "properties": {
+        "id": "moon-margaret",
+        "name": "Margaret",
+        "body": "margaret",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "margaretian",
+        "color": "#7ec8e0",
+        "designation": "Uranus XXIII",
+        "radius_km": 10,
+        "orbit_km": 14345000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89,
+          22
+        ]
+      },
+      "properties": {
+        "id": "moon-ferdinand",
+        "name": "Ferdinand",
+        "body": "ferdinand",
+        "parent": "uranus",
+        "kind": "moon-pin",
+        "crs": "ferdinandian",
+        "color": "#7ec8e0",
+        "designation": "Uranus XXIV",
+        "radius_km": 10,
+        "orbit_km": 20901000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          -30
+        ]
+      },
+      "properties": {
+        "id": "moon-triton",
+        "name": "Triton",
+        "body": "triton",
+        "parent": "neptune",
+        "kind": "moon-walk",
+        "crs": "tritonic",
+        "color": "#d0e0f0",
+        "designation": "Neptune I",
+        "note": "Retrograde · geysers",
+        "radius_km": 1353.4,
+        "orbit_km": 354759,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93,
+          66
+        ]
+      },
+      "properties": {
+        "id": "moon-nereid",
+        "name": "Nereid",
+        "body": "nereid",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "nereidian",
+        "color": "#4169e1",
+        "designation": "Neptune II",
+        "radius_km": 170,
+        "orbit_km": 5513818,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25,
+          -60
+        ]
+      },
+      "properties": {
+        "id": "moon-naiad",
+        "name": "Naiad",
+        "body": "naiad",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "naiadian",
+        "color": "#4169e1",
+        "designation": "Neptune III",
+        "radius_km": 33,
+        "orbit_km": 48227,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75,
+          44
+        ]
+      },
+      "properties": {
+        "id": "moon-thalassa",
+        "name": "Thalassa",
+        "body": "thalassa",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "thalassan",
+        "color": "#4169e1",
+        "designation": "Neptune IV",
+        "radius_km": 41,
+        "orbit_km": 50075,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48,
+          35
+        ]
+      },
+      "properties": {
+        "id": "moon-despina",
+        "name": "Despina",
+        "body": "despina",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "despinan",
+        "color": "#4169e1",
+        "designation": "Neptune V",
+        "radius_km": 75,
+        "orbit_km": 52526,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3,
+          -14
+        ]
+      },
+      "properties": {
+        "id": "moon-galatea",
+        "name": "Galatea",
+        "body": "galatea",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "galatean",
+        "color": "#4169e1",
+        "designation": "Neptune VI",
+        "radius_km": 88,
+        "orbit_km": 61953,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -29,
+          -38
+        ]
+      },
+      "properties": {
+        "id": "moon-larissa",
+        "name": "Larissa",
+        "body": "larissa",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "larissan",
+        "color": "#4169e1",
+        "designation": "Neptune VII",
+        "radius_km": 97,
+        "orbit_km": 73548,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-proteus",
+        "name": "Proteus",
+        "body": "proteus",
+        "parent": "neptune",
+        "kind": "moon-walk",
+        "crs": "protean",
+        "color": "#687080",
+        "designation": "Neptune VIII",
+        "radius_km": 210,
+        "orbit_km": 117647,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19,
+          44
+        ]
+      },
+      "properties": {
+        "id": "moon-halimede",
+        "name": "Halimede",
+        "body": "halimede",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "halimedean",
+        "color": "#4169e1",
+        "designation": "Neptune IX",
+        "radius_km": 31,
+        "orbit_km": 15728000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119,
+          10
+        ]
+      },
+      "properties": {
+        "id": "moon-psamathe",
+        "name": "Psamathe",
+        "body": "psamathe",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "psamathean",
+        "color": "#4169e1",
+        "designation": "Neptune X",
+        "radius_km": 20,
+        "orbit_km": 46695000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153,
+          -38
+        ]
+      },
+      "properties": {
+        "id": "moon-sao",
+        "name": "Sao",
+        "body": "sao",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "saonian",
+        "color": "#4169e1",
+        "designation": "Neptune XI",
+        "radius_km": 22,
+        "orbit_km": 22422000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53,
+          -12
+        ]
+      },
+      "properties": {
+        "id": "moon-laomedeia",
+        "name": "Laomedeia",
+        "body": "laomedeia",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "laomedeian",
+        "color": "#4169e1",
+        "designation": "Neptune XII",
+        "radius_km": 21,
+        "orbit_km": 23571000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135,
+          16
+        ]
+      },
+      "properties": {
+        "id": "moon-neso",
+        "name": "Neso",
+        "body": "neso",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "nesoan",
+        "color": "#4169e1",
+        "designation": "Neptune XIII",
+        "radius_km": 30,
+        "orbit_km": 48387000,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93,
+          -16
+        ]
+      },
+      "properties": {
+        "id": "moon-hippocamp",
+        "name": "Hippocamp",
+        "body": "hippocamp",
+        "parent": "neptune",
+        "kind": "moon-pin",
+        "crs": "hippocampian",
+        "color": "#4169e1",
+        "designation": "Neptune XIV",
+        "radius_km": 17.4,
+        "orbit_km": 105283,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "moon-charon",
+        "name": "Charon",
+        "body": "charon",
+        "parent": "pluto",
+        "kind": "moon-walk",
+        "crs": "charonian",
+        "color": "#b0a898",
+        "designation": "Pluto I",
+        "note": "Binary twin",
+        "radius_km": 606,
+        "orbit_km": 19591,
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75,
+          -54
+        ]
+      },
+      "properties": {
+        "id": "moon-nix",
+        "name": "Nix",
+        "body": "nix",
+        "parent": "pluto",
+        "kind": "moon-pin",
+        "crs": "nixian",
+        "color": "#c4a882",
+        "designation": "Pluto II",
+        "radius_km": 25,
+        "orbit_km": 48694,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20,
+          11
+        ]
+      },
+      "properties": {
+        "id": "moon-hydra",
+        "name": "Hydra",
+        "body": "hydra",
+        "parent": "pluto",
+        "kind": "moon-pin",
+        "crs": "hydran",
+        "color": "#c4a882",
+        "designation": "Pluto III",
+        "radius_km": 26,
+        "orbit_km": 64738,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81,
+          68
+        ]
+      },
+      "properties": {
+        "id": "moon-kerberos",
+        "name": "Kerberos",
+        "body": "kerberos",
+        "parent": "pluto",
+        "kind": "moon-pin",
+        "crs": "kerberian",
+        "color": "#c4a882",
+        "designation": "Pluto IV",
+        "radius_km": 6.5,
+        "orbit_km": 57783,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108,
+          -53
+        ]
+      },
+      "properties": {
+        "id": "moon-styx",
+        "name": "Styx",
+        "body": "styx",
+        "parent": "pluto",
+        "kind": "moon-pin",
+        "crs": "styxian",
+        "color": "#c4a882",
+        "designation": "Pluto V",
+        "radius_km": 8,
+        "orbit_km": 42656,
+        "min_zoom": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              180,
+              30
+            ],
+            [
+              200,
+              10
+            ],
+            [
+              160,
+              10
+            ],
+            [
+              180,
+              30
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ganymede-kenshi-tri",
+        "name": "Ganymede · Kenshi.Reborn triad",
+        "body": "ganymede",
+        "parent": "jupiter",
+        "kind": "kenshi-reborn",
+        "color": "#f2c85a",
+        "note": "KENSHI.REBORN — our moon of rebirth",
+        "min_zoom": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          180,
+          30
+        ]
+      },
+      "properties": {
+        "id": "ganymede-kenshi-heart",
+        "name": "Kenshi.Reborn · heart",
+        "body": "ganymede",
+        "parent": "jupiter",
+        "kind": "kenshi-reborn",
+        "color": "#f2c85a",
+        "note": "Ganymede = Kenshi.Reborn",
+        "min_zoom": 0
+      }
+    }
+  ]
+}
