@@ -11,6 +11,7 @@ import {
   registerKnownLocation,
   registerSourceManifest,
   applyMapViewDefaultsIfUnset,
+  setMapViewDefaults,
   setManifestDefaultsInitializer,
   type CoverageBounds,
 } from './manifest.js';
@@ -35,10 +36,15 @@ export const LANSING_METRO_COVERAGE: CoverageBounds = {
 export function registerDefaultManifests(): void {
   registerDefaultEndpoints();
 
-  // ── Map defaults — Southgate×Samantha reality seed (overridable at runtime) ──
+  // ── Map defaults — FIRST local home = MSU Campus (organism BR stays Southgate) ──
   applyMapViewDefaultsIfUnset({
-    center: [42.68856, -84.54335],
-    zoom: 20,
+    center: [42.7249, -84.4815], // MSU
+    zoom: 16,
+  });
+  // Prefer MSU even if a prior pack left BR as default
+  setMapViewDefaults({
+    center: [42.7249, -84.4815],
+    zoom: 16,
   });
 
   // ── Source capability manifests ──────────────────
@@ -340,6 +346,32 @@ export function registerDefaultManifests(): void {
       'All US National Parks (OSINT centroids) — Yellowstone to Isle Royale to Hawaiʻi. ' +
       'Parks CAD layer · BR@4422 remains control.',
     expectedSources: ['us-national-parks', 'mi-cad'],
+  });
+  registerKnownLocation({
+    id: 'yellowstone',
+    name: 'Yellowstone — Hot Springs',
+    center: [44.525, -110.838],
+    zoom: 14,
+    description:
+      'ZOOM IN · Old Faithful gush UP · runoff DOWN · Grand Prismatic color bands · microbes.',
+    expectedSources: ['yellowstone-taq', 'hydrothermal-earth', 'us-national-parks'],
+  });
+  registerKnownLocation({
+    id: 'yellowstone-taq',
+    name: 'Yellowstone — Thermus → Taq',
+    center: [44.5387, -110.7978],
+    zoom: 18,
+    description:
+      'Mushroom Spring · FIND Thermus aquaticus → Taq polymerase (heat-stable DNA enzyme · PCR).',
+    expectedSources: ['yellowstone-taq', 'hydrothermal-earth'],
+  });
+  registerKnownLocation({
+    id: 'old-faithful',
+    name: 'Old Faithful — Gush UP',
+    center: [44.4605, -110.8281],
+    zoom: 16,
+    description: 'Old Faithful eruption UP · runoff trickles DOWN the slope.',
+    expectedSources: ['yellowstone-taq', 'hydrothermal-earth'],
   });
   registerKnownLocation({
     id: 'depth-height',
@@ -772,6 +804,16 @@ export function registerDefaultManifests(): void {
     expectedSources: ['osm-buildings', 'parcels', 'osm-power', 'street-ground', 'meteorology'],
   });
   registerKnownLocation({
+    id: 'geographic-south-pole',
+    name: 'Geographic South Pole · Antarctica',
+    center: [-90, 0],
+    zoom: 3,
+    description:
+      '90°S · Amundsen–Scott · McMurdo corridor · COMNAP research stations · ice shelves. ' +
+      'Full Southern Pole GIS plate (antarctica-south-pole).',
+    expectedSources: ['antarctica-south-pole', 'hydrothermal-earth', 'world-cad', 'lithosphere-plates'],
+  });
+  registerKnownLocation({
     id: 'southgate-samantha',
     name: 'Southgate × Samantha — Reality Seed Corner',
     center: [42.6886042, -84.5432722],
@@ -780,6 +822,46 @@ export function registerDefaultManifests(): void {
       '4422 Southgate RED/GREEN cosmos control · BR mid House1+garage (not SE curb artifact). ' +
       'Project: projects/southgate-samantha.json · canonical protoKarya/footPrint.',
     expectedSources: ['osm-buildings', 'parcels', 'osm-power', 'street-ground', 'meteorology'],
+  });
+  registerKnownLocation({
+    id: 'greenland',
+    name: 'Greenland · ice sheet',
+    center: [72.0, -40.0],
+    zoom: 3,
+    description: 'REAL NE 50m coast · ice continent on globe.',
+    expectedSources: ['real-coasts-targets', 'national-parks-world'],
+  });
+  registerKnownLocation({
+    id: 'iceland',
+    name: 'Iceland',
+    center: [64.96, -19.02],
+    zoom: 5,
+    description: 'REAL NE 50m coast · North Atlantic.',
+    expectedSources: ['real-coasts-targets', 'national-parks-world'],
+  });
+  registerKnownLocation({
+    id: 'australia',
+    name: 'Australia',
+    center: [-25.27, 133.78],
+    zoom: 3,
+    description: 'REAL NE 50m continent + major isles.',
+    expectedSources: ['real-coasts-targets', 'national-parks-world', 'unesco-heritage'],
+  });
+  registerKnownLocation({
+    id: 'philippines',
+    name: 'Philippines',
+    center: [12.88, 121.77],
+    zoom: 5,
+    description: 'REAL NE 50m archipelago · top islands.',
+    expectedSources: ['real-coasts-targets', 'national-parks-world'],
+  });
+  registerKnownLocation({
+    id: 'hawaii',
+    name: 'Hawaiʻi',
+    center: [20.8, -156.5],
+    zoom: 6,
+    description: 'REAL Hawaiian chain from NE USA multipolygon.',
+    expectedSources: ['real-coasts-targets', 'us-national-parks', 'national-parks-world'],
   });
 }
 

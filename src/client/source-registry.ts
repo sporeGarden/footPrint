@@ -29,6 +29,13 @@ import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerOsintTriSources } from './sources/osint-tri.js';
 import { registerAuGoldenSource } from './sources/au-golden.js';
 import { registerEarthWasIsNowSource } from './sources/earth-was-is-now.js';
+import { registerHydrothermalEarthSource } from './sources/hydrothermal-earth.js';
+import { registerYellowstoneTaqSource } from './sources/yellowstone-taq.js';
+import { registerSolarCelestialTriadSource } from './sources/solar-celestial-triad.js';
+import { registerAntarcticaSouthPoleSource } from './sources/antarctica-south-pole.js';
+import { registerRealCoastsTargetsSource } from './sources/real-coasts-targets.js';
+import { registerNationalParksWorldSource } from './sources/national-parks-world.js';
+import { registerWikipediaNullCoreSource } from './sources/wikipedia-null-core.js';
 import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
 import { registerWorldCadSource } from './sources/world-cad.js';
 import { registerPrivacyTriadSources } from './sources/privacy-triad.js';
@@ -45,6 +52,9 @@ import { registerSharedCompassSource } from './sources/shared-compass.js';
 import { registerNorthPolarisSource } from './sources/north-polaris.js';
 import { registerEurasiaDeeptimeSource } from './sources/eurasia-deeptime.js';
 import { registerLarvaeErSources } from './sources/larvae-er.js';
+import { registerGlobePlateSources } from './sources/globe-plates.js';
+import { registerHydrosphereGlobeSource } from './sources/hydrosphere-globe.js';
+import { registerBiomesDesertTundraSource } from './sources/biomes-desert-tundra.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -76,6 +86,13 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerBodyKnnSource, endpointKeys: [], always: true },
   { register: registerAuGoldenSource, endpointKeys: [], always: true },
   { register: registerEarthWasIsNowSource, endpointKeys: [], always: true },
+  { register: registerHydrothermalEarthSource, endpointKeys: [], always: true },
+  { register: registerYellowstoneTaqSource, endpointKeys: [], always: true },
+  { register: registerSolarCelestialTriadSource, endpointKeys: [], always: true },
+  { register: registerAntarcticaSouthPoleSource, endpointKeys: [], always: true },
+  { register: registerRealCoastsTargetsSource, endpointKeys: [], always: true },
+  { register: registerNationalParksWorldSource, endpointKeys: [], always: true },
+  { register: registerWikipediaNullCoreSource, endpointKeys: [], always: true },
   { register: registerAdminBoundarySources, endpointKeys: [], always: true },
   { register: registerOsintTriSources, endpointKeys: [], always: true },
   { register: registerUnescoHeritageSource, endpointKeys: [], always: true },
@@ -94,6 +111,9 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerNorthPolarisSource, endpointKeys: [], always: true },
   { register: registerEurasiaDeeptimeSource, endpointKeys: [], always: true },
   { register: registerLarvaeErSources, endpointKeys: [], always: true },
+  { register: registerGlobePlateSources, endpointKeys: [], always: true },
+  { register: registerHydrosphereGlobeSource, endpointKeys: [], always: true },
+  { register: registerBiomesDesertTundraSource, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;

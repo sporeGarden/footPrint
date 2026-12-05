@@ -1,7 +1,8 @@
-/* Desk-corner Earth globe trackball / voxel localizer / sky look-up */
+/* Desk-corner Earth globe trackball — ALWAYS bottom LEFT (map plate is RIGHT) */
 .globe-trackball {
   position: fixed;
-  right: 18px;
+  left: 18px;
+  right: auto;
   bottom: 40px;
   width: 168px;
   height: 230px;
@@ -97,9 +98,10 @@
 }
 @media (max-width: 640px) {
   .globe-trackball {
-    right: 10px;
+    left: 10px;
+    right: auto;
     bottom: 34px;
     transform: scale(0.82);
-    transform-origin: bottom right;
+    transform-origin: bottom left;
   }
 }

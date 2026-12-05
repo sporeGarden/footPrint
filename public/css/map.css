@@ -41,10 +41,11 @@
   z-index: 1;
 }
 
-/* ── Desk-corner globe · triangulation web · sky look↑ ─ */
+/* ── Desk-corner globe · ALWAYS bottom LEFT (map / flat orrery = RIGHT) ─ */
 .globe-trackball {
   position: fixed;
-  right: 18px;
+  left: 18px;
+  right: auto;
   bottom: 40px; /* above status bar */
   width: 148px;
   height: 188px;
@@ -58,7 +59,8 @@
 }
 /* Unified global Earth — Google-Earth-scale trackball */
 body.fp-earth-global .globe-trackball {
-  right: 28px;
+  left: 28px;
+  right: auto;
   bottom: 52px;
   width: 280px;
   height: 340px;
@@ -115,10 +117,11 @@ body.fp-earth-global #fp-eye-badge {
 }
 @media (max-width: 640px) {
   .globe-trackball {
-    right: 10px;
+    left: 10px;
+    right: auto;
     bottom: 34px;
     transform: scale(0.82);
-    transform-origin: bottom right;
+    transform-origin: bottom left;
   }
 }
 

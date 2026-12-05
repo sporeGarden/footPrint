@@ -1,14 +1,16 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * Earth member paint — outer sky · equator split · land · compass hooks.
+ * Earth member paint — full-screen back-sky · equator split · land · compass.
  */
-import { precessRaDec, precessionDegFromJ2000, ZODIAC_SIGNS } from '../astro.js';
-import { eclipticToRaDec, formatSkyYear, STARS } from './celestial.js';
+import { isAnySourceEnabled, isSourceEnabled } from '../datasources.js';
+import { GLOBE_PLATE_IDS, TRI_WEB_SOURCE_IDS } from '../layer-catalog.js';
+import { formatSkyYear } from './celestial.js';
 import { createCompassPainters } from './compass.js';
 import { HOME } from './constants.js';
 import {
   LAND_FALLBACK,
   isAntarcticaMeta,
+  isIceContinentMeta,
   morphLandRing,
   ringMeanLat,
 } from './land.js';
@@ -20,113 +22,32 @@ import {
   rad,
   slerpArc,
   toView,
-  wrapLon,
 } from './math.js';
+import { drawFullSkyField } from './paint-celestial.js';
 import type { GlobePaintBag } from './paint-types.js';
-
-export function drawOuterCelestialField(g: GlobePaintBag, 
-  lon0: number,
-  lat0: number,
-  cx: number,
-  cy: number,
-  rOuter: number,
-  rEarth: number,
-): void {
-  const ctx = g.ctx;
-  if (!ctx) return;
-  const { canvas, dust, skyYear, lookAlt, lookAz, whenMa, landPlate, arcs, pins } = g;
-  const prec = precessionDegFromJ2000(skyYear);
-
-  ctx.beginPath();
-  ctx.arc(cx, cy, rOuter + 8, 0, Math.PI * 2);
-  const night = ctx.createRadialGradient(cx, cy, rEarth * 0.9, cx, cy, rOuter + 8);
-  night.addColorStop(0, 'rgba(6,10,22,0.15)');
-  night.addColorStop(0.45, '#0a1020');
-  night.addColorStop(1, '#02040a');
-  ctx.fillStyle = night;
-  ctx.fill();
-
-  for (const d of dust) {
-    const ang = d.x * Math.PI * 2;
-    const rr = rEarth + 4 + d.y * (rOuter - rEarth + 10);
-    const px = cx + Math.cos(ang) * rr;
-    const py = cy + Math.sin(ang) * rr;
-    const dist = Math.hypot(px - cx, py - cy);
-    if (dist < rEarth * 0.98) continue;
-    ctx.fillStyle = `rgba(220,230,255,${0.12 + d.s * 0.12})`;
-    ctx.fillRect(px, py, d.s, d.s);
-  }
-
-  // Zodiac ecliptic belt (outer GIS ring) — signs shift with TIME / precession
-  ctx.strokeStyle = 'rgba(242,200,90,0.28)';
-  ctx.lineWidth = 1.5;
-  ctx.beginPath();
-  let zStarted = false;
-  for (let λ = 0; λ <= 360; λ += 4) {
-    const { ra, dec } = eclipticToRaDec(λ - prec);
-    const p = project(toView(lonLatToVec(wrapLon(ra - 180), dec), lon0, lat0), cx, cy, rOuter);
-    if (!p.front || Math.hypot(p.sx - cx, p.sy - cy) < rEarth * 0.96) {
-      zStarted = false;
-      continue;
-    }
-    if (!zStarted) {
-      ctx.moveTo(p.sx, p.sy);
-      zStarted = true;
-    } else ctx.lineTo(p.sx, p.sy);
-  }
-  ctx.stroke();
-
-  ctx.font = '11px ui-monospace, monospace';
-  ctx.textAlign = 'center';
-  for (const sign of ZODIAC_SIGNS) {
-    const { ra, dec } = eclipticToRaDec(sign.lon0 - prec);
-    const p = project(toView(lonLatToVec(wrapLon(ra - 180), dec), lon0, lat0), cx, cy, rOuter);
-    if (!p.front || Math.hypot(p.sx - cx, p.sy - cy) < rEarth * 0.98) continue;
-    ctx.fillStyle = 'rgba(242,200,90,0.85)';
-    ctx.fillText(`${sign.glyph}`, p.sx, p.sy);
-  }
-
-  for (const star of STARS) {
-    const pr = precessRaDec(star.ra, star.dec, skyYear);
-    const p = project(
-      toView(lonLatToVec(wrapLon(pr.ra - 180), pr.dec), lon0, lat0),
-      cx,
-      cy,
-      rOuter,
-    );
-    if (!p.front) continue;
-    if (Math.hypot(p.sx - cx, p.sy - cy) < rEarth * 0.97) continue;
-    const size = Math.max(1.1, 3.8 - star.mag);
-    const isPolaris = star.name === 'Polaris';
-    ctx.beginPath();
-    ctx.arc(p.sx, p.sy, isPolaris ? size + 1.5 : size, 0, Math.PI * 2);
-    ctx.fillStyle = isPolaris ? '#f2c85a' : 'rgba(255,248,220,0.92)';
-    ctx.fill();
-    if (isPolaris) {
-      ctx.fillStyle = 'rgba(242,200,90,0.95)';
-      ctx.font = '10px ui-monospace, monospace';
-      ctx.fillText('★ POLARIS', p.sx, p.sy - 8);
-    }
-  }
-}
 
 export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: number): void {
   const compass = createCompassPainters(g);
   const { drawAxisPoles, drawMovingCompass, drawEquatorSplit, hatchRing } = compass;
   const ctx = g.ctx;
   if (!ctx) return;
-  const { canvas, skyYear, whenMa, landPlate, arcs, pins, plateSeams } = g;
+  const { canvas, skyYear, whenMa, landPlate, hydro, biomes, arcs, pins, plateSeams } = g;
+  const showLand = isSourceEnabled(GLOBE_PLATE_IDS.land, true);
+  const showHydro = isSourceEnabled(GLOBE_PLATE_IDS.hydro, true);
+  const showBiomes = isSourceEnabled(GLOBE_PLATE_IDS.biomes, true);
+  const showPlates = isSourceEnabled(GLOBE_PLATE_IDS.plates, true);
+  const showTri = isAnySourceEnabled(TRI_WEB_SOURCE_IDS, true);
   const W = canvas.width;
   const H = canvas.height;
   const cx = W / 2;
   const cy = H / 2;
-  const rOuter = W * 0.48;
-  const r = W * 0.36;
+  const r = Math.min(W, H) * 0.36;
+  const rOuter = Math.min(W, H) * 0.48;
 
   ctx.clearRect(0, 0, W, H);
 
-  // Outer sky surrounds the single JS globe
-  drawOuterCelestialField(g, lon0, lat0, cx, cy, rOuter, r);
+  // Full-screen celestial field · back-sky invert · Orion · Dippers · zodiac
+  drawFullSkyField(g, lon0, lat0, cx, cy, rOuter, r, { backInvert: true });
 
   const grad = ctx.createRadialGradient(cx - r * 0.35, cy - r * 0.4, r * 0.1, cx, cy, r);
   grad.addColorStop(0, '#3a6ea5');
@@ -177,20 +98,226 @@ export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: nu
   // ONE outer shell — land morphs NOW → Pangaea; under/mirror ghosts crushed
   const pangeaMa = landPlate?.when_ma_pangea ?? 250;
   const whenA = Math.max(0, Math.min(1, whenMa / pangeaMa));
+  /**
+   * Stable land fill — clip edges at the globe limb so big sheets (Greenland)
+   * don't vanish when half the ring goes behind the sphere.
+   */
   const drawRing = (
     ring: readonly (readonly [number, number])[],
     fill: string,
     stroke: string,
     alpha: number,
   ): void => {
-    if (alpha <= 0.02) return;
+    if (alpha <= 0.02 || ring.length < 3) return;
+    // Slightly behind-limb keep — big polar sheets (Greenland) stay filled while rotating
+    const FRONT = -0.06;
+    const closed =
+      ring[0]![0] === ring[ring.length - 1]![0] && ring[0]![1] === ring[ring.length - 1]![1];
+    const raw = closed ? ring.slice(0, -1) : ring;
+    const vs = raw.map(([lon, lat]) => toView(lonLatToVec(lon, lat), lon0, lat0));
+    const n = vs.length;
+    if (n < 3) return;
+
+    type P = { sx: number; sy: number };
+    const chains: P[][] = [];
+    let chain: P[] = [];
+    const projV = (v: (typeof vs)[0]): P => ({ sx: cx + v.y * r, sy: cy - v.z * r });
+    const limbCut = (a: (typeof vs)[0], b: (typeof vs)[0]): P | null => {
+      const denom = a.x - b.x;
+      if (Math.abs(denom) < 1e-9) return null;
+      const t = (a.x - FRONT) / denom;
+      if (t < 0 || t > 1) return null;
+      return {
+        sx: cx + (a.y + (b.y - a.y) * t) * r,
+        sy: cy - (a.z + (b.z - a.z) * t) * r,
+      };
+    };
+
+    for (let i = 0; i < n; i++) {
+      const a = vs[i]!;
+      const b = vs[(i + 1) % n]!;
+      const af = a.x > FRONT;
+      const bf = b.x > FRONT;
+      if (af) chain.push(projV(a));
+      if (af !== bf) {
+        const cut = limbCut(a, b);
+        if (cut) chain.push(cut);
+        if (af && !bf) {
+          if (chain.length >= 2) chains.push(chain);
+          chain = [];
+        }
+      }
+    }
+    if (chain.length >= 2) chains.push(chain);
+    // Wrap merge when first vertex is on the back (chain split across index 0)
+    if (chains.length >= 2 && vs[0]!.x <= FRONT) {
+      const first = chains[0]!;
+      const last = chains[chains.length - 1]!;
+      chains[0] = last.concat(first);
+      chains.pop();
+    }
+
     ctx.globalAlpha = alpha;
     ctx.fillStyle = fill;
     ctx.strokeStyle = stroke;
     ctx.lineWidth = 1;
+    for (const ch of chains) {
+      if (ch.length < 2) continue;
+      ctx.beginPath();
+      ctx.moveTo(ch[0]!.sx, ch[0]!.sy);
+      for (let i = 1; i < ch.length; i++) ctx.lineTo(ch[i]!.sx, ch[i]!.sy);
+      // Limb chord close — keeps ice sheet filled while rotating (no vanish)
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+  };
+
+  /** Antarctica ice: fan from Geographic South Pole through coastline (not a white speck). */
+  const drawAntarcticaIce = (
+    ring: readonly (readonly [number, number])[],
+    fill: string,
+    stroke: string,
+    alpha: number,
+  ): void => {
+    if (alpha <= 0.02 || ring.length < 3) return;
+    const pole = project(toView(lonLatToVec(0, -90), lon0, lat0), cx, cy, r);
+    const coast: { sx: number; sy: number; ang: number }[] = [];
+    for (const [lon, lat] of ring) {
+      const p = project(toView(lonLatToVec(lon, lat), lon0, lat0), cx, cy, r);
+      if (!p.front) continue;
+      const ang = pole.front ? Math.atan2(p.sy - pole.sy, p.sx - pole.sx) : Math.atan2(p.sy - cy, p.sx - cx);
+      coast.push({ sx: p.sx, sy: p.sy, ang });
+    }
+    if (coast.length < 3) {
+      drawRing(ring, fill, stroke, alpha);
+      return;
+    }
+    ctx.globalAlpha = alpha;
+    if (pole.front) {
+      coast.sort((a, b) => a.ang - b.ang);
+      ctx.beginPath();
+      ctx.moveTo(pole.sx, pole.sy);
+      for (const p of coast) ctx.lineTo(p.sx, p.sy);
+      ctx.closePath();
+      ctx.fillStyle = fill;
+      ctx.fill();
+      ctx.beginPath();
+      ctx.moveTo(coast[0]!.sx, coast[0]!.sy);
+      for (let i = 1; i < coast.length; i++) ctx.lineTo(coast[i]!.sx, coast[i]!.sy);
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = 1.4;
+      ctx.stroke();
+      // South Pole marker
+      ctx.beginPath();
+      ctx.arc(pole.sx, pole.sy, 3.5, 0, Math.PI * 2);
+      ctx.fillStyle = '#f2c85a';
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.85)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    } else {
+      drawRing(ring, fill, stroke, alpha);
+    }
+    ctx.globalAlpha = 1;
+    hatchRing(ring, lon0, lat0, cx, cy, r, 'rgba(140,175,210,0.35)');
+  };
+
+  const nowAlpha = 1 - whenA * 0.85;
+  if (showLand && landPlate?.now_rings?.length) {
+    for (let i = 0; i < landPlate.now_rings.length; i++) {
+      const raw = landPlate.now_rings[i]!;
+      const meta = landPlate.now_meta[i];
+      const ring = morphLandRing(raw, meta, whenMa, pangeaMa, landPlate.blocks ?? {});
+      if (isAntarcticaMeta(meta) || ringMeanLat(ring) < -55) {
+        drawAntarcticaIce(ring, 'rgba(220,235,245,0.82)', 'rgba(200,220,240,0.7)', nowAlpha);
+      } else if (isIceContinentMeta(meta)) {
+        // Greenland ice sheet
+        drawRing(ring, 'rgba(230,240,250,0.88)', 'rgba(180,210,235,0.75)', nowAlpha);
+        hatchRing(ring, lon0, lat0, cx, cy, r, 'rgba(160,195,225,0.4)');
+      } else {
+        const c = (meta?.continent ?? '').toLowerCase();
+        const fill =
+          c === 'australia'
+            ? 'rgba(180,150,70,0.72)'
+            : c === 'philippines' || c === 'hawaii'
+              ? 'rgba(50,150,90,0.75)'
+              : c === 'iceland'
+                ? 'rgba(120,170,140,0.75)'
+                : 'rgba(72,130,72,0.72)';
+        drawRing(ring, fill, 'rgba(170,210,150,0.45)', nowAlpha);
+      }
+    }
+    if (whenA > 0.08 && landPlate.pangea_rings?.length) {
+      for (const ring of landPlate.pangea_rings) {
+        drawRing(ring, 'rgba(180,140,70,0.62)', 'rgba(242,200,90,0.55)', whenA);
+      }
+    }
+  } else if (showLand) {
+    for (const ring of LAND_FALLBACK) {
+      const mean = ringMeanLat(ring);
+      if (mean < -55) {
+        drawAntarcticaIce(ring, 'rgba(220,235,245,0.82)', 'rgba(200,220,240,0.7)', 1);
+      } else {
+        drawRing(ring, 'rgba(90,140,90,0.62)', 'rgba(160,200,140,0.4)', 1);
+      }
+    }
+  }
+
+  /** Biomes — deserts (sand) · tundras (cryic) under hydrosphere */
+  if (showBiomes && biomes) {
+    const bA = nowAlpha;
+    for (const d of biomes.deserts) {
+      drawRing(d.ring, 'rgba(210,170,95,0.62)', 'rgba(190,140,70,0.55)', bA * 0.9);
+      hatchRing(d.ring, lon0, lat0, cx, cy, r, 'rgba(180,130,60,0.28)');
+    }
+    for (const t of biomes.tundras) {
+      drawRing(t.ring, 'rgba(160,175,155,0.58)', 'rgba(130,150,140,0.5)', bA * 0.88);
+      hatchRing(t.ring, lon0, lat0, cx, cy, r, 'rgba(120,145,135,0.3)');
+    }
+    ctx.font = '10px ui-monospace, monospace';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    const labels = [
+      ...biomes.deserts
+        .filter((d) => (d.name ?? '').length > 3)
+        .sort((a, b) => (b.ring?.length ?? 0) - (a.ring?.length ?? 0))
+        .slice(0, 12),
+      ...biomes.tundras
+        .filter((t) => (t.name ?? '').length > 3)
+        .slice(0, 8),
+    ];
+    for (const b of labels) {
+      const lon = b.cx ?? b.ring[0]?.[0];
+      const lat = b.cy ?? b.ring[0]?.[1];
+      if (typeof lon !== 'number' || typeof lat !== 'number') continue;
+      const p = project(toView(lonLatToVec(lon, lat), lon0, lat0), cx, cy, r);
+      if (!p.front) continue;
+      const isDesert = biomes.deserts.includes(b) || (b.kind ?? '') === 'desert';
+      ctx.globalAlpha = 0.5 * bA;
+      ctx.fillStyle = isDesert ? 'rgba(255,220,160,0.95)' : 'rgba(200,220,210,0.95)';
+      ctx.fillText((b.name ?? '').toUpperCase(), p.sx, p.sy);
+      ctx.globalAlpha = 1;
+    }
+  }
+
+  /** Hydrosphere — lakes on land · ice sheets · ice shelves · coral reefs · sea names */
+  const drawLine = (
+    line: readonly (readonly [number, number])[],
+    stroke: string,
+    alpha: number,
+    width: number,
+  ): void => {
+    if (alpha <= 0.02 || line.length < 2) return;
+    ctx.globalAlpha = alpha;
+    ctx.strokeStyle = stroke;
+    ctx.lineWidth = width;
+    ctx.lineJoin = 'round';
+    ctx.lineCap = 'round';
     let started = false;
     ctx.beginPath();
-    for (const [lon, lat] of ring) {
+    for (const [lon, lat] of line) {
       const p = project(toView(lonLatToVec(lon, lat), lon0, lat0), cx, cy, r);
       if (!p.front) {
         started = false;
@@ -201,46 +328,51 @@ export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: nu
         started = true;
       } else ctx.lineTo(p.sx, p.sy);
     }
-    if (started) {
-      ctx.closePath();
-      ctx.fill();
-      ctx.stroke();
-    }
+    if (started) ctx.stroke();
     ctx.globalAlpha = 1;
   };
 
-  const nowAlpha = 1 - whenA * 0.85;
-  if (landPlate?.now_rings?.length) {
-    for (let i = 0; i < landPlate.now_rings.length; i++) {
-      const raw = landPlate.now_rings[i]!;
-      const meta = landPlate.now_meta[i];
-      const ring = morphLandRing(raw, meta, whenMa, pangeaMa, landPlate.blocks ?? {});
-      if (isAntarcticaMeta(meta) || ringMeanLat(ring) < -55) {
-        drawRing(ring, 'rgba(220,235,245,0.72)', 'rgba(200,220,240,0.55)', nowAlpha);
-        hatchRing(ring, lon0, lat0, cx, cy, r, 'rgba(140,175,210,0.35)');
-      } else {
-        drawRing(ring, 'rgba(72,130,72,0.72)', 'rgba(170,210,150,0.45)', nowAlpha);
-      }
+  if (showHydro && hydro) {
+    const hyA = nowAlpha;
+    for (const lake of hydro.lakes) {
+      drawRing(lake.ring, 'rgba(40,110,180,0.72)', 'rgba(120,190,230,0.55)', hyA * 0.95);
     }
-    if (whenA > 0.08 && landPlate.pangea_rings?.length) {
-      for (const ring of landPlate.pangea_rings) {
-        drawRing(ring, 'rgba(180,140,70,0.62)', 'rgba(242,200,90,0.55)', whenA);
-      }
+    // Skip ice owned by land plate (Greenland under GEO N · Antarctica under GEO S)
+    // — double paint was making Greenland pop in/out at the limb.
+    const landOwnsIce = (cxLon?: number, cyLat?: number): boolean => {
+      if (typeof cxLon !== 'number' || typeof cyLat !== 'number') return false;
+      if (cyLat < -55) return true; // Antarctica
+      if (cyLat >= 58 && cxLon >= -75 && cxLon <= -10) return true; // Greenland
+      return false;
+    };
+    for (const ice of hydro.ice_sheets) {
+      if (landOwnsIce(ice.cx, ice.cy)) continue;
+      drawRing(ice.ring, 'rgba(235,245,255,0.78)', 'rgba(190,215,240,0.65)', hyA);
+      hatchRing(ice.ring, lon0, lat0, cx, cy, r, 'rgba(170,200,230,0.35)');
     }
-  } else {
-    for (const ring of LAND_FALLBACK) {
-      const mean = ringMeanLat(ring);
-      if (mean < -55) {
-        drawRing(ring, 'rgba(220,235,245,0.72)', 'rgba(200,220,240,0.55)', 1);
-        hatchRing(ring, lon0, lat0, cx, cy, r, 'rgba(140,175,210,0.35)');
-      } else {
-        drawRing(ring, 'rgba(90,140,90,0.62)', 'rgba(160,200,140,0.4)', 1);
-      }
+    for (const shelf of hydro.ice_shelves) {
+      drawRing(shelf.ring, 'rgba(200,225,245,0.7)', 'rgba(150,190,220,0.7)', hyA * 0.92);
+      hatchRing(shelf.ring, lon0, lat0, cx, cy, r, 'rgba(140,185,220,0.32)');
+    }
+    for (const reef of hydro.reefs) {
+      drawLine(reef.line, 'rgba(60,220,190,0.5)', hyA * 0.75, 3.4);
+      drawLine(reef.line, 'rgba(255,130,150,0.88)', hyA * 0.92, 1.5);
+    }
+    ctx.font = '11px ui-monospace, monospace';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    for (const sea of hydro.seas) {
+      if ((sea.scalerank ?? 99) > 2) continue;
+      const p = project(toView(lonLatToVec(sea.lon, sea.lat), lon0, lat0), cx, cy, r);
+      if (!p.front) continue;
+      ctx.globalAlpha = 0.55 * hyA;
+      ctx.fillStyle = 'rgba(180,220,255,0.9)';
+      ctx.fillText(sea.name.toUpperCase(), p.sx, p.sy);
+      ctx.globalAlpha = 1;
     }
   }
 
-  // Plate seams on the same outer shell
-  if (plateSeams.length) {
+  if (showPlates && plateSeams.length) {
     const seamA = 0.35 + whenA * 0.5;
     for (const seam of plateSeams) {
       ctx.beginPath();
@@ -265,8 +397,7 @@ export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: nu
     }
   }
 
-  // triangulation web
-  for (const arc of arcs) {
+  if (showTri) for (const arc of arcs) {
     const pts = slerpArc(arc.a, arc.b, 14);
     ctx.beginPath();
     let started = false;
@@ -344,8 +475,7 @@ export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: nu
   drawAxisPoles(lon0, lat0, cx, cy, r);
   drawMovingCompass(lon0, lat0, cx, cy, r);
 
-  // Eurasia / deep-time pins wrapped onto the sphere (same coords as Mercator panes)
-  for (const pin of pins) {
+  if (showTri) for (const pin of pins) {
     const q = project(toView(lonLatToVec(pin.lon, pin.lat), lon0, lat0), cx, cy, r);
     if (!q.front) continue;
     ctx.beginPath();
@@ -363,10 +493,14 @@ export function drawEarth(g: GlobePaintBag, lon0: number, lat0: number, zoom: nu
   ctx.fillText(
     `z${zoom.toFixed(0)} · Δ${half.toFixed(1)}° · TIME ${formatSkyYear(skyYear)}` +
       ` · WHEN ${whenMa.toFixed(0)} Ma` +
+      ` · BACK-SKY` +
       (plateSeams.length ? ` · plates ${plateSeams.length}` : '') +
-      (landPlate ? ` · land ${landPlate.now_rings.length}` : ''),
+      (landPlate ? ` · land ${landPlate.now_rings.length}` : '') +
+      (hydro
+        ? ` · H₂O ${hydro.lakes.length} · ice ${hydro.ice_sheets.length}+${hydro.ice_shelves.length} · reef ${hydro.reefs.length}`
+        : '') +
+      (biomes ? ` · desert ${biomes.deserts.length} · tundra ${biomes.tundras.length}` : ''),
     cx,
-    cy + rOuter + 22,
+    Math.min(H - 16, cy + rOuter + 28),
   );
 }
-

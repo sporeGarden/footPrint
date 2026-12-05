@@ -102,14 +102,26 @@ describe('tutorial', () => {
   it('initTutorial auto-starts for new users after delay', () => {
     initTutorial();
     expect(document.getElementById('tutorial-overlay')).toBeNull();
-    vi.advanceTimersByTime(600);
+    vi.advanceTimersByTime(900);
+    expect(document.getElementById('tutorial-overlay')).not.toBeNull();
+  });
+
+  it('initTutorial waits for welcome dismiss before starting', () => {
+    const welcome = document.createElement('div');
+    welcome.id = 'welcome-overlay';
+    document.body.appendChild(welcome);
+    initTutorial();
+    vi.advanceTimersByTime(900);
+    expect(document.getElementById('tutorial-overlay')).toBeNull();
+    welcome.remove();
+    window.dispatchEvent(new CustomEvent('footprint:welcome-dismissed'));
     expect(document.getElementById('tutorial-overlay')).not.toBeNull();
   });
 
   it('initTutorial does not auto-start if already completed', () => {
     localStorage.setItem('footprint_tutorial_complete', '1');
     initTutorial();
-    vi.advanceTimersByTime(600);
+    vi.advanceTimersByTime(900);
     expect(document.getElementById('tutorial-overlay')).toBeNull();
   });
 

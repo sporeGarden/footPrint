@@ -15,6 +15,12 @@ describe('earth-chrome defaults', () => {
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('world-cad');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('unesco-heritage');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('lansing-privacy-triad');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('solar-celestial-triad');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('antarctica-south-pole');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('real-coasts-targets');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('national-parks-world');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('wikipedia-null-core');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('hydrothermal-earth');
   });
 
   it('reports browser online flag', () => {

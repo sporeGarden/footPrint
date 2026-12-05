@@ -1,170 +1,228 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * Solar-system member paint (AU stage · Lansing BR lock).
+ * Orrery member paint — ☉ · ☾ · 9 planets (Schlyter = HUD gaiaSky).
+ * Log-AU stage so Mercury…Pluto share one desk. Enmesh target: hud.primals.eco.
  */
 import { moonAltAz, moonPhase, sunAltAz } from '../astro.js';
 import { HOME } from './constants.js';
-import { rad } from './math.js';
+import { mapAuRadius, orreryAt, type OrreryBody } from './orrery.js';
 import type { GlobePaintBag } from './paint-types.js';
+
+const OUTER_AU = 40;
+const FORESHORT = 0.88;
+
+function bodyRadiusPx(id: OrreryBody['id'], stageR: number): number {
+  switch (id) {
+    case 'sun':
+      return Math.max(11, stageR * 0.055);
+    case 'jupiter':
+      return Math.max(7, stageR * 0.028);
+    case 'saturn':
+      return Math.max(6, stageR * 0.024);
+    case 'uranus':
+    case 'neptune':
+      return Math.max(4.5, stageR * 0.018);
+    case 'earth':
+      return Math.max(5, stageR * 0.016);
+    case 'venus':
+    case 'mars':
+      return Math.max(4, stageR * 0.014);
+    case 'mercury':
+    case 'pluto':
+      return Math.max(3, stageR * 0.011);
+    case 'moon':
+      return Math.max(2.2, stageR * 0.008);
+    default:
+      return 4;
+  }
+}
 
 export function drawSolar(g: GlobePaintBag): void {
   const ctx = g.ctx;
   if (!ctx) return;
-  const { canvas, dust, skyYear, lookAlt, lookAz, whenMa, landPlate, arcs, pins } = g;
+  const { canvas, dust, lookAz } = g;
   const W = canvas.width;
   const H = canvas.height;
   const cx = W / 2;
-  const cy = H / 2 - 12;
-  const R = Math.min(W, H) * 0.44;
+  const cy = H / 2 - 8;
+  const R = Math.min(W, H) * 0.42;
   ctx.clearRect(0, 0, W, H);
 
-  // Real heliocentric distances (AU). Mars sets the outer ring.
-  // Bodies are size-exaggerated (true radii would be invisible on AU scale).
-  const AU_MARS = 1.523679; // mean Mars–Sun
-  const AU_EARTH = 1.0;
-  const AU_MOON = 0.002569555; // mean Moon–Earth / 1 AU
-  const pxPerAu = (R * 0.9) / AU_MARS; // Mars orbit fills stage
-  const foreshort = 0.88; // mild ellipse for screen
-
-  // deep space
-  const spaceGrad = ctx.createRadialGradient(cx, cy, R * 0.05, cx, cy, R * 1.4);
+  const spaceGrad = ctx.createRadialGradient(cx, cy, R * 0.05, cx, cy, R * 1.45);
   spaceGrad.addColorStop(0, '#1a1208');
-  spaceGrad.addColorStop(0.4, '#080c14');
+  spaceGrad.addColorStop(0.35, '#080c14');
   spaceGrad.addColorStop(1, '#02040a');
   ctx.fillStyle = spaceGrad;
   ctx.beginPath();
-  ctx.arc(cx, cy, R * 1.4, 0, Math.PI * 2);
+  ctx.arc(cx, cy, R * 1.45, 0, Math.PI * 2);
   ctx.fill();
 
   for (const s of dust) {
-    ctx.fillStyle = `rgba(220,230,255,${0.2 + s.s * 0.12})`;
-    ctx.fillRect(cx - R * 1.2 + s.x * R * 2.4, cy - R * 1.2 + s.y * R * 2.4, s.s * 0.8, s.s * 0.8);
+    ctx.fillStyle = `rgba(220,230,255,${0.18 + s.s * 0.12})`;
+    ctx.fillRect(cx - R * 1.25 + s.x * R * 2.5, cy - R * 1.25 + s.y * R * 2.5, s.s * 0.75, s.s * 0.75);
   }
 
   const now = new Date();
+  const bodies = orreryAt(now);
+  const spin = (lookAz * Math.PI) / 180;
   const phase = moonPhase(now);
   const sunLocal = sunAltAz(HOME.lat, HOME.lon, now);
   const moonLocal = moonAltAz(HOME.lat, HOME.lon, now);
-  const doy =
-    (Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()) -
-      Date.UTC(now.getUTCFullYear(), 0, 0)) /
-    86400000;
-  // Heliocentric longitudes (coarse mean motion) + drag spin
-  const earthAng = rad((doy / 365.256) * 360 + lookAz);
-  const marsAng = rad((doy / 686.98) * 360 + 49.5 + lookAz * 0.55);
 
-  function orbitXY(au: number, ang: number): { x: number; y: number } {
-    const rr = au * pxPerAu;
-    return { x: cx + Math.cos(ang) * rr, y: cy + Math.sin(ang) * rr * foreshort };
-  }
+  const toXY = (xAu: number, yAu: number): { x: number; y: number } => {
+    const au = Math.hypot(xAu, yAu);
+    const ang = Math.atan2(yAu, xAu) + spin;
+    const rr = mapAuRadius(au, OUTER_AU) * R * 0.94;
+    return { x: cx + Math.cos(ang) * rr, y: cy + Math.sin(ang) * rr * FORESHORT };
+  };
 
-  function strokeOrbit(au: number, color: string, label: string): void {
-    const rr = au * pxPerAu;
+  const strokeMeanOrbit = (meanAu: number, color: string, label: string): void => {
+    if (meanAu <= 0) return;
+    const rr = mapAuRadius(meanAu, OUTER_AU) * R * 0.94;
     ctx.beginPath();
-    ctx.ellipse(cx, cy, rr, rr * foreshort, 0, 0, Math.PI * 2);
+    ctx.ellipse(cx, cy, rr, rr * FORESHORT, 0, 0, Math.PI * 2);
     ctx.strokeStyle = color;
-    ctx.lineWidth = 1.5;
+    ctx.lineWidth = meanAu >= 5 ? 1.1 : 1.4;
+    ctx.globalAlpha = meanAu >= 5 ? 0.35 : 0.45;
     ctx.stroke();
+    ctx.globalAlpha = 1;
     ctx.fillStyle = color;
-    ctx.font = `${Math.max(10, Math.round(R * 0.035))}px ui-monospace, monospace`;
+    ctx.font = `${Math.max(9, Math.round(R * 0.028))}px ui-monospace, monospace`;
     ctx.textAlign = 'left';
-    ctx.fillText(label, cx + rr * 0.72, cy - rr * foreshort * 0.72 - 4);
-  }
+    ctx.globalAlpha = 0.7;
+    ctx.fillText(label, cx + rr * 0.68, cy - rr * FORESHORT * 0.68 - 2);
+    ctx.globalAlpha = 1;
+  };
 
-  // Orbits — real AU
-  strokeOrbit(AU_EARTH, 'rgba(46,204,113,0.45)', 'Earth 1.00 AU');
-  strokeOrbit(AU_MARS, 'rgba(231,76,60,0.45)', `Mars ${AU_MARS.toFixed(2)} AU`);
+  // Orbit guides — all 9
+  strokeMeanOrbit(0.387, 'rgba(176,184,192,0.5)', '☿ 0.39');
+  strokeMeanOrbit(0.723, 'rgba(232,200,120,0.5)', '♀ 0.72');
+  strokeMeanOrbit(1.0, 'rgba(46,204,113,0.55)', '⊕ 1.00 AU');
+  strokeMeanOrbit(1.524, 'rgba(231,76,60,0.5)', '♂ 1.52');
+  strokeMeanOrbit(5.203, 'rgba(224,168,106,0.45)', '♃ 5.2');
+  strokeMeanOrbit(9.555, 'rgba(240,208,144,0.4)', '♄ 9.6');
+  strokeMeanOrbit(19.182, 'rgba(126,200,224,0.4)', '♅ 19');
+  strokeMeanOrbit(30.058, 'rgba(65,105,225,0.4)', '♆ 30');
+  strokeMeanOrbit(39.482, 'rgba(196,168,130,0.4)', '♇ 39');
 
-  // ── Sun (☉) — radius exaggerated; true R☉/1AU ≈ 0.00465 ──
-  const sunR = Math.max(10, pxPerAu * 0.045); // ~10× true for visibility
-  const sg = ctx.createRadialGradient(cx, cy, 0, cx, cy, sunR * 2.4);
+  const byId = new Map(bodies.map((b) => [b.id, b]));
+  const sun = byId.get('sun')!;
+  const earth = byId.get('earth')!;
+  const moon = byId.get('moon')!;
+
+  // Sun
+  const sunR = bodyRadiusPx('sun', R);
+  const sg = ctx.createRadialGradient(cx, cy, 0, cx, cy, sunR * 2.6);
   sg.addColorStop(0, '#fff8d0');
   sg.addColorStop(0.35, '#f5c542');
   sg.addColorStop(1, 'rgba(245,197,66,0)');
   ctx.fillStyle = sg;
   ctx.beginPath();
-  ctx.arc(cx, cy, sunR * 2.4, 0, Math.PI * 2);
+  ctx.arc(cx, cy, sunR * 2.6, 0, Math.PI * 2);
   ctx.fill();
   ctx.fillStyle = '#f5c542';
   ctx.beginPath();
   ctx.arc(cx, cy, sunR, 0, Math.PI * 2);
   ctx.fill();
   ctx.fillStyle = '#fff8e0';
-  ctx.font = `${Math.round(R * 0.055)}px ui-monospace, monospace`;
+  ctx.font = `${Math.round(R * 0.045)}px ui-monospace, monospace`;
   ctx.textAlign = 'center';
-  ctx.fillText('☉ Sun', cx, cy - sunR - 8);
+  ctx.fillText('☉ Sun', cx, cy - sunR - 6);
 
-  // ── Earth (planet, NOT the globe) ──
-  const earth = orbitXY(AU_EARTH, earthAng);
-  const eR = Math.max(5, pxPerAu * 0.018);
-  ctx.fillStyle = '#2a6db0';
-  ctx.beginPath();
-  ctx.arc(earth.x, earth.y, eR, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = '#2ecc71';
-  ctx.beginPath();
-  ctx.arc(earth.x - eR * 0.25, earth.y - eR * 0.15, eR * 0.5, 0, Math.PI * 2);
-  ctx.fill();
-  // night hemisphere faces away from sun (center)
-  const away = Math.atan2(earth.y - cy, earth.x - cx);
-  ctx.fillStyle = 'rgba(5,8,14,0.55)';
-  ctx.beginPath();
-  ctx.arc(earth.x, earth.y, eR, away - Math.PI / 2, away + Math.PI / 2);
-  ctx.fill();
-  ctx.fillStyle = '#e8e0d4';
-  ctx.font = `${Math.round(R * 0.04)}px ui-monospace, monospace`;
-  ctx.fillText('Earth', earth.x, earth.y + eR + 14);
-  ctx.fillStyle = 'rgba(180,200,180,0.75)';
-  ctx.font = `${Math.round(R * 0.032)}px ui-monospace, monospace`;
-  ctx.fillText('BR Lansing', earth.x, earth.y + eR + 28);
+  // Planets (not moon — drawn on Earth)
+  const planetIds: OrreryBody['id'][] = [
+    'mercury',
+    'venus',
+    'earth',
+    'mars',
+    'jupiter',
+    'saturn',
+    'uranus',
+    'neptune',
+    'pluto',
+  ];
+  for (const id of planetIds) {
+    const b = byId.get(id);
+    if (!b) continue;
+    const p = toXY(b.xAu, b.yAu);
+    const rPin = bodyRadiusPx(id, R);
 
-  // ── Moon at TRUE Earth–Moon distance on AU scale (tiny ring) ──
-  const moonAng = rad(moonLocal.azDeg + phase.ageDays * (360 / 27.3));
-  const moonOrbitPx = AU_MOON * pxPerAu; // ~real; usually < 3px
-  const moonVisOrbit = Math.max(moonOrbitPx, eR + 6); // min readable if scale collapses
-  const mx = earth.x + Math.cos(moonAng) * moonVisOrbit;
-  const my = earth.y + Math.sin(moonAng) * moonVisOrbit * foreshort;
-  ctx.strokeStyle = 'rgba(192,200,212,0.4)';
-  ctx.lineWidth = 1;
-  ctx.beginPath();
-  ctx.ellipse(earth.x, earth.y, moonVisOrbit, moonVisOrbit * foreshort, 0, 0, Math.PI * 2);
-  ctx.stroke();
-  const mR = Math.max(2.5, eR * 0.27);
-  ctx.fillStyle = '#c0c8d4';
-  ctx.beginPath();
-  ctx.arc(mx, my, mR, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = 'rgba(8,10,16,0.85)';
-  ctx.beginPath();
-  ctx.arc(mx + (0.5 - phase.fraction) * mR * 2, my, mR, 0, Math.PI * 2);
-  ctx.fill();
+    if (id === 'saturn') {
+      ctx.strokeStyle = 'rgba(240,208,144,0.65)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.ellipse(p.x, p.y, rPin * 2.1, rPin * 0.7, 0.35, 0, Math.PI * 2);
+      ctx.stroke();
+    }
 
-  // ── Mars at 1.524 AU ──
-  const mars = orbitXY(AU_MARS, marsAng);
-  const marsR = Math.max(4, eR * 0.53); // true R♂/R⊕ ≈ 0.53
-  ctx.fillStyle = '#c0392b';
-  ctx.beginPath();
-  ctx.arc(mars.x, mars.y, marsR, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = '#e74c3c';
-  ctx.beginPath();
-  ctx.arc(mars.x + marsR * 0.15, mars.y - marsR * 0.1, marsR * 0.35, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = '#f5b7b1';
-  ctx.font = `${Math.round(R * 0.04)}px ui-monospace, monospace`;
-  ctx.textAlign = 'center';
-  ctx.fillText('Mars', mars.x, mars.y + marsR + 14);
+    ctx.fillStyle = b.color;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, rPin, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,0.35)';
+    ctx.lineWidth = 1;
+    ctx.stroke();
 
-  // ── Earth–Moon inset (true 60.3 R⊕) — AU scale hides ☾ ──
-  const insetCx = cx - R * 0.72;
-  const insetCy = cy + R * 0.78;
+    if (id === 'earth') {
+      // night hemisphere away from sun
+      const away = Math.atan2(p.y - cy, p.x - cx);
+      ctx.fillStyle = 'rgba(5,8,14,0.5)';
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, rPin, away - Math.PI / 2, away + Math.PI / 2);
+      ctx.fill();
+      ctx.fillStyle = '#58a6ff';
+      ctx.beginPath();
+      ctx.arc(p.x - rPin * 0.25, p.y - rPin * 0.15, rPin * 0.45, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    ctx.fillStyle = b.color;
+    ctx.font = `${Math.max(9, Math.round(R * 0.032))}px ui-monospace, monospace`;
+    ctx.textAlign = 'center';
+    ctx.fillText(`${b.glyph} ${b.name}`, p.x, p.y + rPin + 12);
+    ctx.fillStyle = 'rgba(200,210,220,0.65)';
+    ctx.font = `${Math.max(8, Math.round(R * 0.026))}px ui-monospace, monospace`;
+    ctx.fillText(`${b.au.toFixed(b.au < 2 ? 2 : 1)} AU`, p.x, p.y + rPin + 24);
+  }
+
+  // Moon — exaggerated local orbit around Earth so ☾ is visible on log stage
+  {
+    const e = toXY(earth.xAu, earth.yAu);
+    const eR = bodyRadiusPx('earth', R);
+    const moonOrbit = Math.max(eR + 10, mapAuRadius(0.15, OUTER_AU) * R * 0.12);
+    const mAng = Math.atan2(moon.yAu - earth.yAu, moon.xAu - earth.xAu) + spin;
+    const mx = e.x + Math.cos(mAng) * moonOrbit;
+    const my = e.y + Math.sin(mAng) * moonOrbit * FORESHORT;
+    ctx.strokeStyle = 'rgba(192,200,212,0.45)';
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.ellipse(e.x, e.y, moonOrbit, moonOrbit * FORESHORT, 0, 0, Math.PI * 2);
+    ctx.stroke();
+    const mR = bodyRadiusPx('moon', R);
+    ctx.fillStyle = '#c0c8d4';
+    ctx.beginPath();
+    ctx.arc(mx, my, mR, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = 'rgba(8,10,16,0.8)';
+    ctx.beginPath();
+    ctx.arc(mx + (0.5 - phase.fraction) * mR * 2, my, mR, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = 'rgba(192,200,212,0.9)';
+    ctx.font = `${Math.max(8, Math.round(R * 0.026))}px ui-monospace, monospace`;
+    ctx.textAlign = 'center';
+    ctx.fillText(`☾ ${phase.emoji}`, mx, my - mR - 4);
+  }
+
+  // Earth–Moon true-ratio inset
+  const insetCx = cx - R * 0.78;
+  const insetCy = cy + R * 0.82;
   const insetE = 10;
-  const insetMoonOrbit = insetE * 60.3 * 0.085; // compact true-ratio sketch (~5.1× R for fit)
-  ctx.fillStyle = 'rgba(8,12,20,0.75)';
+  const insetMoonOrbit = insetE * 60.3 * 0.085;
+  ctx.fillStyle = 'rgba(8,12,20,0.78)';
   ctx.strokeStyle = 'rgba(127,219,255,0.45)';
   ctx.lineWidth = 1;
-  ctx.fillRect(insetCx - 58, insetCy - 36, 116, 72);
-  ctx.strokeRect(insetCx - 58, insetCy - 36, 116, 72);
+  ctx.fillRect(insetCx - 58, insetCy - 38, 118, 76);
+  ctx.strokeRect(insetCx - 58, insetCy - 38, 118, 76);
   ctx.fillStyle = '#2a6db0';
   ctx.beginPath();
   ctx.arc(insetCx - 18, insetCy, insetE, 0, Math.PI * 2);
@@ -173,34 +231,33 @@ export function drawSolar(g: GlobePaintBag): void {
   ctx.beginPath();
   ctx.arc(insetCx - 18, insetCy, insetMoonOrbit, 0, Math.PI * 2);
   ctx.stroke();
-  const imx = insetCx - 18 + Math.cos(moonAng) * insetMoonOrbit;
-  const imy = insetCy + Math.sin(moonAng) * insetMoonOrbit;
+  const mAng2 = Math.atan2(moon.yAu - earth.yAu, moon.xAu - earth.xAu) + spin;
+  const imx = insetCx - 18 + Math.cos(mAng2) * insetMoonOrbit;
+  const imy = insetCy + Math.sin(mAng2) * insetMoonOrbit;
   ctx.fillStyle = '#c0c8d4';
   ctx.beginPath();
   ctx.arc(imx, imy, 3.2, 0, Math.PI * 2);
   ctx.fill();
   ctx.fillStyle = '#7fdbff';
-  ctx.font = `${Math.max(9, Math.round(R * 0.03))}px ui-monospace, monospace`;
+  ctx.font = `${Math.max(9, Math.round(R * 0.028))}px ui-monospace, monospace`;
   ctx.textAlign = 'center';
-  ctx.fillText('☾ 384e3 km', insetCx + 28, insetCy - 8);
-  ctx.fillText('60.3 R⊕ true', insetCx + 28, insetCy + 8);
-  ctx.fillText(`${phase.emoji} ${(phase.fraction * 100).toFixed(0)}%`, insetCx + 28, insetCy + 24);
+  ctx.fillText('☾ 384e3 km', insetCx + 28, insetCy - 10);
+  ctx.fillText('60.3 R⊕ true', insetCx + 28, insetCy + 6);
+  ctx.fillText(`${phase.emoji} ${(phase.fraction * 100).toFixed(0)}%`, insetCx + 28, insetCy + 22);
 
-  // Scale + Lansing lock
-  ctx.fillStyle = 'rgba(242,200,90,0.9)';
-  ctx.font = `${Math.round(R * 0.038)}px ui-monospace, monospace`;
+  // Legend strip — 9 planets
+  const legendY = cy + R * 1.08;
+  ctx.fillStyle = 'rgba(242,200,90,0.95)';
+  ctx.font = `${Math.round(R * 0.036)}px ui-monospace, monospace`;
   ctx.textAlign = 'center';
-  ctx.fillText(
-    `SOLAR · AU true · 1 AU = ${pxPerAu.toFixed(0)}px · bodies exaggerated`,
-    cx,
-    cy + R * 1.12,
-  );
+  ctx.fillText('ORRERY · ☉ ☾ · 9 planets · Schlyter = HUD gaiaSky', cx, legendY);
   ctx.fillStyle = 'rgba(230,225,215,0.85)';
+  ctx.font = `${Math.round(R * 0.03)}px ui-monospace, monospace`;
   ctx.fillText(
-    `Lansing BR lock · ☉ alt ${sunLocal.altDeg.toFixed(0)}° · ☾ alt ${moonLocal.altDeg.toFixed(0)}° · ${phase.name}`,
+    `log-AU → ♇ ${OUTER_AU} · Lansing ☉ ${sunLocal.altDeg.toFixed(0)}° ☾ ${moonLocal.altDeg.toFixed(0)}° · ${phase.name} · → hud.primals.eco`,
     cx,
-    cy + R * 1.24,
+    legendY + R * 0.08,
   );
-}
 
-/** Outer celestial field — stars + zodiac around the Earth limb (not inside). */
+  void sun;
+}

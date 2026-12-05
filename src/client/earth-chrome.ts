@@ -4,51 +4,21 @@
  * Desktop + browser share this; private house layers stay OFF unless explicitly enabled.
  */
 import type * as L from 'leaflet';
-import { enableSource, getAllSources, listEnabledSourceIds, restoreEnabledSources } from './datasources.js';
+import { enableSource, getAllSources, listEnabledSourceIds } from './datasources.js';
 import { isDesktopShell } from './desktop-bridge.js';
+import { PRIVATE_SOURCE_IDS } from './osint-defaults.js';
+import {
+  applyViewPack,
+  highlightViewPackButtons,
+  loadSavedViewPack,
+  type ViewPackId,
+} from './view-packs.js';
+import { diveYellowstoneTaq } from './sources/yellowstone-taq.js';
 import './earth-chrome.css';
 
-const OSINT_DEFAULT_KEY = 'footprint_osint_defaults_v1';
+export { DEFAULT_OSINT_SOURCE_IDS, PRIVATE_SOURCE_IDS } from './osint-defaults.js';
 
-/** Public OSINT / CAD plates — house-private IDs intentionally excluded. */
-export const DEFAULT_OSINT_SOURCE_IDS: readonly string[] = [
-  'osint-tri',
-  'lansing-privacy-triad',
-  'unesco-heritage',
-  'world-cad',
-  'admin-nations',
-  'admin-us-states',
-  'water-flow',
-  'depth-height',
-  'body-knn',
-  'au-golden',
-  'earth-was-is-now',
-  'us-national-parks',
-  'mi-state-parks',
-  'lansing-city-parks',
-  'cosmos-tri',
-  'mesh-ears',
-  'mercator-cad',
-  'eurasia-deeptime',
-  'mi-cad',
-  'website-atlas',
-  'lithosphere-plates',
-  'street-ground',
-  'meteorology',
-];
-
-/** Private — never auto-enable. */
-export const PRIVATE_SOURCE_IDS: readonly string[] = [
-  'house-inner-tri',
-  'house-beacon-rays',
-  'lan-wire-radio',
-  'brain-triad-lan',
-  'live-signal-tri',
-  'lan-illuminate',
-  'lan1-inner-full',
-  'lan1-mountains',
-  'gate-body',
-];
+const OSINT_DEFAULT_KEY = 'footprint_osint_defaults_v5';
 
 type LegendRow = { color: string; label: string; kind: 'line' | 'point' | 'fill' };
 
@@ -81,22 +51,66 @@ const LEGEND: readonly { title: string; rows: readonly LegendRow[] }[] = [
     rows: [
       { color: '#27ae60', label: 'parks / nature', kind: 'fill' },
       { color: '#2980b9', label: 'water flow', kind: 'line' },
+      { color: '#2980b9', label: 'lakes', kind: 'fill' },
+      { color: '#ff8296', label: 'coral reefs', kind: 'line' },
+      { color: '#e8f4ff', label: 'ice sheets / shelves', kind: 'fill' },
+      { color: '#d2aa5f', label: 'deserts', kind: 'fill' },
+      { color: '#a0af9b', label: 'tundras', kind: 'fill' },
       { color: '#c0392b', label: 'UNESCO heritage', kind: 'point' },
       { color: '#f2c85a', label: 'Mercator gates', kind: 'point' },
       { color: '#95a5a6', label: 'admin borders', kind: 'line' },
     ],
   },
   {
+    title: 'Hydrothermal · trench',
+    rows: [
+      { color: '#f2c85a', label: 'Yellowstone / geysers', kind: 'point' },
+      { color: '#e67e22', label: 'hot springs', kind: 'point' },
+      { color: '#7fdbff', label: 'Old Faithful · GUSH UP', kind: 'line' },
+      { color: '#58a6ff', label: 'runoff DOWN · trickle', kind: 'line' },
+      { color: '#f2c85a', label: 'yellow band · Thermus', kind: 'fill' },
+      { color: '#2ecc71', label: 'green · Synechococcus', kind: 'fill' },
+      { color: '#e74c3c', label: 'Thermus aquaticus', kind: 'point' },
+      { color: '#ff00aa', label: 'Taq polymerase FIND', kind: 'point' },
+      { color: '#e74c3c', label: 'seafloor hydrothermal vents', kind: 'point' },
+      { color: '#8e44ad', label: 'Mariana Trench · deep canyon', kind: 'line' },
+      { color: '#c0392b', label: 'volcanic peaks / islands', kind: 'point' },
+    ],
+  },
+  {
     title: 'Desk globe',
     rows: [
-      { color: '#f2c85a', label: 'FOV voxel (map view)', kind: 'fill' },
+      { color: '#f2c85a', label: 'GEO N/S axis (spin)', kind: 'line' },
+      { color: '#ff6b8a', label: 'MAG N · bent → Greenland', kind: 'line' },
+      { color: '#e8f0ff', label: 'Polaris ray (Little Dipper)', kind: 'point' },
+      { color: '#f2c85a', label: 'equator · lon/lat', kind: 'line' },
+      { color: '#e8b450', label: 'gold FOV · Mercator plate (BR dock)', kind: 'fill' },
       { color: '#e74c3c', label: 'home pin', kind: 'point' },
       { color: '#5dade2', label: 'triangulation arcs', kind: 'line' },
     ],
   },
   {
+    title: 'Orrery · HUD enmesh',
+    rows: [
+      { color: '#f5c542', label: '☉ Sun', kind: 'point' },
+      { color: '#c0c8d4', label: '☾ Moon', kind: 'point' },
+      { color: '#b0b8c0', label: '☿ Mercury', kind: 'point' },
+      { color: '#e8c878', label: '♀ Venus', kind: 'point' },
+      { color: '#2ecc71', label: '⊕ Earth', kind: 'point' },
+      { color: '#e74c3c', label: '♂ Mars', kind: 'point' },
+      { color: '#e0a86a', label: '♃ Jupiter', kind: 'point' },
+      { color: '#f0d090', label: '♄ Saturn', kind: 'point' },
+      { color: '#7ec8e0', label: '♅ Uranus', kind: 'point' },
+      { color: '#4169e1', label: '♆ Neptune', kind: 'point' },
+      { color: '#c4a882', label: '♇ Pluto', kind: 'point' },
+    ],
+  },
+  {
     title: 'Ground · sky · met',
     rows: [
+      { color: '#d2dcff', label: 'Milky Way band · EDGE', kind: 'fill' },
+      { color: '#b4c8ff', label: 'galaxies · Magellanic', kind: 'point' },
+      { color: '#a8c8ff', label: 'constellations', kind: 'line' },
       { color: '#f0883e', label: 'street ground eyes', kind: 'point' },
       { color: '#f5c542', label: 'sun ray (from curb)', kind: 'line' },
       { color: '#c0c8d4', label: 'moon ray (from curb)', kind: 'line' },
@@ -148,7 +162,7 @@ const CONTROLS_HTML = `
 <ul>
   <li><b>?</b> or <b>H</b> — this controls guide</li>
   <li><b>L</b> — legend on / off</li>
-  <li><b>O</b> — load default OSINT pack</li>
+  <li><b>1</b> — Local pack · <b>2</b> / <b>O</b> — World GIS · <b>3</b> — Globe</li>
   <li><b>I</b> — illuminate LAN gates + IoT (private)</li>
   <li><b>B</b> — basemap cycle (satellite ↔ street)</li>
   <li><b>Ctrl/Cmd+S</b> — save project</li>
@@ -161,7 +175,12 @@ const CONTROLS_HTML = `
   <li><b>New / Save / Load</b> — projects (desktop persists under ~/.config/FootPrint)</li>
   <li><b>Grid / Snap / Measure</b> — CAD precision</li>
   <li><b>Guide</b> — first-run tutorial</li>
+  <li><b>Local / World / Globe</b> — view packs (member + layers)</li>
   <li><b>Legend / Keys / OSINT / Pack</b> — Earth chrome + offline tile pack</li>
+  <li><b>Y</b> — Yellowstone dive · colors → <i>Thermus aquaticus</i> → Taq polymerase</li>
+  <li><b>N</b> (upper-left) — reorient · North up · Polaris = far north star</li>
+  <li><b>Aspect chip</b> — landscape 16:9 ↔ portrait 9:16 (phone OR monitor)</li>
+  <li><b>First local home</b> — MSU Campus · then find yours → reorient</li>
   <li><b>Places / Rec / Play / Stop</b> — bookmarks + tours</li>
   <li><b>Net</b> — offline capable · online unleashed</li>
 </ul>
@@ -218,20 +237,14 @@ export function isBrowserOnline(): boolean {
 }
 
 export async function enableDefaultOsintPack(): Promise<number> {
-  const available = new Set(Object.keys(getAllSources()));
-  const want = DEFAULT_OSINT_SOURCE_IDS.filter((id) => available.has(id) && !PRIVATE_SOURCE_IDS.includes(id));
-  await restoreEnabledSources(want);
-  // also enable any that restore skipped because already partially on
-  for (const id of want) {
-    const src = getAllSources()[id];
-    if (src && !src.enabled) await enableSource(id);
-  }
+  // World pack = normalized OSINT default (O key / OSINT button)
+  const n = await applyViewPack('world');
   try {
     localStorage.setItem(OSINT_DEFAULT_KEY, '1');
   } catch {
     /* ignore */
   }
-  return listEnabledSourceIds().filter((id) => want.includes(id)).length;
+  return n;
 }
 
 /** Illuminate private LAN census — gates + IoT triangulation (desk / house work). */
@@ -323,8 +336,20 @@ export function initEarthChrome(map: L.Map): void {
   document.getElementById('btn-legend')?.addEventListener('click', () => toggle(legend));
   document.getElementById('btn-keys')?.addEventListener('click', () => toggle(keys));
   document.getElementById('btn-osint')?.addEventListener('click', () => {
-    void enableDefaultOsintPack().then((n) => toast(`OSINT pack · ${String(n)} layers on`));
+    void enableDefaultOsintPack().then((n) => toast(`World pack · ${String(n)} layers on`));
   });
+  document.getElementById('btn-taq')?.addEventListener('click', () => {
+    void diveYellowstoneTaq(map).then(() => toast('Yellowstone · zoom to Taq'));
+  });
+  const bindPack = (id: ViewPackId, label: string): void => {
+    document.getElementById(`btn-view-${id}`)?.addEventListener('click', () => {
+      void applyViewPack(id).then((n) => toast(`${label} pack · ${String(n)} layers`));
+    });
+  };
+  bindPack('local', 'Local');
+  bindPack('world', 'World');
+  bindPack('globe', 'Globe');
+  highlightViewPackButtons(loadSavedViewPack());
   document.getElementById('btn-net')?.addEventListener('click', () => {
     toast(
       isBrowserOnline()
@@ -353,10 +378,22 @@ export function initEarthChrome(map: L.Map): void {
       toggle(legend);
     } else if (e.key === 'o' || e.key === 'O') {
       e.preventDefault();
-      void enableDefaultOsintPack().then((n) => toast(`OSINT pack · ${String(n)} layers on`));
+      void enableDefaultOsintPack().then((n) => toast(`World pack · ${String(n)} layers on`));
+    } else if (e.key === '1' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      void applyViewPack('local').then((n) => toast(`Local pack · ${String(n)} layers`));
+    } else if (e.key === '2' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      void applyViewPack('world').then((n) => toast(`World pack · ${String(n)} layers`));
+    } else if (e.key === '3' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      void applyViewPack('globe').then((n) => toast(`Globe pack · ${String(n)} layers`));
     } else if (e.key === 'i' || e.key === 'I') {
       e.preventDefault();
       void enableLanIlluminatePack().then((n) => toast(`LAN illuminate · ${String(n)} layers on`));
+    } else if (e.key === 'y' || e.key === 'Y') {
+      e.preventDefault();
+      void diveYellowstoneTaq(map).then(() => toast('Yellowstone · Thermus → Taq'));
     } else if (e.key === 'b' || e.key === 'B') {
       e.preventDefault();
       cycleBasemap(map);

@@ -1,0 +1,12 @@
+{
+  "kind": "hydrothermal-earth",
+  "updated": "2026-12-05T14:40:36.999278+00:00",
+  "counts": {
+    "hot_springs": 27,
+    "vents": 18,
+    "trench_feats": 2,
+    "mountains_islands": 30,
+    "features": 77
+  },
+  "note": "Yellowstone + global hot springs \u00b7 seafloor hydrothermal vents \u00b7 Mariana Trench as underwater Grand Canyon \u00b7 volcanic peaks/islands"
+}

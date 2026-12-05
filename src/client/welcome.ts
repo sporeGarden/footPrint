@@ -61,17 +61,17 @@ export function initWelcome(): void {
 
   document.body.appendChild(overlay);
 
-  const dismissBtn = overlay.querySelector('#welcome-dismiss');
-  dismissBtn?.addEventListener('click', () => {
+  const dismiss = (): void => {
     localStorage.setItem(STORAGE_KEY, '1');
     overlay.remove();
-  });
+    window.dispatchEvent(new CustomEvent('footprint:welcome-dismissed'));
+  };
+
+  const dismissBtn = overlay.querySelector('#welcome-dismiss');
+  dismissBtn?.addEventListener('click', dismiss);
 
   overlay.addEventListener('keydown', (e: KeyboardEvent) => {
-    if (e.key === 'Escape') {
-      localStorage.setItem(STORAGE_KEY, '1');
-      overlay.remove();
-    }
+    if (e.key === 'Escape') dismiss();
   });
 
   (dismissBtn as HTMLElement | null)?.focus();

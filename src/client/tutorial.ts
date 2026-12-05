@@ -122,46 +122,73 @@ export function _resetState(): void {
   destroyOverlay();
 }
 
+/** Keep a box fully inside the window pane (never hang off Electron chrome). */
+function clampBox(
+  top: number,
+  left: number,
+  width: number,
+  height: number,
+  margin = 8,
+): { top: number; left: number; width: number; height: number } {
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  const maxW = Math.max(40, vw - margin * 2);
+  const maxH = Math.max(40, vh - margin * 2);
+  const w = Math.min(width, maxW);
+  const h = Math.min(height, maxH);
+  const t = Math.min(Math.max(top, margin), Math.max(margin, vh - margin - h));
+  const l = Math.min(Math.max(left, margin), Math.max(margin, vw - margin - w));
+  return { top: t, left: l, width: w, height: h };
+}
+
 function positionSpotlight(el: HTMLElement): void {
   if (!spotlight) return;
   const rect = el.getBoundingClientRect();
   const pad = 6;
-  spotlight.style.top = `${String(rect.top - pad)}px`;
-  spotlight.style.left = `${String(rect.left - pad)}px`;
-  spotlight.style.width = `${String(rect.width + pad * 2)}px`;
-  spotlight.style.height = `${String(rect.height + pad * 2)}px`;
+  const box = clampBox(rect.top - pad, rect.left - pad, rect.width + pad * 2, rect.height + pad * 2);
+  spotlight.style.top = `${String(box.top)}px`;
+  spotlight.style.left = `${String(box.left)}px`;
+  spotlight.style.width = `${String(box.width)}px`;
+  spotlight.style.height = `${String(box.height)}px`;
 }
 
 function positionTooltip(el: HTMLElement, position: TutorialStep['position']): void {
   if (!tooltip) return;
   const rect = el.getBoundingClientRect();
   const gap = 12;
+  const tipW = Math.min(320, window.innerWidth - 16);
+  const tipH = 160; // approx; refined after layout
 
   tooltip.classList.remove('pos-top', 'pos-bottom', 'pos-left', 'pos-right');
   tooltip.classList.add(`pos-${position}`);
+  tooltip.style.transform = '';
 
+  let top = 0;
+  let left = 0;
   switch (position) {
     case 'bottom':
-      tooltip.style.top = `${String(rect.bottom + gap)}px`;
-      tooltip.style.left = `${String(rect.left + rect.width / 2)}px`;
-      tooltip.style.transform = 'translateX(-50%)';
+      top = rect.bottom + gap;
+      left = rect.left + rect.width / 2 - tipW / 2;
       break;
     case 'top':
-      tooltip.style.top = `${String(rect.top - gap)}px`;
-      tooltip.style.left = `${String(rect.left + rect.width / 2)}px`;
-      tooltip.style.transform = 'translate(-50%, -100%)';
+      top = rect.top - gap - tipH;
+      left = rect.left + rect.width / 2 - tipW / 2;
       break;
     case 'right':
-      tooltip.style.top = `${String(rect.top + rect.height / 2)}px`;
-      tooltip.style.left = `${String(rect.right + gap)}px`;
-      tooltip.style.transform = 'translateY(-50%)';
+      top = rect.top + rect.height / 2 - tipH / 2;
+      left = rect.right + gap;
       break;
     case 'left':
-      tooltip.style.top = `${String(rect.top + rect.height / 2)}px`;
-      tooltip.style.left = `${String(rect.left - gap)}px`;
-      tooltip.style.transform = 'translate(-100%, -50%)';
+      top = rect.top + rect.height / 2 - tipH / 2;
+      left = rect.left - gap - tipW;
       break;
   }
+
+  const box = clampBox(top, left, tipW, tipH, 10);
+  tooltip.style.top = `${String(box.top)}px`;
+  tooltip.style.left = `${String(box.left)}px`;
+  tooltip.style.width = `${String(box.width)}px`;
+  tooltip.style.maxWidth = `${String(box.width)}px`;
 }
 
 function renderStep(): void {
@@ -202,6 +229,15 @@ function renderStep(): void {
   tooltip.querySelector('.tutorial-close')?.addEventListener('click', completeTutorial);
   tooltip.querySelector('.tutorial-prev')?.addEventListener('click', prevStep);
   tooltip.querySelector('.tutorial-next')?.addEventListener('click', nextStep);
+
+  // Re-clamp with real tooltip size after DOM paint
+  requestAnimationFrame(() => {
+    if (!tooltip) return;
+    const tr = tooltip.getBoundingClientRect();
+    const box = clampBox(tr.top, tr.left, tr.width, tr.height, 10);
+    tooltip.style.top = `${String(box.top)}px`;
+    tooltip.style.left = `${String(box.left)}px`;
+  });
 }
 
 function nextStep(): void {
@@ -269,8 +305,16 @@ export function initTutorial(): void {
   });
 
   if (!isTutorialComplete()) {
-    setTimeout(() => {
+    // Wait for welcome dismiss so spotlight isn't trapped under/outside the card
+    const kick = (): void => {
+      if (document.getElementById('welcome-overlay')) return;
       startTutorial();
-    }, 500);
+    };
+    window.addEventListener('footprint:welcome-dismissed', kick, { once: true });
+    setTimeout(() => {
+      if (!document.getElementById('welcome-overlay') && !document.getElementById('tutorial-overlay')) {
+        startTutorial();
+      }
+    }, 800);
   }
 }

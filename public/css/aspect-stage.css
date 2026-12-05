@@ -1,0 +1,136 @@
+/* Stage ratios — ORIENTATION:
+ *   landscape · 16:9  (monitors often · phones rotated)
+ *   portrait  · 9:16  (phones often · monitors stood up)
+ * Same frame, reoriented. Aliases: desktop=landscape · mobile=portrait.
+ */
+
+:root {
+  --fp-aspect: 1.777778; /* 16/9 default */
+  --fp-aspect-label: '16:9';
+  --fp-stage-w: 100vw;
+  --fp-stage-h: 100vh;
+  --fp-stage-left: 0px;
+  --fp-stage-top: 0px;
+  --fp-letterbox: #05080e;
+}
+
+body.fp-aspect-landscape,
+body.fp-aspect-portrait,
+body.fp-aspect-desktop,
+body.fp-aspect-mobile {
+  background: var(--fp-letterbox);
+}
+
+body.fp-aspect-landscape #app,
+body.fp-aspect-portrait #app,
+body.fp-aspect-desktop #app,
+body.fp-aspect-mobile #app {
+  position: relative;
+  width: var(--fp-stage-w) !important;
+  max-width: var(--fp-stage-w);
+  height: var(--fp-stage-h) !important;
+  max-height: var(--fp-stage-h);
+  margin-left: var(--fp-stage-left);
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+body.fp-aspect-landscape #toolbar,
+body.fp-aspect-portrait #toolbar,
+body.fp-aspect-desktop #toolbar,
+body.fp-aspect-mobile #toolbar {
+  width: var(--fp-stage-w);
+  max-width: var(--fp-stage-w);
+  margin-left: var(--fp-stage-left);
+  box-sizing: border-box;
+}
+
+body.fp-aspect-landscape #status-bar,
+body.fp-aspect-portrait #status-bar,
+body.fp-aspect-desktop #status-bar,
+body.fp-aspect-mobile #status-bar {
+  width: var(--fp-stage-w);
+  max-width: var(--fp-stage-w);
+  margin-left: var(--fp-stage-left);
+  box-sizing: border-box;
+}
+
+/* Globe / solar stage box */
+body.fp-member-globe.fp-aspect-landscape #globe-trackball,
+body.fp-member-solar.fp-aspect-landscape #globe-trackball,
+body.fp-member-globe.fp-aspect-portrait #globe-trackball,
+body.fp-member-solar.fp-aspect-portrait #globe-trackball,
+body.fp-member-globe.fp-aspect-desktop #globe-trackball,
+body.fp-member-solar.fp-aspect-desktop #globe-trackball,
+body.fp-member-globe.fp-aspect-mobile #globe-trackball,
+body.fp-member-solar.fp-aspect-mobile #globe-trackball {
+  left: var(--fp-stage-left) !important;
+  top: var(--fp-stage-top) !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: var(--fp-stage-w) !important;
+  height: var(--fp-stage-h) !important;
+}
+
+body.fp-member-globe.fp-aspect-landscape #globe-trackball canvas,
+body.fp-member-solar.fp-aspect-landscape #globe-trackball canvas,
+body.fp-member-globe.fp-aspect-portrait #globe-trackball canvas,
+body.fp-member-solar.fp-aspect-portrait #globe-trackball canvas,
+body.fp-member-globe.fp-aspect-desktop #globe-trackball canvas,
+body.fp-member-solar.fp-aspect-desktop #globe-trackball canvas,
+body.fp-member-globe.fp-aspect-mobile #globe-trackball canvas,
+body.fp-member-solar.fp-aspect-mobile #globe-trackball canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Portrait chrome denser (phone OR monitor stood up) */
+body.fp-aspect-portrait #toolbar,
+body.fp-aspect-mobile #toolbar {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+}
+body.fp-aspect-portrait .toolbar-right,
+body.fp-aspect-mobile .toolbar-right {
+  justify-content: flex-start;
+}
+body.fp-aspect-portrait #geocoder-input,
+body.fp-aspect-mobile #geocoder-input {
+  width: 100%;
+  max-width: none;
+}
+
+/* Aspect chip — tap cycles landscape ↔ portrait */
+#fp-aspect-chip {
+  position: fixed;
+  z-index: 2800;
+  right: 10px;
+  bottom: 30px;
+  pointer-events: auto;
+  cursor: pointer;
+  font: 10px/1 ui-monospace, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(242, 200, 90, 0.9);
+  background: rgba(6, 10, 16, 0.85);
+  border: 1px solid rgba(242, 200, 90, 0.45);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+#fp-aspect-chip:hover {
+  border-color: #f2c85a;
+  color: #ffe08a;
+}
+body.fp-aspect-portrait #fp-aspect-chip::after,
+body.fp-aspect-mobile #fp-aspect-chip::after {
+  content: ' · 9:16';
+}
+body.fp-aspect-landscape #fp-aspect-chip::after,
+body.fp-aspect-desktop #fp-aspect-chip::after {
+  content: ' · 16:9';
+}
+body.fp-aspect-forced #fp-aspect-chip {
+  border-color: #58a6ff;
+  color: #a8d4ff;
+}

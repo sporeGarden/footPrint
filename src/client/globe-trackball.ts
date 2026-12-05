@@ -7,13 +7,18 @@ import type * as L from 'leaflet';
 import { moonAltAz, moonPhase, sunAltAz } from './astro.js';
 import { formatSkyYear, makeStarfield } from './globe/celestial.js';
 import { HOME, MERCATOR_FLOOR, baseCornerSize, type Member, type Mode } from './globe/constants.js';
+import { leftDockTitle, zoomBand } from './globe/zoom-bands.js';
 import {
+  loadGlobeBiomes,
+  loadGlobeHydrosphere,
   loadGlobeLand,
   loadGlobePlateSeams,
   loadTriWeb,
   mirrorRingAcrossEquator,
   ringMeanLat,
   type Arc,
+  type GlobeBiomes,
+  type GlobeHydrosphere,
   type GlobeLandPlate,
   type GlobePin,
   type PlateSeam,
@@ -31,6 +36,10 @@ import {
   wrapLon,
 } from './globe/math.js';
 import { createGlobePainters, type GlobePaintBag } from './globe/paint.js';
+import { computeStageFrame } from './aspect-stage.js';
+import { LAYERS_CHANGED_EVENT } from './datasources.js';
+import { syncHudDocks } from './hud-dock.js';
+import { registerMemberApplier } from './view-packs.js';
 import './globe-trackball.css';
 import './member-boundary.css';
 
@@ -49,6 +58,22 @@ export function initGlobeTrackball(map: L.Map): void {
     canvas.height = px * 2;
     canvas.style.width = `${px}px`;
     canvas.style.height = `${px}px`;
+  }
+  /** Globe/solar: ratio stage — desktop 16:9 · mobile 9:16 (90° cant). */
+  function resizeStage(): void {
+    if (member === 'globe' || member === 'solar') {
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      const frame = computeStageFrame();
+      const w = Math.max(280, frame.width);
+      const h = Math.max(280, frame.height);
+      displaySize = Math.round(Math.min(w, h) * 0.62);
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      canvas.style.width = '100%';
+      canvas.style.height = '100%';
+      return;
+    }
+    resizeCanvas(baseCornerSize());
   }
   resizeCanvas(displaySize);
   canvas.setAttribute(
@@ -132,8 +157,10 @@ export function initGlobeTrackball(map: L.Map): void {
   let lookAz = 0;
   let arcs: Arc[] = [];
   let pins: GlobePin[] = [];
-  const dust = makeStarfield(180);
+  const dust = makeStarfield(2600);
   let landPlate: GlobeLandPlate | null = null;
+  let hydro: GlobeHydrosphere | null = null;
+  let biomes: GlobeBiomes | null = null;
   let plateSeams: PlateSeam[] = [];
   /** WHEN in Ma — 0 = now (t null for maps), 250 = Pangaea */
   let whenMa = 0;
@@ -149,6 +176,8 @@ export function initGlobeTrackball(map: L.Map): void {
     lookAz,
     whenMa,
     landPlate,
+    hydro,
+    biomes,
     arcs,
     pins,
     plateSeams,
@@ -160,6 +189,8 @@ export function initGlobeTrackball(map: L.Map): void {
     paintBag.lookAz = lookAz;
     paintBag.whenMa = whenMa;
     paintBag.landPlate = landPlate;
+    paintBag.hydro = hydro;
+    paintBag.biomes = biomes;
     paintBag.arcs = arcs;
     paintBag.pins = pins;
     paintBag.plateSeams = plateSeams;
@@ -203,6 +234,13 @@ export function initGlobeTrackball(map: L.Map): void {
     setWhenMa(Number(whenSlider.value));
   });
 
+  registerMemberApplier((m) => {
+    applyMember(m);
+  });
+  window.addEventListener(LAYERS_CHANGED_EVENT, () => {
+    draw();
+  });
+
   void loadTriWeb().then((web) => {
     arcs = web.arcs;
     pins = web.pins;
@@ -211,6 +249,14 @@ export function initGlobeTrackball(map: L.Map): void {
   void loadGlobeLand().then((plate) => {
     landPlate = plate;
     syncWhenUi();
+    draw();
+  });
+  void loadGlobeHydrosphere().then((plate) => {
+    hydro = plate;
+    draw();
+  });
+  void loadGlobeBiomes().then((plate) => {
+    biomes = plate;
     draw();
   });
   void loadGlobePlateSeams().then((seams) => {
@@ -265,18 +311,15 @@ export function initGlobeTrackball(map: L.Map): void {
     const sun = sunAltAz(HOME.lat, HOME.lon, now);
     const moon = moonAltAz(HOME.lat, HOME.lon, now);
     const phase = moonPhase(now);
+    const band = zoomBand(map.getZoom(), member);
     reality.innerHTML =
-      `<span class="member">${member}</span> · BR Lansing lock<br>` +
+      `<span class="member">${member}</span> · <span class="band">${leftDockTitle(band)}</span><br>` +
       `<span class="sun">☉ sun</span> alt ${sun.altDeg.toFixed(1)}° az ${sun.azDeg.toFixed(0)}° · ` +
       `<span class="moon">☾ moon</span> alt ${moon.altDeg.toFixed(1)}° az ${moon.azDeg.toFixed(0)}°<br>` +
       `<span class="phase">${phase.emoji} ${phase.name}</span> · illum ${(phase.fraction * 100).toFixed(0)}% · age ${phase.ageDays.toFixed(1)}d` +
       (weatherLine ? `<br><span class="wx">${weatherLine}</span>` : '') +
-      `<br><span class="au">GOLDEN · AU · t=0 · ☉☾♂</span>`;
-  }
-
-  function stageSize(): number {
-    if (member === 'mercator') return baseCornerSize();
-    return Math.round(Math.min(window.innerWidth, window.innerHeight) * 0.62);
+      `<br><span class="sky">LEFT sphere · RIGHT map/flat rings</span>` +
+      `<br><span class="au">zoom · city→state→world→globe→orrery</span>`;
   }
 
   function applyMember(next: Member): void {
@@ -288,7 +331,7 @@ export function initGlobeTrackball(map: L.Map): void {
     document.body.classList.remove('fp-member-mercator', 'fp-member-globe', 'fp-member-solar');
     document.body.classList.add(`fp-member-${member}`);
     solarOutTicks = 0;
-    resizeCanvas(stageSize());
+    resizeStage();
     if (member === 'mercator') {
       mode = 'earth';
       lookAlt = 0;
@@ -298,24 +341,26 @@ export function initGlobeTrackball(map: L.Map): void {
         map.setZoom(MERCATOR_FLOOR, { animate: false });
         syncingFromGlobe = false;
       }
-      badge.textContent = `GLOBE · corner`;
-      hint.textContent = 'scroll-out → globe becomes FootPrint';
+      const band = zoomBand(map.getZoom(), member);
+      badge.textContent = leftDockTitle(band);
+      hint.textContent = 'LEFT sphere · RIGHT map · scroll-out → globe';
     } else if (member === 'globe') {
       mode = 'earth';
       lookAlt = 0;
       host.classList.remove('globe-sky');
       badge.textContent =
         whenMa < 1
-          ? `GLOBE · NOW · outer`
+          ? `GLOBE · NOW · sphere`
           : `GLOBE · WHEN ${whenMa.toFixed(0)} Ma · plates`;
-      hint.textContent = 'WHEN → Pangaea · one outer globe · TIME = sky';
+      hint.textContent = 'RIGHT = map plate · scroll-out → sphere orrery · in → map';
       window.setTimeout(() => map.invalidateSize({ animate: false }), 80);
     } else {
       mode = 'earth';
-      badge.textContent = 'SOLAR · AU · ☉ Earth ☾ Mars';
-      hint.textContent = 'orbits true AU · bodies exaggerated · Lansing BR lock · in → Earth globe';
+      badge.textContent = 'ORRERY · sphere · ☉';
+      hint.textContent = 'LEFT=sphere orbit · RIGHT=flat rings · scroll-in → Earth';
       window.setTimeout(() => map.invalidateSize({ animate: false }), 80);
     }
+    syncHudDocks(member);
     updateRealityLock();
     draw();
   }
@@ -362,10 +407,13 @@ export function initGlobeTrackball(map: L.Map): void {
 
   function onMapChange(): void {
     if (syncingFromGlobe) return;
-    // Mercator floor → globe becomes FootPrint (member invert)
+    // Mercator floor → LEFT sphere owns stage (globe member)
     if (member === 'mercator' && map.getZoom() < MERCATOR_FLOOR) {
       applyMember('globe');
       return;
+    }
+    if (member === 'mercator') {
+      badge.textContent = leftDockTitle(zoomBand(map.getZoom(), member));
     }
     draw();
   }
@@ -500,7 +548,7 @@ export function initGlobeTrackball(map: L.Map): void {
           }
           return;
         }
-        // scroll in → Mercator becomes FootPrint again
+        // scroll in → world Mercator (RIGHT map continuum)
         applyMember('mercator');
         syncingFromGlobe = true;
         map.setView([map.getCenter().lat, map.getCenter().lng], MERCATOR_FLOOR, { animate: false });
@@ -509,7 +557,7 @@ export function initGlobeTrackball(map: L.Map): void {
         return;
       }
 
-      // ── mercator member (corner globe) ──
+      // ── mercator member (LEFT corner globe trackball) ──
       if (e.ctrlKey || e.metaKey) {
         skyYear = Math.max(-4000, Math.min(2100, skyYear + (e.deltaY > 0 ? -50 : 50)));
         syncTimeUi();
@@ -527,12 +575,21 @@ export function initGlobeTrackball(map: L.Map): void {
         else draw();
         return;
       }
+      // zoom continuum: city←state←world → globe (LEFT sphere owns stage)
       if (e.deltaY > 0 && map.getZoom() <= MERCATOR_FLOOR) {
         applyMember('globe');
         return;
       }
       const z = map.getZoom() + (e.deltaY > 0 ? -1 : 1);
-      map.setZoom(Math.max(1, Math.min(20, z)), { animate: false });
+      map.setZoom(Math.max(MERCATOR_FLOOR, Math.min(20, z)), { animate: false });
+      const band = zoomBand(map.getZoom(), member);
+      badge.textContent = leftDockTitle(band);
+      hint.textContent =
+        band === 'city'
+          ? 'CITY · scroll-out → state → world → globe'
+          : band === 'state'
+            ? 'STATE · scroll-out → world → globe · in → city'
+            : 'WORLD · scroll-out → globe sphere · in → state/city';
       draw();
     },
     { passive: false },
@@ -555,7 +612,12 @@ export function initGlobeTrackball(map: L.Map): void {
 
   window.addEventListener('resize', () => {
     if (member === 'mercator') return;
-    resizeCanvas(stageSize());
+    resizeStage();
+    draw();
+  });
+  window.addEventListener('footprint:aspect-changed', () => {
+    if (member === 'mercator') return;
+    resizeStage();
     draw();
   });
 

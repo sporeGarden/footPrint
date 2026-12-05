@@ -1,0 +1,16 @@
+{
+  "kind": "wikipedia-null-core-plate",
+  "updated": "2026-12-05T12:56:52.030983+00:00",
+  "count": 4520,
+  "by_class": {
+    "country": 208,
+    "capital": 219,
+    "city": 566,
+    "heritage": 2238,
+    "mountain": 608,
+    "continent": 9,
+    "unesco-bridge": 672
+  },
+  "hud": "NULL CORE \u00b7 Wikipedia names \u00b7 cultural heritage \u00b7 t=0",
+  "law": "Every GIS name grounds in enwiki when known"
+}

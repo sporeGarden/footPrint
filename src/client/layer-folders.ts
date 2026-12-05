@@ -1,19 +1,10 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * GE-style folder mapping for data sources.
+ * GE-style folder mapping for data sources — catalog-first, heuristic fallback.
  */
+import { CATALOG_FOLDER_ORDER, catalogFolderFor } from './layer-catalog.js';
 
-export const FOLDER_ORDER = [
-  'OSINT',
-  'Admin',
-  'Parks',
-  'Michigan',
-  'Local',
-  'Global',
-  'Transit',
-  'Private',
-  'Other',
-] as const;
+export const FOLDER_ORDER = CATALOG_FOLDER_ORDER;
 
 export type FolderName = (typeof FOLDER_ORDER)[number] | string;
 
@@ -40,6 +31,13 @@ const OSINT_IDS = new Set([
   'body-knn',
   'au-golden',
   'earth-was-is-now',
+  'hydrothermal-earth',
+  'yellowstone-taq',
+  'solar-celestial-triad',
+  'antarctica-south-pole',
+  'real-coasts-targets',
+  'national-parks-world',
+  'wikipedia-null-core',
   'website-atlas',
   'lithosphere-plates',
   'mercator-cad',
@@ -50,6 +48,9 @@ const OSINT_IDS = new Set([
 
 /** Map a source id + category into a GE sidebar folder. */
 export function folderForSource(id: string, category: string): FolderName {
+  const fromCatalog = catalogFolderFor(id);
+  if (fromCatalog) return fromCatalog;
+
   if (PRIVATE_IDS.has(id) || /private/i.test(category) || /private/i.test(id)) return 'Private';
   if (OSINT_IDS.has(id) || category === 'Global') {
     if (category === 'Admin') return 'Admin';
@@ -65,6 +66,10 @@ export function folderForSource(id: string, category: string): FolderName {
   if (category === 'Local') return 'Local';
   if (category === 'Transit') return 'Transit';
   if (category === 'Global') return 'OSINT';
+  if (category === 'Earth') return 'Earth';
+  if (category === 'Water') return 'Water';
+  if (category === 'Ice') return 'Ice';
+  if (category === 'Biomes') return 'Biomes';
   return category || 'Other';
 }
 

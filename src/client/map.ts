@@ -10,6 +10,7 @@ import {
 } from '../constants.js';
 import { endpointKey, getEndpoint, getKnownLocations, resolveMapViewDefaults } from '../core/manifest.js';
 import { proxyGet } from './api.js';
+import { lockLocalHome, reorientNorthUp } from './orient-screen.js';
 
 let map: L.Map;
 
@@ -91,9 +92,19 @@ function initLocationPicker(): void {
   picker.addEventListener('change', () => {
     const loc = getKnownLocations().find((l) => l.id === picker.value);
     if (loc) {
-      map.setView([...loc.center] as L.LatLngTuple, loc.zoom);
       location.hash = loc.id;
       picker.value = '';
+      // Finding a local home reorients screen (N up). MSU is first local home.
+      lockLocalHome(loc.name, map, [...loc.center] as L.LatLngTuple, loc.zoom);
+      window.dispatchEvent(new CustomEvent('footprint:home-found', { detail: { name: loc.name, id: loc.id } }));
+      if (loc.id === 'yellowstone-taq' || loc.id === 'yellowstone' || loc.id === 'old-faithful') {
+        void import('./sources/yellowstone-taq.js').then(async ({ diveYellowstoneTaq, bindYellowstoneTaqZoom }) => {
+          bindYellowstoneTaqZoom(map);
+          const { enableSource } = await import('./datasources.js');
+          await enableSource('yellowstone-taq');
+          if (loc.id === 'yellowstone-taq') await diveYellowstoneTaq(map);
+        });
+      }
     }
   });
 
@@ -101,7 +112,7 @@ function initLocationPicker(): void {
     const hash = location.hash.replace('#', '');
     const loc = getKnownLocations().find((l) => l.id === hash);
     if (loc) {
-      map.setView([...loc.center] as L.LatLngTuple, loc.zoom);
+      lockLocalHome(loc.name, map, [...loc.center] as L.LatLngTuple, loc.zoom);
     }
   });
 }
@@ -124,7 +135,13 @@ function initGeocoder(): void {
       if (results.length > 0) {
         const first = results[0];
         if (first) {
-          map.setView([parseFloat(first.lat), parseFloat(first.lon)], GEOCODER_ZOOM);
+          lockLocalHome(
+            first.display_name?.split(',')[0]?.trim() || 'search',
+            map,
+            [parseFloat(first.lat), parseFloat(first.lon)],
+            GEOCODER_ZOOM,
+          );
+          reorientNorthUp(first.display_name?.split(',')[0]?.trim() || 'search');
           input.value = first.display_name;
         }
       } else {

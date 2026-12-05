@@ -316,12 +316,12 @@ process.on('uncaughtException', (err: NodeJS.ErrnoException) => {
 
 async function createWindow(): Promise<void> {
   const session = readSession();
-  const bounds = session.windowBounds ?? { width: 1680, height: 960 };
+  const bounds = session.windowBounds ?? { width: 1680, height: 945 };
   const winOpts: Electron.BrowserWindowConstructorOptions = {
     width: bounds.width ?? 1680,
-    height: bounds.height ?? 960,
-    minWidth: 1100,
-    minHeight: 700,
+    height: bounds.height ?? 945,
+    minWidth: 960,
+    minHeight: 540,  // 16:9 floor · mobile cants to 9:16 in CSS
     title: 'FootPrint — EARTH · rgb→1',
     backgroundColor: '#0a0e14',
     webPreferences: {

@@ -1,0 +1,17 @@
+{
+  "kind": "yellowstone-taq",
+  "updated": "2026-12-05T14:40:36.978350+00:00",
+  "features": 27,
+  "tiers": {
+    "park": 1,
+    "basin": 5,
+    "feature": 4,
+    "flow": 2,
+    "color": 8,
+    "microbe": 5,
+    "organism": 1,
+    "enzyme": 1
+  },
+  "zoom_path": "park\u2192basin\u2192feature\u2192color\u2192microbe\u2192Thermus\u2192Taq",
+  "note": "Old Faithful up/down \u00b7 Grand Prismatic colors \u00b7 Mushroom Spring T. aquaticus \u2192 Taq"
+}

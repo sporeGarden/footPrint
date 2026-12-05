@@ -1,0 +1,1492 @@
+{
+  "type": "FeatureCollection",
+  "name": "hydrothermal-earth",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.8281,
+          44.4605
+        ]
+      },
+      "properties": {
+        "name": "Yellowstone \u00b7 Old Faithful",
+        "kind": "geyser",
+        "family": "hot-spring",
+        "country": "USA",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.8383,
+          44.525
+        ]
+      },
+      "properties": {
+        "name": "Yellowstone \u00b7 Grand Prismatic",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "USA",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.7978,
+          44.5387
+        ]
+      },
+      "properties": {
+        "name": "Yellowstone \u00b7 Mushroom Spring",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "USA",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.7979,
+          44.5342
+        ]
+      },
+      "properties": {
+        "name": "Yellowstone \u00b7 Octopus Spring",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "USA",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.692,
+          44.9769
+        ]
+      },
+      "properties": {
+        "name": "Yellowstone \u00b7 Mammoth Hot Springs",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "USA",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.7036,
+          44.7269
+        ]
+      },
+      "properties": {
+        "name": "Yellowstone \u00b7 Norris Geyser Basin",
+        "kind": "geyser",
+        "family": "hot-spring",
+        "country": "USA",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.0533,
+          34.5134
+        ]
+      },
+      "properties": {
+        "name": "Hot Springs National Park AR",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "USA",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.5708,
+          51.1667
+        ]
+      },
+      "properties": {
+        "name": "Banff Upper Hot Springs",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "Canada",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.2991,
+          64.3104
+        ]
+      },
+      "properties": {
+        "name": "Geysir \u00b7 Haukadalur",
+        "kind": "geyser",
+        "family": "hot-spring",
+        "country": "Iceland",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.4483,
+          63.8804
+        ]
+      },
+      "properties": {
+        "name": "Blue Lagoon \u00b7 Grindav\u00edk",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "Iceland",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.367,
+          64.663
+        ]
+      },
+      "properties": {
+        "name": "Deildartunguhver",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "Iceland",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.253,
+          -38.159
+        ]
+      },
+      "properties": {
+        "name": "Rotorua \u00b7 Pohutu",
+        "kind": "geyser",
+        "family": "hot-spring",
+        "country": "NZ",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.38,
+          -38.355
+        ]
+      },
+      "properties": {
+        "name": "Champagne Pool \u00b7 Waiotapu",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "NZ",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1252,
+          37.9137
+        ]
+      },
+      "properties": {
+        "name": "Pamukkale \u00b7 Hierapolis",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "Turkey",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.02,
+          35.242
+        ]
+      },
+      "properties": {
+        "name": "Hakone \u014cwakudani",
+        "kind": "fumarole",
+        "family": "hot-spring",
+        "country": "Japan",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.471,
+          33.316
+        ]
+      },
+      "properties": {
+        "name": "Beppu \u00b7 Blood Pond",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "Japan",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.453,
+          36.733
+        ]
+      },
+      "properties": {
+        "name": "Jigokudani Monkey Park",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "Japan",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160.139,
+          54.431
+        ]
+      },
+      "properties": {
+        "name": "Valley of Geysers \u00b7 Kamchatka",
+        "kind": "geyser",
+        "family": "hot-spring",
+        "country": "Russia",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.01,
+          -22.333
+        ]
+      },
+      "properties": {
+        "name": "El Tatio",
+        "kind": "geyser",
+        "family": "hot-spring",
+        "country": "Chile",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.3,
+          14.24
+        ]
+      },
+      "properties": {
+        "name": "Dallol \u00b7 Danakil",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "Ethiopia",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.14,
+          -0.37
+        ]
+      },
+      "properties": {
+        "name": "Termas de Papallacta",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "Ecuador",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.832,
+          32.756
+        ]
+      },
+      "properties": {
+        "name": "Huanglong \u00b7 Sichuan",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "China",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.514,
+          25.137
+        ]
+      },
+      "properties": {
+        "name": "Beitou Hot Springs \u00b7 Taipei",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "Taiwan",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.31,
+          37.772
+        ]
+      },
+      "properties": {
+        "name": "Furnas \u00b7 S\u00e3o Miguel",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "Portugal",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.58,
+          38.578
+        ]
+      },
+      "properties": {
+        "name": "Calistoga \u00b7 Napa",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "USA",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.212,
+          43.646
+        ]
+      },
+      "properties": {
+        "name": "Thermopolis WY",
+        "kind": "hot-spring",
+        "family": "hot-spring",
+        "country": "USA",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.46,
+          40.457
+        ]
+      },
+      "properties": {
+        "name": "Lassen \u00b7 Bumpass Hell",
+        "kind": "fumarole",
+        "family": "hot-spring",
+        "country": "USA",
+        "color_lock": "amber",
+        "ring": "hydro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -42.12,
+          30.12
+        ]
+      },
+      "properties": {
+        "name": "Lost City \u00b7 Atlantis Massif",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -750,
+        "ridge": "MAR",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.826,
+          26.137
+        ]
+      },
+      "properties": {
+        "name": "TAG hydrothermal mound",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -3650,
+        "ridge": "MAR",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -33.902,
+          36.23
+        ]
+      },
+      "properties": {
+        "name": "Rainbow vent field",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -2300,
+        "ridge": "MAR",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -32.275,
+          37.293
+        ]
+      },
+      "properties": {
+        "name": "Lucky Strike",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -1700,
+        "ridge": "MAR",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.95,
+          23.368
+        ]
+      },
+      "properties": {
+        "name": "Snake Pit",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -3480,
+        "ridge": "MAR",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.17,
+          29.17
+        ]
+      },
+      "properties": {
+        "name": "Broken Spur",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -3100,
+        "ridge": "MAR",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.292,
+          9.839
+        ]
+      },
+      "properties": {
+        "name": "East Pacific Rise 9\u00b0N",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -2500,
+        "ridge": "EPR",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.1,
+          20.83
+        ]
+      },
+      "properties": {
+        "name": "East Pacific Rise 21\u00b0N",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -2600,
+        "ridge": "EPR",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -129.098,
+          47.949
+        ]
+      },
+      "properties": {
+        "name": "Endeavour \u00b7 Juan de Fuca",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -2200,
+        "ridge": "JdF",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -130.0,
+          45.95
+        ]
+      },
+      "properties": {
+        "name": "Axial Seamount",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -1500,
+        "ridge": "JdF",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.4,
+          27.0
+        ]
+      },
+      "properties": {
+        "name": "Guaymas Basin vents",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -2000,
+        "ridge": "GoC",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.72,
+          18.507
+        ]
+      },
+      "properties": {
+        "name": "Mid-Cayman Rise \u00b7 Beebe",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -4960,
+        "ridge": "Cayman",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.06,
+          -34.86
+        ]
+      },
+      "properties": {
+        "name": "Brothers Volcano vents",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -1600,
+        "ridge": "Kermadec",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.2,
+          -20.0
+        ]
+      },
+      "properties": {
+        "name": "Lau Basin \u00b7 Tonga",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -1800,
+        "ridge": "Lau",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.0,
+          18.0
+        ]
+      },
+      "properties": {
+        "name": "Mariana back-arc vents",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -3000,
+        "ridge": "Mariana",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.5,
+          -25.3
+        ]
+      },
+      "properties": {
+        "name": "Central Indian Ridge vents",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -2800,
+        "ridge": "CIR",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.3,
+          -37.4
+        ]
+      },
+      "properties": {
+        "name": "SW Indian Ridge vents",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -2900,
+        "ridge": "SWIR",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -30.0,
+          -56.0
+        ]
+      },
+      "properties": {
+        "name": "East Scotia Ridge vents",
+        "kind": "hydrothermal-vent",
+        "family": "vent",
+        "depth_m": -2600,
+        "ridge": "ESR",
+        "color_lock": "vent-red",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            142.2,
+            11.2
+          ],
+          [
+            142.4,
+            11.3
+          ],
+          [
+            142.55,
+            11.35
+          ],
+          [
+            142.5917,
+            11.3733
+          ],
+          [
+            142.7,
+            11.45
+          ],
+          [
+            143.0,
+            12.0
+          ],
+          [
+            143.5,
+            13.0
+          ],
+          [
+            144.0,
+            14.5
+          ],
+          [
+            144.5,
+            16.0
+          ],
+          [
+            145.0,
+            17.5
+          ],
+          [
+            145.5,
+            19.0
+          ],
+          [
+            146.0,
+            20.5
+          ],
+          [
+            146.3,
+            21.5
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Mariana Trench \u00b7 underwater Grand Canyon",
+        "kind": "trench-axis",
+        "family": "trench",
+        "alias": "Grand Canyon of the Deep",
+        "max_depth_m": -10994,
+        "color_lock": "trench-violet",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.5917,
+          11.3733
+        ]
+      },
+      "properties": {
+        "name": "Challenger Deep \u00b7 Mariana",
+        "kind": "trench-deep",
+        "family": "trench",
+        "alias": "floor of the underwater Grand Canyon",
+        "depth_m": -10994,
+        "color_lock": "trench-violet",
+        "ring": "ocean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.4681,
+          19.8207
+        ]
+      },
+      "properties": {
+        "name": "Mauna Kea",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 4207,
+        "region": "Hawai\u02bbi",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.6081,
+          19.4797
+        ]
+      },
+      "properties": {
+        "name": "Mauna Loa",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 4169,
+        "region": "Hawai\u02bbi",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.2868,
+          19.4069
+        ]
+      },
+      "properties": {
+        "name": "K\u012blauea",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 1247,
+        "region": "Hawai\u02bbi",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.2533,
+          20.7097
+        ]
+      },
+      "properties": {
+        "name": "Haleakal\u0101",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 3055,
+        "region": "Maui",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.7274,
+          35.3606
+        ]
+      },
+      "properties": {
+        "name": "Mount Fuji",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 3776,
+        "region": "Japan",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0042,
+          37.751
+        ]
+      },
+      "properties": {
+        "name": "Mount Etna",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 3329,
+        "region": "Sicily",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2133,
+          38.7892
+        ]
+      },
+      "properties": {
+        "name": "Stromboli",
+        "kind": "volcanic-island",
+        "family": "mountain-island",
+        "elev_m": 924,
+        "region": "Italy",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4289,
+          40.8214
+        ]
+      },
+      "properties": {
+        "name": "Vesuvius",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 1281,
+        "region": "Italy",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.431,
+          36.3932
+        ]
+      },
+      "properties": {
+        "name": "Santorini \u00b7 Thera",
+        "kind": "volcanic-island",
+        "family": "mountain-island",
+        "elev_m": 567,
+        "region": "Greece",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.423,
+          -6.102
+        ]
+      },
+      "properties": {
+        "name": "Anak Krakatau",
+        "kind": "volcanic-island",
+        "family": "mountain-island",
+        "elev_m": 300,
+        "region": "Indonesia",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1944,
+          46.1914
+        ]
+      },
+      "properties": {
+        "name": "Mount St. Helens",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 2549,
+        "region": "USA",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.7603,
+          46.8523
+        ]
+      },
+      "properties": {
+        "name": "Mount Rainier",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 4392,
+        "region": "USA",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.6133,
+          63.6314
+        ]
+      },
+      "properties": {
+        "name": "Eyjafjallaj\u00f6kull",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 1651,
+        "region": "Iceland",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.27,
+          63.9
+        ]
+      },
+      "properties": {
+        "name": "Reykjanes \u00b7 Fagradalsfjall",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 385,
+        "region": "Iceland",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.642,
+          28.2724
+        ]
+      },
+      "properties": {
+        "name": "Teide \u00b7 Tenerife",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 3715,
+        "region": "Canary",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.713,
+          -21.242
+        ]
+      },
+      "properties": {
+        "name": "Piton de la Fournaise",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 2632,
+        "region": "R\u00e9union",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.54,
+          -0.37
+        ]
+      },
+      "properties": {
+        "name": "Gal\u00e1pagos \u00b7 Fernandina",
+        "kind": "volcanic-island",
+        "family": "mountain-island",
+        "elev_m": 1476,
+        "region": "Ecuador",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.28,
+          -37.105
+        ]
+      },
+      "properties": {
+        "name": "Tristan da Cunha",
+        "kind": "volcanic-island",
+        "family": "mountain-island",
+        "elev_m": 2060,
+        "region": "S. Atlantic",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.6047,
+          63.3033
+        ]
+      },
+      "properties": {
+        "name": "Surtsey",
+        "kind": "volcanic-island",
+        "family": "mountain-island",
+        "elev_m": 155,
+        "region": "Iceland",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3556,
+          -3.0674
+        ]
+      },
+      "properties": {
+        "name": "Kilimanjaro",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 5895,
+        "region": "Tanzania",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.925,
+          27.9881
+        ]
+      },
+      "properties": {
+        "name": "Mount Everest",
+        "kind": "mountain",
+        "family": "mountain-island",
+        "elev_m": 8849,
+        "region": "Himalaya",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.007,
+          63.0695
+        ]
+      },
+      "properties": {
+        "name": "Denali",
+        "kind": "mountain",
+        "family": "mountain-island",
+        "elev_m": 6190,
+        "region": "Alaska",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.0109,
+          -32.6532
+        ]
+      },
+      "properties": {
+        "name": "Aconcagua",
+        "kind": "mountain",
+        "family": "mountain-island",
+        "elev_m": 6961,
+        "region": "Andes",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.35,
+          40.0856
+        ]
+      },
+      "properties": {
+        "name": "Olympus \u00b7 Greece",
+        "kind": "mountain",
+        "family": "mountain-island",
+        "elev_m": 2918,
+        "region": "Greece",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.622,
+          19.0225
+        ]
+      },
+      "properties": {
+        "name": "Popocat\u00e9petl",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 5426,
+        "region": "Mexico",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.4378,
+          -0.68
+        ]
+      },
+      "properties": {
+        "name": "Cotopaxi",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 5897,
+        "region": "Ecuador",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.017,
+          -77.53
+        ]
+      },
+      "properties": {
+        "name": "Mount Erebus",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 3794,
+        "region": "Antarctica",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.657,
+          31.585
+        ]
+      },
+      "properties": {
+        "name": "Sakurajima",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 1117,
+        "region": "Japan",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.685,
+          13.257
+        ]
+      },
+      "properties": {
+        "name": "Mayon",
+        "kind": "volcanic-peak",
+        "family": "mountain-island",
+        "elev_m": 2463,
+        "region": "Philippines",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.993,
+          14.011
+        ]
+      },
+      "properties": {
+        "name": "Taal",
+        "kind": "volcanic-island",
+        "family": "mountain-island",
+        "elev_m": 311,
+        "region": "Philippines",
+        "color_lock": "peak-stone",
+        "ring": "relief"
+      }
+    }
+  ]
+}

@@ -10,6 +10,8 @@ import { addFixedDistanceConstraint } from '../core/constraints.js';
 
 import { initMap } from './map.js';
 import { initGlobeTrackball } from './globe-trackball.js';
+import { initMercatorFovDock } from './mercator-fov-dock.js';
+import { bindYellowstoneTaqZoom } from './sources/yellowstone-taq.js';
 import { initDesktopBridge } from './desktop-bridge.js';
 import { initEarthChrome } from './earth-chrome.js';
 import { initOfflinePack } from './offline-pack.js';
@@ -59,19 +61,35 @@ import type { SourceRegistry } from '../types/source.js';
 import { modalPrompt } from './modal.js';
 import { initWelcome } from './welcome.js';
 import { initTutorial } from './tutorial.js';
+import { initHudDocks } from './hud-dock.js';
+import { initAspectStage } from './aspect-stage.js';
+import { initOrientScreen } from './orient-screen.js';
 
+initAspectStage();
 const map = initMap();
+initOrientScreen(map);
 initGlobeTrackball(map);
+initMercatorFovDock(map);
+bindYellowstoneTaqZoom(map);
+initHudDocks();
 void initDesktopBridge(map);
 
-// Responsive sidebar toggle
+// Responsive sidebar toggle · globe docks use fp-hud-hidden instead of panel-open
 const layerPanel = document.getElementById('layer-panel');
 const toggleLayersBtn = document.getElementById('btn-toggle-layers');
 if (toggleLayersBtn && layerPanel) {
   toggleLayersBtn.addEventListener('click', () => {
+    if (layerPanel.classList.contains('fp-hud-dock')) {
+      const hide = !layerPanel.classList.contains('fp-hud-hidden');
+      layerPanel.classList.toggle('fp-hud-hidden', hide);
+      // reopen chip bar refreshes on next sync; poke storage via class
+      layerPanel.dispatchEvent(new CustomEvent('fp-hud-toggle', { bubbles: true }));
+      return;
+    }
     layerPanel.classList.toggle('panel-open');
   });
   map.on('click', () => {
+    if (layerPanel.classList.contains('fp-hud-dock')) return;
     layerPanel.classList.remove('panel-open');
   });
 }

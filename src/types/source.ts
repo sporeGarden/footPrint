@@ -3,6 +3,8 @@ import type * as L from 'leaflet';
 import type { DataSourceId, HexColor } from './brands.js';
 
 export type SourceType = 'vector' | 'tiles' | 'wms';
+/** Where a source paints — leaflet map, globe canvas, or both. */
+export type LayerSurface = 'leaflet' | 'globe';
 
 export interface VectorSourceDef {
   readonly id: DataSourceId;
@@ -11,6 +13,10 @@ export interface VectorSourceDef {
   readonly color: HexColor;
   readonly type?: 'vector';
   readonly minZoom?: number;
+  /** Default ['leaflet']. Globe-only plates use ['globe']. */
+  readonly surfaces?: readonly LayerSurface[];
+  /** Start enabled (globe plates match always-on paint). */
+  readonly defaultEnabled?: boolean;
   readonly fetch: (bounds: L.LatLngBounds) => Promise<readonly GeoJSON.Feature[]>;
   readonly style?: L.StyleFunction;
   readonly pointToLayer?: L.GeoJSON['options']['pointToLayer'];
@@ -23,6 +29,8 @@ export interface TileSourceDef {
   readonly category: string;
   readonly color: HexColor;
   readonly type: 'tiles';
+  readonly surfaces?: readonly LayerSurface[];
+  readonly defaultEnabled?: boolean;
   readonly tileUrl: string;
   readonly opacity?: number;
   readonly attribution?: string;
@@ -34,6 +42,8 @@ export interface WmsSourceDef {
   readonly category: string;
   readonly color: HexColor;
   readonly type: 'wms';
+  readonly surfaces?: readonly LayerSurface[];
+  readonly defaultEnabled?: boolean;
   readonly wmsUrl: string;
   readonly wmsLayers: string;
   readonly wmsFormat?: string;
@@ -62,6 +72,7 @@ export interface DataSourceState {
   readonly category: string;
   readonly color: HexColor;
   readonly type: SourceType;
+  readonly surfaces: readonly LayerSurface[];
   readonly minZoom?: number | undefined;
   enabled: boolean;
   loading: boolean;

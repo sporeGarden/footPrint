@@ -30,6 +30,17 @@ vi.mock('./sources/water-flow.js', () => ({ registerWaterFlowSource: vi.fn() }))
 vi.mock('./sources/body-knn.js', () => ({ registerBodyKnnSource: vi.fn() }));
 vi.mock('./sources/au-golden.js', () => ({ registerAuGoldenSource: vi.fn() }));
 vi.mock('./sources/earth-was-is-now.js', () => ({ registerEarthWasIsNowSource: vi.fn() }));
+vi.mock('./sources/hydrothermal-earth.js', () => ({ registerHydrothermalEarthSource: vi.fn() }));
+vi.mock('./sources/yellowstone-taq.js', () => ({
+  registerYellowstoneTaqSource: vi.fn(),
+  bindYellowstoneTaqZoom: vi.fn(),
+  diveYellowstoneTaq: vi.fn(),
+}));
+vi.mock('./sources/solar-celestial-triad.js', () => ({ registerSolarCelestialTriadSource: vi.fn() }));
+vi.mock('./sources/antarctica-south-pole.js', () => ({ registerAntarcticaSouthPoleSource: vi.fn() }));
+vi.mock('./sources/real-coasts-targets.js', () => ({ registerRealCoastsTargetsSource: vi.fn() }));
+vi.mock('./sources/national-parks-world.js', () => ({ registerNationalParksWorldSource: vi.fn() }));
+vi.mock('./sources/wikipedia-null-core.js', () => ({ registerWikipediaNullCoreSource: vi.fn() }));
 vi.mock('./sources/admin-boundaries.js', () => ({ registerAdminBoundarySources: vi.fn() }));
 vi.mock('./sources/osint-tri.js', () => ({ registerOsintTriSources: vi.fn() }));
 vi.mock('./sources/unesco-heritage.js', () => ({ registerUnescoHeritageSource: vi.fn() }));
@@ -48,6 +59,9 @@ vi.mock('./sources/shared-compass.js', () => ({ registerSharedCompassSource: vi.
 vi.mock('./sources/north-polaris.js', () => ({ registerNorthPolarisSource: vi.fn() }));
 vi.mock('./sources/eurasia-deeptime.js', () => ({ registerEurasiaDeeptimeSource: vi.fn() }));
 vi.mock('./sources/larvae-er.js', () => ({ registerLarvaeErSources: vi.fn() }));
+vi.mock('./sources/globe-plates.js', () => ({ registerGlobePlateSources: vi.fn() }));
+vi.mock('./sources/hydrosphere-globe.js', () => ({ registerHydrosphereGlobeSource: vi.fn() }));
+vi.mock('./sources/biomes-desert-tundra.js', () => ({ registerBiomesDesertTundraSource: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -66,6 +80,13 @@ import { registerWaterFlowSource } from './sources/water-flow.js';
 import { registerBodyKnnSource } from './sources/body-knn.js';
 import { registerAuGoldenSource } from './sources/au-golden.js';
 import { registerEarthWasIsNowSource } from './sources/earth-was-is-now.js';
+import { registerHydrothermalEarthSource } from './sources/hydrothermal-earth.js';
+import { registerYellowstoneTaqSource } from './sources/yellowstone-taq.js';
+import { registerSolarCelestialTriadSource } from './sources/solar-celestial-triad.js';
+import { registerAntarcticaSouthPoleSource } from './sources/antarctica-south-pole.js';
+import { registerRealCoastsTargetsSource } from './sources/real-coasts-targets.js';
+import { registerNationalParksWorldSource } from './sources/national-parks-world.js';
+import { registerWikipediaNullCoreSource } from './sources/wikipedia-null-core.js';
 import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerOsintTriSources } from './sources/osint-tri.js';
 import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
@@ -81,6 +102,9 @@ import { registerLan1InnerOuterSources } from './sources/lan1-inner-outer.js';
 import { registerSharedCompassSource } from './sources/shared-compass.js';
 import { registerNorthPolarisSource } from './sources/north-polaris.js';
 import { registerEurasiaDeeptimeSource } from './sources/eurasia-deeptime.js';
+import { registerGlobePlateSources } from './sources/globe-plates.js';
+import { registerHydrosphereGlobeSource } from './sources/hydrosphere-globe.js';
+import { registerBiomesDesertTundraSource } from './sources/biomes-desert-tundra.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -103,6 +127,13 @@ beforeEach(() => {
   vi.mocked(registerBodyKnnSource).mockClear();
   vi.mocked(registerAuGoldenSource).mockClear();
   vi.mocked(registerEarthWasIsNowSource).mockClear();
+  vi.mocked(registerHydrothermalEarthSource).mockClear();
+  vi.mocked(registerYellowstoneTaqSource).mockClear();
+  vi.mocked(registerSolarCelestialTriadSource).mockClear();
+  vi.mocked(registerAntarcticaSouthPoleSource).mockClear();
+  vi.mocked(registerRealCoastsTargetsSource).mockClear();
+  vi.mocked(registerNationalParksWorldSource).mockClear();
+  vi.mocked(registerWikipediaNullCoreSource).mockClear();
   vi.mocked(registerAdminBoundarySources).mockClear();
   vi.mocked(registerOsintTriSources).mockClear();
   vi.mocked(registerUnescoHeritageSource).mockClear();
@@ -118,6 +149,9 @@ beforeEach(() => {
   vi.mocked(registerSharedCompassSource).mockClear();
   vi.mocked(registerNorthPolarisSource).mockClear();
   vi.mocked(registerEurasiaDeeptimeSource).mockClear();
+  vi.mocked(registerGlobePlateSources).mockClear();
+  vi.mocked(registerHydrosphereGlobeSource).mockClear();
+  vi.mocked(registerBiomesDesertTundraSource).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -141,6 +175,13 @@ describe('registerAllSources', () => {
     expect(registerBodyKnnSource).toHaveBeenCalledTimes(1);
     expect(registerAuGoldenSource).toHaveBeenCalledTimes(1);
     expect(registerEarthWasIsNowSource).toHaveBeenCalledTimes(1);
+    expect(registerHydrothermalEarthSource).toHaveBeenCalledTimes(1);
+    expect(registerYellowstoneTaqSource).toHaveBeenCalledTimes(1);
+    expect(registerSolarCelestialTriadSource).toHaveBeenCalledTimes(1);
+    expect(registerAntarcticaSouthPoleSource).toHaveBeenCalledTimes(1);
+    expect(registerRealCoastsTargetsSource).toHaveBeenCalledTimes(1);
+    expect(registerNationalParksWorldSource).toHaveBeenCalledTimes(1);
+    expect(registerWikipediaNullCoreSource).toHaveBeenCalledTimes(1);
     expect(registerAdminBoundarySources).toHaveBeenCalledTimes(1);
     expect(registerOsintTriSources).toHaveBeenCalledTimes(1);
     expect(registerUnescoHeritageSource).toHaveBeenCalledTimes(1);
@@ -156,6 +197,9 @@ describe('registerAllSources', () => {
     expect(registerSharedCompassSource).toHaveBeenCalledTimes(1);
     expect(registerNorthPolarisSource).toHaveBeenCalledTimes(1);
     expect(registerEurasiaDeeptimeSource).toHaveBeenCalledTimes(1);
+    expect(registerGlobePlateSources).toHaveBeenCalledTimes(1);
+    expect(registerHydrosphereGlobeSource).toHaveBeenCalledTimes(1);
+    expect(registerBiomesDesertTundraSource).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

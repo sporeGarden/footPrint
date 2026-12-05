@@ -1,0 +1,100 @@
+{
+  "type": "FeatureCollection",
+  "name": "solar-celestial-triad",
+  "properties": {
+    "kind": "solar-celestial-triad",
+    "principle": "Earth → Orion/Dippers → zodiac → ☉☾⊕ · Halley"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5432722, 42.68860425] },
+      "properties": {
+        "id": "br-earth-anchor",
+        "name": "⊕ Earth · BR Lansing",
+        "kind": "earth-anchor",
+        "triad": "solar-celestial",
+        "link": "earth→sky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5432722, 42.68860425] },
+      "properties": {
+        "id": "sky-orion",
+        "name": "Orion",
+        "kind": "constellation",
+        "triad": "solar-celestial",
+        "link": "earth→constellations",
+        "ra": 84.0,
+        "dec": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5432722, 42.9] },
+      "properties": {
+        "id": "sky-big-dipper",
+        "name": "Big Dipper",
+        "kind": "constellation",
+        "triad": "solar-celestial",
+        "link": "points→Polaris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5432722, 43.05] },
+      "properties": {
+        "id": "sky-polaris",
+        "name": "★ Polaris · Little Dipper",
+        "kind": "constellation",
+        "triad": "solar-celestial",
+        "link": "true N"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.4, 42.68860425] },
+      "properties": {
+        "id": "zodiac-ecliptic",
+        "name": "Zodiac · ecliptic belt",
+        "kind": "zodiac",
+        "triad": "solar-celestial",
+        "link": "constellations→zodiac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5432722, 42.5] },
+      "properties": {
+        "id": "halley-now",
+        "name": "1P/Halley · NOW ~34.5 AU",
+        "kind": "comet-floater",
+        "triad": "solar-celestial",
+        "link": "zodiac→solar",
+        "designation": "1P/Halley",
+        "au": 34.5,
+        "perihelion_next": "2061-07-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-84.5432722, 42.68860425],
+          [-84.5432722, 42.9],
+          [-84.5432722, 43.05],
+          [-84.4, 42.68860425],
+          [-84.5432722, 42.5]
+        ]
+      },
+      "properties": {
+        "id": "triad-spine",
+        "name": "Earth → Dippers → Polaris → zodiac → Halley",
+        "kind": "triad-spine",
+        "triad": "solar-celestial"
+      }
+    }
+  ]
+}

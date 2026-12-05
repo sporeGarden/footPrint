@@ -110,12 +110,15 @@ export function registerSource(def: DataSourceDef): DataSourceState {
     throw new Error(`Unknown source type: ${(def as { type: string }).type}`);
   }
 
+  const surfaces = def.surfaces?.length ? def.surfaces : (['leaflet'] as const);
+
   const state: DataSourceState = {
     id: def.id,
     name: def.name,
     category: def.category,
     color: def.color,
     type: sourceType,
+    surfaces,
     minZoom: 'minZoom' in def ? def.minZoom : undefined,
     enabled: false,
     loading: false,
@@ -133,6 +136,12 @@ export function registerSource(def: DataSourceDef): DataSourceState {
   };
 
   sources[state.id] = state;
+  if (def.defaultEnabled) {
+    state.enabled = true;
+    if (surfaces.includes('leaflet') && map) {
+      state.layer.addTo(map);
+    }
+  }
   notify();
   return state;
 }
@@ -154,25 +163,45 @@ export async function toggleSource(id: string): Promise<void> {
 
 export async function enableSource(id: string): Promise<void> {
   const src = sources[id];
-  if (!src || src.enabled || !map) return;
+  if (!src || src.enabled) return;
 
   src.enabled = true;
-  src.layer.addTo(map);
-
-  if (src.type === 'vector') {
-    await fetchSource(id);
+  const onLeaflet = src.surfaces.includes('leaflet');
+  if (onLeaflet && map) {
+    src.layer.addTo(map);
+    if (src.type === 'vector') {
+      await fetchSource(id);
+    }
   }
   notify();
 }
 
-function disableSource(id: string): void {
+export function disableSource(id: string): void {
   const src = sources[id];
-  if (!src || !src.enabled || !map) return;
+  if (!src || !src.enabled) return;
 
   src.enabled = false;
-  map.removeLayer(src.layer);
+  if (map) {
+    map.removeLayer(src.layer);
+  }
   notify();
 }
+
+/** True if source enabled; missing sources use defaultOn (globe plates default on). */
+export function isSourceEnabled(id: string, defaultOn = false): boolean {
+  const src = sources[id];
+  if (!src) return defaultOn;
+  return src.enabled;
+}
+
+/** True if any listed source is enabled; if none registered yet → fallback. */
+export function isAnySourceEnabled(ids: readonly string[], fallback = true): boolean {
+  const present = ids.filter((id) => sources[id]);
+  if (present.length === 0) return fallback;
+  return present.some((id) => sources[id]!.enabled);
+}
+
+export const LAYERS_CHANGED_EVENT = 'footprint:layers-changed';
 
 export async function fetchSource(id: string, forceBounds?: L.LatLngBounds): Promise<void> {
   const src = sources[id];
@@ -252,4 +281,7 @@ export async function restoreEnabledSources(ids: readonly string[]): Promise<voi
 
 function notify(): void {
   if (onSourceUpdate) onSourceUpdate(sources);
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(new CustomEvent(LAYERS_CHANGED_EVENT));
+  }
 }

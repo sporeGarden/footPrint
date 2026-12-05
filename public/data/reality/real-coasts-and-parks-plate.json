@@ -1,0 +1,20 @@
+{
+  "kind": "real-coasts-and-parks-plate",
+  "updated": "2026-12-05T12:53:23.578507+00:00",
+  "coasts": [
+    "greenland",
+    "iceland",
+    "australia",
+    "philippines",
+    "hawaii"
+  ],
+  "coast_features": 60,
+  "parks": 746,
+  "park_tiers": {
+    "us-nps": 64,
+    "unesco-mixed": 41,
+    "unesco-natural": 235,
+    "world-park": 406
+  },
+  "hud": "REAL coasts \u00b7 US\u2192UNESCO national parks"
+}

@@ -117,6 +117,9 @@ html.fp-offline #geocoder-input {
 }
 #btn-legend,
 #btn-keys,
+#btn-view-local,
+#btn-view-world,
+#btn-view-globe,
 #btn-osint,
 #btn-pack,
 #btn-net,
@@ -125,6 +128,12 @@ html.fp-offline #geocoder-input {
 #btn-tour-play,
 #btn-tour-stop {
   min-width: 2.6rem;
+}
+#btn-view-local.active,
+#btn-view-world.active,
+#btn-view-globe.active {
+  outline: 1px solid rgba(242, 200, 90, 0.85);
+  color: #f2c85a;
 }
 
 .ds-folder-toggle {

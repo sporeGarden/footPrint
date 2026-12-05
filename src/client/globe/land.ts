@@ -17,7 +17,12 @@ export const LAND_FALLBACK: readonly (readonly (readonly [number, number])[])[] 
   ],
   [[40, 70], [140, 70], [180, 65], [145, 40], [100, 5], [70, 20], [40, 40], [40, 70]],
   [[115, -15], [150, -10], [155, -35], [115, -35], [115, -15]],
-  [[-180, -70], [0, -70], [180, -70], [180, -85], [-180, -85], [-180, -70]],
+  // Antarctica — full coast (not a pole speck); paint fans from 90°S
+  [
+    [0, -71.5], [30, -69.5], [60, -67], [90, -66], [120, -66.5], [150, -68],
+    [180, -77], [-150, -76], [-120, -73.5], [-90, -71], [-60, -63], [-55, -72],
+    [-30, -76], [0, -71.5],
+  ],
 ];
 
 export type LandMeta = { continent: string; cx: number; cy: number };
@@ -96,6 +101,72 @@ export async function loadGlobeLand(): Promise<GlobeLandPlate | null> {
   return null;
 }
 
+export type HydroRing = {
+  name?: string;
+  ring: [number, number][];
+  cx?: number;
+  cy?: number;
+};
+export type HydroReef = { line: [number, number][] };
+export type HydroSea = { name: string; lon: number; lat: number; scalerank?: number };
+export type GlobeHydrosphere = {
+  lakes: HydroRing[];
+  ice_sheets: HydroRing[];
+  ice_shelves: HydroRing[];
+  reefs: HydroReef[];
+  seas: HydroSea[];
+};
+
+/** Lakes · reefs · ice sheets / shelves — Natural Earth hydrosphere plate. */
+export async function loadGlobeHydrosphere(): Promise<GlobeHydrosphere | null> {
+  const urls = [
+    '/data/reality/hydrosphere-globe.json',
+    '/footprint/data/reality/hydrosphere-globe.json',
+  ];
+  for (const url of urls) {
+    try {
+      const r = await fetch(url, { cache: 'no-store' });
+      if (!r.ok) continue;
+      const d = (await r.json()) as GlobeHydrosphere;
+      if (d?.lakes?.length || d?.ice_sheets?.length || d?.reefs?.length) return d;
+    } catch {
+      /* next */
+    }
+  }
+  return null;
+}
+
+export type BiomeRing = {
+  name?: string;
+  kind?: string;
+  ring: [number, number][];
+  cx?: number;
+  cy?: number;
+};
+export type GlobeBiomes = {
+  deserts: BiomeRing[];
+  tundras: BiomeRing[];
+};
+
+/** Deserts · tundras — Natural Earth regions + Arctic belts. */
+export async function loadGlobeBiomes(): Promise<GlobeBiomes | null> {
+  const urls = [
+    '/data/reality/biomes-desert-tundra.json',
+    '/footprint/data/reality/biomes-desert-tundra.json',
+  ];
+  for (const url of urls) {
+    try {
+      const r = await fetch(url, { cache: 'no-store' });
+      if (!r.ok) continue;
+      const d = (await r.json()) as GlobeBiomes;
+      if (d?.deserts?.length || d?.tundras?.length) return d;
+    } catch {
+      /* next */
+    }
+  }
+  return null;
+}
+
 /** Plate-tectonic morph: translate toward Pangaea block + mild Euler twist. */
 export function morphLandRing(
   ring: [number, number][],
@@ -152,6 +223,12 @@ export function isAntarcticaMeta(meta: LandMeta | undefined): boolean {
   return (meta?.continent ?? '').toLowerCase() === 'antarctica';
 }
 
+/** Ice / snow continents on the outer globe (Antarctica · Greenland). */
+export function isIceContinentMeta(meta: LandMeta | undefined): boolean {
+  const c = (meta?.continent ?? '').toLowerCase();
+  return c === 'antarctica' || c === 'greenland';
+}
+
 export function ringColor(ring: string): string {
   const m: Record<string, string> = {
     metro: '#1abc9c',
@@ -188,6 +265,14 @@ export async function loadTriWeb(): Promise<{ arcs: Arc[]; pins: GlobePin[] }> {
     '/footprint/data/reality/osint-tri-beacons.geojson',
     '/data/reality/local-cosmos-tri.geojson',
     '/footprint/data/reality/local-cosmos-tri.geojson',
+    '/data/reality/hydrothermal-earth.geojson',
+    '/footprint/data/reality/hydrothermal-earth.geojson',
+    '/data/reality/antarctica-south-pole.geojson',
+    '/footprint/data/reality/antarctica-south-pole.geojson',
+    '/data/reality/national-parks-world.geojson',
+    '/footprint/data/reality/national-parks-world.geojson',
+    '/data/reality/wikipedia-null-core.geojson',
+    '/footprint/data/reality/wikipedia-null-core.geojson',
   ];
   const arcs: Arc[] = [];
   const pins: GlobePin[] = [];
@@ -205,7 +290,25 @@ export async function loadTriWeb(): Promise<{ arcs: Arc[]; pins: GlobePin[] }> {
         const p = (f.properties ?? {}) as Record<string, unknown>;
         const mode = String(p['tri_mode'] ?? p['kind'] ?? '');
 
-        if (g.type === 'Point' && (mode.includes('eurasia') || mode.includes('pin') || p['ring'])) {
+        if (
+          g.type === 'Point' &&
+          (mode.includes('eurasia') ||
+            mode.includes('pin') ||
+            p['ring'] ||
+            p['family'] === 'hot-spring' ||
+            p['family'] === 'vent' ||
+            p['family'] === 'trench' ||
+            p['family'] === 'mountain-island' ||
+            p['family'] === 'research-station' ||
+            mode === 'south-pole' ||
+            mode === 'pole-station' ||
+            mode === 'research-station' ||
+            mode === 'volcanic-peak' ||
+            // Globe pins: US NPS + wiki null-core countries/capitals/continents
+            (mode === 'national-park' && String(p['park_tier'] ?? '') === 'us-nps') ||
+            (mode === 'wikipedia-place' &&
+              ['country', 'capital', 'continent'].includes(String(p['wiki_class'] ?? ''))))
+        ) {
           const c = g.coordinates as number[];
           if (typeof c[0] !== 'number' || typeof c[1] !== 'number') continue;
           const key = `${c[0].toFixed(3)},${c[1].toFixed(3)}`;
@@ -213,13 +316,68 @@ export async function loadTriWeb(): Promise<{ arcs: Arc[]; pins: GlobePin[] }> {
           seenPin.add(key);
           const ring = String(p['ring'] ?? p['ring_from'] ?? 'ancient');
           const kind = String(p['kind'] ?? '');
+          const family = String(p['family'] ?? '');
+          const color =
+            kind === 'geyser' || kind === 'hot-spring'
+              ? '#f2c85a'
+              : kind === 'hydrothermal-vent'
+                ? '#e74c3c'
+                : kind === 'trench-deep'
+                  ? '#9b59b6'
+                  : kind === 'south-pole' || kind === 'pole-station'
+                    ? '#f2c85a'
+                    : kind === 'research-station' || family === 'research-station'
+                      ? '#7fdbff'
+                      : kind === 'national-park'
+                        ? String(p['park_tier'] ?? '') === 'us-nps'
+                          ? '#2ecc71'
+                          : '#27ae60'
+                        : kind === 'wikipedia-place'
+                          ? String(p['wiki_class'] ?? '') === 'country'
+                            ? '#f2c85a'
+                            : String(p['wiki_class'] ?? '') === 'capital'
+                              ? '#e67e22'
+                              : '#2ecc71'
+                          : kind.startsWith('volcanic')
+                            ? '#c0392b'
+                            : ringColor(ring);
           pins.push({
             lon: c[0],
             lat: c[1],
-            color: ringColor(ring),
-            r: kind === 'wall' || kind === 'cuneiform' ? 4.5 : kind === 'home' ? 3.5 : 3.2,
+            color,
+            r:
+              kind === 'south-pole' || kind === 'pole-station'
+                ? 5.5
+                : kind === 'research-station'
+                  ? 3.8
+                  : kind === 'trench-deep'
+                ? 5
+                : kind === 'geyser' || family === 'vent'
+                  ? 4.2
+                  : kind === 'wall' || kind === 'cuneiform'
+                    ? 4.5
+                    : kind === 'home'
+                      ? 3.5
+                      : 3.2,
             label: String(p['name'] ?? ''),
           });
+          continue;
+        }
+
+        // Mariana trench axis → globe arcs (underwater Grand Canyon)
+        if (g.type === 'LineString' && String(p['kind'] ?? '') === 'trench-axis') {
+          const coords = g.coordinates as number[][];
+          for (let i = 0; i < coords.length - 1 && arcs.length < MAX_ARCS; i++) {
+            const a = coords[i]!;
+            const b = coords[i + 1]!;
+            if (typeof a[0] !== 'number' || typeof b[0] !== 'number') continue;
+            arcs.push({
+              a: [a[0], a[1]!],
+              b: [b[0], b[1]!],
+              color: '#8e44ad',
+              weight: 2.6,
+            });
+          }
           continue;
         }
 

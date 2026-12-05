@@ -25,3 +25,6 @@ public/data/reality/lan-wire-radio-cad.geojson
 public/data/reality/lan-wire-radio-cad-ingest.json
 public/data/reality/lan-wire-radio-tri.geojson
 public/data/reality/lan1-lan2-wire-radio-tri.json
+
+*.tgz
+public/data/cache/

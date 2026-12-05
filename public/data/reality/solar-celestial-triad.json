@@ -1,0 +1,50 @@
+{
+  "kind": "solar-celestial-triad",
+  "name": "Earth → constellations → zodiac → solar bodies",
+  "epoch": "2026-12-05",
+  "golden_rule": "AU",
+  "principle": "GIS triad: Earth surface links up through named sky (Orion · Dippers · Polaris) onto the zodiac ecliptic, then out through the solar system where 1P/Halley passes.",
+  "links": [
+    {
+      "from": "earth",
+      "to": "constellations",
+      "via": "BACK-SKY invert · full-screen starfield",
+      "nodes": ["Orion", "Big Dipper", "Little Dipper", "Polaris"]
+    },
+    {
+      "from": "constellations",
+      "to": "zodiac",
+      "via": "ecliptic belt · precession / TIME slider",
+      "nodes": ["♈", "♉", "♊", "♋", "♌", "♍", "♎", "♏", "♐", "♑", "♒", "♓"]
+    },
+    {
+      "from": "zodiac",
+      "to": "solar",
+      "via": "member scroll-out · AU stage",
+      "nodes": ["☉ Sun", "☾ Moon", "⊕ Earth", "♂ Mars", "1P/Halley"]
+    }
+  ],
+  "bodies": {
+    "sun": { "symbol": "☉", "au": 0 },
+    "earth": { "symbol": "⊕", "au": 1.0, "lock": "BR Lansing" },
+    "moon": { "symbol": "☾", "au_from_earth": 0.002569555 },
+    "mars": { "symbol": "♂", "au": 1.523679 },
+    "halley": {
+      "designation": "1P/Halley",
+      "au_now": 34.5,
+      "au_perihelion": 0.586,
+      "perihelion_next": "2061-07-28",
+      "period_yr": 75.3,
+      "note": "Where we see Halley's comet passing — solar member · floater on AU stage"
+    }
+  },
+  "constellations": [
+    { "id": "orion", "name": "Orion", "zodiac_gate": "Gemini/Taurus" },
+    { "id": "ursa-major", "name": "Big Dipper", "points_to": "Polaris" },
+    { "id": "ursa-minor", "name": "Little Dipper", "anchor": "Polaris · true N" }
+  ],
+  "hud": {
+    "earth_member": "BACK-SKY · Orion · Dippers · zodiac glyphs",
+    "solar_member": "☉☾⊕ triad · 1P/Halley floater"
+  }
+}

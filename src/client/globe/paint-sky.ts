@@ -11,8 +11,16 @@ import {
   precessRaDec,
   ZODIAC_SIGNS,
 } from '../astro.js';
-import { eclipticToRaDec, formatSkyYear, STARS } from './celestial.js';
-import { rad, skyProject } from './math.js';
+import {
+  eclipticToRaDec,
+  formatSkyYear,
+  GALAXIES,
+  milkyWayEdges,
+  milkyWaySpine,
+  STARS,
+} from './celestial.js';
+import { CONSTELLATIONS, CONSTELLATION_STARS } from './constellations.js';
+import { skyProject } from './math.js';
 import type { GlobePaintBag } from './paint-types.js';
 
 export function drawSky(g: GlobePaintBag, lat0: number, lon0: number): void {
@@ -51,6 +59,77 @@ export function drawSky(g: GlobePaintBag, lat0: number, lon0: number): void {
     ctx.fill();
   }
 
+  // Milky Way band + edges on sky dome
+  {
+    const strokePath = (pts: ({ sx: number; sy: number } | null)[], stroke: string, w: number, dash?: number[]) => {
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = w;
+      if (dash) ctx.setLineDash(dash);
+      let started = false;
+      ctx.beginPath();
+      for (const p of pts) {
+        if (!p) {
+          started = false;
+          continue;
+        }
+        if (!started) {
+          ctx.moveTo(p.sx, p.sy);
+          started = true;
+        } else ctx.lineTo(p.sx, p.sy);
+      }
+      ctx.stroke();
+      if (dash) ctx.setLineDash([]);
+    };
+    const projectGal = (ra: number, dec: number) => {
+      const pr = precessRaDec(ra, dec, skyYear);
+      const aa = altAzFromRaDec(lat0, lon0, pr.ra, pr.dec, jd);
+      return skyProject(aa.altDeg, aa.azDeg, lookAlt, lookAz, cx, cy, r);
+    };
+    const spine = milkyWaySpine(4).map((p) => projectGal(p.ra, p.dec));
+    const { north, south } = milkyWayEdges(5);
+    strokePath(spine, 'rgba(210,220,255,0.4)', 2.4);
+    strokePath(
+      north.map((p) => projectGal(p.ra, p.dec)),
+      'rgba(180,200,255,0.55)',
+      1.2,
+      [3, 4],
+    );
+    strokePath(
+      south.map((p) => projectGal(p.ra, p.dec)),
+      'rgba(180,200,255,0.55)',
+      1.2,
+      [3, 4],
+    );
+    const gc = projectGal(266.405, -28.936);
+    if (gc) {
+      ctx.fillStyle = 'rgba(220,200,255,0.9)';
+      ctx.font = '11px ui-monospace, monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText('MILKY WAY · EDGE', gc.sx, gc.sy - 12);
+    }
+  }
+
+  // Galaxies
+  for (const gal of GALAXIES) {
+    const pr = precessRaDec(gal.ra, gal.dec, skyYear);
+    const aa = altAzFromRaDec(lat0, lon0, pr.ra, pr.dec, jd);
+    const p = skyProject(aa.altDeg, aa.azDeg, lookAlt, lookAz, cx, cy, r);
+    if (!p) continue;
+    const glowR = Math.max(5, gal.sizeDeg * 4);
+    const blob = ctx.createRadialGradient(p.sx, p.sy, 0, p.sx, p.sy, glowR);
+    blob.addColorStop(0, `rgba(${gal.tint},0.55)`);
+    blob.addColorStop(0.5, `rgba(${gal.tint},0.2)`);
+    blob.addColorStop(1, `rgba(${gal.tint},0)`);
+    ctx.fillStyle = blob;
+    ctx.beginPath();
+    ctx.arc(p.sx, p.sy, glowR, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = `rgba(${gal.tint},0.9)`;
+    ctx.font = '10px ui-monospace, monospace';
+    ctx.textAlign = 'center';
+    ctx.fillText(gal.name, p.sx, p.sy - glowR - 2);
+  }
+
   // Zodiac belt on outer sky dome (GIS through human history)
   ctx.strokeStyle = 'rgba(242,200,90,0.35)';
   ctx.lineWidth = 1.5;
@@ -82,7 +161,37 @@ export function drawSky(g: GlobePaintBag, lat0: number, lon0: number): void {
     ctx.fillText(`${sign.glyph} ${sign.name.slice(0, 3)}`, p.sx, p.sy);
   }
 
-  for (const star of STARS) {
+  // Orion · Dippers lines on the sky dome
+  for (const con of CONSTELLATIONS) {
+    const pts = con.stars.map((s) => {
+      const pr = precessRaDec(s.ra, s.dec, skyYear);
+      const aa = altAzFromRaDec(lat0, lon0, pr.ra, pr.dec, jd);
+      return skyProject(aa.altDeg, aa.azDeg, lookAlt, lookAz, cx, cy, r);
+    });
+    ctx.strokeStyle = 'rgba(168,200,255,0.6)';
+    ctx.lineWidth = 1.3;
+    for (const [ia, ib] of con.lines) {
+      const a = pts[ia];
+      const b = pts[ib];
+      if (!a || !b) continue;
+      ctx.beginPath();
+      ctx.moveTo(a.sx, a.sy);
+      ctx.lineTo(b.sx, b.sy);
+      ctx.stroke();
+    }
+    const labelAt = pts.find((p) => p);
+    if (labelAt) {
+      ctx.fillStyle = 'rgba(180,210,255,0.8)';
+      ctx.font = '11px ui-monospace, monospace';
+      ctx.fillText(con.name, labelAt.sx, labelAt.sy - 10);
+    }
+  }
+
+  const skyStars = [
+    ...STARS,
+    ...Object.values(CONSTELLATION_STARS).filter((s) => !STARS.some((t) => t.name === s.name)),
+  ];
+  for (const star of skyStars) {
     const pr = precessRaDec(star.ra, star.dec, skyYear);
     const aa = altAzFromRaDec(lat0, lon0, pr.ra, pr.dec, jd);
     const p = skyProject(aa.altDeg, aa.azDeg, lookAlt, lookAz, cx, cy, r);
