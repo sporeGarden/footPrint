@@ -11,6 +11,7 @@ export {
   ZOOM_CITY,
   ZOOM_LOCAL,
   ZOOM_LOCAL_HOME,
+  ZOOM_HYPER_LOCAL,
   ZOOM_STATE,
   ZOOM_WORLD,
 } from './zoom-bands.js';

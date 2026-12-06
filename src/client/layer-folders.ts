@@ -52,6 +52,8 @@ const OSINT_IDS = new Set([
   'one-water-cycle',
   'mercator-cad',
   'satisfactory-cad',
+  'luna-celestial-mirror',
+  'celestial-calendars',
   'kenshi-atlas',
   'eurasia-deeptime',
   'larvae-er',

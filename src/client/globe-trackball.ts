@@ -10,6 +10,9 @@ import { HOME, MERCATOR_FLOOR, baseCornerSize, type Member, type Mode } from './
 import { mountFlatTimeCircle, type FlatTimeCircleApi } from './globe/flat-time-circle.js';
 import { nudgeFlatTime } from './globe/flat-time.js';
 import { bandHint, leftDockTitle, zoomBand } from './globe/zoom-bands.js';
+import { triadLawLine, triadRoles, triadZoomHint } from './member-triad.js';
+import { lunaMirrorState } from './globe/luna-mirror.js';
+import { almanacHudLine } from './globe/celestial-calendars.js';
 import { highlightViewPackButtons, loadSavedViewPack } from './view-packs.js';
 import {
   loadGlobeBiomes,
@@ -105,7 +108,7 @@ export function initGlobeTrackball(map: L.Map): void {
   resizeCanvas(displaySize);
   canvas.setAttribute(
     'aria-label',
-    'Member trackball — Mercator↔globe↔orrery↔galaxy; Alt-drag / SKY for stars; FOV follows map',
+    'TRIAD trackball — MAP·GLOBE·ORRERY (1 center + 2 guides); zoom swaps; Alt-drag / SKY for stars',
   );
   canvas.tabIndex = 0;
   host.appendChild(canvas);
@@ -308,8 +311,10 @@ export function initGlobeTrackball(map: L.Map): void {
       `<span class="moon">☾ moon</span> alt ${moon.altDeg.toFixed(1)}° az ${moon.azDeg.toFixed(0)}°<br>` +
       `<span class="phase">${phase.emoji} ${phase.name}</span> · illum ${(phase.fraction * 100).toFixed(0)}% · age ${phase.ageDays.toFixed(1)}d` +
       (weatherLine ? `<br><span class="wx">${weatherLine}</span>` : '') +
-      `<br><span class="sky">UNIFIED · central globe · orrery · galaxy</span>` +
-      `<br><span class="au">zoom · world→globe→orrery→galaxy · Local=desk map</span>` +
+      `<br><span class="sky">${triadLawLine(triadRoles(member))}</span>` +
+      `<br><span class="au">${triadZoomHint(triadRoles(member))}</span>` +
+      `<br><span class="moon">☾ ${lunaMirrorState().law}</span>` +
+      `<br><span class="au">${almanacHudLine()}</span>` +
       `<br><span class="sun">ONE NORTH · ★ Polaris far</span>` +
       `<br><span class="phase">FLAT TIME · ${
         whenMa > 0.5 ? `${whenMa.toFixed(0)} Ma` : formatSkyYear(skyYear)
@@ -346,9 +351,13 @@ export function initGlobeTrackball(map: L.Map): void {
         syncingFromGlobe = false;
       }
       const band = zoomBand(map.getZoom(), member);
-      badge.textContent = leftDockTitle(band);
-      hint.textContent = bandHint(band);
-      if (band === 'local') highlightViewPackButtons('local');
+      badge.textContent = 'GUIDE · GLOBE';
+      hint.textContent = `${bandHint(band)} · triad MAP center`;
+      if (band === 'hyperlocal') highlightViewPackButtons('hyperlocal');
+      else if (band === 'local') highlightViewPackButtons('local');
+      // Map was 2×2 off-stage on globe/orrery — must resize or Local feels dead
+      window.setTimeout(() => map.invalidateSize({ animate: false }), 40);
+      window.setTimeout(() => map.invalidateSize({ animate: false }), 200);
     } else if (member === 'globe') {
       mode = 'earth';
       lookAlt = 0;

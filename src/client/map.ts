@@ -65,6 +65,10 @@ export function initMap(): L.Map {
 
   initGeocoder();
   initLocationPicker();
+  // Local/Hyper packs wake the map after globe hid it at 2×2 off-stage
+  window.addEventListener('footprint:map-wake', () => {
+    map.invalidateSize({ animate: false });
+  });
   return map;
 }
 

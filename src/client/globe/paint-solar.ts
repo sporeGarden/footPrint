@@ -363,9 +363,9 @@ export function drawSolar(g: GlobePaintBag): void {
   ctx.fillStyle = '#7fdbff';
   ctx.font = `${Math.max(9, Math.round(R * 0.028))}px ui-monospace, monospace`;
   ctx.textAlign = 'center';
-  ctx.fillText('☾ 384e3 km', insetCx + 28, insetCy - 10);
-  ctx.fillText('60.3 R⊕ true', insetCx + 28, insetCy + 6);
-  ctx.fillText(`${phase.emoji} ${(phase.fraction * 100).toFixed(0)}%`, insetCx + 28, insetCy + 22);
+  ctx.fillText('☾ LUNA MIRROR', insetCx + 28, insetCy - 10);
+  ctx.fillText('☉→⊕→☾ · Ptolemy', insetCx + 28, insetCy + 6);
+  ctx.fillText(`${phase.emoji} ${(phase.fraction * 100).toFixed(0)}% · celestial`, insetCx + 28, insetCy + 22);
 
   // Legend strip
   const counts = moonCountByParent();

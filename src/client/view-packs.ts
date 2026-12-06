@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * View packs — Local · World-GIS · Globe — member swap + curated source enables.
+ * View packs — HyperLocal · Local · World-GIS · Globe — member swap + curated sources.
  */
 import type { Member } from './globe/constants.js';
-import { ZOOM_LOCAL_HOME } from './globe/zoom-bands.js';
+import { HOME } from './globe/constants.js';
+import { ZOOM_HYPER_LOCAL, ZOOM_LOCAL_HOME } from './globe/zoom-bands.js';
 import { catalogIdsForPack, GLOBE_PLATE_IDS, type ViewPackId } from './layer-catalog.js';
 
 export type { ViewPackId } from './layer-catalog.js';
@@ -36,6 +37,22 @@ const LOCAL_EXTRA = [
   'water-flow',
   'osm-buildings',
   'osm-water',
+  'satisfactory-cad',
+] as const;
+
+/** Property / parcel desk — private CAD allowed. */
+const HYPER_EXTRA = [
+  ...LOCAL_EXTRA,
+  'parcels',
+  'lansing-zoning',
+  'osm-fences',
+  'osm-power',
+  'usgs-elevation',
+  'fema-flood',
+  'lan-illuminate',
+  'lan1-inner-full',
+  'street-ground',
+  'gate-body',
 ] as const;
 
 const GLOBE_EXTRA = [
@@ -60,6 +77,12 @@ function uniq(ids: readonly string[]): string[] {
 }
 
 export const VIEW_PACKS: readonly ViewPackDef[] = [
+  {
+    id: 'hyperlocal',
+    label: 'Hyper',
+    member: 'mercator',
+    enable: uniq([...HYPER_EXTRA, ...catalogIdsForPack('hyperlocal')]),
+  },
   {
     id: 'local',
     label: 'Local',
@@ -109,7 +132,7 @@ export function getViewPack(id: ViewPackId): ViewPackDef | undefined {
 export function loadSavedViewPack(): ViewPackId | null {
   try {
     const v = localStorage.getItem(PACK_KEY);
-    if (v === 'local' || v === 'world' || v === 'globe') return v;
+    if (v === 'hyperlocal' || v === 'local' || v === 'world' || v === 'globe') return v;
   } catch {
     /* ignore */
   }
@@ -147,39 +170,65 @@ export function syncMemberChromeButtons(): void {
   }
 }
 
+function flyDesk(opts: {
+  name: string;
+  id?: string;
+  center: readonly [number, number];
+  zoom: number;
+  band: string;
+}): void {
+  window.dispatchEvent(
+    new CustomEvent('footprint:home-found', { detail: { name: opts.name, id: opts.id } }),
+  );
+  window.dispatchEvent(
+    new CustomEvent('footprint:fly-home', {
+      detail: {
+        center: opts.center,
+        zoom: opts.zoom,
+        name: opts.name,
+        band: opts.band,
+      },
+    }),
+  );
+  // After globe→map, Leaflet needs a second invalidate once layout paints
+  window.setTimeout(() => {
+    window.dispatchEvent(new CustomEvent('footprint:map-wake'));
+  }, 80);
+}
+
 /**
- * Apply pack: switch member, turn Private off (except Local keeps already-on private),
+ * Apply pack: switch member, turn Private off (except Local/Hyper keep desk private),
  * enable curated public sources that exist in the registry.
  */
 export async function applyViewPack(id: ViewPackId): Promise<number> {
   const pack = getViewPack(id);
   if (!pack) return 0;
 
+  // Always force member first — Local/Hyper were "dead" when stuck on globe stage
   memberApplier?.(pack.member);
 
-  // Local pack → mid-band zoom (BETWEEN city zoom-in & map projection) + MSU home
-  if (id === 'local' && typeof window !== 'undefined') {
-    window.dispatchEvent(
-      new CustomEvent('footprint:home-found', { detail: { name: 'MSU Campus', id: 'msu-campus' } }),
-    );
+  if (id === 'hyperlocal' && typeof window !== 'undefined') {
+    flyDesk({
+      name: 'HYPER LOCAL · property desk',
+      id: 'hyper-local-home',
+      center: [HOME.lat, HOME.lon],
+      zoom: ZOOM_HYPER_LOCAL,
+      band: 'hyperlocal',
+    });
+  } else if (id === 'local' && typeof window !== 'undefined') {
     const msu = findKnownLocation('msu-campus');
-    if (msu) {
-      window.dispatchEvent(
-        new CustomEvent('footprint:fly-home', {
-          detail: {
-            center: msu.center,
-            // LOCAL band — not city CAD (17) and not world projection
-            zoom: ZOOM_LOCAL_HOME,
-            name: msu.name,
-            band: 'local',
-          },
-        }),
-      );
-    }
+    flyDesk({
+      name: msu?.name ?? 'LOCAL · neighborhood',
+      id: msu?.id ?? 'local-home',
+      center: msu?.center ?? [HOME.lat, HOME.lon],
+      zoom: ZOOM_LOCAL_HOME,
+      band: 'local',
+    });
   }
 
   const available = getAllSources();
-  if (id !== 'local') {
+  const keepPrivate = id === 'local' || id === 'hyperlocal';
+  if (!keepPrivate) {
     for (const pid of PRIVATE_SOURCE_IDS) {
       if (available[pid]?.enabled) disableSource(pid);
     }
@@ -187,7 +236,8 @@ export async function applyViewPack(id: ViewPackId): Promise<number> {
 
   let n = 0;
   for (const sid of pack.enable) {
-    if (PRIVATE_SOURCE_IDS.includes(sid)) continue;
+    // HyperLocal may enable private desk layers; Local stays public-first
+    if (PRIVATE_SOURCE_IDS.includes(sid) && id !== 'hyperlocal') continue;
     if (!available[sid]) continue;
     if (!available[sid]!.enabled) {
       await enableSource(sid);

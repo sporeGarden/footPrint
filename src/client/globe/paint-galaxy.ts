@@ -17,6 +17,11 @@ import {
   type GalaxyTarget,
 } from './galaxy.js';
 import { ensureMwStars, mwStarCount, type MwNamedStar } from './mw-stars.js';
+import {
+  drawCrescentLimb,
+  drawLunaMirrorPin,
+  lunaMirrorState,
+} from './luna-mirror.js';
 import type { GlobePaintBag } from './paint-types.js';
 
 const FORESHORT = 0.9;
@@ -276,6 +281,35 @@ export function drawGalaxy(g: GlobePaintBag): void {
   ctx.ellipse(cx, cy, mwR, mwR * FORESHORT, 0, 0, Math.PI * 2);
   ctx.fill();
 
+  // ── LUNA CELESTIAL MIRROR — crescents counter-impose / align ──
+  // ☉→⊕→☾ · MW limb COUNTER-IMPOSES Luna lit · far rings ALIGN with lit
+  const mirror = lunaMirrorState(new Date());
+  const mwLimb = mirror.mwCrescentAngle + spin;
+  const uniLimb = mirror.universeAlignAngle + spin;
+  drawCrescentLimb(ctx, cx, cy, mwR, mwR * FORESHORT, mwLimb, {
+    color: 'rgba(232,240,255,0.9)',
+    width: 2.6,
+    span: Math.PI * 0.9,
+    label: '☾←MW CRESCENT',
+  });
+  const farR = mapLyRadius(GALAXY_OUTER_LY) * R * 0.95;
+  drawCrescentLimb(ctx, cx, cy, farR * 0.98, farR * FORESHORT * 0.98, uniLimb, {
+    color: 'rgba(255,107,138,0.55)',
+    width: 1.6,
+    span: Math.PI * 0.55,
+    label: 'UNIVERSE∥LUNA',
+  });
+  // Luna mirror pin near Sol nest (not Earth-scale — celestial mirror)
+  const nestR = mapLyRadius(OORT_OUTER_LY) * R * 0.95 * 0.35;
+  drawLunaMirrorPin(
+    ctx,
+    cx + nestR * 0.15,
+    cy - nestR * 0.55,
+    Math.max(5, R * 0.018),
+    mirror.phase.fraction,
+    `☾ MIRROR ${mirror.phase.emoji}`,
+  );
+
   // ── Oort Cloud — first shell after orrery (Sol nest → ice → MW) ──
   drawOortCloud(ctx, cx, cy, R, spin);
 
@@ -371,13 +405,17 @@ export function drawGalaxy(g: GlobePaintBag): void {
   ctx.font = 'bold 12px ui-monospace, monospace';
   ctx.textAlign = 'center';
   ctx.fillText(
-    `GALAXY · Oort Cloud → ${nStars.toLocaleString()} MW stars → Andromeda+`,
+    `GALAXY · Oort → ${nStars.toLocaleString()} MW · ☾ LUNA MIRROR`,
     cx,
     cy + R * FORESHORT + 28,
   );
   ctx.fillStyle = 'rgba(180,190,210,0.65)';
   ctx.font = '9px ui-monospace, monospace';
-  ctx.fillText('orrery-out → Oort → Milky Way · scroll-in → orrery', cx, cy + R * FORESHORT + 42);
+  ctx.fillText(
+    `MW crescent COUNTER-IMPOSES Luna ${mirror.phase.name} · far sky ALIGNS · sea lunar-distance = remote time`,
+    cx,
+    cy + R * FORESHORT + 42,
+  );
 
   lastPins = pinBuf;
 }

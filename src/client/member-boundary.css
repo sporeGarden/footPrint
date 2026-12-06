@@ -1,17 +1,10 @@
-/* Member boundaries — UNIFIED central sphere: GLOBE · ORRERY · GALAXY
-   Mini-map + flat FOV dock dissolved. Mercator remains desk escape (Local). */
+/* Member boundaries — TRIAD: MAP · GLOBE · ORRERY
+   One CENTER (stage) · two GUIDES (docks). Zoom swaps roles.
+   Galaxy = orrery seat outward. Local mercator = map center. */
 
-/* ── mercator (Local CAD only): map center · tiny globe corner ─ */
+/* ── mercator (MAP center): desk map · left globe GUIDE · right orrery GUIDE ─ */
 body.fp-member-mercator #globe-trackball {
-  /* corner — left (see globe-trackball.css) */
-}
-
-/* FOV dock dissolved — never a second stage */
-#mercator-fov-dock,
-body.fp-member-mercator #mercator-fov-dock.is-live,
-body.fp-member-solar #mercator-fov-dock.is-live,
-body.fp-member-galaxy #mercator-fov-dock.is-live {
-  display: none !important;
+  /* corner GUIDE — left (see globe-trackball.css) */
 }
 
 /* ── globe / orrery / galaxy: Leaflet map fully dissolved (data sync only) ─ */
@@ -161,11 +154,11 @@ body.fp-member-galaxy #globe-trackball {
 #fp-reality-lock .sky { color: #a8c8ff; }
 #fp-reality-lock .band { color: #e0a86a; }
 
-/* Sphere stage: reality HUD lower-LEFT (unified central globe/orrery/galaxy) */
+/* Sphere stage: reality HUD above left GUIDE dock */
 body.fp-member-globe #fp-reality-lock,
 body.fp-member-solar #fp-reality-lock,
 body.fp-member-galaxy #fp-reality-lock {
-  bottom: 16px;
+  bottom: 200px;
   left: 16px;
   max-width: min(360px, 42vw);
 }

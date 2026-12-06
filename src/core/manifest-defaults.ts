@@ -594,6 +594,24 @@ export function registerDefaultManifests(): void {
     expectedSources: ['satisfactory-cad', 'mercator-cad', 'street-ground'],
   });
   registerKnownLocation({
+    id: 'luna-celestial-mirror',
+    name: '☾ LUNA MIRROR · Greenwich remote time',
+    center: [51.4769, -0.0015],
+    zoom: 14,
+    description:
+      'Celestial mirror law — ☉→⊕→☾ (Ptolemy). MW crescent counter-imposes Luna. Sea lunar-distance = remote timekeeping before/beside chronometers.',
+    expectedSources: ['luna-celestial-mirror', 'solar-celestial-triad', 'human-ages'],
+  });
+  registerKnownLocation({
+    id: 'celestial-calendars',
+    name: 'ALMANAC · lunar · solar · celestial',
+    center: [51.4769, -0.0015],
+    zoom: 14,
+    description:
+      'Astral navigation almanac — lunar phases · tropical solar year · sidereal/zodiac calendars. Plan by stars and moon for all time.',
+    expectedSources: ['celestial-calendars', 'luna-celestial-mirror', 'zodiac-far-anchors'],
+  });
+  registerKnownLocation({
     id: 'kenshi-atlas',
     name: 'Kenshi Atlas · symbolic cities',
     center: [28.0, -20.0],

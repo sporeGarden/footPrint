@@ -181,8 +181,8 @@ const CONTROLS_HTML = `
 <ul>
   <li><b>?</b> or <b>H</b> — this controls guide</li>
   <li><b>L</b> — legend on / off</li>
-  <li><b>1</b> — Local pack · <b>2</b>/<b>O</b> World · <b>3</b> Globe</li>
-  <li>zoom continuum · <b>LOCAL → CITY → STATE</b> → world → globe → orrery</li>
+  <li><b>0</b> — HYPER LOCAL · <b>1</b> Local · <b>2</b>/<b>O</b> World · <b>3</b> Globe</li>
+  <li>zoom continuum · <b>HYPER → LOCAL → CITY → STATE</b> → world → globe → orrery</li>
   <li><b>4</b> — Orrery · <b>M</b> LUNA · <b>G</b> Ganymede/Kenshi · <b>R</b> Mars · <b>K</b> Skellig</li>
   <li><b>I</b> — illuminate LAN gates + IoT (private)</li>
   <li><b>B</b> — basemap cycle (satellite ↔ street)</li>
@@ -196,7 +196,7 @@ const CONTROLS_HTML = `
   <li><b>New / Save / Load</b> — projects (desktop persists under ~/.config/FootPrint)</li>
   <li><b>Grid / Snap / Measure</b> — CAD precision</li>
   <li><b>Guide</b> — first-run tutorial</li>
-  <li><b>Local / World / Globe</b> — view packs (member + layers)</li>
+  <li><b>Hyper / Local / World / Globe</b> — view packs (member + layers)</li>
   <li><b>Legend / Keys / OSINT / Pack</b> — Earth chrome + offline tile pack</li>
   <li><b>Y</b> — Yellowstone dive · colors → <i>Thermus aquaticus</i> → Taq polymerase</li>
   <li><b>N</b> (upper-left) — ONE NORTH · ★ Polaris far along N (MAP·GLOBE·ORRERY)</li>
@@ -387,6 +387,7 @@ export function initEarthChrome(map: L.Map): void {
       void applyViewPack(id).then((n) => toast(`${label} pack · ${String(n)} layers`));
     });
   };
+  bindPack('hyperlocal', 'HYPER LOCAL');
   bindPack('local', 'Local');
   bindPack('world', 'World');
   bindPack('globe', 'Globe');
@@ -434,6 +435,9 @@ export function initEarthChrome(map: L.Map): void {
     } else if (e.key === 'o' || e.key === 'O') {
       e.preventDefault();
       void enableDefaultOsintPack().then((n) => toast(`World pack · ${String(n)} layers on`));
+    } else if (e.key === '0' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      void applyViewPack('hyperlocal').then((n) => toast(`HYPER LOCAL · ${String(n)} layers`));
     } else if (e.key === '1' && !e.ctrlKey && !e.metaKey && !e.altKey) {
       e.preventDefault();
       void applyViewPack('local').then((n) => toast(`Local pack · ${String(n)} layers`));

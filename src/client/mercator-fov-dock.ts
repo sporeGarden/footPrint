@@ -1,21 +1,25 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * Right plate — MAP (city→state→world Mercator) · FLAT ORRERY / GALAXY rings.
- * Across from LEFT globe trackball (sphere Earth → orrery → intergalactic).
- * Flat rings = desk pedagogy; true stage lives on the LEFT sphere.
+ * TRIAD GUIDES — the two non-central faces of MAP · GLOBE · ORRERY.
+ *
+ *   #fp-triad-guide-a  (left / secondary)  · #mercator-fov-dock (right)
+ *   Click a guide → promote that face to CENTER.
+ *
+ * When MAP is center, left guide is the existing #globe-trackball (globe);
+ * right dock paints ORRERY. When GLOBE/ORRERY is center, both docks paint.
  */
 import type * as L from 'leaflet';
 import { LAND_FALLBACK } from './globe/land.js';
 import { mapAuRadius, orreryAt, ORRERY_PLANET_ORDER } from './globe/orrery.js';
-import { GALAXY_OUTER_LY, MW_EDGE_LY, OORT_OUTER_LY, mapLyRadius } from './globe/galaxy.js';
 import { applyMemberMode } from './view-packs.js';
-import {
-  bandLabel,
-  rightDockTitle,
-  zoomBand,
-  type ZoomBand,
-} from './globe/zoom-bands.js';
+import { zoomBand } from './globe/zoom-bands.js';
 import type { Member } from './globe/constants.js';
+import {
+  memberFromTriadFace,
+  triadFaceLabel,
+  triadRoles,
+  type TriadFace,
+} from './member-triad.js';
 import './mercator-fov-dock.css';
 
 const LAT_MAX = 85;
@@ -45,7 +49,6 @@ function drawMercatorMap(
   W: number,
   H: number,
   map: L.Map,
-  band: ZoomBand,
 ): void {
   ctx.fillStyle = '#070b14';
   ctx.fillRect(0, 0, W, H);
@@ -69,16 +72,6 @@ function drawMercatorMap(
   for (let lat = -60; lat <= 60; lat += 30) {
     const a = mercatorXY(-180, lat, W, H);
     const b = mercatorXY(180, lat, W, H);
-    ctx.beginPath();
-    ctx.moveTo(a.x, a.y);
-    ctx.lineTo(b.x, b.y);
-    ctx.stroke();
-  }
-  {
-    const a = mercatorXY(-180, 0, W, H);
-    const b = mercatorXY(180, 0, W, H);
-    ctx.strokeStyle = 'rgba(242,200,90,0.55)';
-    ctx.lineWidth = 1.2;
     ctx.beginPath();
     ctx.moveTo(a.x, a.y);
     ctx.lineTo(b.x, b.y);
@@ -130,25 +123,60 @@ function drawMercatorMap(
   ctx.moveTo(cp.x, cp.y - 5);
   ctx.lineTo(cp.x, cp.y + 5);
   ctx.stroke();
-  ctx.beginPath();
-  ctx.arc(cp.x, cp.y, 2.5, 0, Math.PI * 2);
-  ctx.fillStyle = '#f2c85a';
-  ctx.fill();
 
   ctx.fillStyle = 'rgba(242,200,90,0.85)';
   ctx.font = '8px ui-monospace, monospace';
   ctx.textAlign = 'left';
-  ctx.fillText(bandLabel(band), 6, 12);
+  ctx.fillText('GUIDE · MAP', 6, 12);
 }
 
-/** Flat concentric orrery — desk rings (NOT the true sphere; that is LEFT). */
+function drawFlatGlobe(ctx: CanvasRenderingContext2D, W: number, H: number): void {
+  ctx.fillStyle = '#060810';
+  ctx.fillRect(0, 0, W, H);
+  const cx = W / 2;
+  const cy = H / 2;
+  const R = Math.min(W, H) * 0.38;
+  const g = ctx.createRadialGradient(cx - R * 0.25, cy - R * 0.3, 2, cx, cy, R);
+  g.addColorStop(0, '#1a4a6e');
+  g.addColorStop(0.55, '#0d2840');
+  g.addColorStop(1, '#061018');
+  ctx.beginPath();
+  ctx.arc(cx, cy, R, 0, Math.PI * 2);
+  ctx.fillStyle = g;
+  ctx.fill();
+  ctx.strokeStyle = 'rgba(120,180,220,0.55)';
+  ctx.lineWidth = 1.5;
+  ctx.stroke();
+  // simple land silhouettes
+  ctx.fillStyle = 'rgba(90, 140, 110, 0.65)';
+  for (const ring of LAND_FALLBACK.slice(0, 8)) {
+    ctx.beginPath();
+    let started = false;
+    for (const [lon, lat] of ring) {
+      const φ = (lat * Math.PI) / 180;
+      const λ = (lon * Math.PI) / 180;
+      const x = cx + Math.cos(φ) * Math.sin(λ) * R * 0.92;
+      const y = cy - Math.sin(φ) * R * 0.92;
+      if (!started) {
+        ctx.moveTo(x, y);
+        started = true;
+      } else ctx.lineTo(x, y);
+    }
+    ctx.closePath();
+    ctx.fill();
+  }
+  ctx.fillStyle = 'rgba(120,180,220,0.9)';
+  ctx.font = '8px ui-monospace, monospace';
+  ctx.textAlign = 'center';
+  ctx.fillText('GUIDE · GLOBE', cx, H - 8);
+}
+
 function drawFlatOrrery(ctx: CanvasRenderingContext2D, W: number, H: number): void {
   ctx.fillStyle = '#060810';
   ctx.fillRect(0, 0, W, H);
   const cx = W / 2;
   const cy = H / 2 - 4;
   const R = Math.min(W, H) * 0.42;
-
   const bodies = orreryAt(new Date());
   const byId = new Map(bodies.map((b) => [b.id, b]));
 
@@ -161,13 +189,10 @@ function drawFlatOrrery(ctx: CanvasRenderingContext2D, W: number, H: number): vo
     ctx.lineWidth = 1;
     ctx.stroke();
   }
-
-  // Sun
   ctx.fillStyle = '#f5c542';
   ctx.beginPath();
   ctx.arc(cx, cy, 5, 0, Math.PI * 2);
   ctx.fill();
-
   for (const id of ORRERY_PLANET_ORDER) {
     const b = byId.get(id);
     if (!b) continue;
@@ -175,122 +200,146 @@ function drawFlatOrrery(ctx: CanvasRenderingContext2D, W: number, H: number): vo
     const rr = mapAuRadius(b.au, OUTER_AU) * R;
     const x = cx + Math.cos(ang) * rr;
     const y = cy + Math.sin(ang) * rr;
-    const rPin = id === 'jupiter' ? 3.5 : id === 'earth' ? 2.8 : 2.2;
     ctx.fillStyle = b.color;
     ctx.beginPath();
-    ctx.arc(x, y, rPin, 0, Math.PI * 2);
+    ctx.arc(x, y, id === 'earth' ? 2.8 : 2.2, 0, Math.PI * 2);
     ctx.fill();
   }
-
   ctx.fillStyle = 'rgba(224,168,106,0.9)';
   ctx.font = '8px ui-monospace, monospace';
   ctx.textAlign = 'center';
-  ctx.fillText('FLAT · desk rings', cx, H - 18);
-  ctx.fillStyle = 'rgba(180,190,210,0.7)';
-  ctx.fillText('sphere = LEFT', cx, H - 8);
+  ctx.fillText('GUIDE · ORRERY', cx, H - 8);
 }
 
-/** Flat log-ly galaxy plate — Andromeda + furthest rings (sphere = LEFT). */
-function drawFlatGalaxy(ctx: CanvasRenderingContext2D, W: number, H: number): void {
-  ctx.fillStyle = '#060810';
-  ctx.fillRect(0, 0, W, H);
-  const cx = W / 2;
-  const cy = H / 2 - 4;
-  const R = Math.min(W, H) * 0.42;
-
-  const rings: { ly: number; color: string }[] = [
-    { ly: OORT_OUTER_LY, color: 'rgba(190,220,255,0.55)' },
-    { ly: MW_EDGE_LY, color: 'rgba(255,200,120,0.5)' },
-    { ly: 2_540_000, color: 'rgba(232,240,255,0.45)' },
-    { ly: 53_000_000, color: 'rgba(195,155,211,0.4)' },
-    { ly: 13_400_000_000, color: 'rgba(255,107,138,0.4)' },
-    { ly: GALAXY_OUTER_LY, color: 'rgba(245,246,250,0.35)' },
-  ];
-  for (const ring of rings) {
-    const rr = mapLyRadius(ring.ly) * R;
-    ctx.beginPath();
-    ctx.arc(cx, cy, rr, 0, Math.PI * 2);
-    ctx.strokeStyle = ring.color;
-    ctx.lineWidth = ring.ly === OORT_OUTER_LY || ring.ly === MW_EDGE_LY ? 1.4 : 1;
-    ctx.stroke();
-  }
-
-  // Sol nest
-  ctx.fillStyle = '#f2c85a';
-  ctx.beginPath();
-  ctx.arc(cx, cy, 4, 0, Math.PI * 2);
-  ctx.fill();
-
-  // Oort ice pepper
-  const oR = mapLyRadius(OORT_OUTER_LY) * R;
-  for (let i = 0; i < 24; i++) {
-    const a = (i / 24) * Math.PI * 2;
-    const rr = oR * (0.55 + (i % 4) * 0.1);
-    ctx.fillStyle = 'rgba(200,230,255,0.55)';
-    ctx.fillRect(cx + Math.cos(a) * rr - 0.5, cy + Math.sin(a) * rr - 0.5, 1.2, 1.2);
-  }
-
-  // MW star pepper (flat desk)
-  for (let i = 0; i < 40; i++) {
-    const a = (i / 40) * Math.PI * 2;
-    const rr = mapLyRadius(800 + i * 2200) * R * (0.5 + (i % 5) * 0.1);
-    ctx.fillStyle = 'rgba(240,230,210,0.55)';
-    ctx.fillRect(cx + Math.cos(a) * rr - 0.5, cy + Math.sin(a) * rr - 0.5, 1.2, 1.2);
-  }
-
-  // Andromeda pin
-  const aR = mapLyRadius(2_540_000) * R;
-  ctx.fillStyle = '#e8f0ff';
-  ctx.beginPath();
-  ctx.arc(cx + aR * 0.7, cy - aR * 0.2, 3.5, 0, Math.PI * 2);
-  ctx.fill();
-
-  // furthest pin
-  const fR = mapLyRadius(13_400_000_000) * R;
-  ctx.fillStyle = '#ff6b8a';
-  ctx.beginPath();
-  ctx.arc(cx - fR * 0.55, cy + fR * 0.15, 2.5, 0, Math.PI * 2);
-  ctx.fill();
-
-  ctx.fillStyle = 'rgba(232,240,255,0.9)';
-  ctx.font = '8px ui-monospace, monospace';
-  ctx.textAlign = 'center';
-  ctx.fillText('FLAT · MW+log-ly', cx, H - 18);
-  ctx.fillStyle = 'rgba(180,190,210,0.7)';
-  ctx.fillText('galaxy = LEFT', cx, H - 8);
+function paintFace(
+  ctx: CanvasRenderingContext2D,
+  W: number,
+  H: number,
+  face: TriadFace,
+  map: L.Map,
+): void {
+  if (face === 'map') drawMercatorMap(ctx, W, H, map);
+  else if (face === 'globe') drawFlatGlobe(ctx, W, H);
+  else drawFlatOrrery(ctx, W, H);
 }
 
-export function initMercatorFovDock(map: L.Map): void {
-  let dock = document.getElementById('mercator-fov-dock');
+function ensureDock(
+  id: string,
+  className: string,
+  title: string,
+): { dock: HTMLElement; canvas: HTMLCanvasElement; label: HTMLElement } {
+  let dock = document.getElementById(id);
   if (!dock) {
     dock = document.createElement('div');
-    dock.id = 'mercator-fov-dock';
-    dock.title =
-      'dissolved · unified CENTRAL globe · orrery · galaxy (Local pack = mercator desk)';
+    dock.id = id;
+    dock.className = className;
     const label = document.createElement('div');
     label.className = 'mercator-fov-label';
-    label.textContent = 'MAP · WORLD';
+    label.textContent = title;
     const canvas = document.createElement('canvas');
-    canvas.setAttribute('aria-label', 'Mercator map / flat orrery / galaxy plate');
+    canvas.setAttribute('aria-label', title);
     dock.appendChild(canvas);
     dock.appendChild(label);
     document.body.appendChild(dock);
   }
-
   const canvas = dock.querySelector('canvas');
-  const labelEl = dock.querySelector('.mercator-fov-label');
-  if (!(canvas instanceof HTMLCanvasElement)) return;
+  const label = dock.querySelector('.mercator-fov-label');
+  if (!(canvas instanceof HTMLCanvasElement) || !(label instanceof HTMLElement)) {
+    throw new Error(`triad guide ${id} missing canvas/label`);
+  }
+  return { dock, canvas, label };
+}
 
-  // Dissolved — keep node for compatibility; never paint or activate.
-  dock.classList.remove('is-live');
-  if (labelEl) labelEl.textContent = 'DISSOLVED · CENTRAL SPHERE';
-  void canvas;
-  void map;
-  void currentMember;
-  void zoomBand;
-  void rightDockTitle;
-  void drawFlatGalaxy;
-  void drawFlatOrrery;
-  void drawMercatorMap;
-  void applyMemberMode;
+function resizePaint(
+  canvas: HTMLCanvasElement,
+  face: TriadFace,
+  map: L.Map,
+): void {
+  const rect = canvas.parentElement?.getBoundingClientRect();
+  const cssW = Math.max(80, Math.round(rect?.width ?? 168));
+  const cssH = Math.max(80, Math.round(rect?.height ?? 132));
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  canvas.width = Math.round(cssW * dpr);
+  canvas.height = Math.round(cssH * dpr);
+  canvas.style.width = `${cssW}px`;
+  canvas.style.height = `${cssH}px`;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  paintFace(ctx, cssW, cssH, face, map);
+}
+
+export function initMercatorFovDock(map: L.Map): void {
+  const right = ensureDock(
+    'mercator-fov-dock',
+    'fp-triad-guide fp-triad-guide-right',
+    'GUIDE',
+  );
+  const left = ensureDock(
+    'fp-triad-guide-a',
+    'fp-triad-guide fp-triad-guide-left',
+    'GUIDE',
+  );
+
+  function promote(face: TriadFace): void {
+    applyMemberMode(memberFromTriadFace(face));
+  }
+
+  right.dock.addEventListener('click', () => {
+    const face = right.dock.dataset['face'] as TriadFace | undefined;
+    if (face) promote(face);
+  });
+  left.dock.addEventListener('click', () => {
+    const face = left.dock.dataset['face'] as TriadFace | undefined;
+    if (face) promote(face);
+  });
+
+  function sync(): void {
+    const member = currentMember();
+    const roles = triadRoles(member);
+    const [g0, g1] = roles.guides;
+
+    // Right dock always paints first guide that isn't the live globe-trackball
+    // Map center → trackball is globe guide → right = orrery (g1 if g0=globe)
+    // Globe/orrery center → left dock active for one guide, right for the other
+    const mapIsCenter = roles.center === 'map';
+
+    document.body.classList.toggle('fp-triad-map-center', mapIsCenter);
+    document.body.classList.toggle('fp-triad-sphere-center', !mapIsCenter);
+    document.body.dataset['triadCenter'] = roles.center;
+    document.body.dataset['triadGuides'] = roles.guides.join('+');
+
+    if (mapIsCenter) {
+      // Left guide = live #globe-trackball; hide secondary left dock
+      left.dock.classList.remove('is-live');
+      const rightFace: TriadFace = g0 === 'globe' ? g1 : g0;
+      right.dock.dataset['face'] = rightFace;
+      right.label.textContent = `GUIDE · ${triadFaceLabel(rightFace)}`;
+      right.dock.title = `Click → ${rightFace} becomes CENTER · ${roles.center} stays with ${roles.guides.join('+')} guides`;
+      right.dock.classList.add('is-live');
+      resizePaint(right.canvas, rightFace, map);
+    } else {
+      // Both docks live: g0 left, g1 right
+      left.dock.dataset['face'] = g0;
+      right.dock.dataset['face'] = g1;
+      left.label.textContent = `GUIDE · ${triadFaceLabel(g0)}`;
+      right.label.textContent = `GUIDE · ${triadFaceLabel(g1)}`;
+      left.dock.title = `Click → promote ${g0} to CENTER`;
+      right.dock.title = `Click → promote ${g1} to CENTER`;
+      left.dock.classList.add('is-live');
+      right.dock.classList.add('is-live');
+      resizePaint(left.canvas, g0, map);
+      resizePaint(right.canvas, g1, map);
+    }
+
+    void zoomBand(map.getZoom(), member);
+  }
+
+  map.on('move zoom moveend zoomend', sync);
+  window.addEventListener('resize', sync);
+  // Member class changes — observe body classList
+  const mo = new MutationObserver(sync);
+  mo.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  sync();
+  window.setInterval(sync, 4000); // orrery planets drift
 }

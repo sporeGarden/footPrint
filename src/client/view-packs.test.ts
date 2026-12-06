@@ -16,8 +16,9 @@ describe('view-packs', () => {
     vi.clearAllMocks();
   });
 
-  it('defines local world globe packs with members', () => {
-    expect(VIEW_PACKS.map((p) => p.id)).toEqual(['local', 'world', 'globe']);
+  it('defines hyperlocal local world globe packs with members', () => {
+    expect(VIEW_PACKS.map((p) => p.id)).toEqual(['hyperlocal', 'local', 'world', 'globe']);
+    expect(getViewPack('hyperlocal')?.member).toBe('mercator');
     expect(getViewPack('local')?.member).toBe('mercator');
     expect(getViewPack('world')?.member).toBe('globe'); // unified central sphere
     expect(getViewPack('globe')?.member).toBe('globe');

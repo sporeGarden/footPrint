@@ -1,12 +1,12 @@
-/* DISSOLVED — unified central globe · orrery · galaxy owns the stage.
-   Dock kept in DOM for escape-hatch code paths; never shown. */
-#mercator-fov-dock {
-  display: none !important;
+/* TRIAD GUIDES — MAP · GLOBE · ORRERY
+   One face is CENTER (stage). These docks are the other two GUIDES.
+   Click a guide → promote it to center (zoom continuum also swaps). */
+
+.fp-triad-guide,
+#mercator-fov-dock,
+#fp-triad-guide-a {
+  display: none;
   position: fixed;
-  right: 16px;
-  bottom: 48px;
-  width: 168px;
-  height: 132px;
   z-index: 1400;
   pointer-events: auto;
   user-select: none;
@@ -16,32 +16,72 @@
   background: rgba(6, 10, 18, 0.92);
   overflow: hidden;
   cursor: pointer;
+  width: 168px;
+  height: 132px;
 }
-#mercator-fov-dock.is-live {
+
+.fp-triad-guide.is-live,
+#mercator-fov-dock.is-live,
+#fp-triad-guide-a.is-live {
   display: block;
 }
-/* When Leaflet mini-map owns the right corner (globe band), hide canvas dock */
-body.fp-member-globe #mercator-fov-dock {
+
+/* RIGHT guide */
+.fp-triad-guide-right,
+#mercator-fov-dock {
+  right: 16px;
+  bottom: 48px;
+  left: auto;
+}
+
+/* LEFT secondary guide (when sphere is center — map/globe corner docks) */
+.fp-triad-guide-left,
+#fp-triad-guide-a {
+  left: 16px;
+  bottom: 48px;
+  right: auto;
+  border-color: #7fdbff;
+}
+
+/* Map center: only right guide (left = live globe-trackball) */
+body.fp-triad-map-center #fp-triad-guide-a {
   display: none !important;
 }
-body.fp-member-solar #mercator-fov-dock.is-live {
-  display: block !important;
+
+/* Sphere center: lift left guide above reality lock, clear trackball chrome */
+body.fp-triad-sphere-center #fp-triad-guide-a.is-live {
+  display: block;
+  bottom: 48px;
+  left: 16px;
+}
+
+body.fp-member-solar #mercator-fov-dock.is-live,
+body.fp-member-galaxy #mercator-fov-dock.is-live,
+body.fp-member-globe #mercator-fov-dock.is-live {
+  display: block;
   width: 168px;
-  height: 168px;
+  height: 148px;
+}
+
+body.fp-member-solar #mercator-fov-dock {
   border-color: #e0a86a;
 }
-body.fp-member-galaxy #mercator-fov-dock.is-live {
-  display: block !important;
-  width: 168px;
-  height: 168px;
+body.fp-member-galaxy #mercator-fov-dock {
   border-color: #e8f0ff;
 }
-#mercator-fov-dock canvas {
+body.fp-member-globe #mercator-fov-dock {
+  border-color: #58a6ff;
+}
+
+.fp-triad-guide canvas,
+#mercator-fov-dock canvas,
+#fp-triad-guide-a canvas {
   display: block;
   width: 100%;
   height: 100%;
 }
-#mercator-fov-dock .mercator-fov-label {
+
+.mercator-fov-label {
   position: absolute;
   left: 0;
   right: 0;
@@ -56,27 +96,43 @@ body.fp-member-galaxy #mercator-fov-dock.is-live {
   background: linear-gradient(transparent, rgba(6, 10, 16, 0.92));
   pointer-events: none;
 }
+
 body.fp-member-solar #mercator-fov-dock .mercator-fov-label {
   color: #e0a86a;
 }
 body.fp-member-galaxy #mercator-fov-dock .mercator-fov-label {
   color: #e8f0ff;
 }
-#mercator-fov-dock:hover {
+#fp-triad-guide-a .mercator-fov-label {
+  color: #7fdbff;
+}
+
+.fp-triad-guide:hover,
+#mercator-fov-dock:hover,
+#fp-triad-guide-a:hover {
   border-color: #ffe08a;
   box-shadow: 0 8px 32px rgba(242, 200, 90, 0.35);
 }
 
 @media (max-width: 720px) {
+  .fp-triad-guide,
   #mercator-fov-dock,
+  #fp-triad-guide-a,
   body.fp-member-solar #mercator-fov-dock.is-live,
-  body.fp-member-galaxy #mercator-fov-dock.is-live {
+  body.fp-member-galaxy #mercator-fov-dock.is-live,
+  body.fp-member-globe #mercator-fov-dock.is-live {
     width: 112px;
     height: 112px;
+  }
+  #mercator-fov-dock {
     right: 10px;
     bottom: 36px;
   }
-  #mercator-fov-dock .mercator-fov-label {
+  #fp-triad-guide-a {
+    left: 10px;
+    bottom: 36px;
+  }
+  .mercator-fov-label {
     font-size: 7px;
   }
 }

@@ -20,7 +20,7 @@ export const CATALOG_FOLDER_ORDER = [
 
 export type CatalogFolder = (typeof CATALOG_FOLDER_ORDER)[number];
 export type LayerSurface = 'leaflet' | 'globe';
-export type ViewPackId = 'local' | 'world' | 'globe';
+export type ViewPackId = 'hyperlocal' | 'local' | 'world' | 'globe';
 
 export type CatalogEntry = {
   readonly id: string;
@@ -44,6 +44,8 @@ export const TRI_WEB_SOURCE_IDS = [
   'eurasia-deeptime',
   'mercator-cad',
   'satisfactory-cad',
+  'luna-celestial-mirror',
+  'celestial-calendars',
   'cosmos-tri',
   'hydrothermal-earth',
   'antarctica-south-pole',
@@ -329,6 +331,20 @@ const ENTRIES: readonly CatalogEntry[] = [
     packs: ['local', 'world'],
   },
   {
+    id: 'luna-celestial-mirror',
+    folder: 'OSINT',
+    label: '☾ LUNA MIRROR · sea remote time',
+    surfaces: ['leaflet', 'globe'],
+    packs: ['world', 'globe'],
+  },
+  {
+    id: 'celestial-calendars',
+    folder: 'OSINT',
+    label: 'ALMANAC · lunar · solar · celestial',
+    surfaces: ['leaflet', 'globe'],
+    packs: ['world', 'globe'],
+  },
+  {
     id: 'eurasia-deeptime',
     folder: 'OSINT',
     label: 'Eurasia deeptime',
@@ -510,6 +526,12 @@ export function catalogFolderFor(id: string): CatalogFolder | undefined {
 }
 
 export function catalogIdsForPack(pack: ViewPackId): string[] {
+  // Hyper local inherits local desk plates + any explicit hyperlocal tags
+  if (pack === 'hyperlocal') {
+    return ENTRIES.filter(
+      (e) => e.packs?.includes('hyperlocal') || e.packs?.includes('local'),
+    ).map((e) => e.id);
+  }
   return ENTRIES.filter((e) => e.packs?.includes(pack)).map((e) => e.id);
 }
 

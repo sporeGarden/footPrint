@@ -28,6 +28,8 @@ describe('earth-chrome defaults', () => {
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('live-rivers');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('one-water-cycle');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('satisfactory-cad');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('luna-celestial-mirror');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('celestial-calendars');
   });
 
   it('reports browser online flag', () => {

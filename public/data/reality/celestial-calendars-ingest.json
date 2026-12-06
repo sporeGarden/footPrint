@@ -1,0 +1,12 @@
+{
+  "ts": "2026-12-06T17:30:33Z",
+  "wave": "celestial-calendars-almanac",
+  "out": "public/data/reality/celestial-calendars.geojson",
+  "features": 36,
+  "families": {
+    "solar": 11,
+    "lunar": 15,
+    "celestial": 9
+  },
+  "law": "astral nav + moon phases + solar year = almanac for all time"
+}
