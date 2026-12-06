@@ -179,12 +179,21 @@ Source: https://protokarya.github.io/sporePrint/cogen/three-modalities/ (coGen �
 Plates: `data/learner-phase-three-modalities.json` · intake bone · `reality/three-modalities.geojson` · FootPrint source `three-modalities`.
 Law: P-side 0/1/null complete · NP intent unobservable · no fourth real axis.
 
+## Cycle 15 — unify · fossilize · dedup · solar-moons SPLIT (2026-12-06)
+
+| Peel | Result |
+|------|--------|
+| Canon | **sporeGarden/footPrint** law in `CANONICAL.md` + `footprint-canonical.json` |
+| Fossil | `wave182_footprint_unify_dedup/` — Gaia/HUD `*footprint*` dual plates |
+| Dedup | live duals → **pointer stubs** to sporeGarden (no dual-edit) |
+| Learner | Three Modalities plate + source registered |
+| SPLIT | `solar-moons.ts` 1820 → types(32) · inner(613) · saturn(604) · ice(531) · barrel(68) |
+| Health | cycle **15** |
+
 ## Next redox waves (queued)
 
 | Wave | Kind | Target |
 |------|------|--------|
-| **15** | LEARN | drink Three Modalities through study/masticate + Hyper/Local observe |
-| **15b** | SPLIT | `solar-moons.ts` 1820 → ≤1000 modules |
 | **16** | PY split→TS/rs | `ingest-wikipedia-deep-well.py` · `refresh-lan1-mountains.py` |
 | **17** | PY IN_BAND | ingest stack top-down (was-is-now → …) as rustscript/TS evidence |
 | **18** | HUD mega | peel `gaia-globe-core.js` (5050) into ≤1000 TS chunks → petal |

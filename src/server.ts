@@ -197,7 +197,7 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
         timestamp: Date.now(),
         nucleus: {
           composition: 'footprint_composition',
-          cycle: 14,
+          cycle: 15,
           cas: `${CAS_HINT}/health`,
           footprintPing: `${CAS_HINT}/footprint/ping`,
           nucleusDogfood: `${CAS_HINT}/nucleus/dogfood`,

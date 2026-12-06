@@ -1,11 +1,12 @@
 {
-  "cycle": 14,
-  "at": "2026-12-06T17:50:00Z",
+  "cycle": 15,
+  "at": "2026-12-06T18:05:00Z",
   "law": "JS jelly→TS/rustscript evidence→.rs UniBin truth",
-  "fossil": ["wave180_jelly_crush", "wave181_old_eon_hud"],
+  "canonical": "https://github.com/sporeGarden/footPrint",
+  "fossil": ["wave180_jelly_crush", "wave181_old_eon_hud", "wave182_footprint_unify_dedup"],
   "hudDualsRemaining": 0,
+  "solarMoonsSplit": ["solar-moon-types", "solar-moons-inner", "solar-moons-saturn", "solar-moons-ice", "solar-moons"],
   "spa": "petaltongue:8096",
   "express": "api-peel+petal-proxy-only",
-  "floaters": "meteor-showers+bright-NEOs",
-  "note": "cycle 14 redox MORE · meteorology/offline/CAS Result · floaters · old-eon fossil"
+  "note": "cycle 15 unify+fossilize+dedup · solar-moons ≤1000 · three-modalities learner"
 }
