@@ -2,7 +2,9 @@
 /**
  * Globe land plates — eaten maps, Pangaea morph, equator mirror, tri-web load.
  */
+import { isOk } from '@protokarya/rustscript';
 import { getAndersonPerm } from '../anderson-perm.js';
+import { fetchJson, fetchJsonFirst } from '../sources/json-fetch.js';
 import { globeWikiClassesAllowed, knnCellDeg } from '../wiki-null-perm.js';
 import { MAX_ARCS } from './constants.js';
 
@@ -49,58 +51,43 @@ export type PlateSeam = {
 /** Load lithosphere seams for globe outer face (plate tectonics). */
 export async function loadGlobePlateSeams(): Promise<PlateSeam[]> {
   const urls = ['/data/reality/lithosphere.json', '/footprint/data/reality/lithosphere.json'];
-  for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as {
-        plates?: { name?: string; type?: string; coords?: [number, number][] }[];
-        type_colors?: Record<string, string>;
-      };
-      const seams: PlateSeam[] = [];
-      for (const pl of d.plates ?? []) {
-        const coords = pl.coords;
-        if (!coords || coords.length < 2) continue;
-        const kind = pl.type ?? 'plate';
-        const color =
-          d.type_colors?.[kind] ??
-          (kind === 'subduction'
-            ? '#f85149'
-            : kind === 'transform'
-              ? '#d29922'
-              : kind === 'divergence'
-                ? '#3fb950'
-                : '#58a6ff');
-        seams.push({
-          pts: coords.map((c) => [c[0], c[1]] as [number, number]),
-          color,
-          weight: kind === 'subduction' ? 2.4 : 1.6,
-          name: pl.name ?? 'plate',
-          kind,
-        });
-      }
-      if (seams.length) return seams;
-    } catch {
-      /* next */
-    }
+  const res = await fetchJsonFirst<{
+    plates?: { name?: string; type?: string; coords?: [number, number][] }[];
+    type_colors?: Record<string, string>;
+  }>(urls);
+  if (!isOk(res)) return [];
+  const d = res.value;
+  const seams: PlateSeam[] = [];
+  for (const pl of d.plates ?? []) {
+    const coords = pl.coords;
+    if (!coords || coords.length < 2) continue;
+    const kind = pl.type ?? 'plate';
+    const color =
+      d.type_colors?.[kind] ??
+      (kind === 'subduction'
+        ? '#f85149'
+        : kind === 'transform'
+          ? '#d29922'
+          : kind === 'divergence'
+            ? '#3fb950'
+            : '#58a6ff');
+    seams.push({
+      pts: coords.map((c) => [c[0], c[1]] as [number, number]),
+      color,
+      weight: kind === 'subduction' ? 2.4 : 1.6,
+      name: pl.name ?? 'plate',
+      kind,
+    });
   }
-  return [];
+  return seams;
 }
 
 /** Eat maps → rebuild land. WHEN Ma slides toward Pangaea (any when). */
 export async function loadGlobeLand(): Promise<GlobeLandPlate | null> {
   const urls = ['/data/reality/globe-land.json', '/footprint/data/reality/globe-land.json'];
-  for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GlobeLandPlate;
-      if (d?.now_rings?.length) return d;
-    } catch {
-      /* next */
-    }
-  }
-  return null;
+  const res = await fetchJsonFirst<GlobeLandPlate>(urls);
+  if (!isOk(res)) return null;
+  return res.value.now_rings?.length ? res.value : null;
 }
 
 export type HydroRing = {
@@ -125,17 +112,10 @@ export async function loadGlobeHydrosphere(): Promise<GlobeHydrosphere | null> {
     '/data/reality/hydrosphere-globe.json',
     '/footprint/data/reality/hydrosphere-globe.json',
   ];
-  for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GlobeHydrosphere;
-      if (d?.lakes?.length || d?.ice_sheets?.length || d?.reefs?.length) return d;
-    } catch {
-      /* next */
-    }
-  }
-  return null;
+  const res = await fetchJsonFirst<GlobeHydrosphere>(urls);
+  if (!isOk(res)) return null;
+  const d = res.value;
+  return d.lakes?.length || d.ice_sheets?.length || d.reefs?.length ? d : null;
 }
 
 export type BiomeRing = {
@@ -156,17 +136,10 @@ export async function loadGlobeBiomes(): Promise<GlobeBiomes | null> {
     '/data/reality/biomes-desert-tundra.json',
     '/footprint/data/reality/biomes-desert-tundra.json',
   ];
-  for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GlobeBiomes;
-      if (d?.deserts?.length || d?.tundras?.length) return d;
-    } catch {
-      /* next */
-    }
-  }
-  return null;
+  const res = await fetchJsonFirst<GlobeBiomes>(urls);
+  if (!isOk(res)) return null;
+  const d = res.value;
+  return d.deserts?.length || d.tundras?.length ? d : null;
 }
 
 /** Plate-tectonic morph: translate toward Pangaea block + mild Euler twist. */
@@ -282,11 +255,10 @@ export async function loadTriWeb(): Promise<{ arcs: Arc[]; pins: GlobePin[] }> {
   const seenPin = new Set<string>();
 
   for (const url of urls) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      for (const f of d.features ?? []) {
+    const res = await fetchJson<GeoJSON.FeatureCollection>(url);
+    if (!isOk(res)) continue;
+    const d = res.value;
+    for (const f of d.features ?? []) {
         const g = f.geometry;
         if (!g) continue;
         const p = (f.properties ?? {}) as Record<string, unknown>;
@@ -481,9 +453,6 @@ export async function loadTriWeb(): Promise<{ arcs: Arc[]; pins: GlobePin[] }> {
           if (arcs.length >= MAX_ARCS) break;
         }
       }
-    } catch {
-      /* next plate */
-    }
   }
   return { arcs, pins };
 }

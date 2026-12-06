@@ -95,7 +95,6 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
     next();
   });
 
-  const clientDir = join(root, 'dist', 'client');
   const publicDir = join(root, 'public');
   const desktopDir = join(root, 'desktop');
 
@@ -116,8 +115,7 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
     void sendDesktopShell('shell-tri.html', res);
   });
 
-  // Cycle 11: SPA truth = petalTongue :8096. Express keeps public plates + API peel.
-  // Asset GETs proxy to petal first; local dist/client is degraded husk only.
+  // Cycle 12: petalTongue is SPA truth — Express serves plates + API only (no client husk).
   app.use('/footprint', express.static(publicDir));
   app.use(express.static(publicDir));
 
@@ -128,9 +126,6 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
   registerProjectRoutes(app, projectsDir, neuralApi);
   registerProxyRoutes(app, cacheDir);
   registerPetalSpaProxy(app);
-  // Degraded husk if petalTongue SPA is down
-  app.use('/footprint', express.static(clientDir));
-  app.use(express.static(clientDir));
 
   app.get(`${AGENT_PATH}/status`, (_req: Request, res: Response) => {
     const state = getShadowState();
@@ -202,16 +197,17 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
         timestamp: Date.now(),
         nucleus: {
           composition: 'footprint_composition',
-          cycle: 11,
+          cycle: 12,
           cas: `${CAS_HINT}/health`,
           footprintPing: `${CAS_HINT}/footprint/ping`,
           nucleusDogfood: `${CAS_HINT}/nucleus/dogfood`,
           petalSpa: `${petalSpaOrigin()}/footprint/`,
           petalSpaAlive: petalUp,
-          expressRole: 'api-peel+petal-proxy-husk',
+          expressRole: 'api-peel+petal-proxy-only',
+          clientHusk: 'crushed',
           expressPeel: EXPRESS_PEEL,
           primalBinsPresent: listPresentPrimalBins(),
-          law: 'JS jelly→TS/rustscript evidence→.rs UniBin truth · crush Express fetch when songBird alive',
+          law: 'JS jelly→TS/rustscript evidence→.rs UniBin truth · petal owns SPA · songBird owns /ext',
         },
       });
     });
@@ -221,9 +217,12 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
   registerEyesHttp(app);
   registerIntelligenceRoutes(app, join(root, 'data'));
 
+  // No Express SPA catch-all — petalTongue or 503
   app.get('{*path}', (_req: Request, res: Response) => {
-    res.sendFile(join(root, 'dist', 'client', 'index.html'), (err) => {
-      if (err) res.sendFile(join(root, 'index.html'));
+    res.status(503).json({
+      error: 'SPA crushed off Express — drink petalTongue',
+      petalSpa: `${petalSpaOrigin()}/footprint/`,
+      hint: 'systemctl --user start footprint-petal.service',
     });
   });
 

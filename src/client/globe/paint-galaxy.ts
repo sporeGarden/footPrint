@@ -17,6 +17,8 @@ import {
   type GalaxyTarget,
 } from './galaxy.js';
 import { ensureMwStars, mwStarCount, type MwNamedStar } from './mw-stars.js';
+import { isOk } from '@protokarya/rustscript';
+import { fetchJsonFirst } from '../sources/json-fetch.js';
 import {
   drawCrescentLimb,
   drawLunaMirrorPin,
@@ -46,18 +48,11 @@ export function lastGalaxyPins(): ReadonlyMap<string, { x: number; y: number; r:
 async function loadTargets(): Promise<GalaxyTarget[]> {
   if (cached) return cached;
   const out: GalaxyTarget[] = [SOL_TARGET];
-  for (const url of LOCAL) {
-    try {
-      const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) continue;
-      const d = (await r.json()) as GeoJSON.FeatureCollection;
-      for (const f of d.features ?? []) {
-        const t = targetFromFeature(f);
-        if (t) out.push(t);
-      }
-      if (out.length > 1) break;
-    } catch {
-      /* next */
+  const res = await fetchJsonFirst<GeoJSON.FeatureCollection>(LOCAL);
+  if (isOk(res)) {
+    for (const f of res.value.features ?? []) {
+      const t = targetFromFeature(f);
+      if (t) out.push(t);
     }
   }
   cached = out;

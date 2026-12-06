@@ -1,12 +1,17 @@
 {
-  "cycle": 11,
-  "at": "2026-12-06T17:39:50Z",
+  "cycle": 12,
+  "at": "2026-12-06T17:41:15Z",
   "law": "JS jelly\u2192TS/rustscript evidence\u2192.rs UniBin truth",
   "spa": "petaltongue:8096",
-  "express": "api-peel+petal-proxy-husk:3002",
-  "ext": "songbird-only-when-alive",
-  "songbird_dechunk": "native",
-  "http_body": "json_object",
-  "ext_drawbridge": "songbird",
-  "note": "cycle 11 EXECUTE \u2014 petalTongue owns SPA \u00b7 Express fetch crushed when songBird up"
+  "express": "api-peel+petal-proxy-only:3002",
+  "clientHusk": "crushed",
+  "ext": "songbird-only-default",
+  "hudCrush": [
+    "stereo-chiasm",
+    "ouroboros",
+    "globe-lithosphere",
+    "organism-pi-body",
+    "nestgate-hud-bridge"
+  ],
+  "note": "cycle 12 EXECUTE MORE \u2014 petal owns SPA \u00b7 Result evidence \u00b7 HUD dual jelly quarantined"
 }

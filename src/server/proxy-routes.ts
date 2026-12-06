@@ -130,11 +130,13 @@ export function registerProxyRoutes(app: Express, cacheDir: string): void {
         res.json(bridged);
         return;
       }
-      // Cycle 11 crush: when songBird is alive, never fall through to Express fetch jelly
-      if (songbirdUp || process.env['FOOTPRINT_EXPRESS_PROXY_FALLBACK'] === '0') {
+      // Cycle 12: Express fetch crushed by default. Opt-in only FOOTPRINT_EXPRESS_PROXY_FALLBACK=1
+      if (songbirdUp || process.env['FOOTPRINT_EXPRESS_PROXY_FALLBACK'] !== '1') {
         res.status(502).json({
           error: 'songBird drawbridge miss — Express fetch crushed',
-          detail: songbirdUp ? 'http.get returned no JSON object body' : 'FOOTPRINT_EXPRESS_PROXY_FALLBACK=0',
+          detail: songbirdUp
+            ? 'http.get returned no JSON object body'
+            : 'set FOOTPRINT_EXPRESS_PROXY_FALLBACK=1 to re-enable jelly',
         } satisfies ErrorResponse);
         return;
       }
@@ -190,10 +192,12 @@ export function registerProxyRoutes(app: Express, cacheDir: string): void {
         res.json(bridged);
         return;
       }
-      if (songbirdUp || process.env['FOOTPRINT_EXPRESS_PROXY_FALLBACK'] === '0') {
+      if (songbirdUp || process.env['FOOTPRINT_EXPRESS_PROXY_FALLBACK'] !== '1') {
         res.status(502).json({
           error: 'songBird drawbridge miss — Express fetch crushed',
-          detail: songbirdUp ? 'http.post returned no JSON object body' : 'FOOTPRINT_EXPRESS_PROXY_FALLBACK=0',
+          detail: songbirdUp
+            ? 'http.post returned no JSON object body'
+            : 'set FOOTPRINT_EXPRESS_PROXY_FALLBACK=1 to re-enable jelly',
         } satisfies ErrorResponse);
         return;
       }

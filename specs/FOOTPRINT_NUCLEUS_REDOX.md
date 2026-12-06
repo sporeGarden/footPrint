@@ -1,6 +1,6 @@
 # FootPrint × NUCLEUS redox — dogfood the nucleus
 
-**Date**: 2026-12-06 · **Cycle**: 11 (petal SPA truth · songBird-only /ext · Express husk) · **Law**: ≤1000 lines / module
+**Date**: 2026-12-06 · **Cycle**: 12 (petal-only SPA · Result evidence · HUD jelly crush) · **Law**: ≤1000 lines / module
 
 ## Law
 
@@ -71,10 +71,20 @@
 | Coverage jelly | crushed (gitignored husks deleted) |
 | Hyper/Local | still live on SPA |
 
-## Next peel (cycle 12)
+## Cycle 12 — EXECUTE MORE (2026-12-06)
+
+| Peel | Result |
+|------|--------|
+| Express client husk | **crushed** — no `dist/client` static · catch-all → 503 JSON |
+| `/ext` fallback | **opt-in only** `FOOTPRINT_EXPRESS_PROXY_FALLBACK=1` |
+| api.ts | rustscript **Result** helpers (`proxyGetResult` · project *Result) |
+| globe land/galaxy/reality | raw `fetch` → `fetchJson` / `fetchJsonFirst` |
+| HUD senses | stereo + ouroboros → `redox/emitted/` |
+| HUD root duals | 5 files quarantined → `static/js/crushed/jelly/` |
+
+## Next peel (cycle 13)
 
 1. pluto absorb when `.100` wakes
-2. Drop Express static husk entirely once petal+proxy proven WAN
+2. Point chipmunk.html at emitted · crush remaining chipmunk root duals
 3. Optional: riboCipher-clear for FootPrint→songBird
-4. Crush HUD `:8094` /opt/Gaia/static jelly next (436 JS)
-5. More floaters (meteor showers / bright NEOs) as live jitter cadence
+4. More floaters (meteor showers / bright NEOs) as live jitter cadence

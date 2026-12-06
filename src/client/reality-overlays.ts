@@ -3,9 +3,11 @@
  * Reality seed overlays — colorLock + BR + deep anchors from public/data/reality/.
  * Live sun/moon azimuth rays from BR. Shown when Southgate (or realitySeed) is open.
  */
+import { isOk } from '@protokarya/rustscript';
 import * as L from 'leaflet';
 import type { ProjectFile } from '../types/project.js';
 import { destinationPoint, moonAltAz, sunAltAz } from './astro.js';
+import { fetchJson } from './sources/json-fetch.js';
 
 const REALITY_BASE = `${(import.meta as ImportMeta & { env: { BASE_URL: string } }).env.BASE_URL}data/reality`;
 const SKY_RAY_KM = 5;
@@ -137,11 +139,9 @@ export async function applyRealityOverlays(map: L.Map, project: ProjectFile, fil
   group = L.layerGroup().addTo(map);
 
   let seed: RealitySeed | null = null;
-  try {
-    const r = await fetch(`${REALITY_BASE}/gis-reality-seed.json`, { cache: 'no-store' });
-    if (r.ok) seed = (await r.json()) as RealitySeed;
-  } catch {
-    seed = null;
+  {
+    const res = await fetchJson<RealitySeed>(`${REALITY_BASE}/gis-reality-seed.json`);
+    if (isOk(res)) seed = res.value;
   }
 
   // Prefer project-embedded realitySeed (Kevin re-anchor) when present
@@ -202,10 +202,10 @@ export async function applyRealityOverlays(map: L.Map, project: ProjectFile, fil
   }
 
   // Deep anchors — markers only (world scale); do not refit map
-  try {
-    const r = await fetch(`${REALITY_BASE}/gis-deep-anchors.json`, { cache: 'no-store' });
-    if (r.ok) {
-      const deep = (await r.json()) as DeepAnchorsFile;
+  {
+    const deepRes = await fetchJson<DeepAnchorsFile>(`${REALITY_BASE}/gis-deep-anchors.json`);
+    if (isOk(deepRes)) {
+      const deep = deepRes.value;
       const anchors = [...(deep.deep_anchors ?? [])];
       if (deep.local_park_anchor) anchors.unshift(deep.local_park_anchor);
       for (const a of anchors) {
@@ -224,8 +224,6 @@ export async function applyRealityOverlays(map: L.Map, project: ProjectFile, fil
           .addTo(group);
       }
     }
-  } catch {
-    // optional plate
   }
 
   // Live sun / moon azimuth rays from BR
