@@ -38,6 +38,7 @@ import { registerIntelligenceRoutes } from './server/intelligence.js';
 import { registerCasRoutes } from './server/cas-routes.js';
 import { registerProjectRoutes } from './server/project-routes.js';
 import { registerProxyRoutes } from './server/proxy-routes.js';
+import { petalSpaAlive, petalSpaOrigin, registerPetalSpaProxy } from './server/petal-spa-proxy.js';
 import { EXPRESS_PEEL, listPresentPrimalBins } from './primal-bins.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -115,10 +116,10 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
     void sendDesktopShell('shell-tri.html', res);
   });
 
-  app.use('/footprint', express.static(clientDir));
+  // Cycle 11: SPA truth = petalTongue :8096. Express keeps public plates + API peel.
+  // Asset GETs proxy to petal first; local dist/client is degraded husk only.
   app.use('/footprint', express.static(publicDir));
   app.use(express.static(publicDir));
-  app.use(express.static(clientDir));
 
   await mkdir(projectsDir, { recursive: true });
   await mkdir(cacheDir, { recursive: true });
@@ -126,6 +127,10 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
   const neuralApi = registerCasRoutes(app);
   registerProjectRoutes(app, projectsDir, neuralApi);
   registerProxyRoutes(app, cacheDir);
+  registerPetalSpaProxy(app);
+  // Degraded husk if petalTongue SPA is down
+  app.use('/footprint', express.static(clientDir));
+  app.use(express.static(clientDir));
 
   app.get(`${AGENT_PATH}/status`, (_req: Request, res: Response) => {
     const state = getShadowState();
@@ -188,22 +193,27 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
   });
 
   app.get(HEALTH_PATH, (_req: Request, res: Response) => {
-    res.json({
-      status: 'ok',
-      version: APP_VERSION,
-      uptime: Math.floor(process.uptime()),
-      agentConnected: isBrowserConnected(),
-      timestamp: Date.now(),
-      nucleus: {
-        composition: 'footprint_composition',
-        cas: `${CAS_HINT}/health`,
-        footprintPing: `${CAS_HINT}/footprint/ping`,
-        nucleusDogfood: `${CAS_HINT}/nucleus/dogfood`,
-        petalSpa: 'http://127.0.0.1:8096/',
-        expressPeel: EXPRESS_PEEL,
-        primalBinsPresent: listPresentPrimalBins(),
-        law: 'JS→TS/RustScript evidence · truth is .rs UniBin plasmidBin',
-      },
+    void petalSpaAlive().then((petalUp) => {
+      res.json({
+        status: 'ok',
+        version: APP_VERSION,
+        uptime: Math.floor(process.uptime()),
+        agentConnected: isBrowserConnected(),
+        timestamp: Date.now(),
+        nucleus: {
+          composition: 'footprint_composition',
+          cycle: 11,
+          cas: `${CAS_HINT}/health`,
+          footprintPing: `${CAS_HINT}/footprint/ping`,
+          nucleusDogfood: `${CAS_HINT}/nucleus/dogfood`,
+          petalSpa: `${petalSpaOrigin()}/footprint/`,
+          petalSpaAlive: petalUp,
+          expressRole: 'api-peel+petal-proxy-husk',
+          expressPeel: EXPRESS_PEEL,
+          primalBinsPresent: listPresentPrimalBins(),
+          law: 'JS jelly→TS/rustscript evidence→.rs UniBin truth · crush Express fetch when songBird alive',
+        },
+      });
     });
   });
 

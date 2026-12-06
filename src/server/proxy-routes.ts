@@ -121,12 +121,21 @@ export function registerProxyRoutes(app: Express, cacheDir: string): void {
         res.json(cached);
         return;
       }
+      const songbirdUp = Boolean(resolvePrimalSocket('songbird'));
       const bridged = await viaSongbird('http.get', targetUrl);
       if (bridged !== null && typeof bridged === 'object') {
         await setCache(key, bridged);
         res.set('X-Cache', 'MISS');
         res.set('X-Drawbridge', 'songbird');
         res.json(bridged);
+        return;
+      }
+      // Cycle 11 crush: when songBird is alive, never fall through to Express fetch jelly
+      if (songbirdUp || process.env['FOOTPRINT_EXPRESS_PROXY_FALLBACK'] === '0') {
+        res.status(502).json({
+          error: 'songBird drawbridge miss — Express fetch crushed',
+          detail: songbirdUp ? 'http.get returned no JSON object body' : 'FOOTPRINT_EXPRESS_PROXY_FALLBACK=0',
+        } satisfies ErrorResponse);
         return;
       }
       const resp = await fetch(targetUrl, { headers: { 'User-Agent': USER_AGENT } });
@@ -144,7 +153,7 @@ export function registerProxyRoutes(app: Express, cacheDir: string): void {
       const data: unknown = await resp.json();
       await setCache(key, data);
       res.set('X-Cache', 'MISS');
-      res.set('X-Drawbridge', 'express');
+      res.set('X-Drawbridge', 'express-fallback');
       res.json(data);
     } catch (err: unknown) {
       const message = err instanceof Error ? err.message : 'Unknown error';
@@ -172,12 +181,20 @@ export function registerProxyRoutes(app: Express, cacheDir: string): void {
         res.json(cached);
         return;
       }
+      const songbirdUp = Boolean(resolvePrimalSocket('songbird'));
       const bridged = await viaSongbird('http.post', targetUrl, body);
       if (bridged !== null && typeof bridged === 'object') {
         await setCache(key, bridged);
         res.set('X-Cache', 'MISS');
         res.set('X-Drawbridge', 'songbird');
         res.json(bridged);
+        return;
+      }
+      if (songbirdUp || process.env['FOOTPRINT_EXPRESS_PROXY_FALLBACK'] === '0') {
+        res.status(502).json({
+          error: 'songBird drawbridge miss — Express fetch crushed',
+          detail: songbirdUp ? 'http.post returned no JSON object body' : 'FOOTPRINT_EXPRESS_PROXY_FALLBACK=0',
+        } satisfies ErrorResponse);
         return;
       }
       const resp = await fetch(targetUrl, {
@@ -202,7 +219,7 @@ export function registerProxyRoutes(app: Express, cacheDir: string): void {
       const data: unknown = await resp.json();
       await setCache(key, data);
       res.set('X-Cache', 'MISS');
-      res.set('X-Drawbridge', 'express');
+      res.set('X-Drawbridge', 'express-fallback');
       res.json(data);
     } catch (err: unknown) {
       const message = err instanceof Error ? err.message : 'Unknown error';

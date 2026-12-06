@@ -1,12 +1,14 @@
 # FootPrint × NUCLEUS redox — dogfood the nucleus
 
-**Date**: 2026-12-04 · **Cycle**: 9 (object body · dechunk · Result · unit) · **Law**: ≤1000 lines / module
+**Date**: 2026-12-06 · **Cycle**: 11 (petal SPA truth · songBird-only /ext · Express husk) · **Law**: ≤1000 lines / module
 
 ## Law
 
+- **Jelly**: JS — rapid scaffold only · crush upward
 - **Evidence**: TypeScript + `@protokarya/rustscript`
-- **Truth**: Rust `.rs` UniBins (`plasmidBin`)
+- **Truth**: Rust `.rs` UniBins (`plasmidBin`) · petalTongue / nestGate / songBird
 - **Zero app JS** · bones in fossilRecord wave179
+- **Compression chain**: JS jelly → TS/rustscript → Rust primals
 
 ## Cycle 8→9 deltas
 
@@ -58,9 +60,21 @@
 | Layer | `earth-was-is-now` · default OSINT chrome |
 | Plate | `earth-was-is-now.geojson` (~2636 feats) + `-plate.json` |
 
-## Next peel (cycle 11)
+## Cycle 11 — EXECUTE jelly crush (2026-12-06)
+
+| Peel | Result |
+|------|--------|
+| SPA truth | **petalTongue** `:8096` (`footprint-petal.service` · `--spa --static-only`) |
+| Express role | **API peel + petal proxy husk** — `X-FootPrint-SPA: petaltongue` |
+| `/ext` | songBird alive → **no Express fetch fallback** (502 drawbridge miss) |
+| Client API | `meta[name=footprint-api]` when drinking petal direct |
+| Coverage jelly | crushed (gitignored husks deleted) |
+| Hyper/Local | still live on SPA |
+
+## Next peel (cycle 12)
 
 1. pluto absorb when `.100` wakes
-2. Peel more Express CAS/proxy surface → nestGate / songBird only
+2. Drop Express static husk entirely once petal+proxy proven WAN
 3. Optional: riboCipher-clear for FootPrint→songBird
-4. More floaters (meteor showers / bright NEOs) as live jitter cadence
+4. Crush HUD `:8094` /opt/Gaia/static jelly next (436 JS)
+5. More floaters (meteor showers / bright NEOs) as live jitter cadence

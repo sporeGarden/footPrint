@@ -24,5 +24,12 @@ mkdir -p "$DOC/footprint/data/reality"
 cp -a "$ROOT/public/data/reality/." "$DOC/footprint/data/reality/" 2>/dev/null || true
 printf '%s\n' '<!DOCTYPE html><meta http-equiv="refresh" content="0;url=/footprint/"><a href="/footprint/">FootPrint</a>' >"$DOC/index.html"
 
+# Direct petal drink (:8096) talks to Express API peel on :3002
+API_ORIGIN="${FOOTPRINT_API_ORIGIN:-http://127.0.0.1:3002}"
+if [[ -f "$DOC/footprint/index.html" ]] && ! grep -q 'name="footprint-api"' "$DOC/footprint/index.html"; then
+  sed -i "s|<head>|<head>\n  <meta name=\"footprint-api\" content=\"${API_ORIGIN}\" />|" "$DOC/footprint/index.html"
+fi
+
 echo "petalTongue → FootPrint SPA  http://127.0.0.1:${PORT}/footprint/"
-exec "$PT" --family-id gaia-pi-footprint web --bind "127.0.0.1:${PORT}" --docroot "$DOC" --spa
+echo "  API peel (meta) → ${API_ORIGIN}"
+exec "$PT" --family-id gaia-pi-footprint web --bind "127.0.0.1:${PORT}" --docroot "$DOC" --spa --static-only --allowed-origins '*'
