@@ -1,6 +1,6 @@
 # FootPrint × NUCLEUS redox — dogfood the nucleus
 
-**Date**: 2026-12-06 · **Cycle**: 12 (petal-only SPA · Result evidence · HUD jelly crush) · **Law**: ≤1000 lines / module
+**Date**: 2026-12-06 · **Cycle**: 13 (fossilize · dedup · Result redox) · **Law**: ≤1000 lines / module
 
 ## Law
 
@@ -82,9 +82,18 @@
 | HUD senses | stereo + ouroboros → `redox/emitted/` |
 | HUD root duals | 5 files quarantined → `static/js/crushed/jelly/` |
 
-## Next peel (cycle 13)
+## Cycle 13 — fossilize · dedup · redox MORE (2026-12-06)
+
+| Peel | Result |
+|------|--------|
+| Fossil | `fossilRecord/wave180_jelly_crush/` — root duals + prior crush quarantine |
+| Dedup | **0** remaining `/static/js` ↔ `emitted/` duals |
+| chipmunk/gis | pointed at `redox/emitted/` |
+| nestgate-cas · nucleus-dogfood · weather · offline | rustscript **Result** |
+
+## Next peel (cycle 14)
 
 1. pluto absorb when `.100` wakes
-2. Point chipmunk.html at emitted · crush remaining chipmunk root duals
-3. Optional: riboCipher-clear for FootPrint→songBird
+2. Optional: riboCipher-clear for FootPrint→songBird
+3. Fossil `index-old-eon.html` drinkers or point them too
 4. More floaters (meteor showers / bright NEOs) as live jitter cadence

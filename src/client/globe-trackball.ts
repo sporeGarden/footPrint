@@ -13,7 +13,9 @@ import { bandHint, leftDockTitle, zoomBand } from './globe/zoom-bands.js';
 import { triadLawLine, triadRoles, triadZoomHint } from './member-triad.js';
 import { lunaMirrorState } from './globe/luna-mirror.js';
 import { almanacHudLine } from './globe/celestial-calendars.js';
+import { isOk } from '@protokarya/rustscript';
 import { highlightViewPackButtons, loadSavedViewPack } from './view-packs.js';
+import { fetchJsonFirst } from './sources/json-fetch.js';
 import {
   loadGlobeBiomes,
   loadGlobeHydrosphere,
@@ -265,36 +267,29 @@ export function initGlobeTrackball(map: L.Map): void {
       '/data/lansing-br-weather.json',
       '/footprint/data/lansing-br-weather.json',
     ];
-    for (const u of urls) {
-      try {
-        const r = await fetch(u, { cache: 'no-store' });
-        if (!r.ok) continue;
-        const j = (await r.json()) as {
-          hud?: { line?: string };
-          open_meteo?: {
-            weather?: string;
-            temp_c?: number;
-            cloud_pct?: number;
-            wind_kmh?: number;
-            precip_mm?: number;
-          };
-        };
-        if (j.hud?.line) {
-          weatherLine = j.hud.line;
-          updateRealityLock();
-          return;
-        }
-        const m = j.open_meteo;
-        if (m) {
-          weatherLine =
-            `wx ${m.weather ?? '?'} · ${m.temp_c ?? '?'}°C · cloud ${m.cloud_pct ?? '?'}%` +
-            ` · wind ${m.wind_kmh ?? '?'} km/h · rain ${m.precip_mm ?? 0} mm`;
-          updateRealityLock();
-          return;
-        }
-      } catch {
-        /* try next */
-      }
+    const res = await fetchJsonFirst<{
+      hud?: { line?: string };
+      open_meteo?: {
+        weather?: string;
+        temp_c?: number;
+        cloud_pct?: number;
+        wind_kmh?: number;
+        precip_mm?: number;
+      };
+    }>(urls);
+    if (!isOk(res)) return;
+    const j = res.value;
+    if (j.hud?.line) {
+      weatherLine = j.hud.line;
+      updateRealityLock();
+      return;
+    }
+    const m = j.open_meteo;
+    if (m) {
+      weatherLine =
+        `wx ${m.weather ?? '?'} · ${m.temp_c ?? '?'}°C · cloud ${m.cloud_pct ?? '?'}%` +
+        ` · wind ${m.wind_kmh ?? '?'} km/h · rain ${m.precip_mm ?? 0} mm`;
+      updateRealityLock();
     }
   }
 

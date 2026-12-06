@@ -3,9 +3,11 @@
  * Dogfood NUCLEUS — probe petalTongue + nestGate + composition plate.
  * FootPrint is a protist; petalTongue is the render primal.
  */
+import { isOk } from '@protokarya/rustscript';
 import { CAS_PATH } from '../constants.js';
 import { HOME } from './globe/constants.js';
 import { isPetalTongueConnected, rpcCall, rpcNotify } from './petal-tongue.js';
+import { fetchJson } from './sources/json-fetch.js';
 
 export type NucleusDogfoodReport = {
   petalConnected: boolean;
@@ -51,27 +53,12 @@ export async function probeNucleusRender(
   const serveHint =
     'petaltongue web --bind 127.0.0.1:8096 --docroot protists/footPrint/dist/client --spa';
   const petalConnected = isPetalTongueConnected();
-  let casOk: boolean | null = null;
-  let nestgateFootprint: unknown = null;
-  let nucleusPlate: unknown = null;
-  try {
-    const ch = await fetch(`${CAS_PATH}/health`, { cache: 'no-store' });
-    casOk = ch.ok;
-  } catch {
-    casOk = false;
-  }
-  try {
-    const fp = await fetch(`${CAS_PATH}/footprint/ping`, { cache: 'no-store' });
-    if (fp.ok) nestgateFootprint = await fp.json();
-  } catch {
-    nestgateFootprint = null;
-  }
-  try {
-    const plate = await fetch(`${CAS_PATH}/nucleus/dogfood`, { cache: 'no-store' });
-    if (plate.ok) nucleusPlate = await plate.json();
-  } catch {
-    nucleusPlate = null;
-  }
+  const healthRes = await fetchJson<{ status?: string }>(`${CAS_PATH}/health`);
+  const casOk: boolean | null = isOk(healthRes);
+  const fpRes = await fetchJson<unknown>(`${CAS_PATH}/footprint/ping`);
+  const nestgateFootprint: unknown = isOk(fpRes) ? fpRes.value : null;
+  const plateRes = await fetchJson<unknown>(`${CAS_PATH}/nucleus/dogfood`);
+  const nucleusPlate: unknown = isOk(plateRes) ? plateRes.value : null;
 
   const plateNote =
     nucleusPlate && typeof nucleusPlate === 'object' && 'note' in nucleusPlate

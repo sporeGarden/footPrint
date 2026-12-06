@@ -2,7 +2,9 @@
 /**
  * Client: pack home geode tiles + swap basemap to local pack when offline/packed.
  */
+import { isOk } from '@protokarya/rustscript';
 import * as L from 'leaflet';
+import { fetchJson } from './sources/json-fetch.js';
 
 type OfflineStatus = {
   packing: boolean;
@@ -16,9 +18,14 @@ let packedLayers: { satellite: L.TileLayer; street: L.TileLayer } | null = null;
 let pollTimer: number | null = null;
 
 async function fetchStatus(): Promise<OfflineStatus> {
-  const r = await fetch('/api/offline/status', { cache: 'no-store' });
-  if (!r.ok) return { packing: false, packed: false, progress: { done: 0, total: 0, layer: '' }, manifest: null };
-  return (await r.json()) as OfflineStatus;
+  const empty: OfflineStatus = {
+    packing: false,
+    packed: false,
+    progress: { done: 0, total: 0, layer: '' },
+    manifest: null,
+  };
+  const res = await fetchJson<OfflineStatus>('/api/offline/status');
+  return isOk(res) ? res.value : empty;
 }
 
 function toast(msg: string): void {

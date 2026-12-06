@@ -1,17 +1,13 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * CAS (Content-Addressed Storage) client.
- *
- * Provides content-addressed project persistence. Projects are stored by their
- * BLAKE3 hash, enabling deduplication, integrity verification, and distributed
- * retrieval.
- *
- * The CAS layer is additive — projects saved locally are also pushed to CAS for
- * integrity and distribution. Loading can fall back to either source.
+ * CAS client — rustscript Result evidence; throws only at legacy edges.
  */
-
+import type { Result } from '@protokarya/rustscript';
+import { Ok, Err, isOk } from '@protokarya/rustscript';
 import type { ProjectFile } from '../types/project.js';
 import { CAS_PATH, CAS_FAMILY } from '../constants.js';
+
+export type CasError = { readonly path: string; readonly reason: string };
 
 export interface CasStoreResult {
   readonly hash: string;
@@ -29,48 +25,75 @@ export interface CasListResult {
   readonly hashes: readonly CasHashEntry[];
 }
 
-/**
- * Store a project in CAS. Returns the content hash.
- * The project is stored content-addressed — same content = same hash.
- */
-export async function casStoreProject(project: ProjectFile): Promise<CasStoreResult> {
-  const payload = JSON.stringify(project);
-  const resp = await fetch(`${CAS_PATH}/store`, {
-    method: 'PUT',
-    headers: {
-      'Content-Type': 'application/json',
-      'X-CAS-Family': CAS_FAMILY,
-    },
-    body: payload,
-  });
-  if (!resp.ok) throw new Error(`CAS store failed: ${resp.status}`);
-  return (await resp.json()) as CasStoreResult;
+function unwrapOrThrow<T>(res: Result<T, CasError>, label: string): T {
+  if (isOk(res)) return res.value;
+  throw new Error(`${label}: ${res.error.reason} (${res.error.path})`);
 }
 
-/**
- * Fetch a decoded project by its content hash from CAS.
- */
-export async function casFetchProject(hash: string): Promise<ProjectFile> {
-  const resp = await fetch(`${CAS_PATH}/fetch/${encodeURIComponent(hash)}`);
-  if (!resp.ok) throw new Error(`CAS fetch failed: ${resp.status}`);
-  return (await resp.json()) as ProjectFile;
-}
-
-/**
- * List all content hashes in the footPrint CAS family.
- */
-export async function casListProjects(): Promise<CasListResult> {
-  const resp = await fetch(`${CAS_PATH}/index/${encodeURIComponent(CAS_FAMILY)}`);
-  if (!resp.ok) throw new Error(`CAS index failed: ${resp.status}`);
-  return (await resp.json()) as CasListResult;
-}
-
-/**
- * Check if CAS is reachable. Returns false when the storage backend is unavailable.
- */
-export async function casHealthCheck(): Promise<boolean> {
+/** Store a project in CAS. Returns the content hash. */
+export async function casStoreProjectResult(
+  project: ProjectFile,
+): Promise<Result<CasStoreResult, CasError>> {
+  const path = `${CAS_PATH}/store`;
   try {
-    const resp = await fetch(`${CAS_PATH}/health`, { method: 'GET' });
+    const resp = await fetch(path, {
+      method: 'PUT',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-CAS-Family': CAS_FAMILY,
+      },
+      body: JSON.stringify(project),
+    });
+    if (!resp.ok) return Err({ path, reason: `store ${String(resp.status)}` });
+    return Ok((await resp.json()) as CasStoreResult);
+  } catch (e: unknown) {
+    return Err({ path, reason: e instanceof Error ? e.message : 'fetch failed' });
+  }
+}
+
+export async function casStoreProject(project: ProjectFile): Promise<CasStoreResult> {
+  return unwrapOrThrow(await casStoreProjectResult(project), 'CAS store');
+}
+
+/** Fetch a decoded project by content hash. */
+export async function casFetchProjectResult(
+  hash: string,
+): Promise<Result<ProjectFile, CasError>> {
+  const path = `${CAS_PATH}/fetch/${encodeURIComponent(hash)}`;
+  try {
+    const resp = await fetch(path);
+    if (!resp.ok) return Err({ path, reason: `fetch ${String(resp.status)}` });
+    return Ok((await resp.json()) as ProjectFile);
+  } catch (e: unknown) {
+    return Err({ path, reason: e instanceof Error ? e.message : 'fetch failed' });
+  }
+}
+
+export async function casFetchProject(hash: string): Promise<ProjectFile> {
+  return unwrapOrThrow(await casFetchProjectResult(hash), 'CAS fetch');
+}
+
+/** List all content hashes in the footPrint CAS family. */
+export async function casListProjectsResult(): Promise<Result<CasListResult, CasError>> {
+  const path = `${CAS_PATH}/index/${encodeURIComponent(CAS_FAMILY)}`;
+  try {
+    const resp = await fetch(path);
+    if (!resp.ok) return Err({ path, reason: `index ${String(resp.status)}` });
+    return Ok((await resp.json()) as CasListResult);
+  } catch (e: unknown) {
+    return Err({ path, reason: e instanceof Error ? e.message : 'fetch failed' });
+  }
+}
+
+export async function casListProjects(): Promise<CasListResult> {
+  return unwrapOrThrow(await casListProjectsResult(), 'CAS index');
+}
+
+/** Check if CAS is reachable. */
+export async function casHealthCheck(): Promise<boolean> {
+  const path = `${CAS_PATH}/health`;
+  try {
+    const resp = await fetch(path, { method: 'GET' });
     return resp.ok;
   } catch {
     return false;
