@@ -1,38 +1,37 @@
-/* Member boundaries — LEFT globe trackball · RIGHT map / flat orrery */
+/* Member boundaries — UNIFIED central sphere: GLOBE · ORRERY · GALAXY
+   Mini-map + flat FOV dock dissolved. Mercator remains desk escape (Local). */
 
-/* ── mercator: map = FootPrint center · globe trackball = bottom LEFT ─ */
+/* ── mercator (Local CAD only): map center · tiny globe corner ─ */
 body.fp-member-mercator #globe-trackball {
   /* corner — left (see globe-trackball.css) */
 }
 
-/* Right overview plate while on map (city/state/world) */
-body.fp-member-mercator #mercator-fov-dock.is-live {
-  display: block;
+/* FOV dock dissolved — never a second stage */
+#mercator-fov-dock,
+body.fp-member-mercator #mercator-fov-dock.is-live,
+body.fp-member-solar #mercator-fov-dock.is-live,
+body.fp-member-galaxy #mercator-fov-dock.is-live {
+  display: none !important;
 }
 
-/* ── globe: full-stage sphere · Leaflet MAP mini = bottom RIGHT ─ */
+/* ── globe / orrery / galaxy: Leaflet map fully dissolved (data sync only) ─ */
 body.fp-member-globe #map,
 body.fp-member-solar #map,
 body.fp-member-galaxy #map {
   position: fixed !important;
-  left: auto;
-  right: 16px;
-  bottom: 48px;
-  width: 132px !important;
-  height: 132px !important;
-  max-width: 132px;
-  max-height: 132px;
-  border-radius: 10px; /* map plate — not a sphere */
-  overflow: hidden;
-  z-index: 1400;
-  border: 2px solid #f2c85a;
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
+  left: -9999px !important;
+  top: -9999px !important;
+  width: 2px !important;
+  height: 2px !important;
+  max-width: 2px;
+  max-height: 2px;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  z-index: 0 !important;
   margin: 0 !important;
-}
-/* Solar: Leaflet yields the right corner to FLAT orrery canvas */
-body.fp-member-solar #map,
-body.fp-member-galaxy #map {
-  display: none !important;
 }
 body.fp-member-globe #map .leaflet-control-container,
 body.fp-member-solar #map .leaflet-control-container,
@@ -162,7 +161,7 @@ body.fp-member-galaxy #globe-trackball {
 #fp-reality-lock .sky { color: #a8c8ff; }
 #fp-reality-lock .band { color: #e0a86a; }
 
-/* Globe stage: reality HUD above lower-LEFT (sphere owns stage; map is RIGHT) */
+/* Sphere stage: reality HUD lower-LEFT (unified central globe/orrery/galaxy) */
 body.fp-member-globe #fp-reality-lock,
 body.fp-member-solar #fp-reality-lock,
 body.fp-member-galaxy #fp-reality-lock {
@@ -181,14 +180,4 @@ body.fp-member-galaxy #status-bar {
   position: relative;
 }
 
-@media (max-width: 720px) {
-  body.fp-member-globe #map,
-  body.fp-member-solar #map,
-  body.fp-member-galaxy #map {
-    width: 96px !important;
-    height: 96px !important;
-    right: 10px;
-    left: auto;
-    bottom: 36px;
-  }
-}
+/* map already dissolved off-stage — no mini corner on mobile */

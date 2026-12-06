@@ -1,15 +1,12 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
- * Shared zoom continuum — left 3D trackball · right 2D map/orrery plate.
+ * Shared zoom continuum — UNIFIED central sphere (mini map/FOV dissolved).
  *
  *   LOCAL → CITY → STATE → world → globe → orrery → galaxy
  *   (in) ←———————— zoom ———————————————————————→ (out)
  *
- * LOCAL first (home / neighborhood desk), then CITY metro, then STATE region,
- * then WORLD · GLOBE · ORRERY · GALAXY (Oort Cloud → Milky Way → Andromeda+).
- *
- * Left  = sphere (Earth → orrery → Oort/MW → intergalactic)
- * Right = flat   (LOCAL/CITY/STATE/WORLD Mercator → flat orrery/galaxy)
+ * Central = Earth globe → orrery → Oort/MW → intergalactic.
+ * Local pack = mercator desk escape only (key 1).
  */
 import type { Member } from './constants.js';
 import { MERCATOR_FLOOR } from './constants.js';

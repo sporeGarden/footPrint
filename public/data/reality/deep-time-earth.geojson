@@ -1,0 +1,5294 @@
+{
+  "type": "FeatureCollection",
+  "name": "deep-time-earth",
+  "properties": {
+    "kind": "deep-time-earth",
+    "ts": "2026-12-06T13:38:30Z",
+    "identity": "gaia@home",
+    "principle": "Deep time \u00b7 Chicxulub Gulf impact \u00b7 extinctions \u00b7 ice \u00b7 dinos \u00b7 Pangaea \u00b7 plates",
+    "featured": {
+      "name": "Chicxulub",
+      "where": "Gulf of Mexico / Yucat\u00e1n",
+      "lon": -89.516,
+      "lat": 21.4,
+      "age_ma": 66,
+      "role": "K\u2013Pg extinction bolide \u00b7 end of non-avian dinosaurs"
+    },
+    "families": [
+      "impacts",
+      "comets",
+      "asteroids",
+      "extinctions",
+      "ice-ages",
+      "dinosaurs",
+      "pangaea",
+      "tectonics"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.516,
+          21.4
+        ]
+      },
+      "properties": {
+        "id": "impact:chicxulub",
+        "kind": "impact-crater",
+        "name": "Chicxulub",
+        "label": "GULF OF MEXICO \u00b7 K\u2013Pg bolide",
+        "featured": true,
+        "where": "Yucat\u00e1n Peninsula / Gulf of Mexico",
+        "age_ma": 66.0,
+        "diameter_km": 150,
+        "impactor": "asteroid (~10\u201315 km)",
+        "event": "Cretaceous\u2013Paleogene extinction",
+        "killed": "non-avian dinosaurs + ~75% species",
+        "tri_mode": "extinction-anchor",
+        "family": "impacts",
+        "law": "THE Gulf impact \u00b7 end of the dinosaur epoch",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -89.516,
+              22.20939
+            ],
+            [
+              -89.34547,
+              22.19375
+            ],
+            [
+              -89.1816,
+              22.14744
+            ],
+            [
+              -89.03078,
+              22.07228
+            ],
+            [
+              -88.89886,
+              21.97119
+            ],
+            [
+              -88.79094,
+              21.84811
+            ],
+            [
+              -88.71114,
+              21.70781
+            ],
+            [
+              -88.66247,
+              21.55574
+            ],
+            [
+              -88.64669,
+              21.39776
+            ],
+            [
+              -88.66431,
+              21.23995
+            ],
+            [
+              -88.71455,
+              21.08836
+            ],
+            [
+              -88.79539,
+              20.94879
+            ],
+            [
+              -88.90368,
+              20.82657
+            ],
+            [
+              -89.03522,
+              20.72634
+            ],
+            [
+              -89.185,
+              20.6519
+            ],
+            [
+              -89.34731,
+              20.60608
+            ],
+            [
+              -89.516,
+              20.59061
+            ],
+            [
+              -89.68469,
+              20.60608
+            ],
+            [
+              -89.847,
+              20.6519
+            ],
+            [
+              -89.99678,
+              20.72634
+            ],
+            [
+              -90.12832,
+              20.82657
+            ],
+            [
+              -90.23661,
+              20.94879
+            ],
+            [
+              -90.31745,
+              21.08836
+            ],
+            [
+              -90.36769,
+              21.23995
+            ],
+            [
+              -90.38531,
+              21.39776
+            ],
+            [
+              -90.36953,
+              21.55574
+            ],
+            [
+              -90.32086,
+              21.70781
+            ],
+            [
+              -90.24106,
+              21.84811
+            ],
+            [
+              -90.13314,
+              21.97119
+            ],
+            [
+              -90.00122,
+              22.07228
+            ],
+            [
+              -89.8504,
+              22.14744
+            ],
+            [
+              -89.68653,
+              22.19375
+            ],
+            [
+              -89.516,
+              22.20939
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact:chicxulub:crater",
+        "kind": "impact-crater-poly",
+        "name": "Chicxulub crater",
+        "featured": true,
+        "age_ma": 66.0,
+        "family": "impacts",
+        "tri_mode": "crater-form",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -89.516,
+            21.4
+          ],
+          [
+            -89.516,
+            43.88301
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact:chicxulub:ray:n",
+        "kind": "impact-ray",
+        "name": "Chicxulub ejecta \u00b7 N",
+        "featured": true,
+        "age_ma": 66.0,
+        "family": "impacts",
+        "tri_mode": "global-fallout",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -89.516,
+            21.4
+          ],
+          [
+            -69.9693,
+            36.07935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact:chicxulub:ray:ne",
+        "kind": "impact-ray",
+        "name": "Chicxulub ejecta \u00b7 NE",
+        "featured": true,
+        "age_ma": 66.0,
+        "family": "impacts",
+        "tri_mode": "global-fallout",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -89.516,
+            21.4
+          ],
+          [
+            -65.55024,
+            19.70294
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact:chicxulub:ray:e-gulf",
+        "kind": "impact-ray",
+        "name": "Chicxulub ejecta \u00b7 E Gulf",
+        "featured": true,
+        "age_ma": 66.0,
+        "family": "impacts",
+        "tri_mode": "global-fallout",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -89.516,
+            21.4
+          ],
+          [
+            -73.76868,
+            4.898
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact:chicxulub:ray:se",
+        "kind": "impact-ray",
+        "name": "Chicxulub ejecta \u00b7 SE",
+        "featured": true,
+        "age_ma": 66.0,
+        "family": "impacts",
+        "tri_mode": "global-fallout",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -89.516,
+            21.4
+          ],
+          [
+            -89.516,
+            -1.08301
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact:chicxulub:ray:s",
+        "kind": "impact-ray",
+        "name": "Chicxulub ejecta \u00b7 S",
+        "featured": true,
+        "age_ma": 66.0,
+        "family": "impacts",
+        "tri_mode": "global-fallout",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -89.516,
+            21.4
+          ],
+          [
+            -105.26332,
+            4.898
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact:chicxulub:ray:sw",
+        "kind": "impact-ray",
+        "name": "Chicxulub ejecta \u00b7 SW",
+        "featured": true,
+        "age_ma": 66.0,
+        "family": "impacts",
+        "tri_mode": "global-fallout",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -89.516,
+            21.4
+          ],
+          [
+            -113.48176,
+            19.70294
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact:chicxulub:ray:w-pacific-path",
+        "kind": "impact-ray",
+        "name": "Chicxulub ejecta \u00b7 W Pacific path",
+        "featured": true,
+        "age_ma": 66.0,
+        "family": "impacts",
+        "tri_mode": "global-fallout",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -89.516,
+            21.4
+          ],
+          [
+            -109.0627,
+            36.07935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact:chicxulub:ray:nw",
+        "kind": "impact-ray",
+        "name": "Chicxulub ejecta \u00b7 NW",
+        "featured": true,
+        "age_ma": 66.0,
+        "family": "impacts",
+        "tri_mode": "global-fallout",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0,
+          -27.0
+        ]
+      },
+      "properties": {
+        "id": "impact:vredefort",
+        "kind": "impact-crater",
+        "name": "Vredefort",
+        "age_ma": 2023,
+        "diameter_km": 300,
+        "note": "Largest verified crater \u00b7 South Africa",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.0,
+              -25.65102
+            ],
+            [
+              27.29198,
+              -25.67664
+            ],
+            [
+              27.57312,
+              -25.75255
+            ],
+            [
+              27.83292,
+              -25.87592
+            ],
+            [
+              28.06163,
+              -26.04216
+            ],
+            [
+              28.25054,
+              -26.24504
+            ],
+            [
+              28.39234,
+              -26.47693
+            ],
+            [
+              28.48138,
+              -26.72909
+            ],
+            [
+              28.51392,
+              -26.99191
+            ],
+            [
+              28.48833,
+              -27.25535
+            ],
+            [
+              28.40518,
+              -27.50925
+            ],
+            [
+              28.26732,
+              -27.74377
+            ],
+            [
+              28.07979,
+              -27.94975
+            ],
+            [
+              27.8497,
+              -28.11908
+            ],
+            [
+              27.58596,
+              -28.24508
+            ],
+            [
+              27.29894,
+              -28.32274
+            ],
+            [
+              27.0,
+              -28.34898
+            ],
+            [
+              26.70106,
+              -28.32274
+            ],
+            [
+              26.41404,
+              -28.24508
+            ],
+            [
+              26.1503,
+              -28.11908
+            ],
+            [
+              25.92021,
+              -27.94975
+            ],
+            [
+              25.73268,
+              -27.74377
+            ],
+            [
+              25.59482,
+              -27.50925
+            ],
+            [
+              25.51167,
+              -27.25535
+            ],
+            [
+              25.48608,
+              -26.99191
+            ],
+            [
+              25.51862,
+              -26.72909
+            ],
+            [
+              25.60766,
+              -26.47693
+            ],
+            [
+              25.74946,
+              -26.24504
+            ],
+            [
+              25.93837,
+              -26.04216
+            ],
+            [
+              26.16708,
+              -25.87592
+            ],
+            [
+              26.42688,
+              -25.75255
+            ],
+            [
+              26.70802,
+              -25.67664
+            ],
+            [
+              27.0,
+              -25.65102
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact-poly:vredefort",
+        "kind": "impact-crater-poly",
+        "name": "Vredefort crater",
+        "age_ma": 2023,
+        "family": "impacts",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.18,
+          46.6
+        ]
+      },
+      "properties": {
+        "id": "impact:sudbury",
+        "kind": "impact-crater",
+        "name": "Sudbury",
+        "age_ma": 1850,
+        "diameter_km": 250,
+        "note": "Canada \u00b7 nickel basin",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.18,
+              47.72415
+            ],
+            [
+              -80.85414,
+              47.70209
+            ],
+            [
+              -80.54159,
+              47.63683
+            ],
+            [
+              -80.25503,
+              47.53102
+            ],
+            [
+              -80.00588,
+              47.38895
+            ],
+            [
+              -79.80385,
+              47.21636
+            ],
+            [
+              -79.6565,
+              47.02014
+            ],
+            [
+              -79.56902,
+              46.80804
+            ],
+            [
+              -79.54413,
+              46.58834
+            ],
+            [
+              -79.58201,
+              46.36953
+            ],
+            [
+              -79.68049,
+              46.15996
+            ],
+            [
+              -79.8352,
+              45.96751
+            ],
+            [
+              -80.03983,
+              45.79938
+            ],
+            [
+              -80.2864,
+              45.66178
+            ],
+            [
+              -80.56561,
+              45.55975
+            ],
+            [
+              -80.86714,
+              45.49702
+            ],
+            [
+              -81.18,
+              45.47585
+            ],
+            [
+              -81.49286,
+              45.49702
+            ],
+            [
+              -81.79439,
+              45.55975
+            ],
+            [
+              -82.0736,
+              45.66178
+            ],
+            [
+              -82.32017,
+              45.79938
+            ],
+            [
+              -82.5248,
+              45.96751
+            ],
+            [
+              -82.67951,
+              46.15996
+            ],
+            [
+              -82.77799,
+              46.36953
+            ],
+            [
+              -82.81587,
+              46.58834
+            ],
+            [
+              -82.79098,
+              46.80804
+            ],
+            [
+              -82.7035,
+              47.02014
+            ],
+            [
+              -82.55615,
+              47.21636
+            ],
+            [
+              -82.35412,
+              47.38895
+            ],
+            [
+              -82.10497,
+              47.53102
+            ],
+            [
+              -81.81841,
+              47.63683
+            ],
+            [
+              -81.50586,
+              47.70209
+            ],
+            [
+              -81.18,
+              47.72415
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact-poly:sudbury",
+        "kind": "impact-crater-poly",
+        "name": "Sudbury crater",
+        "age_ma": 1850,
+        "family": "impacts",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.45,
+          -32.02
+        ]
+      },
+      "properties": {
+        "id": "impact:acraman",
+        "kind": "impact-crater",
+        "name": "Acraman",
+        "age_ma": 580,
+        "diameter_km": 90,
+        "note": "Australia \u00b7 Ediacaran",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              135.45,
+              -31.61531
+            ],
+            [
+              135.54272,
+              -31.62305
+            ],
+            [
+              135.63192,
+              -31.64598
+            ],
+            [
+              135.71421,
+              -31.68324
+            ],
+            [
+              135.78646,
+              -31.73339
+            ],
+            [
+              135.8459,
+              -31.79455
+            ],
+            [
+              135.89023,
+              -31.86437
+            ],
+            [
+              135.91773,
+              -31.94019
+            ],
+            [
+              135.92731,
+              -32.01911
+            ],
+            [
+              135.91854,
+              -32.09809
+            ],
+            [
+              135.89172,
+              -32.1741
+            ],
+            [
+              135.84785,
+              -32.24422
+            ],
+            [
+              135.78857,
+              -32.30571
+            ],
+            [
+              135.71616,
+              -32.35621
+            ],
+            [
+              135.63341,
+              -32.39376
+            ],
+            [
+              135.54353,
+              -32.41688
+            ],
+            [
+              135.45,
+              -32.42469
+            ],
+            [
+              135.35647,
+              -32.41688
+            ],
+            [
+              135.26659,
+              -32.39376
+            ],
+            [
+              135.18384,
+              -32.35621
+            ],
+            [
+              135.11143,
+              -32.30571
+            ],
+            [
+              135.05215,
+              -32.24422
+            ],
+            [
+              135.00828,
+              -32.1741
+            ],
+            [
+              134.98146,
+              -32.09809
+            ],
+            [
+              134.97269,
+              -32.01911
+            ],
+            [
+              134.98227,
+              -31.94019
+            ],
+            [
+              135.00977,
+              -31.86437
+            ],
+            [
+              135.0541,
+              -31.79455
+            ],
+            [
+              135.11354,
+              -31.73339
+            ],
+            [
+              135.18579,
+              -31.68324
+            ],
+            [
+              135.26808,
+              -31.64598
+            ],
+            [
+              135.35728,
+              -31.62305
+            ],
+            [
+              135.45,
+              -31.61531
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact-poly:acraman",
+        "kind": "impact-crater-poly",
+        "name": "Acraman crater",
+        "age_ma": 580,
+        "family": "impacts",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.7,
+          51.4
+        ]
+      },
+      "properties": {
+        "id": "impact:manicouagan",
+        "kind": "impact-crater",
+        "name": "Manicouagan",
+        "age_ma": 214,
+        "diameter_km": 100,
+        "note": "Qu\u00e9bec \u00b7 annular lake",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -68.7,
+              51.84966
+            ],
+            [
+              -68.55802,
+              51.84093
+            ],
+            [
+              -68.42165,
+              51.8151
+            ],
+            [
+              -68.29627,
+              51.77319
+            ],
+            [
+              -68.18679,
+              51.71684
+            ],
+            [
+              -68.09744,
+              51.64828
+            ],
+            [
+              -68.03162,
+              51.57018
+            ],
+            [
+              -67.99176,
+              51.48559
+            ],
+            [
+              -67.97927,
+              51.39779
+            ],
+            [
+              -67.99448,
+              51.31015
+            ],
+            [
+              -68.03663,
+              51.22604
+            ],
+            [
+              -68.10398,
+              51.14866
+            ],
+            [
+              -68.19388,
+              51.08095
+            ],
+            [
+              -68.30282,
+              51.02545
+            ],
+            [
+              -68.42666,
+              50.98425
+            ],
+            [
+              -68.56073,
+              50.9589
+            ],
+            [
+              -68.7,
+              50.95034
+            ],
+            [
+              -68.83927,
+              50.9589
+            ],
+            [
+              -68.97334,
+              50.98425
+            ],
+            [
+              -69.09718,
+              51.02545
+            ],
+            [
+              -69.20612,
+              51.08095
+            ],
+            [
+              -69.29602,
+              51.14866
+            ],
+            [
+              -69.36337,
+              51.22604
+            ],
+            [
+              -69.40552,
+              51.31015
+            ],
+            [
+              -69.42073,
+              51.39779
+            ],
+            [
+              -69.40824,
+              51.48559
+            ],
+            [
+              -69.36838,
+              51.57018
+            ],
+            [
+              -69.30256,
+              51.64828
+            ],
+            [
+              -69.21321,
+              51.71684
+            ],
+            [
+              -69.10373,
+              51.77319
+            ],
+            [
+              -68.97835,
+              51.8151
+            ],
+            [
+              -68.84198,
+              51.84093
+            ],
+            [
+              -68.7,
+              51.84966
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact-poly:manicouagan",
+        "kind": "impact-crater-poly",
+        "name": "Manicouagan crater",
+        "age_ma": 214,
+        "family": "impacts",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.0,
+          71.65
+        ]
+      },
+      "properties": {
+        "id": "impact:popigai",
+        "kind": "impact-crater",
+        "name": "Popigai",
+        "age_ma": 35.7,
+        "diameter_km": 100,
+        "note": "Siberia \u00b7 diamonds",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              111.0,
+              72.09966
+            ],
+            [
+              111.28527,
+              72.09081
+            ],
+            [
+              111.5588,
+              72.06463
+            ],
+            [
+              111.80941,
+              72.0222
+            ],
+            [
+              112.02706,
+              71.96525
+            ],
+            [
+              112.20326,
+              71.89609
+            ],
+            [
+              112.33143,
+              71.81749
+            ],
+            [
+              112.4071,
+              71.73258
+            ],
+            [
+              112.42804,
+              71.64468
+            ],
+            [
+              112.39418,
+              71.55718
+            ],
+            [
+              112.30754,
+              71.47342
+            ],
+            [
+              112.17204,
+              71.39655
+            ],
+            [
+              111.99327,
+              71.32943
+            ],
+            [
+              111.77818,
+              71.27451
+            ],
+            [
+              111.53489,
+              71.23381
+            ],
+            [
+              111.27233,
+              71.20878
+            ],
+            [
+              111.0,
+              71.20034
+            ],
+            [
+              110.72767,
+              71.20878
+            ],
+            [
+              110.46511,
+              71.23381
+            ],
+            [
+              110.22182,
+              71.27451
+            ],
+            [
+              110.00673,
+              71.32943
+            ],
+            [
+              109.82796,
+              71.39655
+            ],
+            [
+              109.69246,
+              71.47342
+            ],
+            [
+              109.60582,
+              71.55718
+            ],
+            [
+              109.57196,
+              71.64468
+            ],
+            [
+              109.5929,
+              71.73258
+            ],
+            [
+              109.66857,
+              71.81749
+            ],
+            [
+              109.79674,
+              71.89609
+            ],
+            [
+              109.97294,
+              71.96525
+            ],
+            [
+              110.19059,
+              72.0222
+            ],
+            [
+              110.4412,
+              72.06463
+            ],
+            [
+              110.71473,
+              72.09081
+            ],
+            [
+              111.0,
+              72.09966
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact-poly:popigai",
+        "kind": "impact-crater-poly",
+        "name": "Popigai crater",
+        "age_ma": 35.7,
+        "family": "impacts",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0,
+          37.3
+        ]
+      },
+      "properties": {
+        "id": "impact:chesapeake-bay",
+        "kind": "impact-crater",
+        "name": "Chesapeake Bay",
+        "age_ma": 35.5,
+        "diameter_km": 85,
+        "note": "USA \u00b7 buried",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.0,
+              37.68221
+            ],
+            [
+              -75.90579,
+              37.67483
+            ],
+            [
+              -75.81526,
+              37.65297
+            ],
+            [
+              -75.73192,
+              37.6175
+            ],
+            [
+              -75.65902,
+              37.56978
+            ],
+            [
+              -75.59936,
+              37.51167
+            ],
+            [
+              -75.55523,
+              37.44543
+            ],
+            [
+              -75.52829,
+              37.37363
+            ],
+            [
+              -75.51952,
+              37.29903
+            ],
+            [
+              -75.52922,
+              37.2245
+            ],
+            [
+              -75.55696,
+              37.15291
+            ],
+            [
+              -75.60162,
+              37.08699
+            ],
+            [
+              -75.66146,
+              37.02925
+            ],
+            [
+              -75.73418,
+              36.98191
+            ],
+            [
+              -75.81698,
+              36.94674
+            ],
+            [
+              -75.90673,
+              36.9251
+            ],
+            [
+              -76.0,
+              36.91779
+            ],
+            [
+              -76.09327,
+              36.9251
+            ],
+            [
+              -76.18302,
+              36.94674
+            ],
+            [
+              -76.26582,
+              36.98191
+            ],
+            [
+              -76.33854,
+              37.02925
+            ],
+            [
+              -76.39838,
+              37.08699
+            ],
+            [
+              -76.44304,
+              37.15291
+            ],
+            [
+              -76.47078,
+              37.2245
+            ],
+            [
+              -76.48048,
+              37.29903
+            ],
+            [
+              -76.47171,
+              37.37363
+            ],
+            [
+              -76.44477,
+              37.44543
+            ],
+            [
+              -76.40064,
+              37.51167
+            ],
+            [
+              -76.34098,
+              37.56978
+            ],
+            [
+              -76.26808,
+              37.6175
+            ],
+            [
+              -76.18474,
+              37.65297
+            ],
+            [
+              -76.09421,
+              37.67483
+            ],
+            [
+              -76.0,
+              37.68221
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact-poly:chesapeake-bay",
+        "kind": "impact-crater-poly",
+        "name": "Chesapeake Bay crater",
+        "age_ma": 35.5,
+        "family": "impacts",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.53,
+          -26.47
+        ]
+      },
+      "properties": {
+        "id": "impact:morokweng",
+        "kind": "impact-crater",
+        "name": "Morokweng",
+        "age_ma": 145,
+        "diameter_km": 70,
+        "note": "South Africa \u00b7 Jurassic",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              23.53,
+              -26.15524
+            ],
+            [
+              23.59842,
+              -26.16127
+            ],
+            [
+              23.66422,
+              -26.17914
+            ],
+            [
+              23.72491,
+              -26.20815
+            ],
+            [
+              23.77816,
+              -26.24722
+            ],
+            [
+              23.82192,
+              -26.29483
+            ],
+            [
+              23.85452,
+              -26.34918
+            ],
+            [
+              23.87468,
+              -26.40818
+            ],
+            [
+              23.88162,
+              -26.46957
+            ],
+            [
+              23.87505,
+              -26.53099
+            ],
+            [
+              23.8552,
+              -26.59009
+            ],
+            [
+              23.82281,
+              -26.64457
+            ],
+            [
+              23.77912,
+              -26.69235
+            ],
+            [
+              23.7258,
+              -26.73158
+            ],
+            [
+              23.6649,
+              -26.76074
+            ],
+            [
+              23.59878,
+              -26.7787
+            ],
+            [
+              23.53,
+              -26.78476
+            ],
+            [
+              23.46122,
+              -26.7787
+            ],
+            [
+              23.3951,
+              -26.76074
+            ],
+            [
+              23.3342,
+              -26.73158
+            ],
+            [
+              23.28088,
+              -26.69235
+            ],
+            [
+              23.23719,
+              -26.64457
+            ],
+            [
+              23.2048,
+              -26.59009
+            ],
+            [
+              23.18495,
+              -26.53099
+            ],
+            [
+              23.17838,
+              -26.46957
+            ],
+            [
+              23.18532,
+              -26.40818
+            ],
+            [
+              23.20548,
+              -26.34918
+            ],
+            [
+              23.23808,
+              -26.29483
+            ],
+            [
+              23.28184,
+              -26.24722
+            ],
+            [
+              23.33509,
+              -26.20815
+            ],
+            [
+              23.39578,
+              -26.17914
+            ],
+            [
+              23.46158,
+              -26.16127
+            ],
+            [
+              23.53,
+              -26.15524
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact-poly:morokweng",
+        "kind": "impact-crater-poly",
+        "name": "Morokweng crater",
+        "age_ma": 145,
+        "family": "impacts",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.83,
+          -27.07
+        ]
+      },
+      "properties": {
+        "id": "impact:tookoonooka",
+        "kind": "impact-crater",
+        "name": "Tookoonooka",
+        "age_ma": 128,
+        "diameter_km": 55,
+        "note": "Australia",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              142.83,
+              -26.82269
+            ],
+            [
+              142.88407,
+              -26.82743
+            ],
+            [
+              142.93607,
+              -26.84147
+            ],
+            [
+              142.98402,
+              -26.86428
+            ],
+            [
+              143.02609,
+              -26.89499
+            ],
+            [
+              143.06065,
+              -26.93241
+            ],
+            [
+              143.08638,
+              -26.97512
+            ],
+            [
+              143.10228,
+              -27.02149
+            ],
+            [
+              143.10774,
+              -27.06973
+            ],
+            [
+              143.10252,
+              -27.11799
+            ],
+            [
+              143.08681,
+              -27.16441
+            ],
+            [
+              143.06122,
+              -27.20721
+            ],
+            [
+              143.0267,
+              -27.24474
+            ],
+            [
+              142.98459,
+              -27.27555
+            ],
+            [
+              142.9365,
+              -27.29845
+            ],
+            [
+              142.8843,
+              -27.31255
+            ],
+            [
+              142.83,
+              -27.31731
+            ],
+            [
+              142.7757,
+              -27.31255
+            ],
+            [
+              142.7235,
+              -27.29845
+            ],
+            [
+              142.67541,
+              -27.27555
+            ],
+            [
+              142.6333,
+              -27.24474
+            ],
+            [
+              142.59878,
+              -27.20721
+            ],
+            [
+              142.57319,
+              -27.16441
+            ],
+            [
+              142.55748,
+              -27.11799
+            ],
+            [
+              142.55226,
+              -27.06973
+            ],
+            [
+              142.55772,
+              -27.02149
+            ],
+            [
+              142.57362,
+              -26.97512
+            ],
+            [
+              142.59935,
+              -26.93241
+            ],
+            [
+              142.63391,
+              -26.89499
+            ],
+            [
+              142.67598,
+              -26.86428
+            ],
+            [
+              142.72393,
+              -26.84147
+            ],
+            [
+              142.77593,
+              -26.82743
+            ],
+            [
+              142.83,
+              -26.82269
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact-poly:tookoonooka",
+        "kind": "impact-crater-poly",
+        "name": "Tookoonooka crater",
+        "age_ma": 128,
+        "family": "impacts",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          64.3,
+          69.1
+        ]
+      },
+      "properties": {
+        "id": "impact:kara",
+        "kind": "impact-crater",
+        "name": "Kara",
+        "age_ma": 70.3,
+        "diameter_km": 65,
+        "note": "Russia",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              64.3,
+              69.39228
+            ],
+            [
+              64.46196,
+              69.38659
+            ],
+            [
+              64.61745,
+              69.36974
+            ],
+            [
+              64.76029,
+              69.34241
+            ],
+            [
+              64.88485,
+              69.30569
+            ],
+            [
+              64.9863,
+              69.26102
+            ],
+            [
+              65.0608,
+              69.21018
+            ],
+            [
+              65.10562,
+              69.15514
+            ],
+            [
+              65.11926,
+              69.09805
+            ],
+            [
+              65.10143,
+              69.04111
+            ],
+            [
+              65.05306,
+              68.98649
+            ],
+            [
+              64.97619,
+              68.93628
+            ],
+            [
+              64.8739,
+              68.89236
+            ],
+            [
+              64.75018,
+              68.85638
+            ],
+            [
+              64.60971,
+              68.82969
+            ],
+            [
+              64.45777,
+              68.81326
+            ],
+            [
+              64.3,
+              68.80772
+            ],
+            [
+              64.14223,
+              68.81326
+            ],
+            [
+              63.99029,
+              68.82969
+            ],
+            [
+              63.84982,
+              68.85638
+            ],
+            [
+              63.7261,
+              68.89236
+            ],
+            [
+              63.62381,
+              68.93628
+            ],
+            [
+              63.54694,
+              68.98649
+            ],
+            [
+              63.49857,
+              69.04111
+            ],
+            [
+              63.48074,
+              69.09805
+            ],
+            [
+              63.49438,
+              69.15514
+            ],
+            [
+              63.5392,
+              69.21018
+            ],
+            [
+              63.6137,
+              69.26102
+            ],
+            [
+              63.71515,
+              69.30569
+            ],
+            [
+              63.83971,
+              69.34241
+            ],
+            [
+              63.98255,
+              69.36974
+            ],
+            [
+              64.13804,
+              69.38659
+            ],
+            [
+              64.3,
+              69.39228
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact-poly:kara",
+        "kind": "impact-crater-poly",
+        "name": "Kara crater",
+        "age_ma": 70.3,
+        "family": "impacts",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.31,
+          -23.82
+        ]
+      },
+      "properties": {
+        "id": "impact:gosses-bluff",
+        "kind": "impact-crater",
+        "name": "Gosses Bluff",
+        "age_ma": 142.5,
+        "diameter_km": 22,
+        "note": "Australia \u00b7 tourist",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              132.31,
+              -23.72107
+            ],
+            [
+              132.33108,
+              -23.72297
+            ],
+            [
+              132.35135,
+              -23.7286
+            ],
+            [
+              132.37004,
+              -23.73774
+            ],
+            [
+              132.38642,
+              -23.75003
+            ],
+            [
+              132.39987,
+              -23.76501
+            ],
+            [
+              132.40988,
+              -23.78211
+            ],
+            [
+              132.41604,
+              -23.80066
+            ],
+            [
+              132.41814,
+              -23.81996
+            ],
+            [
+              132.41607,
+              -23.83926
+            ],
+            [
+              132.40993,
+              -23.85782
+            ],
+            [
+              132.39995,
+              -23.87493
+            ],
+            [
+              132.38651,
+              -23.88993
+            ],
+            [
+              132.37012,
+              -23.90224
+            ],
+            [
+              132.35141,
+              -23.91139
+            ],
+            [
+              132.33111,
+              -23.91702
+            ],
+            [
+              132.31,
+              -23.91893
+            ],
+            [
+              132.28889,
+              -23.91702
+            ],
+            [
+              132.26859,
+              -23.91139
+            ],
+            [
+              132.24988,
+              -23.90224
+            ],
+            [
+              132.23349,
+              -23.88993
+            ],
+            [
+              132.22005,
+              -23.87493
+            ],
+            [
+              132.21007,
+              -23.85782
+            ],
+            [
+              132.20393,
+              -23.83926
+            ],
+            [
+              132.20186,
+              -23.81996
+            ],
+            [
+              132.20396,
+              -23.80066
+            ],
+            [
+              132.21012,
+              -23.78211
+            ],
+            [
+              132.22013,
+              -23.76501
+            ],
+            [
+              132.23358,
+              -23.75003
+            ],
+            [
+              132.24996,
+              -23.73774
+            ],
+            [
+              132.26865,
+              -23.7286
+            ],
+            [
+              132.28892,
+              -23.72297
+            ],
+            [
+              132.31,
+              -23.72107
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact-poly:gosses-bluff",
+        "kind": "impact-crater-poly",
+        "name": "Gosses Bluff crater",
+        "age_ma": 142.5,
+        "family": "impacts",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.55,
+          48.88
+        ]
+      },
+      "properties": {
+        "id": "impact:ries",
+        "kind": "impact-crater",
+        "name": "Ries",
+        "age_ma": 14.8,
+        "diameter_km": 24,
+        "note": "Germany \u00b7 moldavites",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.55,
+              48.98792
+            ],
+            [
+              10.58208,
+              48.98584
+            ],
+            [
+              10.61292,
+              48.97969
+            ],
+            [
+              10.64133,
+              48.96969
+            ],
+            [
+              10.66621,
+              48.95625
+            ],
+            [
+              10.68661,
+              48.93988
+            ],
+            [
+              10.70173,
+              48.9212
+            ],
+            [
+              10.71101,
+              48.90094
+            ],
+            [
+              10.7141,
+              48.87988
+            ],
+            [
+              10.71088,
+              48.85883
+            ],
+            [
+              10.70148,
+              48.8386
+            ],
+            [
+              10.68628,
+              48.81996
+            ],
+            [
+              10.66586,
+              48.80363
+            ],
+            [
+              10.64101,
+              48.79023
+            ],
+            [
+              10.61267,
+              48.78028
+            ],
+            [
+              10.58195,
+              48.77415
+            ],
+            [
+              10.55,
+              48.77208
+            ],
+            [
+              10.51805,
+              48.77415
+            ],
+            [
+              10.48733,
+              48.78028
+            ],
+            [
+              10.45899,
+              48.79023
+            ],
+            [
+              10.43414,
+              48.80363
+            ],
+            [
+              10.41372,
+              48.81996
+            ],
+            [
+              10.39852,
+              48.8386
+            ],
+            [
+              10.38912,
+              48.85883
+            ],
+            [
+              10.3859,
+              48.87988
+            ],
+            [
+              10.38899,
+              48.90094
+            ],
+            [
+              10.39827,
+              48.9212
+            ],
+            [
+              10.41339,
+              48.93988
+            ],
+            [
+              10.43379,
+              48.95625
+            ],
+            [
+              10.45867,
+              48.96969
+            ],
+            [
+              10.48708,
+              48.97969
+            ],
+            [
+              10.51792,
+              48.98584
+            ],
+            [
+              10.55,
+              48.98792
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "impact-poly:ries",
+        "kind": "impact-crater-poly",
+        "name": "Ries crater",
+        "age_ma": 14.8,
+        "family": "impacts",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.02,
+          35.03
+        ]
+      },
+      "properties": {
+        "id": "impact:barringer-meteor-crater",
+        "kind": "impact-crater",
+        "name": "Barringer (Meteor Crater)",
+        "age_ma": 0.049,
+        "diameter_km": 1.2,
+        "note": "Arizona \u00b7 Holocene",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.95,
+          60.89
+        ]
+      },
+      "properties": {
+        "id": "impact:tunguska-airburst",
+        "kind": "impact-airburst",
+        "name": "Tunguska airburst",
+        "age_ma": 0.000118,
+        "diameter_km": null,
+        "note": "1908 \u00b7 Siberia \u00b7 no crater",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.1,
+          55.1
+        ]
+      },
+      "properties": {
+        "id": "impact:chelyabinsk",
+        "kind": "impact-airburst",
+        "name": "Chelyabinsk",
+        "age_ma": 1.3e-05,
+        "diameter_km": null,
+        "note": "2013 \u00b7 airburst",
+        "family": "impacts",
+        "tri_mode": "impact-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.8,
+          32.2
+        ]
+      },
+      "properties": {
+        "id": "asteroid-earth:apophis-watch",
+        "kind": "asteroid-watch",
+        "name": "Apophis watch",
+        "note": "Tucson \u00b7 planetary defense",
+        "family": "asteroids",
+        "tri_mode": "nea-anchor",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7,
+          28.6
+        ]
+      },
+      "properties": {
+        "id": "asteroid-earth:bennu-return",
+        "kind": "asteroid-watch",
+        "name": "Bennu return",
+        "note": "OSIRIS-REx \u00b7 Florida",
+        "family": "asteroids",
+        "tri_mode": "nea-anchor",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8,
+          38.9
+        ]
+      },
+      "properties": {
+        "id": "asteroid-earth:dart-dimorphos",
+        "kind": "asteroid-watch",
+        "name": "DART Dimorphos",
+        "note": "APL \u00b7 kinetic impact",
+        "family": "asteroids",
+        "tri_mode": "nea-anchor",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.1,
+          55.1
+        ]
+      },
+      "properties": {
+        "id": "asteroid-earth:chelyabinsk-meteor",
+        "kind": "asteroid-watch",
+        "name": "Chelyabinsk meteor",
+        "note": "2013 airburst",
+        "family": "asteroids",
+        "tri_mode": "nea-anchor",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5,
+          51.5
+        ]
+      },
+      "properties": {
+        "id": "comet:1p-halley",
+        "kind": "comet",
+        "name": "1P/Halley",
+        "note": "Halley \u00b7 Greenwich lore \u00b7 76 yr",
+        "family": "comets",
+        "tri_mode": "comet-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10,
+          50
+        ]
+      },
+      "properties": {
+        "id": "comet:2p-encke",
+        "kind": "comet",
+        "name": "2P/Encke",
+        "note": "shortest period ~3.3 yr",
+        "family": "comets",
+        "tri_mode": "comet-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5,
+          47.5
+        ]
+      },
+      "properties": {
+        "id": "comet:67p-churyumov\u2013gerasimenko",
+        "kind": "comet",
+        "name": "67P/Churyumov\u2013Gerasimenko",
+        "note": "Rosetta \u00b7 Philae",
+        "family": "comets",
+        "tri_mode": "comet-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100,
+          40
+        ]
+      },
+      "properties": {
+        "id": "comet:hale\u2013bopp-(1997)",
+        "kind": "comet",
+        "name": "Hale\u2013Bopp (1997)",
+        "note": "Great comet of 1997",
+        "family": "comets",
+        "tri_mode": "comet-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138,
+          -35
+        ]
+      },
+      "properties": {
+        "id": "comet:mcnaught-(2007)",
+        "kind": "comet",
+        "name": "McNaught (2007)",
+        "note": "Southern great comet",
+        "family": "comets",
+        "tri_mode": "comet-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105,
+          40
+        ]
+      },
+      "properties": {
+        "id": "comet:neowise-(2020)",
+        "kind": "comet",
+        "name": "NEOWISE (2020)",
+        "note": "Pandemic-sky comet",
+        "family": "comets",
+        "tri_mode": "comet-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111,
+          35
+        ]
+      },
+      "properties": {
+        "id": "comet:shoemaker\u2013levy-9",
+        "kind": "comet",
+        "name": "Shoemaker\u2013Levy 9",
+        "note": "Hit Jupiter 1994 \u00b7 fragments",
+        "family": "comets",
+        "tri_mode": "comet-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          89.5
+        ]
+      },
+      "properties": {
+        "id": "comet:oort-cloud-(conceptual)",
+        "kind": "comet",
+        "name": "Oort Cloud (conceptual)",
+        "note": "FAR icy reservoir \u00b7 beyond planets",
+        "family": "comets",
+        "tri_mode": "comet-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5,
+          48.0
+        ]
+      },
+      "properties": {
+        "id": "extinction:ordovician-silurian",
+        "kind": "extinction-event",
+        "name": "Ordovician\u2013Silurian",
+        "age_ma": 445,
+        "note": "~85% marine \u00b7 glaciation pulse",
+        "group": "Big Five",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": null,
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.0,
+          50.0
+        ]
+      },
+      "properties": {
+        "id": "extinction:late-devonian",
+        "kind": "extinction-event",
+        "name": "Late Devonian",
+        "age_ma": 372,
+        "note": "Reef collapse \u00b7 Kellwasser",
+        "group": "Big Five",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": null,
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.0,
+          30.0
+        ]
+      },
+      "properties": {
+        "id": "extinction:permian-triassic-(great-dying)",
+        "kind": "extinction-event",
+        "name": "Permian\u2013Triassic (Great Dying)",
+        "age_ma": 252,
+        "note": "~96% marine \u00b7 Siberian Traps",
+        "group": "Big Five",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": null,
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.0,
+          25.0
+        ]
+      },
+      "properties": {
+        "id": "extinction:triassic-jurassic",
+        "kind": "extinction-event",
+        "name": "Triassic\u2013Jurassic",
+        "age_ma": 201,
+        "note": "CAMP volcanism \u00b7 dinos rise after",
+        "group": "Big Five",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": null,
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.5,
+          21.4
+        ]
+      },
+      "properties": {
+        "id": "extinction:cretaceous-paleogene-(k-pg)",
+        "kind": "extinction-event",
+        "name": "Cretaceous\u2013Paleogene (K\u2013Pg)",
+        "age_ma": 66,
+        "note": "Chicxulub \u00b7 end non-avian dinos",
+        "group": "Big Five",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": "Chicxulub",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "extinction:end-ediacaran",
+        "kind": "extinction-event",
+        "name": "End-Ediacaran",
+        "age_ma": 541,
+        "note": "Soft-bodied biota vanish \u00b7 Cambrian opens",
+        "group": "early",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": null,
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.0,
+          65.0
+        ]
+      },
+      "properties": {
+        "id": "extinction:capitanian",
+        "kind": "extinction-event",
+        "name": "Capitanian",
+        "age_ma": 260,
+        "note": "Mid-Permian crisis",
+        "group": "pulse",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": null,
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0,
+          45.0
+        ]
+      },
+      "properties": {
+        "id": "extinction:toarcian",
+        "kind": "extinction-event",
+        "name": "Toarcian",
+        "age_ma": 183,
+        "note": "Early Jurassic \u00b7 anoxia",
+        "group": "pulse",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": null,
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "extinction:cenomanian-turonian",
+        "kind": "extinction-event",
+        "name": "Cenomanian\u2013Turonian",
+        "age_ma": 94,
+        "note": "OAE2 \u00b7 ocean anoxic",
+        "group": "pulse",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": null,
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40.0,
+          -70.0
+        ]
+      },
+      "properties": {
+        "id": "extinction:eocene-oligocene",
+        "kind": "extinction-event",
+        "name": "Eocene\u2013Oligocene",
+        "age_ma": 33.9,
+        "note": "Cooling \u00b7 icehouse begins",
+        "group": "Cenozoic",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": null,
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.0,
+          40.0
+        ]
+      },
+      "properties": {
+        "id": "extinction:pleistocene-megafauna",
+        "kind": "extinction-event",
+        "name": "Pleistocene megafauna",
+        "age_ma": 0.012,
+        "note": "Megafauna extinctions \u00b7 human+climate",
+        "group": "Quaternary",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": null,
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.0,
+          40.0
+        ]
+      },
+      "properties": {
+        "id": "extinction:holocene-/-anthropocene-pulse",
+        "kind": "extinction-event",
+        "name": "Holocene / Anthropocene pulse",
+        "age_ma": 0.0001,
+        "note": "Ongoing \u00b7 sixth?",
+        "group": "now",
+        "family": "extinctions",
+        "tri_mode": "extinction-poi",
+        "linked_impact": null,
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.5,
+            48.0
+          ],
+          [
+            22.0,
+            50.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "extinction-spine:0",
+        "kind": "extinction-spine",
+        "name": "Ordovician\u2013Silurian \u2192 Late Devonian",
+        "family": "extinctions",
+        "tri_mode": "big-five-path",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.0,
+            50.0
+          ],
+          [
+            60.0,
+            30.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "extinction-spine:1",
+        "kind": "extinction-spine",
+        "name": "Late Devonian \u2192 Permian\u2013Triassic (Great Dying)",
+        "family": "extinctions",
+        "tri_mode": "big-five-path",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            60.0,
+            30.0
+          ],
+          [
+            10.0,
+            25.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "extinction-spine:2",
+        "kind": "extinction-spine",
+        "name": "Permian\u2013Triassic (Great Dying) \u2192 Triassic\u2013Jurassic",
+        "family": "extinctions",
+        "tri_mode": "big-five-path",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0,
+            25.0
+          ],
+          [
+            -89.5,
+            21.4
+          ]
+        ]
+      },
+      "properties": {
+        "id": "extinction-spine:3",
+        "kind": "extinction-spine",
+        "name": "Triassic\u2013Jurassic \u2192 Cretaceous\u2013Paleogene (K\u2013Pg)",
+        "family": "extinctions",
+        "tri_mode": "big-five-path",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            95.0,
+            65.0
+          ],
+          [
+            60.0,
+            30.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "extinction:siberian-traps-pt",
+        "kind": "extinction-volcanism",
+        "name": "Siberian Traps \u2192 Great Dying",
+        "age_ma": 252,
+        "family": "extinctions",
+        "tri_mode": "trap-path",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.0,
+          65.0
+        ]
+      },
+      "properties": {
+        "id": "volcanism:siberian-traps",
+        "kind": "large-igneous-province",
+        "name": "Siberian Traps",
+        "age_ma": 252,
+        "family": "extinctions",
+        "note": "P\u2013T volcanism",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -45.0,
+          15.0
+        ]
+      },
+      "properties": {
+        "id": "volcanism:camp",
+        "kind": "large-igneous-province",
+        "name": "Central Atlantic Magmatic Province",
+        "age_ma": 201,
+        "family": "extinctions",
+        "note": "T\u2013J extinction",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0,
+          20.0
+        ]
+      },
+      "properties": {
+        "id": "volcanism:deccan",
+        "kind": "large-igneous-province",
+        "name": "Deccan Traps",
+        "age_ma": 66,
+        "family": "extinctions",
+        "note": "K\u2013Pg companion volcanism \u00b7 India",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.0,
+          48.0
+        ]
+      },
+      "properties": {
+        "id": "ice:huronian-glaciation",
+        "kind": "ice-age",
+        "name": "Huronian glaciation",
+        "age_ma": 2400,
+        "note": "Paleoproterozoic \u00b7 Great Oxidation",
+        "family": "ice-ages",
+        "tri_mode": "ice-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0,
+          -20.0
+        ]
+      },
+      "properties": {
+        "id": "ice:snowball-earth--sturtian",
+        "kind": "ice-age",
+        "name": "Snowball Earth \u00b7 Sturtian",
+        "age_ma": 717,
+        "note": "Cryogenian \u00b7 near-global ice",
+        "family": "ice-ages",
+        "tri_mode": "ice-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40.0,
+          -70.0
+        ]
+      },
+      "properties": {
+        "id": "ice:snowball-earth--marinoan",
+        "kind": "ice-age",
+        "name": "Snowball Earth \u00b7 Marinoan",
+        "age_ma": 650,
+        "note": "Cryogenian \u00b7 Marinoan",
+        "family": "ice-ages",
+        "tri_mode": "ice-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.0,
+          20.0
+        ]
+      },
+      "properties": {
+        "id": "ice:andean\u2013saharan",
+        "kind": "ice-age",
+        "name": "Andean\u2013Saharan",
+        "age_ma": 450,
+        "note": "Late Ordovician ice",
+        "family": "ice-ages",
+        "tri_mode": "ice-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0,
+          -30.0
+        ]
+      },
+      "properties": {
+        "id": "ice:karoo-ice-age",
+        "kind": "ice-age",
+        "name": "Karoo Ice Age",
+        "age_ma": 360,
+        "note": "Late Paleozoic \u00b7 Gondwana",
+        "family": "ice-ages",
+        "tri_mode": "ice-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          -75.0
+        ]
+      },
+      "properties": {
+        "id": "ice:cenozoic-icehouse-begins",
+        "kind": "ice-age",
+        "name": "Cenozoic icehouse begins",
+        "age_ma": 34,
+        "note": "Antarctic ice sheet grows",
+        "family": "ice-ages",
+        "tri_mode": "ice-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.0,
+          70.0
+        ]
+      },
+      "properties": {
+        "id": "ice:northern-hemisphere-glaciation",
+        "kind": "ice-age",
+        "name": "Northern Hemisphere glaciation",
+        "age_ma": 2.6,
+        "note": "Quaternary ice ages start",
+        "family": "ice-ages",
+        "tri_mode": "ice-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0,
+          50.0
+        ]
+      },
+      "properties": {
+        "id": "ice:last-glacial-maximum",
+        "kind": "ice-age",
+        "name": "Last Glacial Maximum",
+        "age_ma": 0.021,
+        "note": "LGM ~21 ka \u00b7 ice sheets max",
+        "family": "ice-ages",
+        "tri_mode": "ice-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.0,
+          55.0
+        ]
+      },
+      "properties": {
+        "id": "ice:younger-dryas",
+        "kind": "ice-age",
+        "name": "Younger Dryas",
+        "age_ma": 0.012,
+        "note": "Abrupt cold snap",
+        "family": "ice-ages",
+        "tri_mode": "ice-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.0,
+          50.0
+        ]
+      },
+      "properties": {
+        "id": "ice:little-ice-age",
+        "kind": "ice-age",
+        "name": "Little Ice Age",
+        "age_ma": 0.0005,
+        "note": "~1300\u20131850 CE",
+        "family": "ice-ages",
+        "tri_mode": "ice-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -120,
+              70
+            ],
+            [
+              -60,
+              75
+            ],
+            [
+              -40,
+              65
+            ],
+            [
+              -55,
+              50
+            ],
+            [
+              -90,
+              45
+            ],
+            [
+              -120,
+              50
+            ],
+            [
+              -120,
+              70
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ice:lgm-laurentide",
+        "kind": "ice-sheet-poly",
+        "name": "Laurentide Ice Sheet (LGM sketch)",
+        "age_ma": 0.021,
+        "family": "ice-ages",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -10,
+              72
+            ],
+            [
+              40,
+              72
+            ],
+            [
+              50,
+              60
+            ],
+            [
+              20,
+              52
+            ],
+            [
+              -5,
+              55
+            ],
+            [
+              -10,
+              72
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ice:lgm-fennoscandian",
+        "kind": "ice-sheet-poly",
+        "name": "Fennoscandian Ice Sheet (LGM sketch)",
+        "age_ma": 0.021,
+        "family": "ice-ages",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -180,
+              -70
+            ],
+            [
+              -60,
+              -70
+            ],
+            [
+              -60,
+              -90
+            ],
+            [
+              -180,
+              -90
+            ],
+            [
+              -180,
+              -70
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ice:antarctica-sheet",
+        "kind": "ice-sheet-poly",
+        "name": "Antarctic ice (Cenozoic)",
+        "age_ma": 34,
+        "family": "ice-ages",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "epoch:mesozoic",
+        "kind": "deep-time-epoch",
+        "name": "Dinosaur epoch \u00b7 Mesozoic",
+        "label": "Triassic \u2192 Jurassic \u2192 Cretaceous",
+        "age_ma_start": 252,
+        "age_ma_end": 66,
+        "family": "dinosaurs",
+        "ended_by": "Chicxulub + Deccan",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.0,
+          47.5
+        ]
+      },
+      "properties": {
+        "id": "dino:hell-creek-formation",
+        "kind": "dinosaur-site",
+        "name": "Hell Creek Formation",
+        "age_ma": 66,
+        "note": "K\u2013Pg boundary \u00b7 T. rex country",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.0,
+          39.0
+        ]
+      },
+      "properties": {
+        "id": "dino:morrison-formation",
+        "kind": "dinosaur-site",
+        "name": "Morrison Formation",
+        "age_ma": 150,
+        "note": "Jurassic giants \u00b7 Colorado Plateau",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6,
+          -9.9
+        ]
+      },
+      "properties": {
+        "id": "dino:tendaguru",
+        "kind": "dinosaur-site",
+        "name": "Tendaguru",
+        "age_ma": 150,
+        "note": "Tanzania \u00b7 Jurassic",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          41.5
+        ]
+      },
+      "properties": {
+        "id": "dino:liaoning-feathers",
+        "kind": "dinosaur-site",
+        "name": "Liaoning feathers",
+        "age_ma": 125,
+        "note": "China \u00b7 feathered dinosaurs",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.0,
+          -39.0
+        ]
+      },
+      "properties": {
+        "id": "dino:patagonia-giants",
+        "kind": "dinosaur-site",
+        "name": "Patagonia giants",
+        "age_ma": 95,
+        "note": "Argentinosaurus country",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8,
+          44.1
+        ]
+      },
+      "properties": {
+        "id": "dino:gobi-flaming-cliffs",
+        "kind": "dinosaur-site",
+        "name": "Gobi Flaming Cliffs",
+        "age_ma": 80,
+        "note": "Mongolia \u00b7 nests \u00b7 Protoceratops",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3,
+          50.7
+        ]
+      },
+      "properties": {
+        "id": "dino:isle-of-wight",
+        "kind": "dinosaur-site",
+        "name": "Isle of Wight",
+        "age_ma": 125,
+        "note": "UK Wealden",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.5,
+          50.7
+        ]
+      },
+      "properties": {
+        "id": "dino:dinosaur-provincial-park",
+        "kind": "dinosaur-site",
+        "name": "Dinosaur Provincial Park",
+        "age_ma": 75,
+        "note": "Alberta \u00b7 Late Cretaceous",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.0,
+          42.0
+        ]
+      },
+      "properties": {
+        "id": "dino:thagomizer-wyoming",
+        "kind": "dinosaur-site",
+        "name": "Thagomizer Wyoming",
+        "age_ma": 150,
+        "note": "Stegosaurus beds",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0,
+          48.9
+        ]
+      },
+      "properties": {
+        "id": "dino:solnhofen",
+        "kind": "dinosaur-site",
+        "name": "Solnhofen",
+        "age_ma": 150,
+        "note": "Archaeopteryx \u00b7 lagoon",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.9,
+          -30.1
+        ]
+      },
+      "properties": {
+        "id": "dino:ischigualasto",
+        "kind": "dinosaur-site",
+        "name": "Ischigualasto",
+        "age_ma": 230,
+        "note": "Early dinos \u00b7 Triassic Argentina",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.5,
+          36.3
+        ]
+      },
+      "properties": {
+        "id": "dino:ghost-ranch",
+        "kind": "dinosaur-site",
+        "name": "Ghost Ranch",
+        "age_ma": 210,
+        "note": "Coelophysis \u00b7 Triassic",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.8,
+          41.6
+        ]
+      },
+      "properties": {
+        "id": "dino:yixian-formation",
+        "kind": "dinosaur-site",
+        "name": "Yixian Formation",
+        "age_ma": 125,
+        "note": "Jehol Biota",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.0,
+          43.5
+        ]
+      },
+      "properties": {
+        "id": "dino:nemegt",
+        "kind": "dinosaur-site",
+        "name": "Nemegt",
+        "age_ma": 70,
+        "note": "Tarbosaurus",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0,
+          30.0
+        ]
+      },
+      "properties": {
+        "id": "dino:sahara-spinosaurus",
+        "kind": "dinosaur-site",
+        "name": "Sahara Spinosaurus",
+        "age_ma": 95,
+        "note": "North Africa Cretaceous",
+        "family": "dinosaurs",
+        "tri_mode": "mesozoic-poi",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -67.9,
+            -30.1
+          ],
+          [
+            -106.5,
+            36.3
+          ],
+          [
+            -108.0,
+            39.0
+          ],
+          [
+            11.0,
+            48.9
+          ],
+          [
+            121.0,
+            41.5
+          ],
+          [
+            -105.0,
+            47.5
+          ],
+          [
+            -89.5,
+            21.4
+          ]
+        ]
+      },
+      "properties": {
+        "id": "dino:epoch-path",
+        "kind": "dinosaur-epoch-path",
+        "name": "Mesozoic trail \u2192 Chicxulub end",
+        "family": "dinosaurs",
+        "tri_mode": "epoch-path",
+        "law": "Triassic rise \u2192 Jurassic giants \u2192 Cretaceous end at Gulf impact",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -30,
+              40
+            ],
+            [
+              20,
+              50
+            ],
+            [
+              60,
+              40
+            ],
+            [
+              80,
+              10
+            ],
+            [
+              60,
+              -30
+            ],
+            [
+              20,
+              -50
+            ],
+            [
+              -20,
+              -40
+            ],
+            [
+              -50,
+              -20
+            ],
+            [
+              -60,
+              10
+            ],
+            [
+              -40,
+              35
+            ],
+            [
+              -30,
+              40
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "pangaea:outline-250ma",
+        "kind": "supercontinent-poly",
+        "name": "Pangaea (~250 Ma sketch)",
+        "age_ma": 250,
+        "family": "pangaea",
+        "tri_mode": "supercontinent-form",
+        "law": "WHEN slider morphs modern land toward Pangaea blocks",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0
+        ]
+      },
+      "properties": {
+        "id": "pangaea:center",
+        "kind": "supercontinent",
+        "name": "Pangaea",
+        "age_ma": 335,
+        "age_ma_breakup": 175,
+        "label": "ALL LAND ONE \u00b7 then break",
+        "family": "pangaea",
+        "children": [
+          "Gondwana",
+          "Laurasia"
+        ],
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20,
+          -20
+        ]
+      },
+      "properties": {
+        "id": "pangaea:gondwana",
+        "kind": "supercontinent",
+        "name": "Gondwana",
+        "age_ma": 550,
+        "note": "S continents \u00b7 Africa\u00b7S America\u00b7India\u00b7Australia\u00b7Antarctica",
+        "family": "pangaea",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10,
+          40
+        ]
+      },
+      "properties": {
+        "id": "pangaea:laurasia",
+        "kind": "supercontinent",
+        "name": "Laurasia",
+        "age_ma": 250,
+        "note": "N continents \u00b7 N America\u00b7Europe\u00b7Asia",
+        "family": "pangaea",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40,
+          20
+        ]
+      },
+      "properties": {
+        "id": "pangaea:tethys",
+        "kind": "paleo-ocean",
+        "name": "Tethys Ocean",
+        "age_ma": 250,
+        "family": "pangaea",
+        "note": "Between Laurasia and Gondwana",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40,
+          0
+        ]
+      },
+      "properties": {
+        "id": "pangaea:panthalassa",
+        "kind": "paleo-ocean",
+        "name": "Panthalassa",
+        "age_ma": 250,
+        "family": "pangaea",
+        "note": "World ocean around Pangaea",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            -20,
+            -20
+          ]
+        ]
+      },
+      "properties": {
+        "id": "pangaea:break:south-atlantic-opens",
+        "kind": "pangaea-breakup-ray",
+        "name": "South Atlantic opens",
+        "age_ma": 120,
+        "family": "pangaea",
+        "tri_mode": "breakup",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            -30,
+            45
+          ]
+        ]
+      },
+      "properties": {
+        "id": "pangaea:break:north-atlantic-opens",
+        "kind": "pangaea-breakup-ray",
+        "name": "North Atlantic opens",
+        "age_ma": 120,
+        "family": "pangaea",
+        "tri_mode": "breakup",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            70,
+            10
+          ]
+        ]
+      },
+      "properties": {
+        "id": "pangaea:break:india-races-north",
+        "kind": "pangaea-breakup-ray",
+        "name": "India races north",
+        "age_ma": 120,
+        "family": "pangaea",
+        "tri_mode": "breakup",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            130,
+            -40
+          ]
+        ]
+      },
+      "properties": {
+        "id": "pangaea:break:australia-splits-antarctica",
+        "kind": "pangaea-breakup-ray",
+        "name": "Australia splits Antarctica",
+        "age_ma": 120,
+        "family": "pangaea",
+        "tri_mode": "breakup",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -180,
+              50
+            ],
+            [
+              -120,
+              50
+            ],
+            [
+              -80,
+              0
+            ],
+            [
+              -120,
+              -40
+            ],
+            [
+              -180,
+              -40
+            ],
+            [
+              -180,
+              50
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:pacific",
+        "kind": "tectonic-plate",
+        "name": "Pacific Plate",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -136.0,
+          4.0
+        ]
+      },
+      "properties": {
+        "id": "plate-center:pacific",
+        "kind": "tectonic-plate-center",
+        "name": "Pacific",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -170,
+              70
+            ],
+            [
+              -50,
+              70
+            ],
+            [
+              -50,
+              15
+            ],
+            [
+              -100,
+              15
+            ],
+            [
+              -130,
+              50
+            ],
+            [
+              -170,
+              70
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:north-america",
+        "kind": "tectonic-plate",
+        "name": "North America Plate",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.0,
+          44.0
+        ]
+      },
+      "properties": {
+        "id": "plate-center:north-america",
+        "kind": "tectonic-plate-center",
+        "name": "North America",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80,
+              10
+            ],
+            [
+              -35,
+              5
+            ],
+            [
+              -35,
+              -55
+            ],
+            [
+              -70,
+              -55
+            ],
+            [
+              -80,
+              10
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:south-america",
+        "kind": "tectonic-plate",
+        "name": "South America Plate",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -55.0,
+          -23.75
+        ]
+      },
+      "properties": {
+        "id": "plate-center:south-america",
+        "kind": "tectonic-plate-center",
+        "name": "South America",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -10,
+              70
+            ],
+            [
+              180,
+              70
+            ],
+            [
+              140,
+              30
+            ],
+            [
+              60,
+              20
+            ],
+            [
+              10,
+              35
+            ],
+            [
+              -10,
+              70
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:eurasia",
+        "kind": "tectonic-plate",
+        "name": "Eurasia Plate",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.0,
+          45.0
+        ]
+      },
+      "properties": {
+        "id": "plate-center:eurasia",
+        "kind": "tectonic-plate-center",
+        "name": "Eurasia",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -20,
+              35
+            ],
+            [
+              50,
+              35
+            ],
+            [
+              50,
+              -35
+            ],
+            [
+              10,
+              -35
+            ],
+            [
+              -20,
+              5
+            ],
+            [
+              -20,
+              35
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:africa",
+        "kind": "tectonic-plate",
+        "name": "Africa Plate",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0,
+          1.0
+        ]
+      },
+      "properties": {
+        "id": "plate-center:africa",
+        "kind": "tectonic-plate-center",
+        "name": "Africa",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              60,
+              25
+            ],
+            [
+              150,
+              10
+            ],
+            [
+              150,
+              -40
+            ],
+            [
+              110,
+              -40
+            ],
+            [
+              60,
+              -10
+            ],
+            [
+              60,
+              25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:indo-australian",
+        "kind": "tectonic-plate",
+        "name": "Indo-Australian Plate",
+        "plate_type": "mixed",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.0,
+          -11.0
+        ]
+      },
+      "properties": {
+        "id": "plate-center:indo-australian",
+        "kind": "tectonic-plate-center",
+        "name": "Indo-Australian",
+        "plate_type": "mixed",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -180,
+              -60
+            ],
+            [
+              180,
+              -60
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              -180,
+              -90
+            ],
+            [
+              -180,
+              -60
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:antarctic",
+        "kind": "tectonic-plate",
+        "name": "Antarctic Plate",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          -75.0
+        ]
+      },
+      "properties": {
+        "id": "plate-center:antarctic",
+        "kind": "tectonic-plate-center",
+        "name": "Antarctic",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -110,
+              0
+            ],
+            [
+              -70,
+              0
+            ],
+            [
+              -70,
+              -40
+            ],
+            [
+              -110,
+              -40
+            ],
+            [
+              -110,
+              0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:nazca",
+        "kind": "tectonic-plate",
+        "name": "Nazca Plate",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0,
+          -20.0
+        ]
+      },
+      "properties": {
+        "id": "plate-center:nazca",
+        "kind": "tectonic-plate-center",
+        "name": "Nazca",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -110,
+              15
+            ],
+            [
+              -80,
+              15
+            ],
+            [
+              -80,
+              5
+            ],
+            [
+              -110,
+              5
+            ],
+            [
+              -110,
+              15
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:cocos",
+        "kind": "tectonic-plate",
+        "name": "Cocos Plate",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.0,
+          10.0
+        ]
+      },
+      "properties": {
+        "id": "plate-center:cocos",
+        "kind": "tectonic-plate-center",
+        "name": "Cocos",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120,
+              30
+            ],
+            [
+              150,
+              30
+            ],
+            [
+              150,
+              5
+            ],
+            [
+              120,
+              5
+            ],
+            [
+              120,
+              30
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:philippine-sea",
+        "kind": "tectonic-plate",
+        "name": "Philippine Sea Plate",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.0,
+          17.5
+        ]
+      },
+      "properties": {
+        "id": "plate-center:philippine-sea",
+        "kind": "tectonic-plate-center",
+        "name": "Philippine Sea",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -90,
+              20
+            ],
+            [
+              -60,
+              18
+            ],
+            [
+              -60,
+              10
+            ],
+            [
+              -85,
+              8
+            ],
+            [
+              -90,
+              20
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:caribbean",
+        "kind": "tectonic-plate",
+        "name": "Caribbean Plate",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.75,
+          14.0
+        ]
+      },
+      "properties": {
+        "id": "plate-center:caribbean",
+        "kind": "tectonic-plate-center",
+        "name": "Caribbean",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35,
+              35
+            ],
+            [
+              60,
+              30
+            ],
+            [
+              60,
+              12
+            ],
+            [
+              35,
+              12
+            ],
+            [
+              35,
+              35
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:arabia",
+        "kind": "tectonic-plate",
+        "name": "Arabia Plate",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5,
+          22.25
+        ]
+      },
+      "properties": {
+        "id": "plate-center:arabia",
+        "kind": "tectonic-plate-center",
+        "name": "Arabia",
+        "plate_type": "continental",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -130,
+              50
+            ],
+            [
+              -124,
+              50
+            ],
+            [
+              -124,
+              40
+            ],
+            [
+              -130,
+              40
+            ],
+            [
+              -130,
+              50
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:juan-de-fuca",
+        "kind": "tectonic-plate",
+        "name": "Juan de Fuca Plate",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -127.0,
+          45.0
+        ]
+      },
+      "properties": {
+        "id": "plate-center:juan-de-fuca",
+        "kind": "tectonic-plate-center",
+        "name": "Juan de Fuca",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70,
+              -50
+            ],
+            [
+              -25,
+              -50
+            ],
+            [
+              -25,
+              -60
+            ],
+            [
+              -70,
+              -60
+            ],
+            [
+              -70,
+              -50
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "plate:scotia",
+        "kind": "tectonic-plate",
+        "name": "Scotia Plate",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "tri_mode": "plate-body",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.5,
+          -55.0
+        ]
+      },
+      "properties": {
+        "id": "plate-center:scotia",
+        "kind": "tectonic-plate-center",
+        "name": "Scotia",
+        "plate_type": "oceanic",
+        "family": "tectonics",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -30,
+            70
+          ],
+          [
+            -30,
+            40
+          ],
+          [
+            -25,
+            0
+          ],
+          [
+            -15,
+            -40
+          ],
+          [
+            -10,
+            -55
+          ]
+        ]
+      },
+      "properties": {
+        "id": "boundary:mid-atlantic-ridge",
+        "kind": "plate-boundary",
+        "name": "Mid-Atlantic Ridge",
+        "boundary_type": "divergent",
+        "family": "tectonics",
+        "tri_mode": "boundary",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -110,
+            20
+          ],
+          [
+            -110,
+            0
+          ],
+          [
+            -110,
+            -30
+          ],
+          [
+            -120,
+            -50
+          ]
+        ]
+      },
+      "properties": {
+        "id": "boundary:east-pacific-rise",
+        "kind": "plate-boundary",
+        "name": "East Pacific Rise",
+        "boundary_type": "divergent",
+        "family": "tectonics",
+        "tri_mode": "boundary",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35,
+            15
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            35,
+            -15
+          ]
+        ]
+      },
+      "properties": {
+        "id": "boundary:east-african-rift",
+        "kind": "plate-boundary",
+        "name": "East African Rift",
+        "boundary_type": "divergent",
+        "family": "tectonics",
+        "tri_mode": "boundary",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75,
+            0
+          ],
+          [
+            -72,
+            -20
+          ],
+          [
+            -75,
+            -40
+          ]
+        ]
+      },
+      "properties": {
+        "id": "boundary:peru-chile-trench",
+        "kind": "plate-boundary",
+        "name": "Peru\u2013Chile Trench",
+        "boundary_type": "convergent",
+        "family": "tectonics",
+        "tri_mode": "boundary",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            145,
+            40
+          ],
+          [
+            145,
+            20
+          ],
+          [
+            145,
+            10
+          ]
+        ]
+      },
+      "properties": {
+        "id": "boundary:japan-mariana-trench",
+        "kind": "plate-boundary",
+        "name": "Japan\u2013Mariana Trench",
+        "boundary_type": "convergent",
+        "family": "tectonics",
+        "tri_mode": "boundary",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -125,
+            48
+          ],
+          [
+            -124,
+            42
+          ],
+          [
+            -124,
+            40
+          ]
+        ]
+      },
+      "properties": {
+        "id": "boundary:cascadia",
+        "kind": "plate-boundary",
+        "name": "Cascadia",
+        "boundary_type": "convergent",
+        "family": "tectonics",
+        "tri_mode": "boundary",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            70,
+            30
+          ],
+          [
+            85,
+            28
+          ],
+          [
+            95,
+            28
+          ]
+        ]
+      },
+      "properties": {
+        "id": "boundary:himalaya-collision",
+        "kind": "plate-boundary",
+        "name": "Himalaya collision",
+        "boundary_type": "convergent",
+        "family": "tectonics",
+        "tri_mode": "boundary",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123,
+            39
+          ],
+          [
+            -120,
+            35
+          ],
+          [
+            -116,
+            33
+          ]
+        ]
+      },
+      "properties": {
+        "id": "boundary:san-andreas",
+        "kind": "plate-boundary",
+        "name": "San Andreas",
+        "boundary_type": "transform",
+        "family": "tectonics",
+        "tri_mode": "boundary",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            168,
+            -42
+          ],
+          [
+            170,
+            -44
+          ],
+          [
+            172,
+            -45
+          ]
+        ]
+      },
+      "properties": {
+        "id": "boundary:alpine-fault-nz",
+        "kind": "plate-boundary",
+        "name": "Alpine Fault NZ",
+        "boundary_type": "transform",
+        "family": "tectonics",
+        "tri_mode": "boundary",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.5,
+          19.5
+        ]
+      },
+      "properties": {
+        "id": "hotspot:hawaii",
+        "kind": "mantle-hotspot",
+        "name": "Hawaii",
+        "note": "Pacific plume \u00b7 island chain",
+        "family": "tectonics",
+        "tri_mode": "plume",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.6,
+          44.6
+        ]
+      },
+      "properties": {
+        "id": "hotspot:yellowstone",
+        "kind": "mantle-hotspot",
+        "name": "Yellowstone",
+        "note": "N America plume",
+        "family": "tectonics",
+        "tri_mode": "plume",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.0,
+          65.0
+        ]
+      },
+      "properties": {
+        "id": "hotspot:iceland",
+        "kind": "mantle-hotspot",
+        "name": "Iceland",
+        "note": "MAR + plume",
+        "family": "tectonics",
+        "tri_mode": "plume",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.0,
+          12.0
+        ]
+      },
+      "properties": {
+        "id": "hotspot:afar",
+        "kind": "mantle-hotspot",
+        "name": "Afar",
+        "note": "Triple junction \u00b7 Africa",
+        "family": "tectonics",
+        "tri_mode": "plume",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.5,
+          -21.1
+        ]
+      },
+      "properties": {
+        "id": "hotspot:r\u00e9union---deccan-path",
+        "kind": "mantle-hotspot",
+        "name": "R\u00e9union / Deccan path",
+        "note": "Hotspot track \u2192 Deccan",
+        "family": "tectonics",
+        "tri_mode": "plume",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.5,
+          -0.5
+        ]
+      },
+      "properties": {
+        "id": "hotspot:gal\u00e1pagos",
+        "kind": "mantle-hotspot",
+        "name": "Gal\u00e1pagos",
+        "note": "Nazca plume",
+        "family": "tectonics",
+        "tri_mode": "plume",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -28.0,
+          38.5
+        ]
+      },
+      "properties": {
+        "id": "hotspot:azores",
+        "kind": "mantle-hotspot",
+        "name": "Azores",
+        "note": "Atlantic",
+        "family": "tectonics",
+        "tri_mode": "plume",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0,
+          -37.0
+        ]
+      },
+      "properties": {
+        "id": "hotspot:tristan---walvis",
+        "kind": "mantle-hotspot",
+        "name": "Tristan / Walvis",
+        "note": "S Atlantic track",
+        "family": "tectonics",
+        "tri_mode": "plume",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -138.0,
+          -50.0
+        ]
+      },
+      "properties": {
+        "id": "hotspot:louisville",
+        "kind": "mantle-hotspot",
+        "name": "Louisville",
+        "note": "S Pacific",
+        "family": "tectonics",
+        "tri_mode": "plume",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.0,
+          28.0
+        ]
+      },
+      "properties": {
+        "id": "hotspot:canary",
+        "kind": "mantle-hotspot",
+        "name": "Canary",
+        "note": "NW Africa",
+        "family": "tectonics",
+        "tri_mode": "plume",
+        "layer": "deep-time-earth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.516,
+          21.4
+        ]
+      },
+      "properties": {
+        "id": "deep-time:continuum",
+        "kind": "deep-time-continuum",
+        "name": "Deep-time continuum",
+        "label": "impacts \u2192 extinctions \u2192 ice \u2192 dinos \u2192 Pangaea \u2192 plates",
+        "stack": [
+          "comets & asteroids (Chicxulub in the Gulf)",
+          "extinction events",
+          "ice ages",
+          "dinosaur epoch",
+          "Pangaea",
+          "plate tectonics"
+        ],
+        "featured_impact": "Chicxulub",
+        "layer": "deep-time-earth"
+      }
+    }
+  ]
+}

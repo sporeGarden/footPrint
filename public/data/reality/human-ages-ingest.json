@@ -1,0 +1,32 @@
+{
+  "ts": "2026-12-06T13:41:21Z",
+  "out": "public/data/reality/human-ages.geojson",
+  "counts": {
+    "features": 117,
+    "by_family": {
+      "continuum": 10,
+      "origins": 15,
+      "crescent": 16,
+      "stone-wood": 10,
+      "bronze": 12,
+      "iron": 12,
+      "bridge": 10,
+      "worlds": 11,
+      "industrial": 8,
+      "information": 13
+    },
+    "by_age_band": {
+      "stone-wood": 26,
+      "neolithic-bronze": 2,
+      "neolithic": 7,
+      "bronze": 17,
+      "iron": 15,
+      "wood": 1,
+      "classical": 3,
+      "medieval": 8,
+      "contact": 12,
+      "industrial": 9,
+      "information": 14
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "ts": "2026-12-06T12:32:29Z",
+  "out": "public/data/reality/constellations-myth.geojson",
+  "counts": {
+    "features": 188,
+    "constellation-myth": 1,
+    "constellation": 88,
+    "constellation-star": 47,
+    "constellation-tri": 40,
+    "constellation-stick": 10,
+    "constellation-path": 2
+  },
+  "iau88": 88
+}

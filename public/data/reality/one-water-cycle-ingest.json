@@ -1,0 +1,83 @@
+{
+  "ts": "2026-12-06T14:32:43Z",
+  "out": "public/data/reality/one-water-cycle.geojson",
+  "features": 27,
+  "by_family": {
+    "continuum": 1,
+    "sea-door": 6,
+    "vapor": 1,
+    "cloud": 1,
+    "land-door": 7,
+    "ionosphere": 2,
+    "seti": 5,
+    "cycle-path": 4
+  },
+  "open_meteorology": {
+    "troposphere": "https://api.open-meteo.com/ \u2014 weather \u00b7 cloud \u00b7 rain \u00b7 humidity",
+    "marine": "https://marine-api.open-meteo.com/ \u2014 SST \u00b7 waves over vents",
+    "ionosphere_space_weather": "https://services.swpc.noaa.gov/ \u2014 Kp \u00b7 R/S/G scales \u00b7 GOES X-ray (satellites enter this)",
+    "weather_satellites": "GOES GEOCOLOR stills \u2014 see clouds from above the climb",
+    "answer": "YES \u2014 open meteorology for BOTH weather (Open-Meteo) AND the ionosphere/space weather satellites experience (NOAA SWPC)."
+  },
+  "seti": {
+    "seti_at_home": "https://setiathome.berkeley.edu/ \u2014 classic BOINC ear (legacy; listen continues)",
+    "seti_institute": "https://www.seti.org/",
+    "ata": "Allen Telescope Array \u00b7 Hat Creek",
+    "green_bank": "Breakthrough Listen partner",
+    "milkGate": "organism MIDBRAIN \u2014 SETI@home mission when lit",
+    "law": "wet Earth listens past the ionosphere"
+  },
+  "live_snap": {
+    "yellowstone_meteo": {
+      "time": "2026-12-06T14:30",
+      "interval": 900,
+      "temperature_2m": -15.4,
+      "precipitation": 0.0,
+      "cloud_cover": 6,
+      "relative_humidity_2m": 57,
+      "weather_code": 0,
+      "wind_speed_10m": 8.9
+    },
+    "lost_city_marine": {
+      "time": "2026-12-06T14:30",
+      "interval": 900,
+      "wave_height": 2.32,
+      "sea_surface_temperature": 24.2
+    },
+    "mariana_marine": {
+      "time": "2026-12-06T14:30",
+      "interval": 900,
+      "wave_height": 2.48,
+      "sea_surface_temperature": 28.1
+    },
+    "pacific_air": {
+      "time": "2026-12-06T14:30",
+      "interval": 900,
+      "temperature_2m": 22.2,
+      "precipitation": 0.08,
+      "cloud_cover": 45,
+      "relative_humidity_2m": 74,
+      "weather_code": 51
+    },
+    "kp_index": 3,
+    "noaa_scales_now": {
+      "DateStamp": "2026-12-06",
+      "TimeStamp": "14:31:00",
+      "R": {
+        "Scale": "0",
+        "Text": "none",
+        "MinorProb": null,
+        "MajorProb": null
+      },
+      "S": {
+        "Scale": "0",
+        "Text": "none",
+        "Prob": null
+      },
+      "G": {
+        "Scale": "0",
+        "Text": "none"
+      }
+    }
+  }
+}

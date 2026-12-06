@@ -41,6 +41,7 @@ vi.mock('./sources/antarctica-south-pole.js', () => ({ registerAntarcticaSouthPo
 vi.mock('./sources/real-coasts-targets.js', () => ({ registerRealCoastsTargetsSource: vi.fn() }));
 vi.mock('./sources/national-parks-world.js', () => ({ registerNationalParksWorldSource: vi.fn() }));
 vi.mock('./sources/wikipedia-null-core.js', () => ({ registerWikipediaNullCoreSource: vi.fn() }));
+vi.mock('./sources/wikipedia-deep-well.js', () => ({ registerWikipediaDeepWellSource: vi.fn() }));
 vi.mock('./sources/admin-boundaries.js', () => ({ registerAdminBoundarySources: vi.fn() }));
 vi.mock('./sources/osint-tri.js', () => ({ registerOsintTriSources: vi.fn() }));
 vi.mock('./sources/unesco-heritage.js', () => ({ registerUnescoHeritageSource: vi.fn() }));
@@ -77,6 +78,13 @@ vi.mock('./sources/solar-moons-gis.js', () => ({
 vi.mock('./sources/intergalactic.js', () => ({ registerIntergalacticSource: vi.fn() }));
 vi.mock('./sources/milky-way-stars.js', () => ({ registerMilkyWayStarsSource: vi.fn() }));
 vi.mock('./sources/upper-mesh-willis.js', () => ({ registerUpperMeshWillisSource: vi.fn() }));
+vi.mock('./sources/yakko-nations-poi.js', () => ({ registerYakkoNationsPoiSource: vi.fn() }));
+vi.mock('./sources/constellations-myth.js', () => ({ registerConstellationsMythSource: vi.fn() }));
+vi.mock('./sources/zodiac-far-anchors.js', () => ({ registerZodiacFarAnchorsSource: vi.fn() }));
+vi.mock('./sources/deep-time-earth.js', () => ({ registerDeepTimeEarthSource: vi.fn() }));
+vi.mock('./sources/human-ages.js', () => ({ registerHumanAgesSource: vi.fn() }));
+vi.mock('./sources/live-rivers.js', () => ({ registerLiveRiversSource: vi.fn() }));
+vi.mock('./sources/one-water-cycle.js', () => ({ registerOneWaterCycleSource: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -102,6 +110,7 @@ import { registerAntarcticaSouthPoleSource } from './sources/antarctica-south-po
 import { registerRealCoastsTargetsSource } from './sources/real-coasts-targets.js';
 import { registerNationalParksWorldSource } from './sources/national-parks-world.js';
 import { registerWikipediaNullCoreSource } from './sources/wikipedia-null-core.js';
+import { registerWikipediaDeepWellSource } from './sources/wikipedia-deep-well.js';
 import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerOsintTriSources } from './sources/osint-tri.js';
 import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
@@ -125,6 +134,13 @@ import { registerSolarMoonsGisSource } from './sources/solar-moons-gis.js';
 import { registerIntergalacticSource } from './sources/intergalactic.js';
 import { registerMilkyWayStarsSource } from './sources/milky-way-stars.js';
 import { registerUpperMeshWillisSource } from './sources/upper-mesh-willis.js';
+import { registerYakkoNationsPoiSource } from './sources/yakko-nations-poi.js';
+import { registerConstellationsMythSource } from './sources/constellations-myth.js';
+import { registerZodiacFarAnchorsSource } from './sources/zodiac-far-anchors.js';
+import { registerDeepTimeEarthSource } from './sources/deep-time-earth.js';
+import { registerHumanAgesSource } from './sources/human-ages.js';
+import { registerLiveRiversSource } from './sources/live-rivers.js';
+import { registerOneWaterCycleSource } from './sources/one-water-cycle.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -154,6 +170,7 @@ beforeEach(() => {
   vi.mocked(registerRealCoastsTargetsSource).mockClear();
   vi.mocked(registerNationalParksWorldSource).mockClear();
   vi.mocked(registerWikipediaNullCoreSource).mockClear();
+  vi.mocked(registerWikipediaDeepWellSource).mockClear();
   vi.mocked(registerAdminBoundarySources).mockClear();
   vi.mocked(registerOsintTriSources).mockClear();
   vi.mocked(registerUnescoHeritageSource).mockClear();
@@ -177,6 +194,13 @@ beforeEach(() => {
   vi.mocked(registerIntergalacticSource).mockClear();
   vi.mocked(registerMilkyWayStarsSource).mockClear();
   vi.mocked(registerUpperMeshWillisSource).mockClear();
+  vi.mocked(registerYakkoNationsPoiSource).mockClear();
+  vi.mocked(registerConstellationsMythSource).mockClear();
+  vi.mocked(registerZodiacFarAnchorsSource).mockClear();
+  vi.mocked(registerDeepTimeEarthSource).mockClear();
+  vi.mocked(registerHumanAgesSource).mockClear();
+  vi.mocked(registerLiveRiversSource).mockClear();
+  vi.mocked(registerOneWaterCycleSource).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -207,6 +231,7 @@ describe('registerAllSources', () => {
     expect(registerRealCoastsTargetsSource).toHaveBeenCalledTimes(1);
     expect(registerNationalParksWorldSource).toHaveBeenCalledTimes(1);
     expect(registerWikipediaNullCoreSource).toHaveBeenCalledTimes(1);
+    expect(registerWikipediaDeepWellSource).toHaveBeenCalledTimes(1);
     expect(registerAdminBoundarySources).toHaveBeenCalledTimes(1);
     expect(registerOsintTriSources).toHaveBeenCalledTimes(1);
     expect(registerUnescoHeritageSource).toHaveBeenCalledTimes(1);
@@ -230,6 +255,13 @@ describe('registerAllSources', () => {
     expect(registerIntergalacticSource).toHaveBeenCalledTimes(1);
     expect(registerMilkyWayStarsSource).toHaveBeenCalledTimes(1);
     expect(registerUpperMeshWillisSource).toHaveBeenCalledTimes(1);
+    expect(registerYakkoNationsPoiSource).toHaveBeenCalledTimes(1);
+    expect(registerConstellationsMythSource).toHaveBeenCalledTimes(1);
+    expect(registerZodiacFarAnchorsSource).toHaveBeenCalledTimes(1);
+    expect(registerDeepTimeEarthSource).toHaveBeenCalledTimes(1);
+    expect(registerHumanAgesSource).toHaveBeenCalledTimes(1);
+    expect(registerLiveRiversSource).toHaveBeenCalledTimes(1);
+    expect(registerOneWaterCycleSource).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

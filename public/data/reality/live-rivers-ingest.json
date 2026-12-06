@@ -1,0 +1,57 @@
+{
+  "ts": "2026-12-06T14:32:45Z",
+  "out": "public/data/reality/live-rivers.geojson",
+  "features": 22,
+  "by_family": {
+    "continuum": 1,
+    "locale-eyes": 9,
+    "sky-rivers": 7,
+    "blood-rivers": 5
+  },
+  "probes_ok": 7,
+  "probes": {
+    "river:cam:mdot-2684-munising": {
+      "ok": true,
+      "status": 200,
+      "content_type": "image/jpeg",
+      "last_modified": "Sun, 06 Dec 2026 13:40:26 GMT"
+    },
+    "river:cam:lansing-br": {
+      "ok": true,
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "last_modified": null
+    },
+    "river:sat:goes19-fd": {
+      "ok": true,
+      "status": 200,
+      "content_type": "image/jpeg",
+      "last_modified": "Sun, 06 Dec 2026 14:11:20 GMT"
+    },
+    "river:sat:goes19-conus": {
+      "ok": true,
+      "status": 200,
+      "content_type": "image/jpeg",
+      "last_modified": "Sun, 06 Dec 2026 14:32:13 GMT"
+    },
+    "river:tel:sdo-171": {
+      "ok": true,
+      "status": 200,
+      "content_type": "image/jpeg",
+      "last_modified": "Sun, 06 Dec 2026 14:22:06 GMT"
+    },
+    "river:sensor:usgs-quakes": {
+      "ok": true,
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "last_modified": "Sun, 06 Dec 2026 14:32:11 GMT"
+    },
+    "river:sensor:swpc-kp": {
+      "ok": true,
+      "status": 200,
+      "content_type": "application/json",
+      "last_modified": "Sun, 06 Dec 2026 14:31:29 GMT"
+    }
+  },
+  "law": "WELL \u00b7 SURFACE \u00b7 RIVERS"
+}

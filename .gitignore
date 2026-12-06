@@ -28,3 +28,7 @@ public/data/reality/lan1-lan2-wire-radio-tri.json
 
 *.tgz
 public/data/cache/
+
+# Deep-well shards (merged plate is source of truth)
+public/data/reality/wikipedia-deep-well/
+scripts/__pycache__/

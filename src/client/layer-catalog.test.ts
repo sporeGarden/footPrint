@@ -20,6 +20,7 @@ describe('layer-catalog', () => {
     const globe = catalogIdsForPack('globe');
     expect(globe).toContain(GLOBE_PLATE_IDS.hydro);
     expect(globe).toContain('wikipedia-null-core');
+    expect(globe).toContain('wikipedia-deep-well');
     const local = catalogIdsForPack('local');
     expect(local).toContain('street-ground');
   });

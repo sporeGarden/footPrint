@@ -266,7 +266,7 @@ export function initMercatorFovDock(map: L.Map): void {
     dock = document.createElement('div');
     dock.id = 'mercator-fov-dock';
     dock.title =
-      'RIGHT plate · MAP city→world · FLAT orrery/galaxy · LEFT = sphere trackball';
+      'dissolved · unified CENTRAL globe · orrery · galaxy (Local pack = mercator desk)';
     const label = document.createElement('div');
     label.className = 'mercator-fov-label';
     label.textContent = 'MAP · WORLD';
@@ -281,49 +281,16 @@ export function initMercatorFovDock(map: L.Map): void {
   const labelEl = dock.querySelector('.mercator-fov-label');
   if (!(canvas instanceof HTMLCanvasElement)) return;
 
-  const draw = (): void => {
-    const member = currentMember();
-    const band = zoomBand(map.getZoom(), member);
-    // Live on mercator + solar (flat orrery) + galaxy (flat log-ly). Globe uses Leaflet #map.
-    const live = member === 'mercator' || member === 'solar' || member === 'galaxy';
-    dock!.classList.toggle('is-live', live);
-    if (labelEl) labelEl.textContent = rightDockTitle(band);
-    if (!live) return;
-
-    const dpr = Math.min(2, window.devicePixelRatio || 1);
-    const cssW = dock!.clientWidth || 168;
-    const cssH = dock!.clientHeight || 132;
-    canvas.width = Math.round(cssW * dpr);
-    canvas.height = Math.round(cssH * dpr);
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-    if (band === 'galaxy') drawFlatGalaxy(ctx, cssW, cssH);
-    else if (band === 'orrery') drawFlatOrrery(ctx, cssW, cssH);
-    else drawMercatorMap(ctx, cssW, cssH, map, band);
-  };
-
-  map.on('move', draw);
-  map.on('zoom', draw);
-  map.on('resize', draw);
-  window.addEventListener('resize', draw);
-  const mo = new MutationObserver(draw);
-  mo.observe(document.body, { attributes: true, attributeFilter: ['class'] });
-
-  dock.addEventListener('click', () => {
-    const member = currentMember();
-    if (member === 'galaxy') {
-      applyMemberMode('solar');
-      return;
-    }
-    if (member === 'solar') {
-      applyMemberMode('globe');
-      return;
-    }
-    // Stay on / return to map member
-    applyMemberMode('mercator');
-  });
-
-  draw();
+  // Dissolved — keep node for compatibility; never paint or activate.
+  dock.classList.remove('is-live');
+  if (labelEl) labelEl.textContent = 'DISSOLVED · CENTRAL SPHERE';
+  void canvas;
+  void map;
+  void currentMember;
+  void zoomBand;
+  void rightDockTitle;
+  void drawFlatGalaxy;
+  void drawFlatOrrery;
+  void drawMercatorMap;
+  void applyMemberMode;
 }

@@ -120,6 +120,8 @@ html.fp-offline #geocoder-input {
 #btn-view-local,
 #btn-view-world,
 #btn-view-globe,
+#btn-view-orrery,
+#btn-view-galaxy,
 #btn-osint,
 #btn-pack,
 #btn-net,
@@ -131,7 +133,9 @@ html.fp-offline #geocoder-input {
 }
 #btn-view-local.active,
 #btn-view-world.active,
-#btn-view-globe.active {
+#btn-view-globe.active,
+#btn-view-orrery.active,
+#btn-view-galaxy.active {
   outline: 1px solid rgba(242, 200, 90, 0.85);
   color: #f2c85a;
 }

@@ -1,0 +1,6781 @@
+{
+  "type": "FeatureCollection",
+  "name": "zodiac-far-anchors",
+  "properties": {
+    "kind": "zodiac-far-anchors",
+    "ts": "2026-12-06T12:42:13Z",
+    "identity": "gaia@home",
+    "principle": "Zodiac FAR free anchors \u00b7 lock orrery\u2194starfield \u00b7 before MW edge",
+    "continuum": {
+      "near": "constellations (season/day \u00b7 follow \u2609\u263d)",
+      "far": "zodiac systems (free anchors)",
+      "edge": "Milky Way",
+      "far_radius_frac": 0.42
+    },
+    "systems": {
+      "western-tropical": 12,
+      "chinese-12": 12,
+      "chinese-28-xiu": 28,
+      "vedic-27-nakshatra": 27,
+      "arabic-28-manazil": 28,
+      "egyptian-36-decans": 36,
+      "maya-tzolkin-20": 20,
+      "aztec-tonalpohualli-20": 20
+    },
+    "coord_law": "coordinates=[RA_deg,Dec_deg] from ecliptic \u03bb \u00b7 FAR \u03b2 offsets separate rings"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          266.4,
+          -29.0
+        ]
+      },
+      "properties": {
+        "id": "zodiac-far:continuum",
+        "kind": "zodiac-continuum",
+        "name": "FAR zodiac ring",
+        "label": "orrery \u2192 constellations \u2192 ZODIAC FAR \u2192 MW edge",
+        "stack": [
+          "orrery (\u2609\u263d planets)",
+          "constellations (seasonal \u00b7 follow sun/moon)",
+          "zodiac FAR free anchors (this plate)",
+          "Milky Way edge"
+        ],
+        "far_radius_frac": 0.42,
+        "mw_edge_note": "Milky Way edge sits outward of all zodiac FAR rings",
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8116,
+          5.9092
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:aries",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Aries",
+        "glyph": "\u2648",
+        "roster_cue": "west #00",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 15,
+        "ra_deg": 13.8116,
+        "dec_deg": 5.9092,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.5358,
+          16.3361
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:taurus",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Taurus",
+        "glyph": "\u2649",
+        "roster_cue": "west #01",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 45,
+        "ra_deg": 42.5358,
+        "dec_deg": 16.3361,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.7196,
+          22.5955
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:gemini",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Gemini",
+        "glyph": "\u264a",
+        "roster_cue": "west #02",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 75,
+        "ra_deg": 73.7196,
+        "dec_deg": 22.5955,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.2804,
+          22.5955
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:cancer",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Cancer",
+        "glyph": "\u264b",
+        "roster_cue": "west #03",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 105,
+        "ra_deg": 106.2804,
+        "dec_deg": 22.5955,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.4642,
+          16.3361
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:leo",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Leo",
+        "glyph": "\u264c",
+        "roster_cue": "west #04",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 135,
+        "ra_deg": 137.4642,
+        "dec_deg": 16.3361,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.1884,
+          5.9092
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:virgo",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Virgo",
+        "glyph": "\u264d",
+        "roster_cue": "west #05",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 165,
+        "ra_deg": 166.1884,
+        "dec_deg": 5.9092,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          193.8116,
+          -5.9092
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:libra",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Libra",
+        "glyph": "\u264e",
+        "roster_cue": "west #06",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 195,
+        "ra_deg": 193.8116,
+        "dec_deg": -5.9092,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          222.5358,
+          -16.3361
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:scorpio",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Scorpio",
+        "glyph": "\u264f",
+        "roster_cue": "west #07",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 225,
+        "ra_deg": 222.5358,
+        "dec_deg": -16.3361,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253.7196,
+          -22.5955
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:sagittarius",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Sagittarius",
+        "glyph": "\u2650",
+        "roster_cue": "west #08",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 255,
+        "ra_deg": 253.7196,
+        "dec_deg": -22.5955,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          286.2804,
+          -22.5955
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:capricorn",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Capricorn",
+        "glyph": "\u2651",
+        "roster_cue": "west #09",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 285,
+        "ra_deg": 286.2804,
+        "dec_deg": -22.5955,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          317.4642,
+          -16.3361
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:aquarius",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Aquarius",
+        "glyph": "\u2652",
+        "roster_cue": "west #10",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 315,
+        "ra_deg": 317.4642,
+        "dec_deg": -16.3361,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          346.1884,
+          -5.9092
+        ]
+      },
+      "properties": {
+        "id": "zodiac:western:pisces",
+        "kind": "zodiac-sign",
+        "system": "western-tropical",
+        "tradition": "Babylonian\u2192Hellenistic",
+        "name": "Pisces",
+        "glyph": "\u2653",
+        "roster_cue": "west #11",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 345,
+        "ra_deg": 346.1884,
+        "dec_deg": -5.9092,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.6453,
+            13.2758
+          ],
+          [
+            13.8116,
+            5.9092
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:aries",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u2648 Aries",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:aries",
+        "ecliptic_lon": 15,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.9772,
+            23.9678
+          ],
+          [
+            42.5358,
+            16.3361
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:taurus",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u2649 Taurus",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:taurus",
+        "ecliptic_lon": 45,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.6871,
+            30.5422
+          ],
+          [
+            73.7196,
+            22.5955
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:gemini",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u264a Gemini",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:gemini",
+        "ecliptic_lon": 75,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.3129,
+            30.5422
+          ],
+          [
+            106.2804,
+            22.5955
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:cancer",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u264b Cancer",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:cancer",
+        "ecliptic_lon": 105,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.0228,
+            23.9678
+          ],
+          [
+            137.4642,
+            16.3361
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:leo",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u264c Leo",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:leo",
+        "ecliptic_lon": 135,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            169.3547,
+            13.2758
+          ],
+          [
+            166.1884,
+            5.9092
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:virgo",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u264d Virgo",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:virgo",
+        "ecliptic_lon": 165,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            196.8943,
+            1.4749
+          ],
+          [
+            193.8116,
+            -5.9092
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:libra",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u264e Libra",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:libra",
+        "ecliptic_lon": 195,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            224.9008,
+            -8.6759
+          ],
+          [
+            222.5358,
+            -16.3361
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:scorpio",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u264f Scorpio",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:scorpio",
+        "ecliptic_lon": 225,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            254.6387,
+            -14.643
+          ],
+          [
+            253.7196,
+            -22.5955
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:sagittarius",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u2650 Sagittarius",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:sagittarius",
+        "ecliptic_lon": 255,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            285.3613,
+            -14.643
+          ],
+          [
+            286.2804,
+            -22.5955
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:capricorn",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u2651 Capricorn",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:capricorn",
+        "ecliptic_lon": 285,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            315.0992,
+            -8.6759
+          ],
+          [
+            317.4642,
+            -16.3361
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:aquarius",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u2652 Aquarius",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:aquarius",
+        "ecliptic_lon": 315,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            343.1057,
+            1.4749
+          ],
+          [
+            346.1884,
+            -5.9092
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-sun:pisces",
+        "kind": "zodiac-orrery-spoke",
+        "system": "western-tropical",
+        "name": "orrery \u2192 \u2653 Pisces",
+        "tri_mode": "orrery\u2192zodiac",
+        "from": "orrery",
+        "to": "zodiac:western:pisces",
+        "ecliptic_lon": 345,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "solar orrery locks to FAR zodiac \u00b7 zodiac locks starfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.8116,
+            5.9092
+          ],
+          [
+            42.5358,
+            16.3361
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:0",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Aries \u2192 Taurus",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            42.5358,
+            16.3361
+          ],
+          [
+            73.7196,
+            22.5955
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:1",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Taurus \u2192 Gemini",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7196,
+            22.5955
+          ],
+          [
+            106.2804,
+            22.5955
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:2",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Gemini \u2192 Cancer",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.2804,
+            22.5955
+          ],
+          [
+            137.4642,
+            16.3361
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:3",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Cancer \u2192 Leo",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            137.4642,
+            16.3361
+          ],
+          [
+            166.1884,
+            5.9092
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:4",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Leo \u2192 Virgo",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            166.1884,
+            5.9092
+          ],
+          [
+            193.8116,
+            -5.9092
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:5",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Virgo \u2192 Libra",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            193.8116,
+            -5.9092
+          ],
+          [
+            222.5358,
+            -16.3361
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:6",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Libra \u2192 Scorpio",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            222.5358,
+            -16.3361
+          ],
+          [
+            253.7196,
+            -22.5955
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:7",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Scorpio \u2192 Sagittarius",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            253.7196,
+            -22.5955
+          ],
+          [
+            286.2804,
+            -22.5955
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:8",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Sagittarius \u2192 Capricorn",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            286.2804,
+            -22.5955
+          ],
+          [
+            317.4642,
+            -16.3361
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:9",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Capricorn \u2192 Aquarius",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            317.4642,
+            -16.3361
+          ],
+          [
+            346.1884,
+            -5.9092
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:10",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Aquarius \u2192 Pisces",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            346.1884,
+            -5.9092
+          ],
+          [
+            13.8116,
+            5.9092
+          ]
+        ]
+      },
+      "properties": {
+        "id": "belt:western:11",
+        "kind": "zodiac-belt",
+        "system": "western-tropical",
+        "name": "Pisces \u2192 Aries",
+        "tri_mode": "far-belt",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.8116,
+            5.9092
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:aries",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Aries \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            42.5358,
+            16.3361
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:taurus",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Taurus \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.7196,
+            22.5955
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:gemini",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Gemini \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.2804,
+            22.5955
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:cancer",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Cancer \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            137.4642,
+            16.3361
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:leo",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Leo \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            166.1884,
+            5.9092
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:virgo",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Virgo \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            193.8116,
+            -5.9092
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:libra",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Libra \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            222.5358,
+            -16.3361
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:scorpio",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Scorpio \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            253.7196,
+            -22.5955
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:sagittarius",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Sagittarius \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            286.2804,
+            -22.5955
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:capricorn",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Capricorn \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            317.4642,
+            -16.3361
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:aquarius",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Aquarius \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            346.1884,
+            -5.9092
+          ],
+          [
+            266.405,
+            -28.936
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:starfield:pisces",
+        "kind": "zodiac-starfield-spoke",
+        "system": "western-tropical",
+        "name": "Pisces \u2192 MW edge lock",
+        "tri_mode": "zodiac\u2192starfield",
+        "to": "milky-way-edge",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR zodiac anchors starfield before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262.0147,
+          -20.2316
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:rat",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Rat",
+        "hanzi": "\u9f20",
+        "branch": "\u5b50",
+        "roster_cue": "cn12 #00",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 262.5,
+        "ra_deg": 262.0147,
+        "dec_deg": -20.2316,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          293.7798,
+          -18.6011
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:ox",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Ox",
+        "hanzi": "\u725b",
+        "branch": "\u4e11",
+        "roster_cue": "cn12 #01",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 292.5,
+        "ra_deg": 293.7798,
+        "dec_deg": -18.6011,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          323.8599,
+          -11.1748
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:tiger",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Tiger",
+        "hanzi": "\u864e",
+        "branch": "\u5bc5",
+        "roster_cue": "cn12 #02",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 322.5,
+        "ra_deg": 323.8599,
+        "dec_deg": -11.1748,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          351.9284,
+          -0.2196
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:rabbit",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Rabbit",
+        "hanzi": "\u5154",
+        "branch": "\u536f",
+        "roster_cue": "cn12 #03",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 352.5,
+        "ra_deg": 351.9284,
+        "dec_deg": -0.2196,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6704,
+          11.5388
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:dragon",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Dragon",
+        "hanzi": "\u9f8d",
+        "branch": "\u8fb0",
+        "roster_cue": "cn12 #04",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 22.5,
+        "ra_deg": 19.6704,
+        "dec_deg": 11.5388,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.2716,
+          21.2946
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:snake",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Snake",
+        "hanzi": "\u86c7",
+        "branch": "\u5df3",
+        "roster_cue": "cn12 #05",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 52.5,
+        "ra_deg": 49.2716,
+        "dec_deg": 21.2946,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.6453,
+          26.222
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:horse",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Horse",
+        "hanzi": "\u99ac",
+        "branch": "\u5348",
+        "roster_cue": "cn12 #06",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 82.5,
+        "ra_deg": 81.6453,
+        "dec_deg": 26.222,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8371,
+          24.5201
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:goat",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Goat",
+        "hanzi": "\u7f8a",
+        "branch": "\u672a",
+        "roster_cue": "cn12 #07",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 112.5,
+        "ra_deg": 114.8371,
+        "dec_deg": 24.5201,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.8732,
+          16.8482
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:monkey",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Monkey",
+        "hanzi": "\u7334",
+        "branch": "\u7533",
+        "roster_cue": "cn12 #08",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 142.5,
+        "ra_deg": 145.8732,
+        "dec_deg": 16.8482,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.3029,
+          5.7315
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:rooster",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Rooster",
+        "hanzi": "\u96de",
+        "branch": "\u9149",
+        "roster_cue": "cn12 #09",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 172.5,
+        "ra_deg": 174.3029,
+        "dec_deg": 5.7315,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          201.9296,
+          -5.9694
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:dog",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Dog",
+        "hanzi": "\u72d7",
+        "branch": "\u620c",
+        "roster_cue": "cn12 #10",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 202.5,
+        "ra_deg": 201.9296,
+        "dec_deg": -5.9694,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          230.887,
+          -15.4934
+        ]
+      },
+      "properties": {
+        "id": "zodiac:chinese12:pig",
+        "kind": "zodiac-sign",
+        "system": "chinese-12",
+        "tradition": "East Asian \u00b7 \u5341\u4e8c\u751f\u8096",
+        "name": "Pig",
+        "hanzi": "\u8c6c",
+        "branch": "\u4ea5",
+        "roster_cue": "cn12 #11",
+        "sector_deg": 30,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield+orrery",
+        "ecliptic_lon": 232.5,
+        "ra_deg": 230.887,
+        "dec_deg": -15.4934,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6933,
+          0.7156
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:00",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u89d2 Jia\u01d2",
+        "roster_cue": "xiu #00",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 6.429,
+        "ra_deg": 6.6933,
+        "dec_deg": 0.7156,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.5599,
+          5.6976
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:01",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u4ea2 K\u00e0ng",
+        "roster_cue": "xiu #01",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 19.286,
+        "ra_deg": 18.5599,
+        "dec_deg": 5.6976,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.6636,
+          10.3396
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:02",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u6c10 D\u012b",
+        "roster_cue": "xiu #02",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 32.143,
+        "ra_deg": 30.6636,
+        "dec_deg": 10.3396,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.141,
+          14.4231
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:03",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u623f F\u00e1ng",
+        "roster_cue": "xiu #03",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 45.0,
+        "ra_deg": 43.141,
+        "dec_deg": 14.4231,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0664,
+          17.7331
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:04",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u5fc3 X\u012bn",
+        "roster_cue": "xiu #04",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 57.857,
+        "ra_deg": 56.0664,
+        "dec_deg": 17.7331,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.4256,
+          20.0724
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:05",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u5c3e W\u011bi",
+        "roster_cue": "xiu #05",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 70.714,
+        "ra_deg": 69.4256,
+        "dec_deg": 20.0724,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1028,
+          21.2855
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:06",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u7b95 J\u012b",
+        "roster_cue": "xiu #06",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 83.571,
+        "ra_deg": 83.1028,
+        "dec_deg": 21.2855,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.8972,
+          21.2855
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:07",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u6597 D\u01d2u",
+        "roster_cue": "xiu #07",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 96.429,
+        "ra_deg": 96.8972,
+        "dec_deg": 21.2855,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.5744,
+          20.0724
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:08",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u725b Ni\u00fa",
+        "roster_cue": "xiu #08",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 109.286,
+        "ra_deg": 110.5744,
+        "dec_deg": 20.0724,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.9336,
+          17.7331
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:09",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u5973 N\u01da",
+        "roster_cue": "xiu #09",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 122.143,
+        "ra_deg": 123.9336,
+        "dec_deg": 17.7331,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.859,
+          14.4231
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:10",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u865b X\u016b",
+        "roster_cue": "xiu #10",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 135.0,
+        "ra_deg": 136.859,
+        "dec_deg": 14.4231,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.3364,
+          10.3396
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:11",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u5371 W\u0113i",
+        "roster_cue": "xiu #11",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 147.857,
+        "ra_deg": 149.3364,
+        "dec_deg": 10.3396,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          161.4401,
+          5.6976
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:12",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u5ba4 Sh\u00ec",
+        "roster_cue": "xiu #12",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 160.714,
+        "ra_deg": 161.4401,
+        "dec_deg": 5.6976,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.3067,
+          0.7156
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:13",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u58c1 B\u00ec",
+        "roster_cue": "xiu #13",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 173.571,
+        "ra_deg": 173.3067,
+        "dec_deg": 0.7156,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          185.1085,
+          -4.3891
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:14",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u594e Ku\u00ed",
+        "roster_cue": "xiu #14",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 186.429,
+        "ra_deg": 185.1085,
+        "dec_deg": -4.3891,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          197.0311,
+          -9.3995
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:15",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u5a41 L\u00f3u",
+        "roster_cue": "xiu #15",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 199.286,
+        "ra_deg": 197.0311,
+        "dec_deg": -9.3995,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          209.2526,
+          -14.0944
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:16",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u80c3 W\u00e8i",
+        "roster_cue": "xiu #16",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 212.143,
+        "ra_deg": 209.2526,
+        "dec_deg": -14.0944,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          221.9187,
+          -18.2473
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:17",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u6634 M\u01ceo",
+        "roster_cue": "xiu #17",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 225.0,
+        "ra_deg": 221.9187,
+        "dec_deg": -18.2473,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          235.111,
+          -21.6307
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:18",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u7562 B\u00ec",
+        "roster_cue": "xiu #18",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 237.857,
+        "ra_deg": 235.111,
+        "dec_deg": -21.6307,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          248.8135,
+          -24.032
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:19",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u89dc Z\u012b",
+        "roster_cue": "xiu #19",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 250.714,
+        "ra_deg": 248.8135,
+        "dec_deg": -24.032,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262.8915,
+          -25.2808
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:20",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u53c3 Sh\u0113n",
+        "roster_cue": "xiu #20",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 263.571,
+        "ra_deg": 262.8915,
+        "dec_deg": -25.2808,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          277.1085,
+          -25.2808
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:21",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u4e95 J\u01d0ng",
+        "roster_cue": "xiu #21",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 276.429,
+        "ra_deg": 277.1085,
+        "dec_deg": -25.2808,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          291.1865,
+          -24.032
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:22",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u9b3c Gu\u01d0",
+        "roster_cue": "xiu #22",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 289.286,
+        "ra_deg": 291.1865,
+        "dec_deg": -24.032,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          304.889,
+          -21.6307
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:23",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u67f3 Li\u01d4",
+        "roster_cue": "xiu #23",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 302.143,
+        "ra_deg": 304.889,
+        "dec_deg": -21.6307,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          318.0813,
+          -18.2473
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:24",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u661f X\u012bng",
+        "roster_cue": "xiu #24",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 315.0,
+        "ra_deg": 318.0813,
+        "dec_deg": -18.2473,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          330.7474,
+          -14.0944
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:25",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u5f35 Zh\u0101ng",
+        "roster_cue": "xiu #25",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 327.857,
+        "ra_deg": 330.7474,
+        "dec_deg": -14.0944,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          342.9689,
+          -9.3995
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:26",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u7ffc Y\u00ec",
+        "roster_cue": "xiu #26",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 340.714,
+        "ra_deg": 342.9689,
+        "dec_deg": -9.3995,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          354.8915,
+          -4.3891
+        ]
+      },
+      "properties": {
+        "id": "zodiac:xiu:27",
+        "kind": "zodiac-mansion",
+        "system": "chinese-28-xiu",
+        "tradition": "\u4e8c\u5341\u516b\u5bbf \u00b7 lunar lodges",
+        "name": "\u8eeb Zh\u011bn",
+        "roster_cue": "xiu #27",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 353.571,
+        "ra_deg": 354.8915,
+        "dec_deg": -4.3891,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.1287,
+          4.9425
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:00",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Ashvini",
+        "roster_cue": "nak #00",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 6.667,
+        "ra_deg": 5.1287,
+        "dec_deg": 4.9425,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5081,
+          10.1333
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:01",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Bharani",
+        "roster_cue": "nak #01",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 20.0,
+        "ra_deg": 17.5081,
+        "dec_deg": 10.1333,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2272,
+          14.9748
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:02",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Krittika",
+        "roster_cue": "nak #02",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 33.333,
+        "ra_deg": 30.2272,
+        "dec_deg": 14.9748,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.4457,
+          19.2128
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:03",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Rohini",
+        "roster_cue": "nak #03",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 46.667,
+        "ra_deg": 43.4457,
+        "dec_deg": 19.2128,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.2453,
+          22.5927
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:04",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Mrigashira",
+        "roster_cue": "nak #04",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 60.0,
+        "ra_deg": 57.2453,
+        "dec_deg": 22.5927,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.5882,
+          24.8803
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:05",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Ardra",
+        "roster_cue": "nak #05",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 73.333,
+        "ra_deg": 71.5882,
+        "dec_deg": 24.8803,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.2976,
+          25.8965
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:06",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Punarvasu",
+        "roster_cue": "nak #06",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 86.667,
+        "ra_deg": 86.2976,
+        "dec_deg": 25.8965,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.0868,
+          25.5552
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:07",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Pushya",
+        "roster_cue": "nak #07",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 100.0,
+        "ra_deg": 101.0868,
+        "dec_deg": 25.5552,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.6434,
+          23.886
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:08",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Ashlesha",
+        "roster_cue": "nak #08",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 113.333,
+        "ra_deg": 115.6434,
+        "dec_deg": 23.886,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.728,
+          21.0255
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:09",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Magha",
+        "roster_cue": "nak #09",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 126.667,
+        "ra_deg": 129.728,
+        "dec_deg": 21.0255,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.2334,
+          17.1853
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:10",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Purva Phalguni",
+        "roster_cue": "nak #10",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 140.0,
+        "ra_deg": 143.2334,
+        "dec_deg": 17.1853,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156.1861,
+          12.6134
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:11",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Uttara Phalguni",
+        "roster_cue": "nak #11",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 153.333,
+        "ra_deg": 156.1861,
+        "dec_deg": 12.6134,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.7122,
+          7.5659
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:12",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Hasta",
+        "roster_cue": "nak #12",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 166.667,
+        "ra_deg": 168.7122,
+        "dec_deg": 7.5659,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          180.995,
+          2.2936
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:13",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Chitra",
+        "roster_cue": "nak #13",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 180.0,
+        "ra_deg": 180.995,
+        "dec_deg": 2.2936,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          193.2406,
+          -2.9593
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:14",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Swati",
+        "roster_cue": "nak #14",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 193.333,
+        "ra_deg": 193.2406,
+        "dec_deg": -2.9593,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          205.6508,
+          -7.9513
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:15",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Vishakha",
+        "roster_cue": "nak #15",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 206.667,
+        "ra_deg": 205.6508,
+        "dec_deg": -7.9513,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          218.3979,
+          -12.4403
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:16",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Anuradha",
+        "roster_cue": "nak #16",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 220.0,
+        "ra_deg": 218.3979,
+        "dec_deg": -12.4403,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          231.5953,
+          -16.1852
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:17",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Jyeshtha",
+        "roster_cue": "nak #17",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 233.333,
+        "ra_deg": 231.5953,
+        "dec_deg": -16.1852,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          245.2665,
+          -18.9582
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:18",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Mula",
+        "roster_cue": "nak #18",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 246.667,
+        "ra_deg": 245.2665,
+        "dec_deg": -18.9582,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259.3216,
+          -20.5694
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:19",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Purva Ashadha",
+        "roster_cue": "nak #19",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 260.0,
+        "ra_deg": 259.3216,
+        "dec_deg": -20.5694,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          273.5649,
+          -20.8981
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:20",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Uttara Ashadha",
+        "roster_cue": "nak #20",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 273.333,
+        "ra_deg": 273.5649,
+        "dec_deg": -20.8981,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          287.7438,
+          -19.9185
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:21",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Shravana",
+        "roster_cue": "nak #21",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 286.667,
+        "ra_deg": 287.7438,
+        "dec_deg": -19.9185,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          301.6254,
+          -17.7063
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:22",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Dhanishta",
+        "roster_cue": "nak #22",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 300.0,
+        "ra_deg": 301.6254,
+        "dec_deg": -17.7063,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          315.0636,
+          -14.4205
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:23",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Shatabhisha",
+        "roster_cue": "nak #23",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 313.333,
+        "ra_deg": 315.0636,
+        "dec_deg": -14.4205,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          328.0266,
+          -10.2739
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:24",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Purva Bhadrapada",
+        "roster_cue": "nak #24",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 326.667,
+        "ra_deg": 328.0266,
+        "dec_deg": -10.2739,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          340.5866,
+          -5.503
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:25",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Uttara Bhadrapada",
+        "roster_cue": "nak #25",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 340.0,
+        "ra_deg": 340.5866,
+        "dec_deg": -5.503,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          352.8906,
+          -0.3504
+        ]
+      },
+      "properties": {
+        "id": "zodiac:nakshatra:26",
+        "kind": "zodiac-mansion",
+        "system": "vedic-27-nakshatra",
+        "tradition": "Jyotish \u00b7 lunar mansions",
+        "name": "Revati",
+        "roster_cue": "nak #26",
+        "sector_deg": 13.333,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 353.333,
+        "ra_deg": 352.8906,
+        "dec_deg": -0.3504,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4933,
+            -2.8647
+          ],
+          [
+            5.1287,
+            4.9425
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-moon:nak-00",
+        "kind": "zodiac-orrery-spoke",
+        "system": "vedic-27-nakshatra",
+        "name": "\u263d \u2192 Ashvini",
+        "tri_mode": "orrery-moon\u2192zodiac",
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "far_radius_frac": 0.42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            45.941,
+            11.0605
+          ],
+          [
+            43.4457,
+            19.2128
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-moon:nak-03",
+        "kind": "zodiac-orrery-spoke",
+        "system": "vedic-27-nakshatra",
+        "name": "\u263d \u2192 Rohini",
+        "tri_mode": "orrery-moon\u2192zodiac",
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "far_radius_frac": 0.42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            86.5258,
+            17.3991
+          ],
+          [
+            86.2976,
+            25.8965
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-moon:nak-06",
+        "kind": "zodiac-orrery-spoke",
+        "system": "vedic-27-nakshatra",
+        "name": "\u263d \u2192 Punarvasu",
+        "tri_mode": "orrery-moon\u2192zodiac",
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "far_radius_frac": 0.42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.5174,
+            12.7922
+          ],
+          [
+            129.728,
+            21.0255
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-moon:nak-09",
+        "kind": "zodiac-orrery-spoke",
+        "system": "vedic-27-nakshatra",
+        "name": "\u263d \u2192 Magha",
+        "tri_mode": "orrery-moon\u2192zodiac",
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "far_radius_frac": 0.42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            165.4036,
+            -0.2677
+          ],
+          [
+            168.7122,
+            7.5659
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-moon:nak-12",
+        "kind": "zodiac-orrery-spoke",
+        "system": "vedic-27-nakshatra",
+        "name": "\u263d \u2192 Hasta",
+        "tri_mode": "orrery-moon\u2192zodiac",
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "far_radius_frac": 0.42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            202.4892,
+            -15.8695
+          ],
+          [
+            205.6508,
+            -7.9513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-moon:nak-15",
+        "kind": "zodiac-orrery-spoke",
+        "system": "vedic-27-nakshatra",
+        "name": "\u263d \u2192 Vishakha",
+        "tri_mode": "orrery-moon\u2192zodiac",
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "far_radius_frac": 0.42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            243.6782,
+            -27.3321
+          ],
+          [
+            245.2665,
+            -18.9582
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-moon:nak-18",
+        "kind": "zodiac-orrery-spoke",
+        "system": "vedic-27-nakshatra",
+        "name": "\u263d \u2192 Mula",
+        "tri_mode": "orrery-moon\u2192zodiac",
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "far_radius_frac": 0.42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            288.9116,
+            -28.3517
+          ],
+          [
+            287.7438,
+            -19.9185
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-moon:nak-21",
+        "kind": "zodiac-orrery-spoke",
+        "system": "vedic-27-nakshatra",
+        "name": "\u263d \u2192 Shravana",
+        "tri_mode": "orrery-moon\u2192zodiac",
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "far_radius_frac": 0.42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            331.04,
+            -18.2575
+          ],
+          [
+            328.0266,
+            -10.2739
+          ]
+        ]
+      },
+      "properties": {
+        "id": "anchor:orrery-moon:nak-24",
+        "kind": "zodiac-orrery-spoke",
+        "system": "vedic-27-nakshatra",
+        "name": "\u263d \u2192 Purva Bhadrapada",
+        "tri_mode": "orrery-moon\u2192zodiac",
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "far_radius_frac": 0.42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2862,
+          -0.6622
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:00",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Ash-Sharatan",
+        "roster_cue": "manzil #00",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 6.429,
+        "ra_deg": 7.2862,
+        "dec_deg": -0.6622,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1274,
+          4.3082
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:01",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Al-Butain",
+        "roster_cue": "manzil #01",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 19.286,
+        "ra_deg": 19.1274,
+        "dec_deg": 4.3082,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1834,
+          8.9298
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:02",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Ath-Thurayya",
+        "roster_cue": "manzil #02",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 32.143,
+        "ra_deg": 31.1834,
+        "dec_deg": 8.9298,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.588,
+          12.9873
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:03",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Ad-Dabaran",
+        "roster_cue": "manzil #03",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 45.0,
+        "ra_deg": 43.588,
+        "dec_deg": 12.9873,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.4135,
+          16.2703
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:04",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Al-Haqah",
+        "roster_cue": "manzil #04",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 57.857,
+        "ra_deg": 56.4135,
+        "dec_deg": 16.2703,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.6469,
+          18.587
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:05",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Al-Hanaah",
+        "roster_cue": "manzil #05",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 70.714,
+        "ra_deg": 69.6469,
+        "dec_deg": 18.587,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.179,
+          19.7872
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:06",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Ad-Dhira",
+        "roster_cue": "manzil #06",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 83.571,
+        "ra_deg": 83.179,
+        "dec_deg": 19.7872,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.821,
+          19.7872
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:07",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "An-Nathrah",
+        "roster_cue": "manzil #07",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 96.429,
+        "ra_deg": 96.821,
+        "dec_deg": 19.7872,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3531,
+          18.587
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:08",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "At-Tarf",
+        "roster_cue": "manzil #08",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 109.286,
+        "ra_deg": 110.3531,
+        "dec_deg": 18.587,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.5865,
+          16.2703
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:09",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Al-Jabhah",
+        "roster_cue": "manzil #09",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 122.143,
+        "ra_deg": 123.5865,
+        "dec_deg": 16.2703,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.412,
+          12.9873
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:10",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Az-Zubrah",
+        "roster_cue": "manzil #10",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 135.0,
+        "ra_deg": 136.412,
+        "dec_deg": 12.9873,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.8166,
+          8.9298
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:11",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "As-Sarfah",
+        "roster_cue": "manzil #11",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 147.857,
+        "ra_deg": 148.8166,
+        "dec_deg": 8.9298,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160.8726,
+          4.3082
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:12",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Al-Awwa",
+        "roster_cue": "manzil #12",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 160.714,
+        "ra_deg": 160.8726,
+        "dec_deg": 4.3082,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.7138,
+          -0.6622
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:13",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "As-Simak",
+        "roster_cue": "manzil #13",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 173.571,
+        "ra_deg": 172.7138,
+        "dec_deg": -0.6622,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          184.5109,
+          -5.7659
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:14",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Al-Ghafr",
+        "roster_cue": "manzil #14",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 186.429,
+        "ra_deg": 184.5109,
+        "dec_deg": -5.7659,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          196.45,
+          -10.7861
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:15",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Az-Zubana",
+        "roster_cue": "manzil #15",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 199.286,
+        "ra_deg": 196.45,
+        "dec_deg": -10.7861,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          208.7121,
+          -15.5005
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:16",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Al-Iklil",
+        "roster_cue": "manzil #16",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 212.143,
+        "ra_deg": 208.7121,
+        "dec_deg": -15.5005,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          221.4469,
+          -19.6794
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:17",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Al-Qalb",
+        "roster_cue": "manzil #17",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 225.0,
+        "ra_deg": 221.4469,
+        "dec_deg": -19.6794,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          234.7399,
+          -23.0909
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:18",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Ash-Shawlah",
+        "roster_cue": "manzil #18",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 237.857,
+        "ra_deg": 234.7399,
+        "dec_deg": -23.0909,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          248.5744,
+          -25.5162
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:19",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "An-Naaim",
+        "roster_cue": "manzil #19",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 250.714,
+        "ra_deg": 248.5744,
+        "dec_deg": -25.5162,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          262.8088,
+          -26.779
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:20",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Al-Baldah",
+        "roster_cue": "manzil #20",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 263.571,
+        "ra_deg": 262.8088,
+        "dec_deg": -26.779,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          277.1912,
+          -26.779
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:21",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Sa'd ad-Dabih",
+        "roster_cue": "manzil #21",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 276.429,
+        "ra_deg": 277.1912,
+        "dec_deg": -26.779,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          291.4256,
+          -25.5162
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:22",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Sa'd Bula",
+        "roster_cue": "manzil #22",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 289.286,
+        "ra_deg": 291.4256,
+        "dec_deg": -25.5162,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          305.2601,
+          -23.0909
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:23",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Sa'd as-Suud",
+        "roster_cue": "manzil #23",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 302.143,
+        "ra_deg": 305.2601,
+        "dec_deg": -23.0909,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          318.5531,
+          -19.6794
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:24",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Sa'd al-Akhbiyah",
+        "roster_cue": "manzil #24",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 315.0,
+        "ra_deg": 318.5531,
+        "dec_deg": -19.6794,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          331.2879,
+          -15.5005
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:25",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Al-Fargh al-Muqdim",
+        "roster_cue": "manzil #25",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 327.857,
+        "ra_deg": 331.2879,
+        "dec_deg": -15.5005,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          343.55,
+          -10.7861
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:26",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Al-Fargh al-Muakhir",
+        "roster_cue": "manzil #26",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 340.714,
+        "ra_deg": 343.55,
+        "dec_deg": -10.7861,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          355.4891,
+          -5.7659
+        ]
+      },
+      "properties": {
+        "id": "zodiac:manazil:27",
+        "kind": "zodiac-mansion",
+        "system": "arabic-28-manazil",
+        "tradition": "\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0642\u0645\u0631 \u00b7 lunar stations",
+        "name": "Batn al-Hut",
+        "roster_cue": "manzil #27",
+        "sector_deg": 12.857,
+        "tri_mode": "far-anchor-moon",
+        "anchors": "moon+starfield",
+        "ecliptic_lon": 353.571,
+        "ra_deg": 355.4891,
+        "dec_deg": -5.7659,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7963,
+          6.1163
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:00",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 01",
+        "roster_cue": "decan #00",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 5.0,
+        "ra_deg": 2.7963,
+        "dec_deg": 6.1163,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0478,
+          10.0565
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:01",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 02",
+        "roster_cue": "decan #01",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 15.0,
+        "ra_deg": 12.0478,
+        "dec_deg": 10.0565,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4691,
+          13.8614
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:02",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 03",
+        "roster_cue": "decan #02",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 25.0,
+        "ra_deg": 21.4691,
+        "dec_deg": 13.8614,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1408,
+          17.4238
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:03",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 04",
+        "roster_cue": "decan #03",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 35.0,
+        "ra_deg": 31.1408,
+        "dec_deg": 17.4238,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.1278,
+          20.6335
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:04",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 05",
+        "roster_cue": "decan #04",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 45.0,
+        "ra_deg": 41.1278,
+        "dec_deg": 20.6335,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4677,
+          23.3796
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:05",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 06",
+        "roster_cue": "decan #05",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 55.0,
+        "ra_deg": 51.4677,
+        "dec_deg": 23.3796,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.1601,
+          25.5553
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:06",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 07",
+        "roster_cue": "decan #06",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 65.0,
+        "ra_deg": 62.1601,
+        "dec_deg": 25.5553,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1567,
+          27.0665
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:07",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 08",
+        "roster_cue": "decan #07",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 75.0,
+        "ra_deg": 73.1567,
+        "dec_deg": 27.0665,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.3609,
+          27.8415
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:08",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 09",
+        "roster_cue": "decan #08",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 85.0,
+        "ra_deg": 84.3609,
+        "dec_deg": 27.8415,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.6391,
+          27.8415
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:09",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 10",
+        "roster_cue": "decan #09",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 95.0,
+        "ra_deg": 95.6391,
+        "dec_deg": 27.8415,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8433,
+          27.0665
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:10",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 11",
+        "roster_cue": "decan #10",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 105.0,
+        "ra_deg": 106.8433,
+        "dec_deg": 27.0665,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8399,
+          25.5553
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:11",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 12",
+        "roster_cue": "decan #11",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 115.0,
+        "ra_deg": 117.8399,
+        "dec_deg": 25.5553,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.5323,
+          23.3796
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:12",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 13",
+        "roster_cue": "decan #12",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 125.0,
+        "ra_deg": 128.5323,
+        "dec_deg": 23.3796,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.8722,
+          20.6335
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:13",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 14",
+        "roster_cue": "decan #13",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 135.0,
+        "ra_deg": 138.8722,
+        "dec_deg": 20.6335,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.8592,
+          17.4238
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:14",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 15",
+        "roster_cue": "decan #14",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 145.0,
+        "ra_deg": 148.8592,
+        "dec_deg": 17.4238,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          158.5309,
+          13.8614
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:15",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 16",
+        "roster_cue": "decan #15",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 155.0,
+        "ra_deg": 158.5309,
+        "dec_deg": 13.8614,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.9522,
+          10.0565
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:16",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 17",
+        "roster_cue": "decan #16",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 165.0,
+        "ra_deg": 167.9522,
+        "dec_deg": 10.0565,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.2037,
+          6.1163
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:17",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 18",
+        "roster_cue": "decan #17",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 175.0,
+        "ra_deg": 177.2037,
+        "dec_deg": 6.1163,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          186.3732,
+          2.1447
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:18",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 19",
+        "roster_cue": "decan #18",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 185.0,
+        "ra_deg": 186.3732,
+        "dec_deg": 2.1447,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          195.5492,
+          -1.7564
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:19",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 20",
+        "roster_cue": "decan #19",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 195.0,
+        "ra_deg": 195.5492,
+        "dec_deg": -1.7564,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          204.8145,
+          -5.4861
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:20",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 21",
+        "roster_cue": "decan #20",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 205.0,
+        "ra_deg": 204.8145,
+        "dec_deg": -5.4861,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          214.241,
+          -8.9439
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:21",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 22",
+        "roster_cue": "decan #21",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 215.0,
+        "ra_deg": 214.241,
+        "dec_deg": -8.9439,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          223.8831,
+          -12.0297
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:22",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 23",
+        "roster_cue": "decan #22",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 225.0,
+        "ra_deg": 223.8831,
+        "dec_deg": -12.0297,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          233.7711,
+          -14.6463
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:23",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 24",
+        "roster_cue": "decan #23",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 235.0,
+        "ra_deg": 233.7711,
+        "dec_deg": -14.6463,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          243.9041,
+          -16.7031
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:24",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 25",
+        "roster_cue": "decan #24",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 245.0,
+        "ra_deg": 243.9041,
+        "dec_deg": -16.7031,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          254.2471,
+          -18.1228
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:25",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 26",
+        "roster_cue": "decan #25",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 255.0,
+        "ra_deg": 254.2471,
+        "dec_deg": -18.1228,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          264.7323,
+          -18.8479
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:26",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 27",
+        "roster_cue": "decan #26",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 265.0,
+        "ra_deg": 264.7323,
+        "dec_deg": -18.8479,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          275.2677,
+          -18.8479
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:27",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 28",
+        "roster_cue": "decan #27",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 275.0,
+        "ra_deg": 275.2677,
+        "dec_deg": -18.8479,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          285.7529,
+          -18.1228
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:28",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 29",
+        "roster_cue": "decan #28",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 285.0,
+        "ra_deg": 285.7529,
+        "dec_deg": -18.1228,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          296.0959,
+          -16.7031
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:29",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 30",
+        "roster_cue": "decan #29",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 295.0,
+        "ra_deg": 296.0959,
+        "dec_deg": -16.7031,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          306.2289,
+          -14.6463
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:30",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 31",
+        "roster_cue": "decan #30",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 305.0,
+        "ra_deg": 306.2289,
+        "dec_deg": -14.6463,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          316.1169,
+          -12.0297
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:31",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 32",
+        "roster_cue": "decan #31",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 315.0,
+        "ra_deg": 316.1169,
+        "dec_deg": -12.0297,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          325.759,
+          -8.9439
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:32",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 33",
+        "roster_cue": "decan #32",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 325.0,
+        "ra_deg": 325.759,
+        "dec_deg": -8.9439,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          335.1855,
+          -5.4861
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:33",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 34",
+        "roster_cue": "decan #33",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 335.0,
+        "ra_deg": 335.1855,
+        "dec_deg": -5.4861,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          344.4508,
+          -1.7564
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:34",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 35",
+        "roster_cue": "decan #34",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 345.0,
+        "ra_deg": 344.4508,
+        "dec_deg": -1.7564,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          353.6268,
+          2.1447
+        ]
+      },
+      "properties": {
+        "id": "zodiac:decan:35",
+        "kind": "zodiac-decan",
+        "system": "egyptian-36-decans",
+        "tradition": "Egyptian stellar decans \u00b7 10\u00b0",
+        "name": "Decan 36",
+        "roster_cue": "decan #35",
+        "sector_deg": 10,
+        "tri_mode": "far-anchor",
+        "anchors": "starfield",
+        "ecliptic_lon": 355.0,
+        "ra_deg": 353.6268,
+        "dec_deg": 2.1447,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2345,
+          -1.0299
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:imix",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Imix",
+        "roster_cue": "maya #00",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 9.0,
+        "ra_deg": 10.2345,
+        "dec_deg": -1.0299,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.864,
+          5.7355
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:ik'",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Ik'",
+        "roster_cue": "maya #01",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 27.0,
+        "ra_deg": 26.864,
+        "dec_deg": 5.7355,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0299,
+          11.5508
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:ak'b'al",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Ak'b'al",
+        "roster_cue": "maya #02",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 45.0,
+        "ra_deg": 44.0299,
+        "dec_deg": 11.5508,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.9569,
+          15.8494
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:k'an",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "K'an",
+        "roster_cue": "maya #03",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 63.0,
+        "ra_deg": 61.9569,
+        "dec_deg": 15.8494,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.5612,
+          18.1449
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:chikchan",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Chikchan",
+        "roster_cue": "maya #04",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 81.0,
+        "ra_deg": 80.5612,
+        "dec_deg": 18.1449,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.4388,
+          18.1449
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:kimi",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Kimi",
+        "roster_cue": "maya #05",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 99.0,
+        "ra_deg": 99.4388,
+        "dec_deg": 18.1449,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.0431,
+          15.8494
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:manik'",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Manik'",
+        "roster_cue": "maya #06",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 117.0,
+        "ra_deg": 118.0431,
+        "dec_deg": 15.8494,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.9701,
+          11.5508
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:lamat",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Lamat",
+        "roster_cue": "maya #07",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 135.0,
+        "ra_deg": 135.9701,
+        "dec_deg": 11.5508,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.136,
+          5.7355
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:muluk",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Muluk",
+        "roster_cue": "maya #08",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 153.0,
+        "ra_deg": 153.136,
+        "dec_deg": 5.7355,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.7655,
+          -1.0299
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:ok",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Ok",
+        "roster_cue": "maya #09",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 171.0,
+        "ra_deg": 169.7655,
+        "dec_deg": -1.0299,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          186.2818,
+          -8.1609
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:chuwen",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Chuwen",
+        "roster_cue": "maya #10",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 189.0,
+        "ra_deg": 186.2818,
+        "dec_deg": -8.1609,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          203.1914,
+          -15.062
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:eb'",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Eb'",
+        "roster_cue": "maya #11",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 207.0,
+        "ra_deg": 203.1914,
+        "dec_deg": -15.062,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          220.9667,
+          -21.1103
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:b'en",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "B'en",
+        "roster_cue": "maya #12",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 225.0,
+        "ra_deg": 220.9667,
+        "dec_deg": -21.1103,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          239.8843,
+          -25.6605
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:ix",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Ix",
+        "roster_cue": "maya #13",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 243.0,
+        "ra_deg": 239.8843,
+        "dec_deg": -25.6605,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259.8225,
+          -28.1219
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:men",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Men",
+        "roster_cue": "maya #14",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 261.0,
+        "ra_deg": 259.8225,
+        "dec_deg": -28.1219,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          280.1775,
+          -28.1219
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:kib'",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Kib'",
+        "roster_cue": "maya #15",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 279.0,
+        "ra_deg": 280.1775,
+        "dec_deg": -28.1219,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          300.1157,
+          -25.6605
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:kab'an",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Kab'an",
+        "roster_cue": "maya #16",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 297.0,
+        "ra_deg": 300.1157,
+        "dec_deg": -25.6605,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          319.0333,
+          -21.1103
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:etz'nab'",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Etz'nab'",
+        "roster_cue": "maya #17",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 315.0,
+        "ra_deg": 319.0333,
+        "dec_deg": -21.1103,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          336.8086,
+          -15.062
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:kawak",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Kawak",
+        "roster_cue": "maya #18",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 333.0,
+        "ra_deg": 336.8086,
+        "dec_deg": -15.062,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          353.7182,
+          -8.1609
+        ]
+      },
+      "properties": {
+        "id": "zodiac:maya:ajaw",
+        "kind": "zodiac-day-sign",
+        "system": "maya-tzolkin-20",
+        "tradition": "Maya Tzolk'in day signs",
+        "name": "Ajaw",
+        "roster_cue": "maya #19",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 351.0,
+        "ra_deg": 353.7182,
+        "dec_deg": -8.1609,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.458,
+          12.1394
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:cipactli",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Cipactli",
+        "roster_cue": "aztec #00",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 18.0,
+        "ra_deg": 14.458,
+        "dec_deg": 12.1394,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.7677,
+          18.7033
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:ehecatl",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Ehecatl",
+        "roster_cue": "aztec #01",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 36.0,
+        "ra_deg": 31.7677,
+        "dec_deg": 18.7033,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.139,
+          24.0958
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:calli",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Calli",
+        "roster_cue": "aztec #02",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 54.0,
+        "ra_deg": 50.139,
+        "dec_deg": 24.0958,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.6753,
+          27.6781
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:cuetzpalin",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Cuetzpalin",
+        "roster_cue": "aztec #03",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 72.0,
+        "ra_deg": 69.6753,
+        "dec_deg": 27.6781,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.0,
+          28.9393
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:coatl",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Coatl",
+        "roster_cue": "aztec #04",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 90.0,
+        "ra_deg": 90.0,
+        "dec_deg": 28.9393,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3247,
+          27.6781
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:miquiztli",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Miquiztli",
+        "roster_cue": "aztec #05",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 108.0,
+        "ra_deg": 110.3247,
+        "dec_deg": 27.6781,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.861,
+          24.0958
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:mazatl",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Mazatl",
+        "roster_cue": "aztec #06",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 126.0,
+        "ra_deg": 129.861,
+        "dec_deg": 24.0958,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.2323,
+          18.7033
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:tochtli",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Tochtli",
+        "roster_cue": "aztec #07",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 144.0,
+        "ra_deg": 148.2323,
+        "dec_deg": 18.7033,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.542,
+          12.1394
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:atl",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Atl",
+        "roster_cue": "aztec #08",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 162.0,
+        "ra_deg": 165.542,
+        "dec_deg": 12.1394,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          182.1934,
+          5.0449
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:itzcuintli",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Itzcuintli",
+        "roster_cue": "aztec #09",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 180.0,
+        "ra_deg": 182.1934,
+        "dec_deg": 5.0449,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          198.6948,
+          -1.9724
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:ozomahtli",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Ozomahtli",
+        "roster_cue": "aztec #10",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 198.0,
+        "ra_deg": 198.6948,
+        "dec_deg": -1.9724,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          215.5243,
+          -8.3254
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:malinalli",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Malinalli",
+        "roster_cue": "aztec #11",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 216.0,
+        "ra_deg": 215.5243,
+        "dec_deg": -8.3254,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          233.0192,
+          -13.4378
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:acatl",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Acatl",
+        "roster_cue": "aztec #12",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 234.0,
+        "ra_deg": 233.0192,
+        "dec_deg": -13.4378,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          251.2604,
+          -16.776
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:ocelotl",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Ocelotl",
+        "roster_cue": "aztec #13",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 252.0,
+        "ra_deg": 251.2604,
+        "dec_deg": -16.776,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          270.0,
+          -17.9393
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:cuauhtli",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Cuauhtli",
+        "roster_cue": "aztec #14",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 270.0,
+        "ra_deg": 270.0,
+        "dec_deg": -17.9393,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          288.7396,
+          -16.776
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:cozcacuauhtli",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Cozcacuauhtli",
+        "roster_cue": "aztec #15",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 288.0,
+        "ra_deg": 288.7396,
+        "dec_deg": -16.776,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          306.9808,
+          -13.4378
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:ollin",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Ollin",
+        "roster_cue": "aztec #16",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 306.0,
+        "ra_deg": 306.9808,
+        "dec_deg": -13.4378,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          324.4757,
+          -8.3254
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:tecpatl",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Tecpatl",
+        "roster_cue": "aztec #17",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 324.0,
+        "ra_deg": 324.4757,
+        "dec_deg": -8.3254,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          341.3052,
+          -1.9724
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:quiahuitl",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Quiahuitl",
+        "roster_cue": "aztec #18",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 342.0,
+        "ra_deg": 341.3052,
+        "dec_deg": -1.9724,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          357.8066,
+          5.0449
+        ]
+      },
+      "properties": {
+        "id": "zodiac:aztec:xochitl",
+        "kind": "zodiac-day-sign",
+        "system": "aztec-tonalpohualli-20",
+        "tradition": "Aztec T\u014dnalp\u014dhualli day signs",
+        "name": "Xochitl",
+        "roster_cue": "aztec #19",
+        "sector_deg": 18,
+        "tri_mode": "far-anchor-free",
+        "anchors": "calendar+starfield",
+        "ecliptic_lon": 0.0,
+        "ra_deg": 357.8066,
+        "dec_deg": 5.0449,
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors",
+        "law": "FAR free anchor \u00b7 locks orrery\u2194starfield \u00b7 before MW edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4226,
+            6.8314
+          ],
+          [
+            20.4313,
+            9.6839
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:aries-dragon",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Aries \u2194 Dragon",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            42.2289,
+            17.2919
+          ],
+          [
+            49.8224,
+            19.3624
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:taurus-snake",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Taurus \u2194 Snake",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.598,
+            23.5892
+          ],
+          [
+            81.7722,
+            24.2253
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:gemini-horse",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Gemini \u2194 Horse",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.402,
+            23.5892
+          ],
+          [
+            114.4749,
+            22.5478
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:cancer-goat",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Cancer \u2194 Goat",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            137.7711,
+            17.2919
+          ],
+          [
+            145.1908,
+            14.9589
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:leo-monkey",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Leo \u2194 Monkey",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            166.5774,
+            6.8314
+          ],
+          [
+            173.5085,
+            3.8948
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:virgo-rooster",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Virgo \u2194 Rooster",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            194.1993,
+            -4.9867
+          ],
+          [
+            201.1838,
+            -7.8273
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:libra-dog",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Libra \u2194 Dog",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            222.8398,
+            -15.3798
+          ],
+          [
+            230.3604,
+            -17.4286
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:scorpio-pig",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Scorpio \u2194 Pig",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            253.8396,
+            -21.6017
+          ],
+          [
+            261.8952,
+            -22.2285
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:sagittarius-rat",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Sagittarius \u2194 Rat",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            286.1604,
+            -21.6017
+          ],
+          [
+            294.1228,
+            -20.5748
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:capricorn-ox",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Capricorn \u2194 Ox",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            317.1602,
+            -15.3798
+          ],
+          [
+            324.5202,
+            -13.0677
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:aquarius-tiger",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Aquarius \u2194 Tiger",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            345.8007,
+            -4.9867
+          ],
+          [
+            352.7175,
+            -2.0574
+          ]
+        ]
+      },
+      "properties": {
+        "id": "cross:west-cn:pisces-rabbit",
+        "kind": "zodiac-cross-tri",
+        "system": "cross-tradition",
+        "name": "Pisces \u2194 Rabbit",
+        "tri_mode": "tradition-bridge",
+        "law": "FAR free anchors triangulate across traditions",
+        "far_radius_frac": 0.42,
+        "field": "FAR",
+        "layer": "zodiac-far-anchors"
+      }
+    }
+  ]
+}

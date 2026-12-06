@@ -1,6 +1,7 @@
-/* Right plate — MAP (city→world) · FLAT ORRERY (rings) · across from LEFT globe trackball */
+/* DISSOLVED — unified central globe · orrery · galaxy owns the stage.
+   Dock kept in DOM for escape-hatch code paths; never shown. */
 #mercator-fov-dock {
-  display: none;
+  display: none !important;
   position: fixed;
   right: 16px;
   bottom: 48px;

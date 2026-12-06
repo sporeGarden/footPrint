@@ -1,0 +1,101 @@
+{
+  "ts": "2026-12-06T14:32:45Z",
+  "identity": "gaia@home",
+  "law": "wiki = WELL \u00b7 basemap/DEM/OSM = SURFACE \u00b7 live feeds = RIVERS",
+  "well": {
+    "role": "deep memory \u2014 names, culture, history, QIDs",
+    "plates": [
+      "wikipedia-null-core",
+      "wikipedia-deep-well",
+      "human-ages",
+      "deep-time-earth",
+      "unesco-heritage",
+      "yakko-nations-poi"
+    ],
+    "drink": "Wikidata SPARQL + enwiki extracts \u2192 intake \u2192 masticate local"
+  },
+  "surface": {
+    "role": "Earth's skin \u2014 what the eye rests on before rivers move",
+    "already_in_body": [
+      "basemap-satellite / satellite-HD (Leaflet tiles)",
+      "lithosphere-plates",
+      "admin-nations / admin-us-states",
+      "osm buildings\u00b7power\u00b7roads",
+      "water-flow / hydrosphere-globe",
+      "national-parks-world / mi-state-parks",
+      "real-coasts-targets",
+      "biomes-desert-tundra",
+      "street-ground"
+    ],
+    "next_to_eat": [
+      "Natural Earth 10m coastline + land + islands",
+      "GEBCO / bathymetry trenches+ridges",
+      "NASA GIBS WMTS (MODIS/VIIRS daily) as optional tile river",
+      "Sentinel-2 / Landsat STAC browse (not full scenes \u2014 water-lock)",
+      "OpenStreetMap planet extracts for denser local CAD"
+    ]
+  },
+  "rivers": {
+    "role": "live / near-live modern data \u2014 MOVE on the surface",
+    "families": {
+      "locale-eyes": "webcams \u00b7 RWIS \u00b7 harbor cams \u00b7 stream anchors",
+      "sky-rivers": "GOES full-disk \u00b7 CONUS \u00b7 SDO solar \u00b7 JWST/Hubble public",
+      "blood-rivers": "USGS quakes \u00b7 NOAA SWPC \u00b7 Open-Meteo \u00b7 NWS \u00b7 ADS-B/AIS",
+      "body-rivers": "LAN live-signal-tri \u00b7 mesh-ears \u00b7 Pixel outer eye \u00b7 Brio inner eye (private)"
+    },
+    "plate": "/data/reality/live-rivers.geojson",
+    "stream_anchor_law": "A locale with a live cam is a STREAM ANCHOR \u2014 pin the river to place"
+  },
+  "eat_next_beyond_wiki": [
+    {
+      "id": "locale-webcams",
+      "what": "Great Lakes + MDOT RWIS stills as stream anchors",
+      "priority": 1
+    },
+    {
+      "id": "goes-sky",
+      "what": "NOAA GOES-East GEOCOLOR latest \u2192 sky river thumbnails",
+      "priority": 1
+    },
+    {
+      "id": "sdo-sun",
+      "what": "NASA SDO latest AIA channels \u2192 solar river",
+      "priority": 1
+    },
+    {
+      "id": "usgs-quakes",
+      "what": "USGS 2.5_day GeoJSON into live-rivers pulse",
+      "priority": 2
+    },
+    {
+      "id": "swpc-spaceweather",
+      "what": "NOAA planetary K-index / GOES X-ray",
+      "priority": 2
+    },
+    {
+      "id": "open-meteo-grid",
+      "what": "Open-Meteo at stream anchors (already have BR meteorology)",
+      "priority": 2
+    },
+    {
+      "id": "nasa-gibs",
+      "what": "GIBS WMTS daily MODIS truecolor as optional basemap river",
+      "priority": 3
+    },
+    {
+      "id": "jwst-mast",
+      "what": "MAST/JWST public preview gallery pins (not full FITS)",
+      "priority": 3
+    },
+    {
+      "id": "adsb-ais",
+      "what": "OpenSky / AIS stream densify over lakes+air",
+      "priority": 4
+    },
+    {
+      "id": "nws-alerts",
+      "what": "api.weather.gov alerts polygons",
+      "priority": 3
+    }
+  ]
+}

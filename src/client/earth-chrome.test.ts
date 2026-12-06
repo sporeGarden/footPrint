@@ -13,6 +13,7 @@ describe('earth-chrome defaults', () => {
   it('includes core public triangulation + world plates', () => {
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('osint-tri');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('world-cad');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('yakko-nations-poi');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('unesco-heritage');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('lansing-privacy-triad');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('solar-celestial-triad');
@@ -20,7 +21,12 @@ describe('earth-chrome defaults', () => {
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('real-coasts-targets');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('national-parks-world');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('wikipedia-null-core');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('wikipedia-deep-well');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('hydrothermal-earth');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('deep-time-earth');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('human-ages');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('live-rivers');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('one-water-cycle');
   });
 
   it('reports browser online flag', () => {

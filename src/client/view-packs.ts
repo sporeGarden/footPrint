@@ -45,6 +45,7 @@ const GLOBE_EXTRA = [
   GLOBE_PLATE_IDS.plates,
   'lithosphere-plates',
   'wikipedia-null-core',
+  'wikipedia-deep-well',
   'national-parks-world',
   'hydrothermal-earth',
   'yellowstone-taq',
@@ -68,19 +69,25 @@ export const VIEW_PACKS: readonly ViewPackDef[] = [
   {
     id: 'world',
     label: 'World',
-    member: 'mercator',
+    member: 'globe', // unified central sphere (not mercator)
     enable: uniq([
       ...DEFAULT_OSINT_SOURCE_IDS,
       'hydrosphere-globe',
       'biomes-desert-tundra',
+      ...GLOBE_EXTRA,
       ...catalogIdsForPack('world'),
+      ...catalogIdsForPack('globe'),
     ]),
   },
   {
     id: 'globe',
     label: 'Globe',
     member: 'globe',
-    enable: uniq([...GLOBE_EXTRA, ...catalogIdsForPack('globe')]),
+    enable: uniq([
+      ...GLOBE_EXTRA,
+      ...DEFAULT_OSINT_SOURCE_IDS,
+      ...catalogIdsForPack('globe'),
+    ]),
   },
 ];
 
@@ -121,6 +128,22 @@ export function highlightViewPackButtons(active: ViewPackId | null): void {
   for (const pack of VIEW_PACKS) {
     const btn = document.getElementById(`btn-view-${pack.id}`);
     if (btn) btn.classList.toggle('active', pack.id === active);
+  }
+  // Member chrome (orrery / galaxy) — not view-packs, but share the active rail
+  const orrery = document.getElementById('btn-view-orrery');
+  const galaxy = document.getElementById('btn-view-galaxy');
+  if (orrery) orrery.classList.toggle('active', document.body.classList.contains('fp-member-solar'));
+  if (galaxy) galaxy.classList.toggle('active', document.body.classList.contains('fp-member-galaxy'));
+}
+
+/** Sync Orrery/Galaxy rail buttons when member flips. */
+export function syncMemberChromeButtons(): void {
+  highlightViewPackButtons(loadSavedViewPack());
+  const globe = document.getElementById('btn-view-globe');
+  const world = document.getElementById('btn-view-world');
+  if (document.body.classList.contains('fp-member-globe')) {
+    globe?.classList.add('active');
+    world?.classList.toggle('active', loadSavedViewPack() === 'world');
   }
 }
 

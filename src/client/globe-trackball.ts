@@ -10,7 +10,7 @@ import { HOME, MERCATOR_FLOOR, baseCornerSize, type Member, type Mode } from './
 import { mountFlatTimeCircle, type FlatTimeCircleApi } from './globe/flat-time-circle.js';
 import { nudgeFlatTime } from './globe/flat-time.js';
 import { bandHint, leftDockTitle, zoomBand } from './globe/zoom-bands.js';
-import { highlightViewPackButtons } from './view-packs.js';
+import { highlightViewPackButtons, loadSavedViewPack } from './view-packs.js';
 import {
   loadGlobeBiomes,
   loadGlobeHydrosphere,
@@ -308,8 +308,8 @@ export function initGlobeTrackball(map: L.Map): void {
       `<span class="moon">☾ moon</span> alt ${moon.altDeg.toFixed(1)}° az ${moon.azDeg.toFixed(0)}°<br>` +
       `<span class="phase">${phase.emoji} ${phase.name}</span> · illum ${(phase.fraction * 100).toFixed(0)}% · age ${phase.ageDays.toFixed(1)}d` +
       (weatherLine ? `<br><span class="wx">${weatherLine}</span>` : '') +
-      `<br><span class="sky">LEFT sphere · RIGHT map/flat rings</span>` +
-      `<br><span class="au">zoom · LOCAL→CITY→STATE→world→globe→orrery→galaxy</span>` +
+      `<br><span class="sky">UNIFIED · central globe · orrery · galaxy</span>` +
+      `<br><span class="au">zoom · world→globe→orrery→galaxy · Local=desk map</span>` +
       `<br><span class="sun">ONE NORTH · ★ Polaris far</span>` +
       `<br><span class="phase">FLAT TIME · ${
         whenMa > 0.5 ? `${whenMa.toFixed(0)} Ma` : formatSkyYear(skyYear)
@@ -380,6 +380,8 @@ export function initGlobeTrackball(map: L.Map): void {
       window.setTimeout(() => map.invalidateSize({ animate: false }), 80);
     }
     syncHudDocks(member);
+    if (member === 'globe') highlightViewPackButtons(loadSavedViewPack() === 'world' ? 'world' : 'globe');
+    else if (member === 'solar' || member === 'galaxy') highlightViewPackButtons(null);
     updateRealityLock();
     draw();
   }
@@ -622,12 +624,13 @@ export function initGlobeTrackball(map: L.Map): void {
           }
           return;
         }
-        // scroll in → world Mercator (RIGHT map continuum)
-        applyMember('mercator');
-        syncingFromGlobe = true;
-        map.setView([map.getCenter().lat, map.getCenter().lng], MERCATOR_FLOOR, { animate: false });
-        syncingFromGlobe = false;
-        window.setTimeout(() => map.invalidateSize({ animate: false }), 80);
+        // stay on unified central globe — Local pack (1) is the mercator desk escape
+        solarOutTicks = 0;
+        hint.textContent = 'central GLOBE · key 1 = Local desk map · out → orrery';
+        badge.textContent =
+          whenMa < 1 ? 'GLOBE · NOW · flat time' : `GLOBE · ${whenMa.toFixed(0)} Ma · flat time`;
+        highlightViewPackButtons('globe');
+        draw();
         return;
       }
 
@@ -672,9 +675,13 @@ export function initGlobeTrackball(map: L.Map): void {
       setMode('earth');
       return;
     }
-    // home = Lansing BR reality
-    applyMember('mercator');
-    map.setView([HOME.lat, HOME.lon], Math.max(map.getZoom(), 14));
+    // home on unified globe — Local pack still available for desk CAD
+    applyMember('globe');
+    syncingFromGlobe = true;
+    map.setView([HOME.lat, HOME.lon], Math.max(map.getZoom(), MERCATOR_FLOOR), { animate: false });
+    syncingFromGlobe = false;
+    highlightViewPackButtons('globe');
+    hint.textContent = 'home · central GLOBE · key 1 = Local desk';
   });
 
   window.addEventListener('resize', () => {
@@ -708,13 +715,14 @@ export function initGlobeTrackball(map: L.Map): void {
     void refreshWeather();
   }, 15 * 60_000);
 
-  document.body.classList.add('fp-member-mercator');
-  applyMember(
-    new URLSearchParams(location.search).get('earth') === '1' ||
-      new URLSearchParams(location.search).get('view') === 'global'
-      ? 'globe'
-      : 'mercator',
-  );
+  // Default UNIFIED central globe — mercator only via Local pack / ?map=1
+  const qs = new URLSearchParams(location.search);
+  const wantMap =
+    qs.get('map') === '1' ||
+    qs.get('view') === 'local' ||
+    qs.get('view') === 'mercator';
+  document.body.classList.add(wantMap ? 'fp-member-mercator' : 'fp-member-globe');
+  applyMember(wantMap ? 'mercator' : 'globe');
   setMode('earth');
 }
 

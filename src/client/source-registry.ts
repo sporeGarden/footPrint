@@ -36,6 +36,7 @@ import { registerAntarcticaSouthPoleSource } from './sources/antarctica-south-po
 import { registerRealCoastsTargetsSource } from './sources/real-coasts-targets.js';
 import { registerNationalParksWorldSource } from './sources/national-parks-world.js';
 import { registerWikipediaNullCoreSource } from './sources/wikipedia-null-core.js';
+import { registerWikipediaDeepWellSource } from './sources/wikipedia-deep-well.js';
 import { registerUnescoHeritageSource } from './sources/unesco-heritage.js';
 import { registerWorldCadSource } from './sources/world-cad.js';
 import { registerPrivacyTriadSources } from './sources/privacy-triad.js';
@@ -60,6 +61,13 @@ import { registerSolarMoonsGisSource } from './sources/solar-moons-gis.js';
 import { registerIntergalacticSource } from './sources/intergalactic.js';
 import { registerMilkyWayStarsSource } from './sources/milky-way-stars.js';
 import { registerUpperMeshWillisSource } from './sources/upper-mesh-willis.js';
+import { registerYakkoNationsPoiSource } from './sources/yakko-nations-poi.js';
+import { registerConstellationsMythSource } from './sources/constellations-myth.js';
+import { registerZodiacFarAnchorsSource } from './sources/zodiac-far-anchors.js';
+import { registerDeepTimeEarthSource } from './sources/deep-time-earth.js';
+import { registerHumanAgesSource } from './sources/human-ages.js';
+import { registerLiveRiversSource } from './sources/live-rivers.js';
+import { registerOneWaterCycleSource } from './sources/one-water-cycle.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -98,6 +106,7 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerRealCoastsTargetsSource, endpointKeys: [], always: true },
   { register: registerNationalParksWorldSource, endpointKeys: [], always: true },
   { register: registerWikipediaNullCoreSource, endpointKeys: [], always: true },
+  { register: registerWikipediaDeepWellSource, endpointKeys: [], always: true },
   { register: registerAdminBoundarySources, endpointKeys: [], always: true },
   { register: registerOsintTriSources, endpointKeys: [], always: true },
   { register: registerUnescoHeritageSource, endpointKeys: [], always: true },
@@ -124,6 +133,13 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerIntergalacticSource, endpointKeys: [], always: true },
   { register: registerMilkyWayStarsSource, endpointKeys: [], always: true },
   { register: registerUpperMeshWillisSource, endpointKeys: [], always: true },
+  { register: registerYakkoNationsPoiSource, endpointKeys: [], always: true },
+  { register: registerConstellationsMythSource, endpointKeys: [], always: true },
+  { register: registerZodiacFarAnchorsSource, endpointKeys: [], always: true },
+  { register: registerDeepTimeEarthSource, endpointKeys: [], always: true },
+  { register: registerHumanAgesSource, endpointKeys: [], always: true },
+  { register: registerLiveRiversSource, endpointKeys: [], always: true },
+  { register: registerOneWaterCycleSource, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;

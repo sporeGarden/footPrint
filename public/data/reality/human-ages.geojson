@@ -1,0 +1,2591 @@
+{
+  "type": "FeatureCollection",
+  "name": "human-ages",
+  "properties": {
+    "kind": "human-ages",
+    "ts": "2026-12-06T13:41:21Z",
+    "identity": "gaia@home",
+    "principle": "Human ages \u00b7 Africa first \u00b7 Fertile Crescent \u00b7 Gilgamesh wood \u2192 bronze \u2192 iron \u2192 info \u00b7 Old & New Worlds",
+    "ages": [
+      "stone-wood",
+      "neolithic",
+      "bronze",
+      "iron",
+      "classical",
+      "medieval",
+      "contact",
+      "industrial",
+      "information"
+    ],
+    "featured": [
+      "Out of Africa",
+      "Fertile Crescent",
+      "Uruk / Epic of Gilgamesh \u00b7 Cedar Forest",
+      "Old World \u2194 New World contact",
+      "Information Age \u2192 Gaia@home"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.0,
+          15.0
+        ]
+      },
+      "properties": {
+        "id": "human:continuum",
+        "kind": "human-continuum",
+        "name": "Human ages continuum",
+        "label": "Africa \u2192 Crescent \u2192 wood/stone \u2192 bronze \u2192 iron \u2192 info",
+        "stack": [
+          "Out of Africa",
+          "Fertile Crescent \u00b7 Gilgamesh",
+          "Wood & Stone ages",
+          "Bronze Age",
+          "Iron Age",
+          "Classical \u00b7 Medieval",
+          "Old & New Worlds meet",
+          "Industrial",
+          "Information Age"
+        ],
+        "family": "continuum",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.35,
+          -2.99
+        ]
+      },
+      "properties": {
+        "id": "human:first:olduvai-gorge",
+        "kind": "human-origin",
+        "name": "Olduvai Gorge",
+        "age_ma": 1.9,
+        "note": "Leakeys \u00b7 early Homo tools",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "africa-first",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.58,
+          11.14
+        ]
+      },
+      "properties": {
+        "id": "human:first:hadar-lucy",
+        "kind": "human-origin",
+        "name": "Hadar (Lucy)",
+        "age_ma": 3.2,
+        "note": "Australopithecus afarensis",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "africa-first",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.27,
+          4.14
+        ]
+      },
+      "properties": {
+        "id": "human:first:turkana-boy",
+        "kind": "human-origin",
+        "name": "Turkana Boy",
+        "age_ma": 1.5,
+        "note": "Homo erectus \u00b7 Nariokotome",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "africa-first",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0,
+          -34.4
+        ]
+      },
+      "properties": {
+        "id": "human:first:blombos-cave",
+        "kind": "human-origin",
+        "name": "Blombos Cave",
+        "age_ma": 0.1,
+        "note": "Early symbolic culture \u00b7 ochre",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "africa-first",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.87,
+          31.85
+        ]
+      },
+      "properties": {
+        "id": "human:first:jebel-irhoud",
+        "kind": "human-origin",
+        "name": "Jebel Irhoud",
+        "age_ma": 0.3,
+        "note": "Early Homo sapiens \u00b7 Morocco",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "africa-first",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.97,
+          4.79
+        ]
+      },
+      "properties": {
+        "id": "human:first:omo-kibish",
+        "kind": "human-origin",
+        "name": "Omo Kibish",
+        "age_ma": 0.195,
+        "note": "Early sapiens fossils \u00b7 Ethiopia",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "africa-first",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.99,
+          -27.02
+        ]
+      },
+      "properties": {
+        "id": "human:first:border-cave",
+        "kind": "human-origin",
+        "name": "Border Cave",
+        "age_ma": 0.2,
+        "note": "S Africa \u00b7 early behavior",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "africa-first",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.52,
+          10.25
+        ]
+      },
+      "properties": {
+        "id": "human:first:herto",
+        "kind": "human-origin",
+        "name": "Herto",
+        "age_ma": 0.16,
+        "note": "Homo sapiens idaltu",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "africa-first",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.0,
+          32.7
+        ]
+      },
+      "properties": {
+        "id": "human:first:skhul-/-qafzeh",
+        "kind": "human-origin",
+        "name": "Skhul / Qafzeh",
+        "age_ma": 0.1,
+        "note": "Levant \u00b7 early sapiens out of Africa",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "out-of-africa",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.12,
+          51.4
+        ]
+      },
+      "properties": {
+        "id": "human:first:denisova-cave",
+        "kind": "human-origin",
+        "name": "Denisova Cave",
+        "age_ma": 0.05,
+        "note": "Denisovans \u00b7 Siberia",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "out-of-africa",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.44,
+          -8.53
+        ]
+      },
+      "properties": {
+        "id": "human:first:liang-bua-hobbit",
+        "kind": "human-origin",
+        "name": "Liang Bua (Hobbit)",
+        "age_ma": 0.05,
+        "note": "Homo floresiensis",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "out-of-africa",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.0,
+          -33.7
+        ]
+      },
+      "properties": {
+        "id": "human:first:lake-mungo",
+        "kind": "human-origin",
+        "name": "Lake Mungo",
+        "age_ma": 0.04,
+        "note": "Australia \u00b7 early arrival",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "old",
+        "sub": "out-of-africa",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.4,
+          -41.5
+        ]
+      },
+      "properties": {
+        "id": "human:first:monte-verde",
+        "kind": "human-origin",
+        "name": "Monte Verde",
+        "age_ma": 0.014,
+        "note": "Early Americas \u00b7 Chile",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "new",
+        "sub": "new-world",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.2,
+          34.1
+        ]
+      },
+      "properties": {
+        "id": "human:first:clovis",
+        "kind": "human-origin",
+        "name": "Clovis",
+        "age_ma": 0.013,
+        "note": "Paleoindian \u00b7 N America",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "world": "new",
+        "sub": "new-world",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.35,
+            -2.99
+          ],
+          [
+            40.58,
+            11.14
+          ],
+          [
+            35.0,
+            32.7
+          ],
+          [
+            44.0,
+            33.0
+          ],
+          [
+            48.0,
+            30.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "human:path:out-of-africa",
+        "kind": "human-age-path",
+        "name": "Out of Africa \u2192 Levant \u2192 Crescent",
+        "age_band": "stone-wood",
+        "family": "origins",
+        "tri_mode": "migration",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.0,
+              37.0
+            ],
+            [
+              48.0,
+              37.0
+            ],
+            [
+              48.0,
+              30.0
+            ],
+            [
+              44.0,
+              29.0
+            ],
+            [
+              38.0,
+              30.0
+            ],
+            [
+              34.0,
+              31.5
+            ],
+            [
+              34.0,
+              36.0
+            ],
+            [
+              35.0,
+              37.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "human:fertile-crescent",
+        "kind": "human-region-poly",
+        "name": "Fertile Crescent",
+        "label": "agriculture \u00b7 cities \u00b7 writing \u00b7 Gilgamesh",
+        "age_band": "neolithic-bronze",
+        "family": "crescent",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.92,
+          37.22
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:g\u00f6bekli-tepe",
+        "kind": "human-site",
+        "name": "G\u00f6bekli Tepe",
+        "age_ma": -0.011,
+        "age_ka_bce": 11.0,
+        "note": "Pre-pottery temples \u00b7 before farms?",
+        "age_band": "neolithic",
+        "family": "crescent",
+        "world": "old",
+        "featured": true,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.44,
+          31.87
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:jericho",
+        "kind": "human-site",
+        "name": "Jericho",
+        "age_ma": -0.01,
+        "age_ka_bce": 10.0,
+        "note": "Early town \u00b7 tower",
+        "age_band": "neolithic",
+        "family": "crescent",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.83,
+          37.67
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:\u00e7atalh\u00f6y\u00fck",
+        "kind": "human-site",
+        "name": "\u00c7atalh\u00f6y\u00fck",
+        "age_ma": -0.009,
+        "age_ka_bce": 9.0,
+        "note": "Neolithic city \u00b7 Anatolia",
+        "age_band": "neolithic",
+        "family": "crescent",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.4,
+          35.85
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:abu-hureyra",
+        "kind": "human-site",
+        "name": "Abu Hureyra",
+        "age_ma": -0.011,
+        "age_ka_bce": 11.0,
+        "note": "Early rye / settlement",
+        "age_band": "neolithic",
+        "family": "crescent",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.64,
+          31.32
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:uruk-gilgamesh",
+        "kind": "human-site",
+        "name": "Uruk (Gilgamesh)",
+        "age_ma": -0.005,
+        "age_ka_bce": 5.0,
+        "note": "First city \u00b7 Epic of Gilgamesh \u00b7 wood of Cedar",
+        "age_band": "bronze",
+        "family": "crescent",
+        "world": "old",
+        "featured": true,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.1,
+          30.96
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:ur",
+        "kind": "human-site",
+        "name": "Ur",
+        "age_ma": -0.004,
+        "age_ka_bce": 4.0,
+        "note": "Sumer \u00b7 ziggurat \u00b7 royal tombs",
+        "age_band": "bronze",
+        "family": "crescent",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.0,
+          30.82
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:eridu",
+        "kind": "human-site",
+        "name": "Eridu",
+        "age_ma": -0.005,
+        "age_ka_bce": 5.0,
+        "note": "Oldest Sumerian city lore",
+        "age_band": "bronze",
+        "family": "crescent",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.42,
+          32.54
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:babylon",
+        "kind": "human-site",
+        "name": "Babylon",
+        "age_ma": -0.0035,
+        "age_ka_bce": 3.5,
+        "note": "Hammurabi \u00b7 later empire",
+        "age_band": "bronze",
+        "family": "crescent",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.15,
+          36.36
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:nineveh",
+        "kind": "human-site",
+        "name": "Nineveh",
+        "age_ma": -0.0027,
+        "age_ka_bce": 2.7,
+        "note": "Assyria \u00b7 library of Ashurbanipal",
+        "age_band": "iron",
+        "family": "crescent",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.65,
+          34.12
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:byblos",
+        "kind": "human-site",
+        "name": "Byblos",
+        "age_ma": -0.005,
+        "age_ka_bce": 5.0,
+        "note": "Cedar trade \u00b7 alphabet path",
+        "age_band": "bronze",
+        "family": "crescent",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.0,
+          34.2
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:cedar-forest-lebanon",
+        "kind": "human-site",
+        "name": "Cedar Forest (Lebanon)",
+        "age_ma": -0.005,
+        "age_ka_bce": 5.0,
+        "note": "Gilgamesh & Enkidu \u00b7 wood age myth",
+        "age_band": "wood",
+        "family": "crescent",
+        "world": "old",
+        "featured": true,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.28,
+          33.51
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:damascus",
+        "kind": "human-site",
+        "name": "Damascus",
+        "age_ma": -0.008,
+        "age_ka_bce": 8.0,
+        "note": "Continuous city \u00b7 Crescent hinge",
+        "age_band": "neolithic",
+        "family": "crescent",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7,
+          38.2
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:\u00e7ay\u00f6n\u00fc",
+        "kind": "human-site",
+        "name": "\u00c7ay\u00f6n\u00fc",
+        "age_ma": -0.01,
+        "age_ka_bce": 10.0,
+        "note": "Early farming \u00b7 SE Anatolia",
+        "age_band": "neolithic",
+        "family": "crescent",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.0,
+          35.5
+        ]
+      },
+      "properties": {
+        "id": "human:crescent:jarmo",
+        "kind": "human-site",
+        "name": "Jarmo",
+        "age_ma": -0.009,
+        "age_ka_bce": 9.0,
+        "note": "Zagros early village",
+        "age_band": "neolithic",
+        "family": "crescent",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            38.92,
+            37.22
+          ],
+          [
+            35.44,
+            31.87
+          ],
+          [
+            45.64,
+            31.32
+          ],
+          [
+            46.1,
+            30.96
+          ],
+          [
+            36.0,
+            34.2
+          ]
+        ]
+      },
+      "properties": {
+        "id": "human:path:crescent-gilgamesh",
+        "kind": "human-age-path",
+        "name": "G\u00f6bekli \u2192 Jericho \u2192 Uruk/Gilgamesh \u2192 Cedar Forest",
+        "family": "crescent",
+        "tri_mode": "epic-path",
+        "law": "wood of Lebanon \u00b7 bronze of Sumer \u00b7 story of the king who sought cedar",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.17,
+          45.05
+        ]
+      },
+      "properties": {
+        "id": "human:stone:lascaux",
+        "kind": "human-site",
+        "name": "Lascaux",
+        "note": "Upper Paleolithic art \u00b7 France",
+        "age_band": "stone-wood",
+        "family": "stone-wood",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.12,
+          43.38
+        ]
+      },
+      "properties": {
+        "id": "human:stone:altamira",
+        "kind": "human-site",
+        "name": "Altamira",
+        "note": "Cave art \u00b7 Spain",
+        "age_band": "stone-wood",
+        "family": "stone-wood",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.42,
+          44.39
+        ]
+      },
+      "properties": {
+        "id": "human:stone:chauvet",
+        "kind": "human-site",
+        "name": "Chauvet",
+        "note": "Cave lions \u00b7 France",
+        "age_band": "stone-wood",
+        "family": "stone-wood",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.83,
+          51.18
+        ]
+      },
+      "properties": {
+        "id": "human:stone:stonehenge",
+        "kind": "human-site",
+        "name": "Stonehenge",
+        "note": "Megalith \u00b7 Britain",
+        "age_band": "stone-wood",
+        "family": "stone-wood",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.48,
+          53.69
+        ]
+      },
+      "properties": {
+        "id": "human:stone:newgrange",
+        "kind": "human-site",
+        "name": "Newgrange",
+        "note": "Passage tomb \u00b7 Ireland",
+        "age_band": "stone-wood",
+        "family": "stone-wood",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.07,
+          47.59
+        ]
+      },
+      "properties": {
+        "id": "human:stone:carnac",
+        "kind": "human-site",
+        "name": "Carnac",
+        "note": "Alignments \u00b7 Brittany",
+        "age_band": "stone-wood",
+        "family": "stone-wood",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.72,
+          22.51
+        ]
+      },
+      "properties": {
+        "id": "human:stone:nabta-playa",
+        "kind": "human-site",
+        "name": "Nabta Playa",
+        "note": "Saharan megalith calendar",
+        "age_band": "stone-wood",
+        "family": "stone-wood",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.37,
+          32.63
+        ]
+      },
+      "properties": {
+        "id": "human:stone:poverty-point",
+        "kind": "human-site",
+        "name": "Poverty Point",
+        "note": "Archaic earthworks \u00b7 Louisiana",
+        "age_band": "stone-wood",
+        "family": "stone-wood",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.52,
+          -10.89
+        ]
+      },
+      "properties": {
+        "id": "human:stone:caral---norte-chico",
+        "kind": "human-site",
+        "name": "Caral / Norte Chico",
+        "note": "Early Andes urban \u00b7 New World",
+        "age_band": "stone-wood",
+        "family": "stone-wood",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.0,
+          34.3
+        ]
+      },
+      "properties": {
+        "id": "human:stone:banpo",
+        "kind": "human-site",
+        "name": "Banpo",
+        "note": "Yangshao Neolithic \u00b7 China",
+        "age_band": "stone-wood",
+        "family": "stone-wood",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.25,
+          29.85
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:memphis---old-kingdom",
+        "kind": "human-site",
+        "name": "Memphis / Old Kingdom",
+        "note": "Egypt pyramids age",
+        "age_band": "bronze",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.13,
+          29.98
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:giza",
+        "kind": "human-site",
+        "name": "Giza",
+        "note": "Khufu \u00b7 stone + organization",
+        "age_band": "bronze",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.16,
+          35.3
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:knossos",
+        "kind": "human-site",
+        "name": "Knossos",
+        "note": "Minoan Crete",
+        "age_band": "bronze",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.75,
+          37.73
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:mycenae",
+        "kind": "human-site",
+        "name": "Mycenae",
+        "note": "Homeric bronze Greece",
+        "age_band": "bronze",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.24,
+          39.96
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:troy-(hisarlik)",
+        "kind": "human-site",
+        "name": "Troy (Hisarlik)",
+        "note": "Bronze Age Anatolia",
+        "age_band": "bronze",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.62,
+          40.02
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:hattusa",
+        "kind": "human-site",
+        "name": "Hattusa",
+        "note": "Hittite capital \u00b7 iron dawning",
+        "age_band": "bronze",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.14,
+          27.33
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:mohenjo-daro",
+        "kind": "human-site",
+        "name": "Mohenjo-daro",
+        "note": "Indus civilization",
+        "age_band": "bronze",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.87,
+          30.63
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:harappa",
+        "kind": "human-site",
+        "name": "Harappa",
+        "note": "Indus",
+        "age_band": "bronze",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.32,
+          36.12
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:anyang-(yinxu)",
+        "kind": "human-site",
+        "name": "Anyang (Yinxu)",
+        "note": "Shang \u00b7 oracle bones",
+        "age_band": "bronze",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.2,
+          30.99
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:sanxingdui",
+        "kind": "human-site",
+        "name": "Sanxingdui",
+        "note": "Sichuan bronze masks",
+        "age_band": "bronze",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6,
+          36.1
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:uluburun-wreck",
+        "kind": "human-site",
+        "name": "Uluburun wreck",
+        "note": "Bronze Age trade ship",
+        "age_band": "bronze",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.93,
+          -20.27
+        ]
+      },
+      "properties": {
+        "id": "human:bronze:great-zimbabwe-(roots-later)",
+        "kind": "human-site",
+        "name": "Great Zimbabwe (roots later)",
+        "note": "later Iron \u00b7 African urban",
+        "age_band": "iron",
+        "family": "bronze",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.72,
+          37.98
+        ]
+      },
+      "properties": {
+        "id": "human:iron:athens",
+        "kind": "human-site",
+        "name": "Athens",
+        "note": "Classical polis \u00b7 iron tools \u00b7 democracy",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49,
+          41.89
+        ]
+      },
+      "properties": {
+        "id": "human:iron:rome",
+        "kind": "human-site",
+        "name": "Rome",
+        "note": "Republic \u2192 Empire",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.32,
+          36.85
+        ]
+      },
+      "properties": {
+        "id": "human:iron:carthage",
+        "kind": "human-site",
+        "name": "Carthage",
+        "note": "Phoenician iron Mediterranean",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.23,
+          31.78
+        ]
+      },
+      "properties": {
+        "id": "human:iron:jerusalem",
+        "kind": "human-site",
+        "name": "Jerusalem",
+        "note": "Iron Age Levant kingdoms",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.89,
+          29.93
+        ]
+      },
+      "properties": {
+        "id": "human:iron:persepolis",
+        "kind": "human-site",
+        "name": "Persepolis",
+        "note": "Achaemenid Persia",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.83,
+          33.74
+        ]
+      },
+      "properties": {
+        "id": "human:iron:taxila",
+        "kind": "human-site",
+        "name": "Taxila",
+        "note": "Gandhara \u00b7 crossroads",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.94,
+          34.34
+        ]
+      },
+      "properties": {
+        "id": "human:iron:xi'an---chang'an",
+        "kind": "human-site",
+        "name": "Xi'an / Chang'an",
+        "note": "Qin\u2013Han \u00b7 Silk Road hinge",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.84,
+          19.69
+        ]
+      },
+      "properties": {
+        "id": "human:iron:teotihuacan",
+        "kind": "human-site",
+        "name": "Teotihuacan",
+        "note": "Classic Mesoamerica \u00b7 New World",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.77,
+          17.04
+        ]
+      },
+      "properties": {
+        "id": "human:iron:monte-alb\u00e1n",
+        "kind": "human-site",
+        "name": "Monte Alb\u00e1n",
+        "note": "Zapotec \u00b7 Oaxaca",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.18,
+          -9.59
+        ]
+      },
+      "properties": {
+        "id": "human:iron:chav\u00edn-de-hu\u00e1ntar",
+        "kind": "human-site",
+        "name": "Chav\u00edn de Hu\u00e1ntar",
+        "note": "Andean formative",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5,
+          9.5
+        ]
+      },
+      "properties": {
+        "id": "human:iron:nok-culture-region",
+        "kind": "human-site",
+        "name": "Nok culture region",
+        "note": "W Africa iron \u00b7 terracotta",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.65,
+          47.56
+        ]
+      },
+      "properties": {
+        "id": "human:iron:hallstatt",
+        "kind": "human-site",
+        "name": "Hallstatt",
+        "note": "European Iron Age type site",
+        "age_band": "iron",
+        "family": "iron",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.92,
+          31.2
+        ]
+      },
+      "properties": {
+        "id": "human:bridge:alexandria",
+        "kind": "human-site",
+        "name": "Alexandria",
+        "note": "Library \u00b7 Hellenistic knowledge",
+        "age_band": "classical",
+        "family": "bridge",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.98,
+          41.01
+        ]
+      },
+      "properties": {
+        "id": "human:bridge:constantinople",
+        "kind": "human-site",
+        "name": "Constantinople",
+        "note": "Rome \u2192 Byzantium bridge",
+        "age_band": "classical",
+        "family": "bridge",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.37,
+          33.32
+        ]
+      },
+      "properties": {
+        "id": "human:bridge:baghdad-house-of-wisdom",
+        "kind": "human-site",
+        "name": "Baghdad (House of Wisdom)",
+        "note": "Translation age \u00b7 Abbasid",
+        "age_band": "medieval",
+        "family": "bridge",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0,
+          16.77
+        ]
+      },
+      "properties": {
+        "id": "human:bridge:timbuktu",
+        "kind": "human-site",
+        "name": "Timbuktu",
+        "note": "Sahel manuscripts \u00b7 gold & salt",
+        "age_band": "medieval",
+        "family": "bridge",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.87,
+          13.41
+        ]
+      },
+      "properties": {
+        "id": "human:bridge:angkor",
+        "kind": "human-site",
+        "name": "Angkor",
+        "note": "Khmer \u00b7 SE Asia",
+        "age_band": "medieval",
+        "family": "bridge",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.06,
+          38.66
+        ]
+      },
+      "properties": {
+        "id": "human:bridge:cahokia",
+        "kind": "human-site",
+        "name": "Cahokia",
+        "note": "Mississippian mound city \u00b7 New World",
+        "age_band": "medieval",
+        "family": "bridge",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.55,
+          -13.16
+        ]
+      },
+      "properties": {
+        "id": "human:bridge:machu-picchu",
+        "kind": "human-site",
+        "name": "Machu Picchu",
+        "note": "Inca \u00b7 New World highland",
+        "age_band": "medieval",
+        "family": "bridge",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13,
+          19.43
+        ]
+      },
+      "properties": {
+        "id": "human:bridge:tenochtitlan",
+        "kind": "human-site",
+        "name": "Tenochtitlan",
+        "note": "Aztec capital \u00b7 New World",
+        "age_band": "medieval",
+        "family": "bridge",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.93,
+          -20.27
+        ]
+      },
+      "properties": {
+        "id": "human:bridge:great-zimbabwe",
+        "kind": "human-site",
+        "name": "Great Zimbabwe",
+        "note": "Stone city \u00b7 trade",
+        "age_band": "medieval",
+        "family": "bridge",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.15,
+          30.25
+        ]
+      },
+      "properties": {
+        "id": "human:bridge:kaifeng-/-hangzhou",
+        "kind": "human-site",
+        "name": "Kaifeng / Hangzhou",
+        "note": "Song China \u00b7 early print & tech",
+        "age_band": "medieval",
+        "family": "bridge",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -9.1,
+            38.7
+          ],
+          [
+            -25.0,
+            30.0
+          ],
+          [
+            -77.0,
+            26.0
+          ],
+          [
+            -82.4,
+            23.1
+          ]
+        ]
+      },
+      "properties": {
+        "id": "human:path:old-new-contact",
+        "kind": "human-age-path",
+        "name": "Old World \u2194 New World contact routes",
+        "age_band": "contact",
+        "family": "worlds",
+        "tri_mode": "Columbian-exchange",
+        "law": "two evolutions meet \u00b7 crops \u00b7 metals \u00b7 ideas \u00b7 disease \u00b7 states",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.14,
+          38.72
+        ]
+      },
+      "properties": {
+        "id": "human:contact:lisbon",
+        "kind": "human-site",
+        "name": "Lisbon",
+        "note": "Iberian launch \u00b7 Age of Sail",
+        "age_band": "contact",
+        "family": "worlds",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.99,
+          37.39
+        ]
+      },
+      "properties": {
+        "id": "human:contact:seville",
+        "kind": "human-site",
+        "name": "Seville",
+        "note": "Casa de Contrataci\u00f3n",
+        "age_band": "contact",
+        "family": "worlds",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4,
+          23.1
+        ]
+      },
+      "properties": {
+        "id": "human:contact:guanahan\u00ed---bahamas",
+        "kind": "human-site",
+        "name": "Guanahan\u00ed / Bahamas",
+        "note": "1492 landfall zone",
+        "age_band": "contact",
+        "family": "worlds",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13,
+          19.43
+        ]
+      },
+      "properties": {
+        "id": "human:contact:tenochtitlan-fall",
+        "kind": "human-site",
+        "name": "Tenochtitlan fall",
+        "note": "1521 \u00b7 worlds collide",
+        "age_band": "contact",
+        "family": "worlds",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.97,
+          -13.52
+        ]
+      },
+      "properties": {
+        "id": "human:contact:cusco",
+        "kind": "human-site",
+        "name": "Cusco",
+        "note": "Inca center \u00b7 Spanish entry",
+        "age_band": "contact",
+        "family": "worlds",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.75,
+          -19.58
+        ]
+      },
+      "properties": {
+        "id": "human:contact:potos\u00ed",
+        "kind": "human-site",
+        "name": "Potos\u00ed",
+        "note": "Silver \u00b7 global money",
+        "age_band": "contact",
+        "family": "worlds",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.98,
+          14.6
+        ]
+      },
+      "properties": {
+        "id": "human:contact:manila",
+        "kind": "human-site",
+        "name": "Manila",
+        "note": "Pacific galleon hinge",
+        "age_band": "contact",
+        "family": "worlds",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.47,
+          -34.36
+        ]
+      },
+      "properties": {
+        "id": "human:contact:cape-of-good-hope",
+        "kind": "human-site",
+        "name": "Cape of Good Hope",
+        "note": "Indian Ocean path",
+        "age_band": "contact",
+        "family": "worlds",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.78,
+          37.21
+        ]
+      },
+      "properties": {
+        "id": "human:contact:jamestown",
+        "kind": "human-site",
+        "name": "Jamestown",
+        "note": "English New World foothold",
+        "age_band": "contact",
+        "family": "worlds",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.21,
+          46.81
+        ]
+      },
+      "properties": {
+        "id": "human:contact:qu\u00e9bec",
+        "kind": "human-site",
+        "name": "Qu\u00e9bec",
+        "note": "French New World",
+        "age_band": "contact",
+        "family": "worlds",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.24,
+          53.48
+        ]
+      },
+      "properties": {
+        "id": "human:industrial:manchester",
+        "kind": "human-site",
+        "name": "Manchester",
+        "note": "Cottonopolis \u00b7 steam & mills",
+        "age_band": "industrial",
+        "family": "industrial",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.49,
+          52.64
+        ]
+      },
+      "properties": {
+        "id": "human:industrial:coalbrookdale",
+        "kind": "human-site",
+        "name": "Coalbrookdale",
+        "note": "Ironbridge \u00b7 coke iron",
+        "age_band": "industrial",
+        "family": "industrial",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0,
+          51.5
+        ]
+      },
+      "properties": {
+        "id": "human:industrial:ruhr",
+        "kind": "human-site",
+        "name": "Ruhr",
+        "note": "German heavy industry",
+        "age_band": "industrial",
+        "family": "industrial",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.99,
+          40.44
+        ]
+      },
+      "properties": {
+        "id": "human:industrial:pittsburgh",
+        "kind": "human-site",
+        "name": "Pittsburgh",
+        "note": "Steel \u00b7 New World industry",
+        "age_band": "industrial",
+        "family": "industrial",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.05,
+          42.33
+        ]
+      },
+      "properties": {
+        "id": "human:industrial:detroit",
+        "kind": "human-site",
+        "name": "Detroit",
+        "note": "Auto age \u00b7 New World",
+        "age_band": "industrial",
+        "family": "industrial",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.65,
+          35.45
+        ]
+      },
+      "properties": {
+        "id": "human:industrial:tokyo---yokohama",
+        "kind": "human-site",
+        "name": "Tokyo / Yokohama",
+        "note": "Meiji industrialization",
+        "age_band": "industrial",
+        "family": "industrial",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.47,
+          31.23
+        ]
+      },
+      "properties": {
+        "id": "human:industrial:shanghai",
+        "kind": "human-site",
+        "name": "Shanghai",
+        "note": "Treaty port \u2192 industrial giant",
+        "age_band": "industrial",
+        "family": "industrial",
+        "world": "old",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.63,
+          -23.55
+        ]
+      },
+      "properties": {
+        "id": "human:industrial:s\u00e3o-paulo",
+        "kind": "human-site",
+        "name": "S\u00e3o Paulo",
+        "note": "S America industrial hub",
+        "age_band": "industrial",
+        "family": "industrial",
+        "world": "new",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4,
+          40.68
+        ]
+      },
+      "properties": {
+        "id": "human:info:bell-labs-murray-hill",
+        "kind": "human-site",
+        "name": "Bell Labs (Murray Hill)",
+        "note": "Transistor \u00b7 information physics",
+        "age_band": "information",
+        "family": "information",
+        "world": "new",
+        "featured": true,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.14,
+          37.4
+        ]
+      },
+      "properties": {
+        "id": "human:info:xerox-parc",
+        "kind": "human-site",
+        "name": "Xerox PARC",
+        "note": "GUI \u00b7 Ethernet \u00b7 Alto",
+        "age_band": "information",
+        "family": "information",
+        "world": "new",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.17,
+          37.43
+        ]
+      },
+      "properties": {
+        "id": "human:info:stanford---silicon-valley",
+        "kind": "human-site",
+        "name": "Stanford / Silicon Valley",
+        "note": "Chip + software ecology",
+        "age_band": "information",
+        "family": "information",
+        "world": "new",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.44,
+          34.07
+        ]
+      },
+      "properties": {
+        "id": "human:info:arpanet-ucla",
+        "kind": "human-site",
+        "name": "ARPANET UCLA",
+        "note": "First node \u00b7 packet net",
+        "age_band": "information",
+        "family": "information",
+        "world": "new",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.05,
+          46.23
+        ]
+      },
+      "properties": {
+        "id": "human:info:cern-www",
+        "kind": "human-site",
+        "name": "CERN WWW",
+        "note": "World Wide Web \u00b7 Tim Berners-Lee",
+        "age_band": "information",
+        "family": "information",
+        "world": "old",
+        "featured": true,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.76,
+          51.998
+        ]
+      },
+      "properties": {
+        "id": "human:info:bletchley-park",
+        "kind": "human-site",
+        "name": "Bletchley Park",
+        "note": "Codebreaking \u00b7 early computing",
+        "age_band": "information",
+        "family": "information",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.23,
+          53.47
+        ]
+      },
+      "properties": {
+        "id": "human:info:manchester-baby",
+        "kind": "human-site",
+        "name": "Manchester Baby",
+        "note": "Stored-program computer",
+        "age_band": "information",
+        "family": "information",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.69,
+          35.69
+        ]
+      },
+      "properties": {
+        "id": "human:info:tokyo-electronics",
+        "kind": "human-site",
+        "name": "Tokyo electronics",
+        "note": "Consumer + chip age Asia",
+        "age_band": "information",
+        "family": "information",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.06,
+          22.54
+        ]
+      },
+      "properties": {
+        "id": "human:info:shenzhen",
+        "kind": "human-site",
+        "name": "Shenzhen",
+        "note": "Hardware forge \u00b7 info age",
+        "age_band": "information",
+        "family": "information",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.59,
+          12.97
+        ]
+      },
+      "properties": {
+        "id": "human:info:bangalore",
+        "kind": "human-site",
+        "name": "Bangalore",
+        "note": "Software services hub",
+        "age_band": "information",
+        "family": "information",
+        "world": "old",
+        "featured": false,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "human:info:lansing---br-home",
+        "kind": "human-site",
+        "name": "Lansing / BR home",
+        "note": "Gaia@home \u00b7 local info node",
+        "age_band": "information",
+        "family": "information",
+        "world": "new",
+        "featured": true,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.543,
+          42.689
+        ]
+      },
+      "properties": {
+        "id": "human:info:eastgate-mesh",
+        "kind": "human-site",
+        "name": "eastGate mesh",
+        "note": "primals.eco \u00b7 living OSINT",
+        "age_band": "information",
+        "family": "information",
+        "world": "new",
+        "featured": true,
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -74.4,
+            40.68
+          ],
+          [
+            -122.14,
+            37.4
+          ],
+          [
+            -118.44,
+            34.07
+          ],
+          [
+            6.05,
+            46.23
+          ],
+          [
+            114.06,
+            22.54
+          ],
+          [
+            -84.543,
+            42.689
+          ]
+        ]
+      },
+      "properties": {
+        "id": "human:path:information-age",
+        "kind": "human-age-path",
+        "name": "Info-age spine \u00b7 Labs \u2192 Valley \u2192 CERN \u2192 Shenzhen \u2192 home",
+        "age_band": "information",
+        "family": "information",
+        "tri_mode": "info-path",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.35,
+            -2.99
+          ],
+          [
+            35.0,
+            32.7
+          ],
+          [
+            45.64,
+            31.32
+          ],
+          [
+            31.13,
+            29.98
+          ],
+          [
+            23.72,
+            37.98
+          ],
+          [
+            12.49,
+            41.89
+          ],
+          [
+            -9.14,
+            38.72
+          ],
+          [
+            -2.24,
+            53.48
+          ],
+          [
+            6.05,
+            46.23
+          ],
+          [
+            -84.543,
+            42.689
+          ]
+        ]
+      },
+      "properties": {
+        "id": "human:path:ages-master",
+        "kind": "human-age-path",
+        "name": "Ages master path \u00b7 Africa \u2192 Gilgamesh \u2192 metals \u2192 worlds \u2192 info \u2192 home",
+        "family": "continuum",
+        "tri_mode": "ages-spine",
+        "law": "from first fire in Africa to the living mesh",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160,
+          60
+        ]
+      },
+      "properties": {
+        "id": "human:legend:stone-wood",
+        "kind": "human-age-legend",
+        "name": "Stone / Wood Age",
+        "age_band": "stone-wood",
+        "color_hint": "#a0522d",
+        "family": "continuum",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160,
+          45
+        ]
+      },
+      "properties": {
+        "id": "human:legend:neolithic-bronze",
+        "kind": "human-age-legend",
+        "name": "Neolithic / Crescent",
+        "age_band": "neolithic-bronze",
+        "color_hint": "#e67e22",
+        "family": "continuum",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160,
+          30
+        ]
+      },
+      "properties": {
+        "id": "human:legend:bronze",
+        "kind": "human-age-legend",
+        "name": "Bronze Age",
+        "age_band": "bronze",
+        "color_hint": "#cd7f32",
+        "family": "continuum",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160,
+          15
+        ]
+      },
+      "properties": {
+        "id": "human:legend:iron",
+        "kind": "human-age-legend",
+        "name": "Iron Age",
+        "age_band": "iron",
+        "color_hint": "#7f8c8d",
+        "family": "continuum",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160,
+          0
+        ]
+      },
+      "properties": {
+        "id": "human:legend:classical",
+        "kind": "human-age-legend",
+        "name": "Classical / Medieval",
+        "age_band": "classical",
+        "color_hint": "#9b59b6",
+        "family": "continuum",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160,
+          -15
+        ]
+      },
+      "properties": {
+        "id": "human:legend:contact",
+        "kind": "human-age-legend",
+        "name": "Contact \u00b7 Old\u2194New",
+        "age_band": "contact",
+        "color_hint": "#c0392b",
+        "family": "continuum",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160,
+          -30
+        ]
+      },
+      "properties": {
+        "id": "human:legend:industrial",
+        "kind": "human-age-legend",
+        "name": "Industrial Age",
+        "age_band": "industrial",
+        "color_hint": "#34495e",
+        "family": "continuum",
+        "layer": "human-ages"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160,
+          -45
+        ]
+      },
+      "properties": {
+        "id": "human:legend:information",
+        "kind": "human-age-legend",
+        "name": "Information Age",
+        "age_band": "information",
+        "color_hint": "#3498db",
+        "family": "continuum",
+        "layer": "human-ages"
+      }
+    }
+  ]
+}

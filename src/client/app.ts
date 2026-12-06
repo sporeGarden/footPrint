@@ -66,6 +66,7 @@ import { initAspectStage } from './aspect-stage.js';
 import { initOrientScreen } from './orient-screen.js';
 import { initAndersonPerm } from './anderson-perm.js';
 import { bindWikipediaNullCoreZoom } from './sources/wikipedia-null-core.js';
+import { bindWikipediaDeepWellZoom } from './sources/wikipedia-deep-well.js';
 import './edge-chrome.css';
 
 initAspectStage();
@@ -77,6 +78,7 @@ initGlobeTrackball(map);
 initMercatorFovDock(map);
 bindYellowstoneTaqZoom(map);
 bindWikipediaNullCoreZoom(map);
+bindWikipediaDeepWellZoom(map);
 initHudDocks();
 syncToolbarEdgeHeight();
 window.addEventListener('resize', () => syncToolbarEdgeHeight());

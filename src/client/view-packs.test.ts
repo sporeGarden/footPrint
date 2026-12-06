@@ -19,7 +19,7 @@ describe('view-packs', () => {
   it('defines local world globe packs with members', () => {
     expect(VIEW_PACKS.map((p) => p.id)).toEqual(['local', 'world', 'globe']);
     expect(getViewPack('local')?.member).toBe('mercator');
-    expect(getViewPack('world')?.member).toBe('mercator');
+    expect(getViewPack('world')?.member).toBe('globe'); // unified central sphere
     expect(getViewPack('globe')?.member).toBe('globe');
   });
 

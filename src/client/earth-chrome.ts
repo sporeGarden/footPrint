@@ -390,7 +390,21 @@ export function initEarthChrome(map: L.Map): void {
   bindPack('local', 'Local');
   bindPack('world', 'World');
   bindPack('globe', 'Globe');
-  highlightViewPackButtons(loadSavedViewPack());
+  document.getElementById('btn-view-orrery')?.addEventListener('click', () => {
+    setFocusedBody(null);
+    applyMemberMode('solar');
+    highlightViewPackButtons(null);
+    document.getElementById('btn-view-orrery')?.classList.add('active');
+    toast('ORRERY · central solar sphere');
+  });
+  document.getElementById('btn-view-galaxy')?.addEventListener('click', () => {
+    setFocusedBody(null);
+    applyMemberMode('galaxy');
+    highlightViewPackButtons(null);
+    document.getElementById('btn-view-galaxy')?.classList.add('active');
+    toast('GALAXY · central Oort · Milky Way');
+  });
+  highlightViewPackButtons(loadSavedViewPack() ?? 'globe');
   document.getElementById('btn-net')?.addEventListener('click', () => {
     toast(
       isBrowserOnline()
@@ -433,7 +447,16 @@ export function initEarthChrome(map: L.Map): void {
       e.preventDefault();
       setFocusedBody(null);
       applyMemberMode('solar');
-      toast('ORRERY · tap a body · scroll-in walks');
+      highlightViewPackButtons(null);
+      document.getElementById('btn-view-orrery')?.classList.add('active');
+      toast('ORRERY · central solar sphere');
+    } else if (e.key === '5' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      setFocusedBody(null);
+      applyMemberMode('galaxy');
+      highlightViewPackButtons(null);
+      document.getElementById('btn-view-galaxy')?.classList.add('active');
+      toast('GALAXY · central Oort · Milky Way');
     } else if ((e.key === 'm' || e.key === 'M') && !e.ctrlKey && !e.metaKey && !e.altKey) {
       e.preventDefault();
       walk('moon', '☾ LUNA');

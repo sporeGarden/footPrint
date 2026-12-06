@@ -1,0 +1,4647 @@
+{
+  "type": "FeatureCollection",
+  "name": "constellations-myth",
+  "properties": {
+    "kind": "constellations-myth",
+    "ts": "2026-12-06T12:32:29Z",
+    "identity": "gaia@home",
+    "principle": "All 88 IAU constellations \u00b7 myth anchors \u00b7 Callisto's long tail = Zeus swing",
+    "coord_law": "coordinates = [RA_deg, Dec_deg] celestial (same as milky-way-stars)",
+    "callisto": {
+      "bear": "Ursa Major / Big Dipper",
+      "son": "Arcas \u2192 Ursa Minor / Little Dipper / Polaris",
+      "swung_by": "Zeus (Jupiter)",
+      "not": "Hercules \u2014 he is constellation Her, different myth cycle",
+      "tail": "Dipper handles are the stretched tails from the skyward swing"
+    },
+    "count_iau": 88
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          180.0,
+          55.0
+        ]
+      },
+      "properties": {
+        "id": "myth:callisto-swing",
+        "kind": "constellation-myth",
+        "layer": "constellations-myth",
+        "name": "Callisto's swing",
+        "label": "Zeus swung the bears by their tails",
+        "constellation": "Ursa Major",
+        "iau": "UMa",
+        "figure": "Callisto",
+        "swung_by": "Zeus (Jupiter) \u2014 NOT Hercules",
+        "son": "Arcas \u2192 Ursa Minor",
+        "tail_law": "long Dipper handles = stretched bear tails from the swing into the sky",
+        "hercules_note": "Hercules (Her) is a different constellation \u2014 the Kneeler / hero of the labors",
+        "sources": [
+          "Ovid Metamorphoses II \u00b7 popular Greek sky-lore"
+        ],
+        "law": "myth OSINT \u00b7 public lore summary \u00b7 no copyrighted lyric/prose dump"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0,
+          37.0
+        ]
+      },
+      "properties": {
+        "id": "iau:And",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Andromeda",
+        "latin": "Andromeda",
+        "genitive": "Andromedae",
+        "iau": "And",
+        "roster_cue": "sky #00",
+        "ra_deg": 12.0,
+        "dec_deg": 37.0,
+        "myth": "Chained princess \u00b7 rescued by Perseus \u00b7 hosts M31",
+        "tri_mode": "constellation-center",
+        "family": "perseus-family"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.097,
+          29.091
+        ]
+      },
+      "properties": {
+        "id": "star:And:alpheratz",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Alpheratz",
+        "iau": "And",
+        "constellation": "Andromeda",
+        "mag": 2.1,
+        "ra_deg": 2.097,
+        "dec_deg": 29.091,
+        "role": "stick-star",
+        "roster_cue": "sky #00",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0,
+            37.0
+          ],
+          [
+            2.097,
+            29.091
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:And:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Andromeda \u00b7 center\u2192Alpheratz",
+        "iau": "And",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.5,
+          -32.5
+        ]
+      },
+      "properties": {
+        "id": "iau:Ant",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Air Pump",
+        "latin": "Antlia",
+        "genitive": "Antliae",
+        "iau": "Ant",
+        "roster_cue": "sky #01",
+        "ra_deg": 151.5,
+        "dec_deg": -32.5,
+        "myth": "Lacaille instrument \u00b7 southern sky",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          241.5,
+          -75.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Aps",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Bird of Paradise",
+        "latin": "Apus",
+        "genitive": "Apodis",
+        "iau": "Aps",
+        "roster_cue": "sky #02",
+        "ra_deg": 241.5,
+        "dec_deg": -75.0,
+        "myth": "Exotic bird of the far south",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          295.5,
+          3.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Aql",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Eagle",
+        "latin": "Aquila",
+        "genitive": "Aquilae",
+        "iau": "Aql",
+        "roster_cue": "sky #03",
+        "ra_deg": 295.5,
+        "dec_deg": 3.0,
+        "myth": "Zeus's eagle \u00b7 carried Ganymede \u00b7 Altair",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          297.696,
+          8.868
+        ]
+      },
+      "properties": {
+        "id": "star:Aql:altair",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Altair",
+        "iau": "Aql",
+        "constellation": "Eagle",
+        "mag": 0.8,
+        "ra_deg": 297.696,
+        "dec_deg": 8.868,
+        "role": "stick-star",
+        "roster_cue": "sky #03",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            295.5,
+            3.0
+          ],
+          [
+            297.696,
+            8.868
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Aql:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Eagle \u00b7 center\u2192Altair",
+        "iau": "Aql",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          340.5,
+          -10.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Aqr",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Water Bearer",
+        "latin": "Aquarius",
+        "genitive": "Aquarii",
+        "iau": "Aqr",
+        "roster_cue": "sky #04",
+        "ra_deg": 340.5,
+        "dec_deg": -10.0,
+        "myth": "Ganymede pouring \u00b7 zodiac water",
+        "tri_mode": "constellation-center",
+        "family": "zodiac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          331.446,
+          -0.32
+        ]
+      },
+      "properties": {
+        "id": "star:Aqr:sadalmelik",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Sadalmelik",
+        "iau": "Aqr",
+        "constellation": "Water Bearer",
+        "mag": 3.0,
+        "ra_deg": 331.446,
+        "dec_deg": -0.32,
+        "role": "stick-star",
+        "roster_cue": "sky #04",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            340.5,
+            -10.0
+          ],
+          [
+            331.446,
+            -0.32
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Aqr:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Water Bearer \u00b7 center\u2192Sadalmelik",
+        "iau": "Aqr",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          261.0,
+          -53.5
+        ]
+      },
+      "properties": {
+        "id": "iau:Ara",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Altar",
+        "latin": "Ara",
+        "genitive": "Arae",
+        "iau": "Ara",
+        "roster_cue": "sky #05",
+        "ra_deg": 261.0,
+        "dec_deg": -53.5,
+        "myth": "Gods' altar after Titanomachy",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.0,
+          20.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Ari",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Ram",
+        "latin": "Aries",
+        "genitive": "Arietis",
+        "iau": "Ari",
+        "roster_cue": "sky #06",
+        "ra_deg": 39.0,
+        "dec_deg": 20.0,
+        "myth": "Golden Fleece ram \u00b7 zodiac",
+        "tri_mode": "constellation-center",
+        "family": "zodiac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.66,
+          23.463
+        ]
+      },
+      "properties": {
+        "id": "star:Ari:hamal",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Hamal",
+        "iau": "Ari",
+        "constellation": "Ram",
+        "mag": 2.0,
+        "ra_deg": 28.66,
+        "dec_deg": 23.463,
+        "role": "stick-star",
+        "roster_cue": "sky #06",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.0,
+            20.0
+          ],
+          [
+            28.66,
+            23.463
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Ari:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Ram \u00b7 center\u2192Hamal",
+        "iau": "Ari",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.0,
+          42.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Aur",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Charioteer",
+        "latin": "Auriga",
+        "genitive": "Aurigae",
+        "iau": "Aur",
+        "roster_cue": "sky #07",
+        "ra_deg": 90.0,
+        "dec_deg": 42.0,
+        "myth": "Hephaestus / Erichthonius \u00b7 Capella goat",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          220.5,
+          31.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Boo",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Herdsman",
+        "latin": "Bo\u00f6tes",
+        "genitive": "Bo\u00f6tis",
+        "iau": "Boo",
+        "roster_cue": "sky #08",
+        "ra_deg": 220.5,
+        "dec_deg": 31.0,
+        "myth": "Arcturus \u00b7 drives the Great Bear around the pole",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          213.915,
+          19.182
+        ]
+      },
+      "properties": {
+        "id": "star:Boo:arcturus",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Arcturus",
+        "iau": "Boo",
+        "constellation": "Herdsman",
+        "mag": -0.05,
+        "ra_deg": 213.915,
+        "dec_deg": 19.182,
+        "role": "stick-star",
+        "roster_cue": "sky #08",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            220.5,
+            31.0
+          ],
+          [
+            213.915,
+            19.182
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Boo:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Herdsman \u00b7 center\u2192Arcturus",
+        "iau": "Boo",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.5,
+          -38.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cae",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Chisel",
+        "latin": "Caelum",
+        "genitive": "Caeli",
+        "iau": "Cae",
+        "roster_cue": "sky #09",
+        "ra_deg": 70.5,
+        "dec_deg": -38.0,
+        "myth": "Lacaille sculptor's chisel",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.5,
+          68.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cam",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Giraffe",
+        "latin": "Camelopardalis",
+        "genitive": "Camelopardalis",
+        "iau": "Cam",
+        "roster_cue": "sky #10",
+        "ra_deg": 82.5,
+        "dec_deg": 68.0,
+        "myth": "Late northern giraffe \u00b7 emptyish",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.0,
+          20.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cnc",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Crab",
+        "latin": "Cancer",
+        "genitive": "Cancri",
+        "iau": "Cnc",
+        "roster_cue": "sky #11",
+        "ra_deg": 129.0,
+        "dec_deg": 20.0,
+        "myth": "Hera's crab vs Hercules \u00b7 zodiac \u00b7 Beehive",
+        "tri_mode": "constellation-center",
+        "family": "hercules-cycle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.0,
+          20.0
+        ]
+      },
+      "properties": {
+        "id": "star:Cnc:acubens",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Acubens",
+        "iau": "Cnc",
+        "constellation": "Crab",
+        "mag": 4.3,
+        "ra_deg": 130.0,
+        "dec_deg": 20.0,
+        "role": "stick-star",
+        "roster_cue": "sky #11",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.0,
+            20.0
+          ],
+          [
+            130.0,
+            20.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Cnc:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Crab \u00b7 center\u2192Acubens",
+        "iau": "Cnc",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          196.5,
+          40.0
+        ]
+      },
+      "properties": {
+        "id": "iau:CVn",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Hunting Dogs",
+        "latin": "Canes Venatici",
+        "genitive": "Canum Venaticorum",
+        "iau": "CVn",
+        "roster_cue": "sky #12",
+        "ra_deg": 196.5,
+        "dec_deg": 40.0,
+        "myth": "Bo\u00f6tes' hounds \u00b7 Cor Caroli",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.0,
+          -22.0
+        ]
+      },
+      "properties": {
+        "id": "iau:CMa",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Great Dog",
+        "latin": "Canis Major",
+        "genitive": "Canis Majoris",
+        "iau": "CMa",
+        "roster_cue": "sky #13",
+        "ra_deg": 102.0,
+        "dec_deg": -22.0,
+        "myth": "Orion's dog \u00b7 Sirius \u00b7 brightest star",
+        "tri_mode": "constellation-center",
+        "family": "orion-hunt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.287,
+          -16.716
+        ]
+      },
+      "properties": {
+        "id": "star:CMa:sirius",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Sirius",
+        "iau": "CMa",
+        "constellation": "Great Dog",
+        "mag": 0.0,
+        "ra_deg": 101.287,
+        "dec_deg": -16.716,
+        "role": "stick-star",
+        "roster_cue": "sky #13",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.0,
+            -22.0
+          ],
+          [
+            101.287,
+            -16.716
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:CMa:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Great Dog \u00b7 center\u2192Sirius",
+        "iau": "CMa",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0,
+          6.0
+        ]
+      },
+      "properties": {
+        "id": "iau:CMi",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Lesser Dog",
+        "latin": "Canis Minor",
+        "genitive": "Canis Minoris",
+        "iau": "CMi",
+        "roster_cue": "sky #14",
+        "ra_deg": 114.0,
+        "dec_deg": 6.0,
+        "myth": "Orion's smaller dog \u00b7 Procyon",
+        "tri_mode": "constellation-center",
+        "family": "orion-hunt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          315.0,
+          -18.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cap",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Sea Goat",
+        "latin": "Capricornus",
+        "genitive": "Capricorni",
+        "iau": "Cap",
+        "roster_cue": "sky #15",
+        "ra_deg": 315.0,
+        "dec_deg": -18.0,
+        "myth": "Pan / Amalthea \u00b7 zodiac \u00b7 gate of gods",
+        "tri_mode": "constellation-center",
+        "family": "zodiac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          304.514,
+          -12.507
+        ]
+      },
+      "properties": {
+        "id": "star:Cap:deneb-algedi",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Deneb Algedi",
+        "iau": "Cap",
+        "constellation": "Sea Goat",
+        "mag": 2.9,
+        "ra_deg": 304.514,
+        "dec_deg": -12.507,
+        "role": "stick-star",
+        "roster_cue": "sky #15",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            315.0,
+            -18.0
+          ],
+          [
+            304.514,
+            -12.507
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Cap:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Sea Goat \u00b7 center\u2192Deneb Algedi",
+        "iau": "Cap",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.5,
+          -61.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Car",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Keel",
+        "latin": "Carina",
+        "genitive": "Carinae",
+        "iau": "Car",
+        "roster_cue": "sky #16",
+        "ra_deg": 130.5,
+        "dec_deg": -61.0,
+        "myth": "Argo's keel \u00b7 Canopus \u00b7 Eta Carinae",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5,
+          60.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cas",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Cassiopeia",
+        "latin": "Cassiopeia",
+        "genitive": "Cassiopeiae",
+        "iau": "Cas",
+        "roster_cue": "sky #17",
+        "ra_deg": 19.5,
+        "dec_deg": 60.0,
+        "myth": "Vain queen \u00b7 W of the north \u00b7 mother of Andromeda",
+        "tri_mode": "constellation-center",
+        "family": "perseus-family"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.295,
+          59.15
+        ]
+      },
+      "properties": {
+        "id": "star:Cas:caph",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Caph",
+        "iau": "Cas",
+        "constellation": "Cassiopeia",
+        "mag": 2.3,
+        "ra_deg": 2.295,
+        "dec_deg": 59.15,
+        "role": "stick-star",
+        "roster_cue": "sky #17",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.127,
+          56.537
+        ]
+      },
+      "properties": {
+        "id": "star:Cas:schedar",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Schedar",
+        "iau": "Cas",
+        "constellation": "Cassiopeia",
+        "mag": 2.2,
+        "ra_deg": 10.127,
+        "dec_deg": 56.537,
+        "role": "stick-star",
+        "roster_cue": "sky #17",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            19.5,
+            60.0
+          ],
+          [
+            2.295,
+            59.15
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Cas:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Cassiopeia \u00b7 center\u2192Caph",
+        "iau": "Cas",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            19.5,
+            60.0
+          ],
+          [
+            10.127,
+            56.537
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Cas:center-1",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Cassiopeia \u00b7 center\u2192Schedar",
+        "iau": "Cas",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          195.0,
+          -47.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cen",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Centaur",
+        "latin": "Centaurus",
+        "genitive": "Centauri",
+        "iau": "Cen",
+        "roster_cue": "sky #18",
+        "ra_deg": 195.0,
+        "dec_deg": -47.0,
+        "myth": "Chiron \u00b7 Alpha Centauri \u00b7 nearest star system",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          219.902,
+          -60.834
+        ]
+      },
+      "properties": {
+        "id": "star:Cen:alpha-centauri",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Alpha Centauri",
+        "iau": "Cen",
+        "constellation": "Centaur",
+        "mag": -0.3,
+        "ra_deg": 219.902,
+        "dec_deg": -60.834,
+        "role": "stick-star",
+        "roster_cue": "sky #18",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            195.0,
+            -47.0
+          ],
+          [
+            219.902,
+            -60.834
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Cen:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Centaur \u00b7 center\u2192Alpha Centauri",
+        "iau": "Cen",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          337.5,
+          70.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cep",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Cepheus",
+        "latin": "Cepheus",
+        "genitive": "Cephei",
+        "iau": "Cep",
+        "roster_cue": "sky #19",
+        "ra_deg": 337.5,
+        "dec_deg": 70.0,
+        "myth": "King of Ethiopia \u00b7 husband of Cassiopeia",
+        "tri_mode": "constellation-center",
+        "family": "perseus-family"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5,
+          -7.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cet",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Sea Monster",
+        "latin": "Cetus",
+        "genitive": "Ceti",
+        "iau": "Cet",
+        "roster_cue": "sky #20",
+        "ra_deg": 25.5,
+        "dec_deg": -7.0,
+        "myth": "Ketos \u00b7 threat to Andromeda \u00b7 Mira",
+        "tri_mode": "constellation-center",
+        "family": "perseus-family"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160.5,
+          -79.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cha",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Chameleon",
+        "latin": "Chamaeleon",
+        "genitive": "Chamaeleontis",
+        "iau": "Cha",
+        "roster_cue": "sky #21",
+        "ra_deg": 160.5,
+        "dec_deg": -79.0,
+        "myth": "Southern chameleon",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          225.0,
+          -63.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cir",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Compasses",
+        "latin": "Circinus",
+        "genitive": "Circini",
+        "iau": "Cir",
+        "roster_cue": "sky #22",
+        "ra_deg": 225.0,
+        "dec_deg": -63.0,
+        "myth": "Lacaille drafting compass",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.0,
+          -35.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Col",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Dove",
+        "latin": "Columba",
+        "genitive": "Columbae",
+        "iau": "Col",
+        "roster_cue": "sky #23",
+        "ra_deg": 87.0,
+        "dec_deg": -35.0,
+        "myth": "Noah's dove \u00b7 near Canis Major",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          190.5,
+          23.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Com",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Berenice's Hair",
+        "latin": "Coma Berenices",
+        "genitive": "Comae Berenices",
+        "iau": "Com",
+        "roster_cue": "sky #24",
+        "ra_deg": 190.5,
+        "dec_deg": 23.0,
+        "myth": "Queen Berenice's sacrifice of hair",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          279.0,
+          -41.0
+        ]
+      },
+      "properties": {
+        "id": "iau:CrA",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Southern Crown",
+        "latin": "Corona Australis",
+        "genitive": "Coronae Australis",
+        "iau": "CrA",
+        "roster_cue": "sky #25",
+        "ra_deg": 279.0,
+        "dec_deg": -41.0,
+        "myth": "Southern crown \u00b7 Bacchus / gods",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          235.5,
+          32.0
+        ]
+      },
+      "properties": {
+        "id": "iau:CrB",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Northern Crown",
+        "latin": "Corona Borealis",
+        "genitive": "Coronae Borealis",
+        "iau": "CrB",
+        "roster_cue": "sky #26",
+        "ra_deg": 235.5,
+        "dec_deg": 32.0,
+        "myth": "Ariadne's wedding crown from Dionysus",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          186.0,
+          -18.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Crv",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Crow",
+        "latin": "Corvus",
+        "genitive": "Corvi",
+        "iau": "Crv",
+        "roster_cue": "sky #27",
+        "ra_deg": 186.0,
+        "dec_deg": -18.0,
+        "myth": "Apollo's crow \u00b7 delayed with a fig",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.0,
+          -15.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Crt",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Cup",
+        "latin": "Crater",
+        "genitive": "Crateris",
+        "iau": "Crt",
+        "roster_cue": "sky #28",
+        "ra_deg": 171.0,
+        "dec_deg": -15.0,
+        "myth": "Apollo's cup carried by the crow",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          187.5,
+          -60.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cru",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Southern Cross",
+        "latin": "Crux",
+        "genitive": "Crucis",
+        "iau": "Cru",
+        "roster_cue": "sky #29",
+        "ra_deg": 187.5,
+        "dec_deg": -60.0,
+        "myth": "Southern Cross \u00b7 austral pole finder",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          186.65,
+          -63.099
+        ]
+      },
+      "properties": {
+        "id": "star:Cru:acrux",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Acrux",
+        "iau": "Cru",
+        "constellation": "Southern Cross",
+        "mag": 0.8,
+        "ra_deg": 186.65,
+        "dec_deg": -63.099,
+        "role": "stick-star",
+        "roster_cue": "sky #29",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          187.791,
+          -57.113
+        ]
+      },
+      "properties": {
+        "id": "star:Cru:gacrux",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Gacrux",
+        "iau": "Cru",
+        "constellation": "Southern Cross",
+        "mag": 1.6,
+        "ra_deg": 187.791,
+        "dec_deg": -57.113,
+        "role": "stick-star",
+        "roster_cue": "sky #29",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            187.5,
+            -60.0
+          ],
+          [
+            186.65,
+            -63.099
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Cru:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Southern Cross \u00b7 center\u2192Acrux",
+        "iau": "Cru",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            187.5,
+            -60.0
+          ],
+          [
+            187.791,
+            -57.113
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Cru:center-1",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Southern Cross \u00b7 center\u2192Gacrux",
+        "iau": "Cru",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          309.0,
+          42.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Cyg",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Swan",
+        "latin": "Cygnus",
+        "genitive": "Cygni",
+        "iau": "Cyg",
+        "roster_cue": "sky #30",
+        "ra_deg": 309.0,
+        "dec_deg": 42.0,
+        "myth": "Zeus as swan \u00b7 Orpheus \u00b7 Northern Cross \u00b7 Deneb",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          310.358,
+          45.28
+        ]
+      },
+      "properties": {
+        "id": "star:Cyg:deneb",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Deneb",
+        "iau": "Cyg",
+        "constellation": "Swan",
+        "mag": 1.3,
+        "ra_deg": 310.358,
+        "dec_deg": 45.28,
+        "role": "stick-star",
+        "roster_cue": "sky #30",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          292.68,
+          27.96
+        ]
+      },
+      "properties": {
+        "id": "star:Cyg:albireo",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Albireo",
+        "iau": "Cyg",
+        "constellation": "Swan",
+        "mag": 3.0,
+        "ra_deg": 292.68,
+        "dec_deg": 27.96,
+        "role": "stick-star",
+        "roster_cue": "sky #30",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            309.0,
+            42.0
+          ],
+          [
+            310.358,
+            45.28
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Cyg:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Swan \u00b7 center\u2192Deneb",
+        "iau": "Cyg",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            309.0,
+            42.0
+          ],
+          [
+            292.68,
+            27.96
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Cyg:center-1",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Swan \u00b7 center\u2192Albireo",
+        "iau": "Cyg",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          310.5,
+          12.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Del",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Dolphin",
+        "latin": "Delphinus",
+        "genitive": "Delphini",
+        "iau": "Del",
+        "roster_cue": "sky #31",
+        "ra_deg": 310.5,
+        "dec_deg": 12.0,
+        "myth": "Dolphin who saved Arion / Amphitrite",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.5,
+          -62.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Dor",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Goldfish",
+        "latin": "Dorado",
+        "genitive": "Doradus",
+        "iau": "Dor",
+        "roster_cue": "sky #32",
+        "ra_deg": 79.5,
+        "dec_deg": -62.0,
+        "myth": "Swordfish \u00b7 hosts Large Magellanic Cloud",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          255.0,
+          65.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Dra",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Dragon",
+        "latin": "Draco",
+        "genitive": "Draconis",
+        "iau": "Dra",
+        "roster_cue": "sky #33",
+        "ra_deg": 255.0,
+        "dec_deg": 65.0,
+        "myth": "Ladon guarding Hesperides \u00b7 Thuban was pole star",
+        "tri_mode": "constellation-center",
+        "family": "hercules-cycle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          269.152,
+          51.489
+        ]
+      },
+      "properties": {
+        "id": "star:Dra:eltanin",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Eltanin",
+        "iau": "Dra",
+        "constellation": "Dragon",
+        "mag": 2.2,
+        "ra_deg": 269.152,
+        "dec_deg": 51.489,
+        "role": "stick-star",
+        "roster_cue": "sky #33",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            255.0,
+            65.0
+          ],
+          [
+            269.152,
+            51.489
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Dra:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Dragon \u00b7 center\u2192Eltanin",
+        "iau": "Dra",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          318.0,
+          7.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Equ",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Little Horse",
+        "latin": "Equuleus",
+        "genitive": "Equulei",
+        "iau": "Equ",
+        "roster_cue": "sky #34",
+        "ra_deg": 318.0,
+        "dec_deg": 7.0,
+        "myth": "Brother / foal of Pegasus",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.5,
+          -20.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Eri",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "River",
+        "latin": "Eridanus",
+        "genitive": "Eridani",
+        "iau": "Eri",
+        "roster_cue": "sky #35",
+        "ra_deg": 52.5,
+        "dec_deg": -20.0,
+        "myth": "Celestial river \u00b7 Phaethon's fall \u00b7 Achernar",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.0,
+          -32.0
+        ]
+      },
+      "properties": {
+        "id": "iau:For",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Furnace",
+        "latin": "Fornax",
+        "genitive": "Fornacis",
+        "iau": "For",
+        "roster_cue": "sky #36",
+        "ra_deg": 42.0,
+        "dec_deg": -32.0,
+        "myth": "Lacaille chemist's furnace",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5,
+          22.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Gem",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Twins",
+        "latin": "Gemini",
+        "genitive": "Geminorum",
+        "iau": "Gem",
+        "roster_cue": "sky #37",
+        "ra_deg": 106.5,
+        "dec_deg": 22.0,
+        "myth": "Castor & Pollux \u00b7 Dioscuri \u00b7 zodiac",
+        "tri_mode": "constellation-center",
+        "family": "zodiac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.65,
+          31.888
+        ]
+      },
+      "properties": {
+        "id": "star:Gem:castor",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Castor",
+        "iau": "Gem",
+        "constellation": "Twins",
+        "mag": 1.6,
+        "ra_deg": 113.65,
+        "dec_deg": 31.888,
+        "role": "stick-star",
+        "roster_cue": "sky #37",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.329,
+          28.026
+        ]
+      },
+      "properties": {
+        "id": "star:Gem:pollux",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Pollux",
+        "iau": "Gem",
+        "constellation": "Twins",
+        "mag": 1.1,
+        "ra_deg": 116.329,
+        "dec_deg": 28.026,
+        "role": "stick-star",
+        "roster_cue": "sky #37",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.5,
+            22.0
+          ],
+          [
+            113.65,
+            31.888
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Gem:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Twins \u00b7 center\u2192Castor",
+        "iau": "Gem",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.5,
+            22.0
+          ],
+          [
+            116.329,
+            28.026
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Gem:center-1",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Twins \u00b7 center\u2192Pollux",
+        "iau": "Gem",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          337.5,
+          -46.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Gru",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Crane",
+        "latin": "Grus",
+        "genitive": "Gruis",
+        "iau": "Gru",
+        "roster_cue": "sky #38",
+        "ra_deg": 337.5,
+        "dec_deg": -46.0,
+        "myth": "Southern crane",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          259.5,
+          27.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Her",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Hercules",
+        "latin": "Hercules",
+        "genitive": "Herculis",
+        "iau": "Her",
+        "roster_cue": "sky #39",
+        "ra_deg": 259.5,
+        "dec_deg": 27.0,
+        "myth": "Hero / Kneeler \u00b7 labors \u00b7 NOT who flung the bears",
+        "tri_mode": "constellation-center",
+        "family": "hercules-cycle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          258.0,
+          14.0
+        ]
+      },
+      "properties": {
+        "id": "star:Her:rasalgethi",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Rasalgethi",
+        "iau": "Her",
+        "constellation": "Hercules",
+        "mag": 3.5,
+        "ra_deg": 258.0,
+        "dec_deg": 14.0,
+        "role": "stick-star",
+        "roster_cue": "sky #39",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            259.5,
+            27.0
+          ],
+          [
+            258.0,
+            14.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Her:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Hercules \u00b7 center\u2192Rasalgethi",
+        "iau": "Her",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.5,
+          -53.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Hor",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Clock",
+        "latin": "Horologium",
+        "genitive": "Horologii",
+        "iau": "Hor",
+        "roster_cue": "sky #40",
+        "ra_deg": 49.5,
+        "dec_deg": -53.0,
+        "myth": "Lacaille pendulum clock",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.0,
+          -14.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Hya",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Female Water Snake",
+        "latin": "Hydra",
+        "genitive": "Hydrae",
+        "iau": "Hya",
+        "roster_cue": "sky #41",
+        "ra_deg": 174.0,
+        "dec_deg": -14.0,
+        "myth": "Lernaean Hydra \u00b7 Hercules' second labor \u00b7 longest const.",
+        "tri_mode": "constellation-center",
+        "family": "hercules-cycle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.5,
+          -70.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Hyi",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Male Water Snake",
+        "latin": "Hydrus",
+        "genitive": "Hydri",
+        "iau": "Hyi",
+        "roster_cue": "sky #42",
+        "ra_deg": 34.5,
+        "dec_deg": -70.0,
+        "myth": "Southern water snake",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          322.5,
+          -55.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Ind",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Indian",
+        "latin": "Indus",
+        "genitive": "Indi",
+        "iau": "Ind",
+        "roster_cue": "sky #43",
+        "ra_deg": 322.5,
+        "dec_deg": -55.0,
+        "myth": "Indigenous figure of the south",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          337.5,
+          45.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Lac",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Lizard",
+        "latin": "Lacerta",
+        "genitive": "Lacertae",
+        "iau": "Lac",
+        "roster_cue": "sky #44",
+        "ra_deg": 337.5,
+        "dec_deg": 45.0,
+        "myth": "Northern lizard",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160.5,
+          15.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Leo",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Lion",
+        "latin": "Leo",
+        "genitive": "Leonis",
+        "iau": "Leo",
+        "roster_cue": "sky #45",
+        "ra_deg": 160.5,
+        "dec_deg": 15.0,
+        "myth": "Nemean Lion \u00b7 Hercules' first labor \u00b7 zodiac \u00b7 Regulus",
+        "tri_mode": "constellation-center",
+        "family": "hercules-cycle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.093,
+          11.967
+        ]
+      },
+      "properties": {
+        "id": "star:Leo:regulus",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Regulus",
+        "iau": "Leo",
+        "constellation": "Lion",
+        "mag": 1.4,
+        "ra_deg": 152.093,
+        "dec_deg": 11.967,
+        "role": "stick-star",
+        "roster_cue": "sky #45",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.265,
+          14.572
+        ]
+      },
+      "properties": {
+        "id": "star:Leo:denebola",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Denebola",
+        "iau": "Leo",
+        "constellation": "Lion",
+        "mag": 2.1,
+        "ra_deg": 177.265,
+        "dec_deg": 14.572,
+        "role": "stick-star",
+        "roster_cue": "sky #45",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            160.5,
+            15.0
+          ],
+          [
+            152.093,
+            11.967
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Leo:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Lion \u00b7 center\u2192Regulus",
+        "iau": "Leo",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            160.5,
+            15.0
+          ],
+          [
+            177.265,
+            14.572
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Leo:center-1",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Lion \u00b7 center\u2192Denebola",
+        "iau": "Leo",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          154.5,
+          33.0
+        ]
+      },
+      "properties": {
+        "id": "iau:LMi",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Lesser Lion",
+        "latin": "Leo Minor",
+        "genitive": "Leonis Minoris",
+        "iau": "LMi",
+        "roster_cue": "sky #46",
+        "ra_deg": 154.5,
+        "dec_deg": 33.0,
+        "myth": "Little lion beside Leo",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.5,
+          -19.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Lep",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Hare",
+        "latin": "Lepus",
+        "genitive": "Leporis",
+        "iau": "Lep",
+        "roster_cue": "sky #47",
+        "ra_deg": 82.5,
+        "dec_deg": -19.0,
+        "myth": "Hare under Orion's feet",
+        "tri_mode": "constellation-center",
+        "family": "orion-hunt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          228.0,
+          -15.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Lib",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Scales",
+        "latin": "Libra",
+        "genitive": "Librae",
+        "iau": "Lib",
+        "roster_cue": "sky #48",
+        "ra_deg": 228.0,
+        "dec_deg": -15.0,
+        "myth": "Scales of justice \u00b7 once Scorpius' claws \u00b7 zodiac",
+        "tri_mode": "constellation-center",
+        "family": "zodiac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          222.72,
+          -16.042
+        ]
+      },
+      "properties": {
+        "id": "star:Lib:zubeneschamali",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Zubeneschamali",
+        "iau": "Lib",
+        "constellation": "Scales",
+        "mag": 2.6,
+        "ra_deg": 222.72,
+        "dec_deg": -16.042,
+        "role": "stick-star",
+        "roster_cue": "sky #48",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            228.0,
+            -15.0
+          ],
+          [
+            222.72,
+            -16.042
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Lib:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Scales \u00b7 center\u2192Zubeneschamali",
+        "iau": "Lib",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          229.5,
+          -40.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Lup",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Wolf",
+        "latin": "Lupus",
+        "genitive": "Lupi",
+        "iau": "Lup",
+        "roster_cue": "sky #49",
+        "ra_deg": 229.5,
+        "dec_deg": -40.0,
+        "myth": "Wolf near Centaurus",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0,
+          45.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Lyn",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Lynx",
+        "latin": "Lynx",
+        "genitive": "Lyncis",
+        "iau": "Lyn",
+        "roster_cue": "sky #50",
+        "ra_deg": 120.0,
+        "dec_deg": 45.0,
+        "myth": "Hevelius lynx \u00b7 dim northern",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          282.0,
+          36.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Lyr",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Lyre",
+        "latin": "Lyra",
+        "genitive": "Lyrae",
+        "iau": "Lyr",
+        "roster_cue": "sky #51",
+        "ra_deg": 282.0,
+        "dec_deg": 36.0,
+        "myth": "Orpheus' lyre \u00b7 Vega \u00b7 Summer Triangle",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          279.235,
+          38.784
+        ]
+      },
+      "properties": {
+        "id": "star:Lyr:vega",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Vega",
+        "iau": "Lyr",
+        "constellation": "Lyre",
+        "mag": 0.0,
+        "ra_deg": 279.235,
+        "dec_deg": 38.784,
+        "role": "stick-star",
+        "roster_cue": "sky #51",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            282.0,
+            36.0
+          ],
+          [
+            279.235,
+            38.784
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Lyr:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Lyre \u00b7 center\u2192Vega",
+        "iau": "Lyr",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.5,
+          -78.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Men",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Table Mountain",
+        "latin": "Mensa",
+        "genitive": "Mensae",
+        "iau": "Men",
+        "roster_cue": "sky #52",
+        "ra_deg": 82.5,
+        "dec_deg": -78.0,
+        "myth": "Table Mountain \u00b7 Lacaille \u00b7 LMC foothills",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          315.0,
+          -36.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Mic",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Microscope",
+        "latin": "Microscopium",
+        "genitive": "Microscopii",
+        "iau": "Mic",
+        "roster_cue": "sky #53",
+        "ra_deg": 315.0,
+        "dec_deg": -36.0,
+        "myth": "Lacaille microscope",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Mon",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Unicorn",
+        "latin": "Monoceros",
+        "genitive": "Monocerotis",
+        "iau": "Mon",
+        "roster_cue": "sky #54",
+        "ra_deg": 106.5,
+        "dec_deg": 0.0,
+        "myth": "Unicorn between Orion and Hydra",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          187.5,
+          -70.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Mus",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Fly",
+        "latin": "Musca",
+        "genitive": "Muscae",
+        "iau": "Mus",
+        "roster_cue": "sky #55",
+        "ra_deg": 187.5,
+        "dec_deg": -70.0,
+        "myth": "Southern fly by Crux",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          240.0,
+          -50.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Nor",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Level",
+        "latin": "Norma",
+        "genitive": "Normae",
+        "iau": "Nor",
+        "roster_cue": "sky #56",
+        "ra_deg": 240.0,
+        "dec_deg": -50.0,
+        "myth": "Lacaille carpenter's level",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          330.0,
+          -82.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Oct",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Octant",
+        "latin": "Octans",
+        "genitive": "Octantis",
+        "iau": "Oct",
+        "roster_cue": "sky #57",
+        "ra_deg": 330.0,
+        "dec_deg": -82.0,
+        "myth": "South celestial pole lives here",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          258.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Oph",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Serpent Bearer",
+        "latin": "Ophiuchus",
+        "genitive": "Ophiuchi",
+        "iau": "Oph",
+        "roster_cue": "sky #58",
+        "ra_deg": 258.0,
+        "dec_deg": 0.0,
+        "myth": "Asclepius \u00b7 holds Serpens \u00b7 13th zodiacal",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.5,
+          0.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Ori",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Orion",
+        "latin": "Orion",
+        "genitive": "Orionis",
+        "iau": "Ori",
+        "roster_cue": "sky #59",
+        "ra_deg": 82.5,
+        "dec_deg": 0.0,
+        "myth": "Great hunter \u00b7 rival of Artemis \u00b7 belt \u00b7 Betelgeuse/Rigel",
+        "tri_mode": "constellation-center",
+        "family": "orion-hunt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.7929,
+          7.4071
+        ]
+      },
+      "properties": {
+        "id": "star:Ori:betelgeuse",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Betelgeuse",
+        "iau": "Ori",
+        "constellation": "Orion",
+        "mag": 0.5,
+        "ra_deg": 88.7929,
+        "dec_deg": 7.4071,
+        "role": "stick-star",
+        "roster_cue": "sky #59",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6345,
+          -8.2016
+        ]
+      },
+      "properties": {
+        "id": "star:Ori:rigel",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Rigel",
+        "iau": "Ori",
+        "constellation": "Orion",
+        "mag": 0.1,
+        "ra_deg": 78.6345,
+        "dec_deg": -8.2016,
+        "role": "stick-star",
+        "roster_cue": "sky #59",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0017,
+          -0.2991
+        ]
+      },
+      "properties": {
+        "id": "star:Ori:mintaka",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Mintaka",
+        "iau": "Ori",
+        "constellation": "Orion",
+        "mag": 2.2,
+        "ra_deg": 83.0017,
+        "dec_deg": -0.2991,
+        "role": "stick-star",
+        "roster_cue": "sky #59",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0534,
+          -1.2019
+        ]
+      },
+      "properties": {
+        "id": "star:Ori:alnilam",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Alnilam",
+        "iau": "Ori",
+        "constellation": "Orion",
+        "mag": 1.7,
+        "ra_deg": 84.0534,
+        "dec_deg": -1.2019,
+        "role": "stick-star",
+        "roster_cue": "sky #59",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.1897,
+          -1.9426
+        ]
+      },
+      "properties": {
+        "id": "star:Ori:alnitak",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Alnitak",
+        "iau": "Ori",
+        "constellation": "Orion",
+        "mag": 1.8,
+        "ra_deg": 85.1897,
+        "dec_deg": -1.9426,
+        "role": "stick-star",
+        "roster_cue": "sky #59",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            82.5,
+            0.0
+          ],
+          [
+            88.7929,
+            7.4071
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Ori:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Orion \u00b7 center\u2192Betelgeuse",
+        "iau": "Ori",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            82.5,
+            0.0
+          ],
+          [
+            78.6345,
+            -8.2016
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Ori:center-1",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Orion \u00b7 center\u2192Rigel",
+        "iau": "Ori",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            82.5,
+            0.0
+          ],
+          [
+            83.0017,
+            -0.2991
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Ori:center-2",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Orion \u00b7 center\u2192Mintaka",
+        "iau": "Ori",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          292.5,
+          -65.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Pav",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Peacock",
+        "latin": "Pavo",
+        "genitive": "Pavonis",
+        "iau": "Pav",
+        "roster_cue": "sky #60",
+        "ra_deg": 292.5,
+        "dec_deg": -65.0,
+        "myth": "Hera's peacock \u00b7 Argus eyes",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          340.5,
+          15.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Peg",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Pegasus",
+        "latin": "Pegasus",
+        "genitive": "Pegasi",
+        "iau": "Peg",
+        "roster_cue": "sky #61",
+        "ra_deg": 340.5,
+        "dec_deg": 15.0,
+        "myth": "Winged horse \u00b7 sprang from Medusa \u00b7 Great Square",
+        "tri_mode": "constellation-center",
+        "family": "perseus-family"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          346.19,
+          15.205
+        ]
+      },
+      "properties": {
+        "id": "star:Peg:markab",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Markab",
+        "iau": "Peg",
+        "constellation": "Pegasus",
+        "mag": 2.5,
+        "ra_deg": 346.19,
+        "dec_deg": 15.205,
+        "role": "stick-star",
+        "roster_cue": "sky #61",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            340.5,
+            15.0
+          ],
+          [
+            346.19,
+            15.205
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Peg:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Pegasus \u00b7 center\u2192Markab",
+        "iau": "Peg",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.5,
+          45.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Per",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Perseus",
+        "latin": "Perseus",
+        "genitive": "Persei",
+        "iau": "Per",
+        "roster_cue": "sky #62",
+        "ra_deg": 52.5,
+        "dec_deg": 45.0,
+        "myth": "Slayer of Medusa \u00b7 rescuer of Andromeda \u00b7 Algol",
+        "tri_mode": "constellation-center",
+        "family": "perseus-family"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.042,
+          40.956
+        ]
+      },
+      "properties": {
+        "id": "star:Per:algol",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Algol",
+        "iau": "Per",
+        "constellation": "Perseus",
+        "mag": 2.1,
+        "ra_deg": 47.042,
+        "dec_deg": 40.956,
+        "role": "stick-star",
+        "roster_cue": "sky #62",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            52.5,
+            45.0
+          ],
+          [
+            47.042,
+            40.956
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Per:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Perseus \u00b7 center\u2192Algol",
+        "iau": "Per",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0,
+          -48.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Phe",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Phoenix",
+        "latin": "Phoenix",
+        "genitive": "Phoenicis",
+        "iau": "Phe",
+        "roster_cue": "sky #63",
+        "ra_deg": 12.0,
+        "dec_deg": -48.0,
+        "myth": "Firebird of rebirth",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.5,
+          -52.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Pic",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Painter's Easel",
+        "latin": "Pictor",
+        "genitive": "Pictoris",
+        "iau": "Pic",
+        "roster_cue": "sky #64",
+        "ra_deg": 82.5,
+        "dec_deg": -52.0,
+        "myth": "Lacaille easel",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5,
+          10.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Psc",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Fishes",
+        "latin": "Pisces",
+        "genitive": "Piscium",
+        "iau": "Psc",
+        "roster_cue": "sky #65",
+        "ra_deg": 7.5,
+        "dec_deg": 10.0,
+        "myth": "Aphrodite & Eros as fish \u00b7 zodiac",
+        "tri_mode": "constellation-center",
+        "family": "zodiac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0,
+          10.0
+        ]
+      },
+      "properties": {
+        "id": "star:Psc:alrescha",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Alrescha",
+        "iau": "Psc",
+        "constellation": "Fishes",
+        "mag": 3.8,
+        "ra_deg": 2.0,
+        "dec_deg": 10.0,
+        "role": "stick-star",
+        "roster_cue": "sky #65",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.5,
+            10.0
+          ],
+          [
+            2.0,
+            10.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Psc:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Fishes \u00b7 center\u2192Alrescha",
+        "iau": "Psc",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          334.5,
+          -30.0
+        ]
+      },
+      "properties": {
+        "id": "iau:PsA",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Southern Fish",
+        "latin": "Piscis Austrinus",
+        "genitive": "Piscis Austrini",
+        "iau": "PsA",
+        "roster_cue": "sky #66",
+        "ra_deg": 334.5,
+        "dec_deg": -30.0,
+        "myth": "Drinks Aquarius' stream \u00b7 Fomalhaut",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0,
+          -35.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Pup",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Poop Deck",
+        "latin": "Puppis",
+        "genitive": "Puppis",
+        "iau": "Pup",
+        "roster_cue": "sky #67",
+        "ra_deg": 117.0,
+        "dec_deg": -35.0,
+        "myth": "Argo's stern \u00b7 once part of Argo Navis",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5,
+          -30.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Pyx",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Compass",
+        "latin": "Pyxis",
+        "genitive": "Pyxidis",
+        "iau": "Pyx",
+        "roster_cue": "sky #68",
+        "ra_deg": 133.5,
+        "dec_deg": -30.0,
+        "myth": "Mariner's compass \u00b7 Lacaille",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.0,
+          -62.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Ret",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Reticle",
+        "latin": "Reticulum",
+        "genitive": "Reticuli",
+        "iau": "Ret",
+        "roster_cue": "sky #69",
+        "ra_deg": 60.0,
+        "dec_deg": -62.0,
+        "myth": "Lacaille eyepiece reticle",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          295.5,
+          18.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Sge",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Arrow",
+        "latin": "Sagitta",
+        "genitive": "Sagittae",
+        "iau": "Sge",
+        "roster_cue": "sky #70",
+        "ra_deg": 295.5,
+        "dec_deg": 18.0,
+        "myth": "Arrow of Hercules / Apollo / Eros",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          285.0,
+          -28.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Sgr",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Archer",
+        "latin": "Sagittarius",
+        "genitive": "Sagittarii",
+        "iau": "Sgr",
+        "roster_cue": "sky #71",
+        "ra_deg": 285.0,
+        "dec_deg": -28.0,
+        "myth": "Centaur archer \u00b7 teapot \u00b7 aims at galactic center \u00b7 zodiac",
+        "tri_mode": "constellation-center",
+        "family": "zodiac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          276.0,
+          -30.0
+        ]
+      },
+      "properties": {
+        "id": "star:Sgr:kaus-australis",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Kaus Australis",
+        "iau": "Sgr",
+        "constellation": "Archer",
+        "mag": 1.8,
+        "ra_deg": 276.0,
+        "dec_deg": -30.0,
+        "role": "stick-star",
+        "roster_cue": "sky #71",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            285.0,
+            -28.0
+          ],
+          [
+            276.0,
+            -30.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Sgr:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Archer \u00b7 center\u2192Kaus Australis",
+        "iau": "Sgr",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          252.0,
+          -30.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Sco",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Scorpion",
+        "latin": "Scorpius",
+        "genitive": "Scorpii",
+        "iau": "Sco",
+        "roster_cue": "sky #72",
+        "ra_deg": 252.0,
+        "dec_deg": -30.0,
+        "myth": "Scorpion that killed Orion \u00b7 Antares \u00b7 zodiac",
+        "tri_mode": "constellation-center",
+        "family": "orion-hunt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          247.352,
+          -26.432
+        ]
+      },
+      "properties": {
+        "id": "star:Sco:antares",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Antares",
+        "iau": "Sco",
+        "constellation": "Scorpion",
+        "mag": 1.1,
+        "ra_deg": 247.352,
+        "dec_deg": -26.432,
+        "role": "stick-star",
+        "roster_cue": "sky #72",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263.402,
+          -37.104
+        ]
+      },
+      "properties": {
+        "id": "star:Sco:shaula",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Shaula",
+        "iau": "Sco",
+        "constellation": "Scorpion",
+        "mag": 1.6,
+        "ra_deg": 263.402,
+        "dec_deg": -37.104,
+        "role": "stick-star",
+        "roster_cue": "sky #72",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            252.0,
+            -30.0
+          ],
+          [
+            247.352,
+            -26.432
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Sco:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Scorpion \u00b7 center\u2192Antares",
+        "iau": "Sco",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            252.0,
+            -30.0
+          ],
+          [
+            263.402,
+            -37.104
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Sco:center-1",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Scorpion \u00b7 center\u2192Shaula",
+        "iau": "Sco",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5,
+          -33.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Scl",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Sculptor",
+        "latin": "Sculptor",
+        "genitive": "Sculptoris",
+        "iau": "Scl",
+        "roster_cue": "sky #73",
+        "ra_deg": 7.5,
+        "dec_deg": -33.0,
+        "myth": "Lacaille sculptor's studio",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          280.5,
+          -10.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Sct",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Shield",
+        "latin": "Scutum",
+        "genitive": "Scuti",
+        "iau": "Sct",
+        "roster_cue": "sky #74",
+        "ra_deg": 280.5,
+        "dec_deg": -10.0,
+        "myth": "Sobieski's shield \u00b7 MW star clouds",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          235.5,
+          5.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Ser",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Serpent",
+        "latin": "Serpens",
+        "genitive": "Serpentis",
+        "iau": "Ser",
+        "roster_cue": "sky #75",
+        "ra_deg": 235.5,
+        "dec_deg": 5.0,
+        "myth": "Snake held by Ophiuchus \u00b7 only split constellation",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          154.5,
+          -2.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Sex",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Sextant",
+        "latin": "Sextans",
+        "genitive": "Sextantis",
+        "iau": "Sex",
+        "roster_cue": "sky #76",
+        "ra_deg": 154.5,
+        "dec_deg": -2.0,
+        "myth": "Hevelius astronomical sextant",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.5,
+          18.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Tau",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Bull",
+        "latin": "Taurus",
+        "genitive": "Tauri",
+        "iau": "Tau",
+        "roster_cue": "sky #77",
+        "ra_deg": 67.5,
+        "dec_deg": 18.0,
+        "myth": "Zeus as bull / Europa \u00b7 Pleiades \u00b7 Aldebaran \u00b7 zodiac",
+        "tri_mode": "constellation-center",
+        "family": "orion-hunt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.98,
+          16.509
+        ]
+      },
+      "properties": {
+        "id": "star:Tau:aldebaran",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Aldebaran",
+        "iau": "Tau",
+        "constellation": "Bull",
+        "mag": 0.9,
+        "ra_deg": 68.98,
+        "dec_deg": 16.509,
+        "role": "stick-star",
+        "roster_cue": "sky #77",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.5,
+            18.0
+          ],
+          [
+            68.98,
+            16.509
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Tau:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Bull \u00b7 center\u2192Aldebaran",
+        "iau": "Tau",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          288.0,
+          -51.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Tel",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Telescope",
+        "latin": "Telescopium",
+        "genitive": "Telescopii",
+        "iau": "Tel",
+        "roster_cue": "sky #78",
+        "ra_deg": 288.0,
+        "dec_deg": -51.0,
+        "myth": "Lacaille telescope",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0,
+          32.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Tri",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Triangle",
+        "latin": "Triangulum",
+        "genitive": "Trianguli",
+        "iau": "Tri",
+        "roster_cue": "sky #79",
+        "ra_deg": 33.0,
+        "dec_deg": 32.0,
+        "myth": "Northern triangle \u00b7 hosts M33",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          241.5,
+          -65.0
+        ]
+      },
+      "properties": {
+        "id": "iau:TrA",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Southern Triangle",
+        "latin": "Triangulum Australe",
+        "genitive": "Trianguli Australis",
+        "iau": "TrA",
+        "roster_cue": "sky #80",
+        "ra_deg": 241.5,
+        "dec_deg": -65.0,
+        "myth": "Southern triangle",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          357.0,
+          -65.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Tuc",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Toucan",
+        "latin": "Tucana",
+        "genitive": "Tucanae",
+        "iau": "Tuc",
+        "roster_cue": "sky #81",
+        "ra_deg": 357.0,
+        "dec_deg": -65.0,
+        "myth": "Toucan \u00b7 hosts Small Magellanic Cloud",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.0,
+          55.0
+        ]
+      },
+      "properties": {
+        "id": "iau:UMa",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Great Bear",
+        "latin": "Ursa Major",
+        "genitive": "Ursae Majoris",
+        "iau": "UMa",
+        "roster_cue": "sky #82",
+        "ra_deg": 165.0,
+        "dec_deg": 55.0,
+        "myth": "CALLISTO the bear \u00b7 Big Dipper asterism \u00b7 long tail from Zeus' swing",
+        "tri_mode": "constellation-center",
+        "family": "callisto-bears"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.932,
+          61.751
+        ]
+      },
+      "properties": {
+        "id": "star:UMa:dubhe",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Dubhe",
+        "iau": "UMa",
+        "constellation": "Great Bear",
+        "mag": 1.8,
+        "ra_deg": 165.932,
+        "dec_deg": 61.751,
+        "role": "stick-star",
+        "roster_cue": "sky #82",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.46,
+          56.382
+        ]
+      },
+      "properties": {
+        "id": "star:UMa:merak",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Merak",
+        "iau": "UMa",
+        "constellation": "Great Bear",
+        "mag": 2.4,
+        "ra_deg": 165.46,
+        "dec_deg": 56.382,
+        "role": "stick-star",
+        "roster_cue": "sky #82",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178.458,
+          53.695
+        ]
+      },
+      "properties": {
+        "id": "star:UMa:phecda",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Phecda",
+        "iau": "UMa",
+        "constellation": "Great Bear",
+        "mag": 2.4,
+        "ra_deg": 178.458,
+        "dec_deg": 53.695,
+        "role": "stick-star",
+        "roster_cue": "sky #82",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          183.952,
+          57.033
+        ]
+      },
+      "properties": {
+        "id": "star:UMa:megrez",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Megrez",
+        "iau": "UMa",
+        "constellation": "Great Bear",
+        "mag": 3.3,
+        "ra_deg": 183.952,
+        "dec_deg": 57.033,
+        "role": "stick-star",
+        "roster_cue": "sky #82",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          193.507,
+          55.96
+        ]
+      },
+      "properties": {
+        "id": "star:UMa:alioth",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Alioth",
+        "iau": "UMa",
+        "constellation": "Great Bear",
+        "mag": 1.8,
+        "ra_deg": 193.507,
+        "dec_deg": 55.96,
+        "role": "stick-star",
+        "roster_cue": "sky #82",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          200.981,
+          54.925
+        ]
+      },
+      "properties": {
+        "id": "star:UMa:mizar",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Mizar",
+        "iau": "UMa",
+        "constellation": "Great Bear",
+        "mag": 2.2,
+        "ra_deg": 200.981,
+        "dec_deg": 54.925,
+        "role": "stick-star",
+        "roster_cue": "sky #82",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          206.885,
+          49.313
+        ]
+      },
+      "properties": {
+        "id": "star:UMa:alkaid",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Alkaid",
+        "iau": "UMa",
+        "constellation": "Great Bear",
+        "mag": 1.9,
+        "ra_deg": 206.885,
+        "dec_deg": 49.313,
+        "role": "tail-tip",
+        "roster_cue": "sky #82",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            165.932,
+            61.751
+          ],
+          [
+            165.46,
+            56.382
+          ]
+        ]
+      },
+      "properties": {
+        "id": "stick:UMa:0-1",
+        "kind": "constellation-stick",
+        "layer": "constellations-myth",
+        "name": "Big Dipper Dubhe\u2013Merak",
+        "iau": "UMa",
+        "tri_mode": "stick-figure",
+        "tail": false,
+        "myth_note": "handle = Callisto's stretched tail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            165.46,
+            56.382
+          ],
+          [
+            178.458,
+            53.695
+          ]
+        ]
+      },
+      "properties": {
+        "id": "stick:UMa:1-2",
+        "kind": "constellation-stick",
+        "layer": "constellations-myth",
+        "name": "Big Dipper Merak\u2013Phecda",
+        "iau": "UMa",
+        "tri_mode": "stick-figure",
+        "tail": false,
+        "myth_note": "handle = Callisto's stretched tail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            178.458,
+            53.695
+          ],
+          [
+            183.952,
+            57.033
+          ]
+        ]
+      },
+      "properties": {
+        "id": "stick:UMa:2-3",
+        "kind": "constellation-stick",
+        "layer": "constellations-myth",
+        "name": "Big Dipper Phecda\u2013Megrez",
+        "iau": "UMa",
+        "tri_mode": "stick-figure",
+        "tail": false,
+        "myth_note": "handle = Callisto's stretched tail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            183.952,
+            57.033
+          ],
+          [
+            193.507,
+            55.96
+          ]
+        ]
+      },
+      "properties": {
+        "id": "stick:UMa:3-4",
+        "kind": "constellation-stick",
+        "layer": "constellations-myth",
+        "name": "Big Dipper Megrez\u2013Alioth",
+        "iau": "UMa",
+        "tri_mode": "stick-figure",
+        "tail": false,
+        "myth_note": "handle = Callisto's stretched tail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            193.507,
+            55.96
+          ],
+          [
+            200.981,
+            54.925
+          ]
+        ]
+      },
+      "properties": {
+        "id": "stick:UMa:4-5",
+        "kind": "constellation-stick",
+        "layer": "constellations-myth",
+        "name": "Big Dipper Alioth\u2013Mizar",
+        "iau": "UMa",
+        "tri_mode": "stick-figure",
+        "tail": false,
+        "myth_note": "handle = Callisto's stretched tail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            200.981,
+            54.925
+          ],
+          [
+            206.885,
+            49.313
+          ]
+        ]
+      },
+      "properties": {
+        "id": "stick:UMa:5-6",
+        "kind": "constellation-stick",
+        "layer": "constellations-myth",
+        "name": "Big Dipper Mizar\u2013Alkaid",
+        "iau": "UMa",
+        "tri_mode": "stick-figure",
+        "tail": true,
+        "myth_note": "handle = Callisto's stretched tail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            183.952,
+            57.033
+          ],
+          [
+            165.932,
+            61.751
+          ]
+        ]
+      },
+      "properties": {
+        "id": "stick:UMa:3-0",
+        "kind": "constellation-stick",
+        "layer": "constellations-myth",
+        "name": "Big Dipper Megrez\u2013Dubhe",
+        "iau": "UMa",
+        "tri_mode": "stick-figure",
+        "tail": false,
+        "myth_note": "handle = Callisto's stretched tail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            165.0,
+            55.0
+          ],
+          [
+            165.932,
+            61.751
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:UMa:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Great Bear \u00b7 center\u2192Dubhe",
+        "iau": "UMa",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            165.0,
+            55.0
+          ],
+          [
+            165.46,
+            56.382
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:UMa:center-1",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Great Bear \u00b7 center\u2192Merak",
+        "iau": "UMa",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            165.0,
+            55.0
+          ],
+          [
+            178.458,
+            53.695
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:UMa:center-2",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Great Bear \u00b7 center\u2192Phecda",
+        "iau": "UMa",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          225.0,
+          75.0
+        ]
+      },
+      "properties": {
+        "id": "iau:UMi",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Little Bear",
+        "latin": "Ursa Minor",
+        "genitive": "Ursae Minoris",
+        "iau": "UMi",
+        "roster_cue": "sky #83",
+        "ra_deg": 225.0,
+        "dec_deg": 75.0,
+        "myth": "ARCAS \u00b7 Little Dipper \u00b7 Polaris \u00b7 long tail from Zeus' swing",
+        "tri_mode": "constellation-center",
+        "family": "callisto-bears"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9546,
+          89.2642
+        ]
+      },
+      "properties": {
+        "id": "star:UMi:polaris",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Polaris",
+        "iau": "UMi",
+        "constellation": "Little Bear",
+        "mag": 2.0,
+        "ra_deg": 37.9546,
+        "dec_deg": 89.2642,
+        "role": "pole",
+        "roster_cue": "sky #83",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          263.054,
+          86.586
+        ]
+      },
+      "properties": {
+        "id": "star:UMi:yildun",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Yildun",
+        "iau": "UMi",
+        "constellation": "Little Bear",
+        "mag": 4.3,
+        "ra_deg": 263.054,
+        "dec_deg": 86.586,
+        "role": "stick-star",
+        "roster_cue": "sky #83",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          222.676,
+          74.155
+        ]
+      },
+      "properties": {
+        "id": "star:UMi:kochab",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Kochab",
+        "iau": "UMi",
+        "constellation": "Little Bear",
+        "mag": 2.1,
+        "ra_deg": 222.676,
+        "dec_deg": 74.155,
+        "role": "stick-star",
+        "roster_cue": "sky #83",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          230.182,
+          71.834
+        ]
+      },
+      "properties": {
+        "id": "star:UMi:pherkad",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Pherkad",
+        "iau": "UMi",
+        "constellation": "Little Bear",
+        "mag": 3.0,
+        "ra_deg": 230.182,
+        "dec_deg": 71.834,
+        "role": "stick-star",
+        "roster_cue": "sky #83",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.9546,
+            89.2642
+          ],
+          [
+            263.054,
+            86.586
+          ]
+        ]
+      },
+      "properties": {
+        "id": "stick:UMi:0-1",
+        "kind": "constellation-stick",
+        "layer": "constellations-myth",
+        "name": "Little Dipper Polaris\u2013Yildun",
+        "iau": "UMi",
+        "tri_mode": "stick-figure",
+        "myth_note": "handle = Arcas' stretched tail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            263.054,
+            86.586
+          ],
+          [
+            222.676,
+            74.155
+          ]
+        ]
+      },
+      "properties": {
+        "id": "stick:UMi:1-2",
+        "kind": "constellation-stick",
+        "layer": "constellations-myth",
+        "name": "Little Dipper Yildun\u2013Kochab",
+        "iau": "UMi",
+        "tri_mode": "stick-figure",
+        "myth_note": "handle = Arcas' stretched tail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            222.676,
+            74.155
+          ],
+          [
+            230.182,
+            71.834
+          ]
+        ]
+      },
+      "properties": {
+        "id": "stick:UMi:2-3",
+        "kind": "constellation-stick",
+        "layer": "constellations-myth",
+        "name": "Little Dipper Kochab\u2013Pherkad",
+        "iau": "UMi",
+        "tri_mode": "stick-figure",
+        "myth_note": "handle = Arcas' stretched tail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            225.0,
+            75.0
+          ],
+          [
+            37.9546,
+            89.2642
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:UMi:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Little Bear \u00b7 center\u2192Polaris",
+        "iau": "UMi",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            225.0,
+            75.0
+          ],
+          [
+            263.054,
+            86.586
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:UMi:center-1",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Little Bear \u00b7 center\u2192Yildun",
+        "iau": "UMi",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            225.0,
+            75.0
+          ],
+          [
+            222.676,
+            74.155
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:UMi:center-2",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Little Bear \u00b7 center\u2192Kochab",
+        "iau": "UMi",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.5,
+          -47.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Vel",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Sails",
+        "latin": "Vela",
+        "genitive": "Velorum",
+        "iau": "Vel",
+        "roster_cue": "sky #84",
+        "ra_deg": 142.5,
+        "dec_deg": -47.0,
+        "myth": "Argo's sails \u00b7 once Argo Navis",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          199.5,
+          -2.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Vir",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Virgin",
+        "latin": "Virgo",
+        "genitive": "Virginis",
+        "iau": "Vir",
+        "roster_cue": "sky #85",
+        "ra_deg": 199.5,
+        "dec_deg": -2.0,
+        "myth": "Demeter / Astraea / Persephone \u00b7 Spica \u00b7 zodiac",
+        "tri_mode": "constellation-center",
+        "family": "zodiac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          201.298,
+          -11.161
+        ]
+      },
+      "properties": {
+        "id": "star:Vir:spica",
+        "kind": "constellation-star",
+        "layer": "constellations-myth",
+        "name": "Spica",
+        "iau": "Vir",
+        "constellation": "Virgin",
+        "mag": 1.0,
+        "ra_deg": 201.298,
+        "dec_deg": -11.161,
+        "role": "stick-star",
+        "roster_cue": "sky #85",
+        "tri_mode": "star-poi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            199.5,
+            -2.0
+          ],
+          [
+            201.298,
+            -11.161
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri:Vir:center-0",
+        "kind": "constellation-tri",
+        "layer": "constellations-myth",
+        "name": "Virgin \u00b7 center\u2192Spica",
+        "iau": "Vir",
+        "tri_mode": "center-spoke"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.5,
+          -68.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Vol",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Flying Fish",
+        "latin": "Volans",
+        "genitive": "Volantis",
+        "iau": "Vol",
+        "roster_cue": "sky #86",
+        "ra_deg": 115.5,
+        "dec_deg": -68.0,
+        "myth": "Southern flying fish",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          303.0,
+          24.0
+        ]
+      },
+      "properties": {
+        "id": "iau:Vul",
+        "kind": "constellation",
+        "layer": "constellations-myth",
+        "name": "Fox",
+        "latin": "Vulpecula",
+        "genitive": "Vulpeculae",
+        "iau": "Vul",
+        "roster_cue": "sky #87",
+        "ra_deg": 303.0,
+        "dec_deg": 24.0,
+        "myth": "Hevelius fox \u00b7 Dumbbell Nebula",
+        "tri_mode": "constellation-center",
+        "family": "iau88"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            165.46,
+            56.382
+          ],
+          [
+            165.932,
+            61.751
+          ],
+          [
+            37.9546,
+            89.2642
+          ]
+        ]
+      },
+      "properties": {
+        "id": "myth:pointers-to-polaris",
+        "kind": "constellation-path",
+        "layer": "constellations-myth",
+        "name": "Dipper pointers \u2192 Polaris",
+        "tri_mode": "north-find",
+        "law": "Merak\u2013Dubhe arc points to Arcas (Polaris)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            165.0,
+            55.0
+          ],
+          [
+            225.0,
+            75.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "myth:callisto-arcas-bond",
+        "kind": "constellation-path",
+        "layer": "constellations-myth",
+        "name": "Callisto \u2192 Arcas",
+        "tri_mode": "mother-son",
+        "swung_by": "Zeus",
+        "law": "mother Great Bear \u00b7 son Little Bear \u00b7 flung together"
+      }
+    }
+  ]
+}

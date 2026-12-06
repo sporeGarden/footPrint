@@ -1,0 +1,186 @@
+{
+  "ts": "2026-12-06T12:04:00Z",
+  "identity": "gaia@home",
+  "wave": "globe-form-gaps",
+  "principle": "SHAPE before dots — empty/thin form on the globe is the next OSINT + geo-cache target",
+  "audit": {
+    "plates_scanned": 73,
+    "osint_published": 156,
+    "method": "feature count × geometry weight × region bins × domain tags on public/data/reality",
+    "home_bias": "Michigan/home holds ~6547 feats and most high-form hydro polys; globe outside CONUS is point/line heavy"
+  },
+  "region_form": [
+    { "id": "MI_home", "feats": 6547, "poly_pct": 16.8, "form": 3492, "verdict": "DENSE — do not prioritize" },
+    { "id": "CONUS", "feats": 6585, "poly_pct": 45.8, "form": 5112, "verdict": "STRONG admin polys; metro form still pointy" },
+    { "id": "Europe", "feats": 14844, "poly_pct": 0.6, "form": 8111, "verdict": "THIN POLYS — lines/points dominate" },
+    { "id": "Africa", "feats": 11874, "poly_pct": 1.0, "form": 8023, "verdict": "THIN POLYS" },
+    { "id": "LatAm", "feats": 8291, "poly_pct": 1.6, "form": 3822, "verdict": "THIN POLYS" },
+    { "id": "AusNZ", "feats": 4847, "poly_pct": 0.6, "form": 3375, "verdict": "THIN POLYS (au-golden is edges not landform)" },
+    { "id": "E_Asia", "feats": 4302, "poly_pct": 0.7, "form": 2445, "verdict": "THIN POLYS" },
+    { "id": "S_Asia", "feats": 2227, "poly_pct": 0.9, "form": 1394, "verdict": "THIN POLYS" },
+    { "id": "SE_Asia", "feats": 1990, "poly_pct": 2.2, "form": 1113, "verdict": "THIN POLYS · archipelago coasts missing" },
+    { "id": "Canada", "feats": 1661, "poly_pct": 6.5, "form": 1114, "verdict": "sparse provinces + shield form" },
+    { "id": "C_Asia", "feats": 1082, "poly_pct": 2.8, "form": 638, "verdict": "EMPTYISH — steppe/basin form gap" },
+    { "id": "MENA", "feats": 876, "poly_pct": 1.5, "form": 536, "verdict": "EMPTYISH — desert + basin polys missing" },
+    { "id": "Antarctica", "feats": 438, "poly_pct": 29.0, "form": 304, "verdict": "thin ice-sheet body (stations ≫ ice)" },
+    { "id": "Arctic", "feats": 233, "poly_pct": 30.9, "form": 159, "verdict": "EMPTY — pack ice / shelf form" },
+    { "id": "Oceans", "feats": 3263, "poly_pct": 2.0, "form": 1912, "verdict": "EMPTYISH — bathymetry / trenches absent" }
+  ],
+  "domain_gaps": [
+    {
+      "id": "world_coastlines",
+      "severity": "critical",
+      "now": "real-coasts-targets = 60 polys ≈ Greenland only",
+      "need": "true world coastline + island chains as LineString/Polygon",
+      "cache": ["natural-earth-10m-coastline", "natural-earth-10m-land", "natural-earth-10m-minor-islands"]
+    },
+    {
+      "id": "bathymetry_ocean_form",
+      "severity": "critical",
+      "now": "ocean domain ~699 feats, ~6 polys; no trench/ridge body",
+      "need": "bathymetric contours + trench/ridge polygons",
+      "cache": ["gebco-contours-simplified", "natural-earth-10m-bathymetry", "mid-ocean-ridges", "ocean-trenches"]
+    },
+    {
+      "id": "protected_area_polygons",
+      "severity": "high",
+      "now": "national-parks-world 746 Point; unesco 1247 Point — zero park bodies",
+      "need": "WDPA / park boundary polygons (world + US NPS polys)",
+      "cache": ["wdpa-polygons-simplified", "usgs-nps-boundaries", "unesco-polygons"]
+    },
+    {
+      "id": "admin1_world",
+      "severity": "high",
+      "now": "admin-us-states/counties strong; world stops at nations 110m",
+      "need": "provinces/oblasts/states outside US — especially MENA · C Asia · Africa · LatAm",
+      "cache": ["natural-earth-10m-admin1", "gadm-level1-simplified"]
+    },
+    {
+      "id": "world_rivers_basins",
+      "severity": "high",
+      "now": "MI hydro polys dense; water-flow-cad = 61 skeleton nodes; world rivers thin",
+      "need": "major river LineStrings + basin polygons outside Michigan",
+      "cache": ["natural-earth-10m-rivers", "hydrosheds-basins-lev05", "amazon-nile-yangtze-congo-mekong"]
+    },
+    {
+      "id": "biome_ecoregions",
+      "severity": "high",
+      "now": "biomes-desert-tundra = 77 features (desert+tundra only)",
+      "need": "full terrestrial ecoregion polygons (forest · savanna · grassland · mediterranean)",
+      "cache": ["resolve-ecoregions-2017", "wwf-biomes-simplified"]
+    },
+    {
+      "id": "tectonic_plate_polygons",
+      "severity": "medium",
+      "now": "lithosphere.json = 9 plates + 2 quakes; hydrothermal = lines/points only",
+      "need": "plate body polygons + plate-boundary polylines",
+      "cache": ["tectonicplates-bird-polygons", "pb2002-boundaries", "usgs-significant-quakes"]
+    },
+    {
+      "id": "ice_cryosphere",
+      "severity": "medium",
+      "now": "antarctica plate = 46 (stations dominate); hydrosphere has ice-sheet polys but polar form still thin",
+      "need": "Antarctic/Greenland ice-sheet + shelf polygons; Arctic sea-ice extent",
+      "cache": ["natural-earth-10m-antarctic-ice", "glims-outlines-simplified", "nsidc-seaice-extent"]
+    },
+    {
+      "id": "orogeny_mountain_bodies",
+      "severity": "medium",
+      "now": "world-cad mountains mostly points; mountain domain ~0 polys",
+      "need": "range footprints (Himalaya · Andes · Alps · Rockies · Atlas · Urals)",
+      "cache": ["natural-earth-10m-geography-regions", "gmba-mountain-inventory"]
+    },
+    {
+      "id": "urban_footprints",
+      "severity": "medium",
+      "now": "metro OSINT plates are Point clouds; urban_form ≈ 4 polys globe-wide",
+      "need": "city/urban extent polygons for world capitals + megaregions",
+      "cache": ["natural-earth-10m-urban-areas", "ghsl-urban-centres-simplified"]
+    }
+  ],
+  "priority_queue": [
+    {
+      "rank": 1,
+      "target": "Natural Earth 10m coastline + land + minor islands",
+      "why": "coasts are Greenland-only — globe silhouette is hollow",
+      "geo_cache_keys": ["ne_10m_coastline", "ne_10m_land", "ne_10m_minor_islands"],
+      "ingest_plate": "world-coastlines.geojson"
+    },
+    {
+      "rank": 2,
+      "target": "Natural Earth / GEBCO bathymetry + trenches + ridges",
+      "why": "oceans have labels/reefs but no seafloor form",
+      "geo_cache_keys": ["ne_10m_bathymetry_all", "gebco_contours_1km", "trenches_ridges"],
+      "ingest_plate": "ocean-bathymetry.geojson"
+    },
+    {
+      "rank": 3,
+      "target": "WDPA + NPS protected-area polygons",
+      "why": "parks/UNESCO are pins — no park shape",
+      "geo_cache_keys": ["wdpa_polygons", "nps_boundary", "unesco_polygons"],
+      "ingest_plate": "protected-areas-world.geojson"
+    },
+    {
+      "rank": 4,
+      "target": "Admin-1 world (NE 10m / GADM L1) for MENA · C Asia · Africa · LatAm",
+      "why": "emptiest continental interiors lack subdiv form",
+      "geo_cache_keys": ["ne_10m_admin_1_states_provinces", "gadm_l1"],
+      "ingest_plate": "admin-world-l1.geojson"
+    },
+    {
+      "rank": 5,
+      "target": "World rivers + major basins (HydroSHEDS / NE rivers)",
+      "why": "river form ends at Lansing hydro",
+      "geo_cache_keys": ["ne_10m_rivers_lake_centerlines", "hydrosheds_basins_5"],
+      "ingest_plate": "world-rivers-basins.geojson"
+    },
+    {
+      "rank": 6,
+      "target": "RESOLVE / WWF ecoregion polygons",
+      "why": "biome plate is desert+tundra stubs",
+      "geo_cache_keys": ["ecoregions2017", "wwf_terr_ecos"],
+      "ingest_plate": "biomes-ecoregions.geojson"
+    },
+    {
+      "rank": 7,
+      "target": "Tectonic plate polygons + boundaries",
+      "why": "lithosphere is a stub JSON, not GIS body",
+      "geo_cache_keys": ["tectonicplates", "pb2002"],
+      "ingest_plate": "tectonic-plates.geojson"
+    },
+    {
+      "rank": 8,
+      "target": "Cryosphere ice sheets/shelves + Arctic extent",
+      "why": "poles are station pins more than ice body",
+      "geo_cache_keys": ["ne_10m_antarctic_ice_shelves", "glims", "nsidc_extent"],
+      "ingest_plate": "cryosphere-ice.geojson"
+    },
+    {
+      "rank": 9,
+      "target": "Mountain inventory polygons (GMBA / NE regions)",
+      "why": "orogeny has no footprint — peaks only",
+      "geo_cache_keys": ["gmba_v2", "ne_10m_geography_regions_polys"],
+      "ingest_plate": "orogeny-ranges.geojson"
+    },
+    {
+      "rank": 10,
+      "target": "Urban area polygons (NE urban + GHSL centres)",
+      "why": "cities are dots; need footprints for form",
+      "geo_cache_keys": ["ne_10m_urban_areas", "ghsl_uc_db"],
+      "ingest_plate": "urban-footprints.geojson"
+    }
+  ],
+  "do_not_reheat": [
+    "Michigan hydro polys (mi-hydro-*, mi-lakes-lansing)",
+    "admin-us-counties / admin-us-states",
+    "house / LAN / gate private plates",
+    "au-golden-tri edge density (already heavy lines)",
+    "wikipedia-null-core point cloud (thin by design)"
+  ],
+  "systems_hook": {
+    "heart": "heart-pull.footprint_gis.next_osint = this plate",
+    "geo_cache": "prefer polygon/line caches over centroid dumps",
+    "willis_stamp": "OSINT only — never house seed",
+    "ingest_law": "SHAPE first · then labels · KNN thin points after form lands"
+  }
+}

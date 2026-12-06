@@ -1,0 +1,27 @@
+{
+  "ts": "2026-12-06T12:42:13Z",
+  "out": "public/data/reality/zodiac-far-anchors.geojson",
+  "systems": {
+    "western-tropical": 12,
+    "chinese-12": 12,
+    "chinese-28-xiu": 28,
+    "vedic-27-nakshatra": 27,
+    "arabic-28-manazil": 28,
+    "egyptian-36-decans": 36,
+    "maya-tzolkin-20": 20,
+    "aztec-tonalpohualli-20": 20
+  },
+  "counts": {
+    "features": 241,
+    "zodiac-continuum": 1,
+    "zodiac-sign": 24,
+    "zodiac-orrery-spoke": 21,
+    "zodiac-belt": 12,
+    "zodiac-starfield-spoke": 12,
+    "zodiac-mansion": 83,
+    "zodiac-decan": 36,
+    "zodiac-day-sign": 40,
+    "zodiac-cross-tri": 12
+  },
+  "far_radius_frac": 0.42
+}

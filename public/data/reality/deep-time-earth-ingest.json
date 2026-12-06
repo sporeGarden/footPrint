@@ -1,0 +1,49 @@
+{
+  "ts": "2026-12-06T13:38:30Z",
+  "out": "public/data/reality/deep-time-earth.geojson",
+  "counts": {
+    "features": 155,
+    "by_family": {
+      "impacts": 35,
+      "asteroids": 4,
+      "comets": 8,
+      "extinctions": 20,
+      "ice-ages": 13,
+      "dinosaurs": 17,
+      "pangaea": 10,
+      "tectonics": 47,
+      "?": 1
+    },
+    "by_kind": {
+      "impact-crater": 13,
+      "impact-crater-poly": 12,
+      "impact-ray": 8,
+      "impact-airburst": 2,
+      "asteroid-watch": 4,
+      "comet": 8,
+      "extinction-event": 12,
+      "extinction-spine": 4,
+      "extinction-volcanism": 1,
+      "large-igneous-province": 3,
+      "ice-age": 10,
+      "ice-sheet-poly": 3,
+      "deep-time-epoch": 1,
+      "dinosaur-site": 15,
+      "dinosaur-epoch-path": 1,
+      "supercontinent-poly": 1,
+      "supercontinent": 3,
+      "paleo-ocean": 2,
+      "pangaea-breakup-ray": 4,
+      "tectonic-plate": 14,
+      "tectonic-plate-center": 14,
+      "plate-boundary": 9,
+      "mantle-hotspot": 10,
+      "deep-time-continuum": 1
+    }
+  },
+  "chicxulub": {
+    "lon": -89.516,
+    "lat": 21.4,
+    "age_ma": 66
+  }
+}
