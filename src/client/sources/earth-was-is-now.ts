@@ -29,6 +29,8 @@ function colorFor(props: Record<string, unknown>): string {
   if (kind.startsWith('moon')) return '#c0c8d4';
   if (kind === 'eclipse-solar') return '#f0883e';
   if (kind === 'eclipse-lunar') return '#9b59b6';
+  if (kind === 'floater-meteor-shower') return '#ff9f43';
+  if (kind === 'floater-neo') return '#ee5a6f';
   if (kind.includes('floater') || props['floater']) return '#7ee787';
   if (kind === 'tri-pin-edge') return '#c9a84c';
   if (kind === 'tri-moon-phase' || kind === 'tri-moon-anchor') return '#c0c8d4';

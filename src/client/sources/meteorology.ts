@@ -8,7 +8,8 @@ import * as L from 'leaflet';
 import { dataSourceId, hexColorUnchecked } from '../../types/brands.js';
 import { endpointKey, getEndpoint } from '../../core/manifest.js';
 import { destinationPoint } from '../astro.js';
-import { proxyGet } from '../api.js';
+import { isOk } from '@protokarya/rustscript';
+import { proxyGetResult } from '../api.js';
 import { registerSource } from '../datasources.js';
 import { escHtml } from '../html.js';
 
@@ -154,19 +155,18 @@ export function registerMeteorologySource(): void {
     color: hexColorUnchecked('#7fdbff'),
     minZoom: 3, // show eth-cloud from globe floor up through house
     fetch: async () => {
-      try {
-        const base = getEndpoint(endpointKey('open-meteo'));
-        const url =
-          `${base}?latitude=${BR.lat}&longitude=${BR.lon}` +
-          `&current=temperature_2m,relative_humidity_2m,precipitation,cloud_cover,weather_code,wind_speed_10m,wind_direction_10m` +
-          `&timezone=auto`;
-        const data = await proxyGet<OpenMeteoResponse>(url);
-        if (!data.current) return [];
-        return buildMetFeatures(data.current, data.elevation);
-      } catch (e: unknown) {
-        console.warn('meteorology fetch failed', e);
+      const base = getEndpoint(endpointKey('open-meteo'));
+      const url =
+        `${base}?latitude=${BR.lat}&longitude=${BR.lon}` +
+        `&current=temperature_2m,relative_humidity_2m,precipitation,cloud_cover,weather_code,wind_speed_10m,wind_direction_10m` +
+        `&timezone=auto`;
+      const res = await proxyGetResult<OpenMeteoResponse>(url);
+      if (!isOk(res)) {
+        console.warn('meteorology fetch failed', res.error.reason);
         return [];
       }
+      if (!res.value.current) return [];
+      return buildMetFeatures(res.value.current, res.value.elevation);
     },
     style: (feat) => {
       const p = ((feat?.properties ?? {}) as Record<string, unknown>);

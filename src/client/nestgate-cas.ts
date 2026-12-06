@@ -89,13 +89,18 @@ export async function casListProjects(): Promise<CasListResult> {
   return unwrapOrThrow(await casListProjectsResult(), 'CAS index');
 }
 
-/** Check if CAS is reachable. */
-export async function casHealthCheck(): Promise<boolean> {
+/** Check if CAS is reachable — Result evidence, bool at the edge. */
+export async function casHealthCheckResult(): Promise<Result<true, CasError>> {
   const path = `${CAS_PATH}/health`;
   try {
     const resp = await fetch(path, { method: 'GET' });
-    return resp.ok;
-  } catch {
-    return false;
+    if (!resp.ok) return Err({ path, reason: `health ${String(resp.status)}` });
+    return Ok(true);
+  } catch (e: unknown) {
+    return Err({ path, reason: e instanceof Error ? e.message : 'fetch failed' });
   }
+}
+
+export async function casHealthCheck(): Promise<boolean> {
+  return isOk(await casHealthCheckResult());
 }

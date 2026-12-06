@@ -172,6 +172,101 @@ FLOATERS = [
         "note": "Short-period jitter · ~3.3 yr returns",
         "source": "MPC orbital elements",
     },
+    # ── Meteor showers (radiant sub-point / peak cadence) ─────────────────
+    {
+        "id": "perseids-peak",
+        "name": "Perseids · peak",
+        "kind": "floater-meteor-shower",
+        "designation": "PER",
+        "ra_h": 3 + 4 / 60,
+        "dec_deg": 58.0,
+        "perihelion_utc": "2026-08-12T20:00:00Z",
+        "when": "is",
+        "note": "Live jitter cadence · Perseus radiant · Aug peak",
+        "source": "IMO meteor shower calendar",
+    },
+    {
+        "id": "geminids-peak",
+        "name": "Geminids · peak",
+        "kind": "floater-meteor-shower",
+        "designation": "GEM",
+        "ra_h": 7 + 28 / 60,
+        "dec_deg": 33.0,
+        "perihelion_utc": "2026-12-14T06:00:00Z",
+        "when": "is",
+        "note": "Live jitter cadence · Gemini radiant · Dec peak",
+        "source": "IMO meteor shower calendar",
+    },
+    {
+        "id": "quadrantids-peak",
+        "name": "Quadrantids · peak",
+        "kind": "floater-meteor-shower",
+        "designation": "QUA",
+        "ra_h": 15 + 20 / 60,
+        "dec_deg": 49.0,
+        "perihelion_utc": "2027-01-03T15:00:00Z",
+        "when": "is",
+        "note": "Live jitter cadence · Boötes/Qua radiant · Jan peak",
+        "source": "IMO meteor shower calendar",
+    },
+    {
+        "id": "leonids-peak",
+        "name": "Leonids · peak",
+        "kind": "floater-meteor-shower",
+        "designation": "LEO",
+        "ra_h": 10 + 8 / 60,
+        "dec_deg": 22.0,
+        "perihelion_utc": "2026-11-17T16:00:00Z",
+        "when": "is",
+        "note": "Live jitter cadence · Leo radiant · Nov peak",
+        "source": "IMO meteor shower calendar",
+    },
+    # ── Bright NEOs (close-approach jitter pins) ──────────────────────────
+    {
+        "id": "neo-apophis",
+        "name": "99942 Apophis · NEO",
+        "kind": "floater-neo",
+        "designation": "99942",
+        "earth_approach_au": 0.00025,
+        "perihelion_utc": "2029-04-13T21:46:00Z",
+        "when": "is",
+        "note": "Bright NEO · 2029 Earth approach · GIS jitter pin",
+        "source": "JPL SBDB / Sentry",
+    },
+    {
+        "id": "neo-bennu",
+        "name": "101955 Bennu · NEO",
+        "kind": "floater-neo",
+        "designation": "101955",
+        "earth_approach_au": 0.005,
+        "q_au": 0.897,
+        "period_yr": 1.2,
+        "when": "is",
+        "note": "OSIRIS-REx sample · bright NEO jitter",
+        "source": "JPL SBDB",
+    },
+    {
+        "id": "neo-2024yr4",
+        "name": "2024 YR4 · NEO watch",
+        "kind": "floater-neo",
+        "designation": "2024 YR4",
+        "earth_approach_au": 0.002,
+        "perihelion_utc": "2032-12-22T00:00:00Z",
+        "when": "is",
+        "note": "Watchlist NEO · live approach cadence",
+        "source": "JPL Sentry / MPC",
+    },
+    {
+        "id": "neo-eros",
+        "name": "433 Eros · bright NEO",
+        "kind": "floater-neo",
+        "designation": "433",
+        "q_au": 1.133,
+        "period_yr": 1.76,
+        "when": "is",
+        "note": "First NEO photographed from orbit · GIS jitter",
+        "source": "JPL SBDB",
+    },
 ]
 
 
@@ -628,6 +723,11 @@ def floater_features(now: datetime) -> list[dict]:
                     "placement": "sub-point (zenith locus)",
                 }
             )
+            # shower peak / approach UTC still drives time_pin when present
+            if "perihelion_utc" in f:
+                when = datetime.fromisoformat(f["perihelion_utc"].replace("Z", "+00:00"))
+                t_days = (when - now).total_seconds() / 86400.0
+                when_utc = when.isoformat().replace("+00:00", "Z")
         elif "perihelion_utc" in f:
             when = datetime.fromisoformat(f["perihelion_utc"].replace("Z", "+00:00"))
             t_days = (when - now).total_seconds() / 86400.0

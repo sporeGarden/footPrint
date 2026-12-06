@@ -1,10 +1,11 @@
 {
-  "cycle": 13,
-  "at": "2026-12-06T17:43:37Z",
-  "law": "JS jelly\u2192TS/rustscript evidence\u2192.rs UniBin truth",
-  "fossil": "wave180_jelly_crush",
+  "cycle": 14,
+  "at": "2026-12-06T17:50:00Z",
+  "law": "JS jelly→TS/rustscript evidence→.rs UniBin truth",
+  "fossil": ["wave180_jelly_crush", "wave181_old_eon_hud"],
   "hudDualsRemaining": 0,
   "spa": "petaltongue:8096",
   "express": "api-peel+petal-proxy-only",
-  "note": "cycle 13 fossilize+dedup \u00b7 chipmunk/gis\u2192emitted \u00b7 CAS/dogfood/weather Result"
+  "floaters": "meteor-showers+bright-NEOs",
+  "note": "cycle 14 redox MORE · meteorology/offline/CAS Result · floaters · old-eon fossil"
 }

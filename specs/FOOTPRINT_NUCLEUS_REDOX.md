@@ -91,9 +91,20 @@
 | chipmunk/gis | pointed at `redox/emitted/` |
 | nestgate-cas · nucleus-dogfood · weather · offline | rustscript **Result** |
 
-## Next peel (cycle 14)
+## Cycle 14 — redox MORE · floaters · fossil old-eon (2026-12-06)
+
+| Peel | Result |
+|------|--------|
+| meteorology | `proxyGet` → `proxyGetResult` |
+| offline-pack POST | rustscript **Result** |
+| CAS health | `casHealthCheckResult` |
+| Floaters | +4 meteor showers · +4 bright NEOs (geojson patched) |
+| Fossil | `wave181_old_eon_hud/` — attic `index-old-eon.html` composted |
+| songBird /ext | already **riboCipher: false** (clear JSON-RPC) |
+| Health nucleus | cycle **14** |
+
+## Next peel (cycle 15)
 
 1. pluto absorb when `.100` wakes
-2. Optional: riboCipher-clear for FootPrint→songBird
-3. Fossil `index-old-eon.html` drinkers or point them too
-4. More floaters (meteor showers / bright NEOs) as live jitter cadence
+2. Re-point nav drinkers from old-eon attic → FootPrint SPA
+3. More Result edges (discover terrain / agent-bridge) if they float

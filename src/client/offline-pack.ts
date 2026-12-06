@@ -2,7 +2,8 @@
 /**
  * Client: pack home geode tiles + swap basemap to local pack when offline/packed.
  */
-import { isOk } from '@protokarya/rustscript';
+import type { Result } from '@protokarya/rustscript';
+import { Ok, Err, isOk } from '@protokarya/rustscript';
 import * as L from 'leaflet';
 import { fetchJson } from './sources/json-fetch.js';
 
@@ -99,18 +100,25 @@ export function applyOfflineBasemapIfNeeded(map: L.Map, packed: boolean): void {
   toast('basemap → offline pack');
 }
 
+async function startHomePackResult(): Promise<Result<{ total?: number }, string>> {
+  const path = '/api/offline/pack';
+  try {
+    const r = await fetch(path, { method: 'POST' });
+    if (r.status === 409) return Err('pack already running');
+    if (!r.ok) return Err(`pack failed to start (${String(r.status)})`);
+    return Ok((await r.json()) as { total?: number });
+  } catch (e: unknown) {
+    return Err(e instanceof Error ? e.message : 'pack fetch failed');
+  }
+}
+
 export async function startHomePack(): Promise<void> {
-  const r = await fetch('/api/offline/pack', { method: 'POST' });
-  if (r.status === 409) {
-    toast('pack already running');
+  const res = await startHomePackResult();
+  if (!isOk(res)) {
+    toast(res.error);
     return;
   }
-  if (!r.ok) {
-    toast('pack failed to start');
-    return;
-  }
-  const body = (await r.json()) as { total?: number };
-  toast(`packing home geode · ${String(body.total ?? '?')} tiles`);
+  toast(`packing home geode · ${String(res.value.total ?? '?')} tiles`);
   startPolling();
 }
 
