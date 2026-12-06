@@ -106,6 +106,13 @@ const ENTRIES: readonly CatalogEntry[] = [
     packs: ['world'],
   },
   {
+    id: 'three-modalities',
+    folder: 'OSINT',
+    label: 'Three Modalities · 0·1·null',
+    surfaces: ['leaflet', 'globe'],
+    packs: ['local', 'world', 'globe', 'hyperlocal'],
+  },
+  {
     id: 'real-coasts-targets',
     folder: 'Earth',
     label: 'Real coasts',

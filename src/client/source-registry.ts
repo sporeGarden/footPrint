@@ -29,6 +29,7 @@ import { registerAdminBoundarySources } from './sources/admin-boundaries.js';
 import { registerOsintTriSources } from './sources/osint-tri.js';
 import { registerAuGoldenSource } from './sources/au-golden.js';
 import { registerEarthWasIsNowSource } from './sources/earth-was-is-now.js';
+import { registerThreeModalitiesSource } from './sources/three-modalities.js';
 import { registerHydrothermalEarthSource } from './sources/hydrothermal-earth.js';
 import { registerYellowstoneTaqSource } from './sources/yellowstone-taq.js';
 import { registerSolarCelestialTriadSource } from './sources/solar-celestial-triad.js';
@@ -102,6 +103,7 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerBodyKnnSource, endpointKeys: [], always: true },
   { register: registerAuGoldenSource, endpointKeys: [], always: true },
   { register: registerEarthWasIsNowSource, endpointKeys: [], always: true },
+  { register: registerThreeModalitiesSource, endpointKeys: [], always: true },
   { register: registerHydrothermalEarthSource, endpointKeys: [], always: true },
   { register: registerYellowstoneTaqSource, endpointKeys: [], always: true },
   { register: registerSolarCelestialTriadSource, endpointKeys: [], always: true },

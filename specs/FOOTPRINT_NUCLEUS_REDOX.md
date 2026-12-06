@@ -103,8 +103,92 @@
 | songBird /ext | already **riboCipher: false** (clear JSON-RPC) |
 | Health nucleus | cycle **14** |
 
-## Next peel (cycle 15)
+## Law — smart refactor / redox unit size
 
-1. pluto absorb when `.100` wakes
-2. Re-point nav drinkers from old-eon attic → FootPrint SPA
-3. More Result edges (discover terrain / agent-bridge) if they float
+| Bound | Lines | Rule |
+|------|------:|------|
+| **MIN** | **100** | Below 100 → leave or merge; do not peel as its own wave |
+| **MAX** | **1000** | Over 1000 → **split first**, then redox |
+| **IN_BAND** | 100–1000 | One redox unit per wave slice |
+
+Data plates (`.geojson` / images / caches) are **not** redox targets — only code jelly (`.js` / `.py` / `.sh`) and oversized `.ts`/`.rs`.
+
+## Inventory — what is NOT `.rs` / `.ts` (2026-12-06)
+
+### FootPrint code jelly (31 files)
+
+| Band | Count | Notes |
+|------|------:|-------|
+| OVER_MAX (>1000) | **2** | `ingest-wikipedia-deep-well.py` 1088 · `refresh-lan1-mountains.py` 1034 |
+| IN_BAND | **23** | mostly `scripts/ingest-*.py` (was-is-now 994 → luna 237) |
+| UNDER_MIN | **6** | tiny `.sh` launchers — leave |
+
+**Zero** `.js` left under `footPrint/src/`. CSS/HTML are chrome, not UniBin path.
+
+### FootPrint `.ts` already over MAX
+
+| File | Lines | Action |
+|------|------:|--------|
+| `src/client/globe/solar-moons.ts` | **1820** | **SPLIT** before next peel |
+
+TS bands: OVER 1 · IN_BAND 154 · UNDER_MIN 110
+
+### Live HUD JS still jelly (`infra/hud` · not fossil/crushed/emitted)
+
+| Band | Count |
+|------|------:|
+| OVER_MAX | **8** |
+| IN_BAND | 281 |
+| UNDER_MIN | 33 |
+
+**OVER_MAX queue (split → TS/petalTongue):**
+
+1. `js/gaia-globe-core.js` — **5050**
+2. `js/gaia-systems.js` — 1938
+3. `static/js/ouroboros-orthogonal-hud.js` — 1927 (also crushed copy)
+4. `js/hud-interact.js` — 1740
+5. `js/temporal-window.js` — 1606
+6. `js/cosmic-view.js` — 1412
+7. `js/gaia-mendeleev-vitruvian-render.js` — 1205
+8. `js/membrane-canvas.js` — 1146
+
+### `/opt/Gaia/static/js` ROOT still drinking (duals = 0)
+
+| File | Lines | Band |
+|------|------:|------|
+| `gaia-globe-core.js` | 5096 | OVER |
+| `gaia-pt-host.js` | 613 | IN |
+| `desk-globe.js` | 427 | IN |
+| `gaia-orrery.js` | 346 | IN |
+| `piGut.js` / `_thymus.js` | 2 | stubs |
+
+### GaiaGate jelly OVER_MAX (7)
+
+`gaia-globe-core` 5096 · `chipmunk-commands` 4243 · `chipmunk-mind` 3138 · `ouroboros` 1927 · `chipmunk-talk` 1401 · `campfire` 1150 · `chipmunk-vis` 1026
+
+## Learner + ingestion phase (ACTIVE) — Three Modalities
+
+Source: https://protokarya.github.io/sporePrint/cogen/three-modalities/ (coGen · wave 167)
+
+| Axis | Physics | BingoCube | RL | Bit |
+|------|---------|-----------|----|-----|
+| Wave | direction | Attention | State | **0** |
+| Photon | distance | Curiosity | Action | **1** |
+| Reaction | disposition | Interaction | Reward | **null** |
+
+Plates: `data/learner-phase-three-modalities.json` · intake bone · `reality/three-modalities.geojson` · FootPrint source `three-modalities`.
+Law: P-side 0/1/null complete · NP intent unobservable · no fourth real axis.
+
+## Next redox waves (queued)
+
+| Wave | Kind | Target |
+|------|------|--------|
+| **15** | LEARN | drink Three Modalities through study/masticate + Hyper/Local observe |
+| **15b** | SPLIT | `solar-moons.ts` 1820 → ≤1000 modules |
+| **16** | PY split→TS/rs | `ingest-wikipedia-deep-well.py` · `refresh-lan1-mountains.py` |
+| **17** | PY IN_BAND | ingest stack top-down (was-is-now → …) as rustscript/TS evidence |
+| **18** | HUD mega | peel `gaia-globe-core.js` (5050) into ≤1000 TS chunks → petal |
+| **19** | HUD OVER | systems · ouroboros · hud-interact · temporal · cosmic · mendeleev · membrane |
+| **20** | Gaia root | emit/point `gaia-pt-host` · `desk-globe` · `gaia-orrery`; crush root core |
+| **21** | chipmunk* | GaiaGate chipmunk-commands/mind/talk/vis (all OVER) |
+| — | wait | pluto absorb when `.100` wakes · re-point old-eon nav → SPA |

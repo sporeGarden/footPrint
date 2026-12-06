@@ -1,0 +1,25 @@
+{
+  "ts": "2026-12-06T18:02:00Z",
+  "canonical_repo": "https://github.com/sporeGarden/footPrint",
+  "canonical_org": "sporeGarden",
+  "local_tree": "ecoPrimals/protists/footPrint",
+  "mirrors": {
+    "forgejo_ecoPrimals": "forgejo:ecoPrimals/footPrint.git",
+    "forgejo_protoKarya": "forgejo:protoKarya/footPrint.git"
+  },
+  "runtime_stamp": "/opt/Gaia/gardens/proto/footPrint",
+  "live": ["https://footprint.primals.eco", "http://192.168.4.248:8096/footprint/"],
+  "law": "edit only sporeGarden/footPrint · Gaia stamps absorb · pins REDUNDANT",
+  "scatter": {
+    "canon_src": "protists/footPrint",
+    "runtime_stamp": "/opt/Gaia/gardens/proto/footPrint",
+    "data_mirrors_role": "consume canon public/data — do not fork",
+    "fleet_absorb_role": "pull from sporeGarden",
+    "pins": "REDUNDANT.md stubs only",
+    "fossils": "wateringHole AAR — leave"
+  },
+  "active_learner": {
+    "phase": "three-modalities",
+    "url": "https://protokarya.github.io/sporePrint/cogen/three-modalities/"
+  }
+}
