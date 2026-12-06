@@ -1,0 +1,21 @@
+{
+  "ts": "2026-12-06T14:47:24Z",
+  "identity": "gaia@home",
+  "wave": "satisfactory-cad-redox",
+  "mode": "chimera-seed",
+  "out": "public/data/reality/satisfactory-cad.geojson",
+  "features": 25,
+  "kinds": [
+    "satisfactory-building",
+    "satisfactory-ingest",
+    "satisfactory-road",
+    "satisfactory-vehicle",
+    "satisfactory-zone"
+  ],
+  "bridge_id": "game-real-gis-bridge",
+  "chimera_session": "Round23",
+  "chimera_conveyors": 5618,
+  "chimera_buildings": 2378,
+  "law": "belts\u2192roads \u00b7 vehicles\u2192cars \u00b7 builds\u2192buildings \u00b7 ON TOP of FootPrint",
+  "next": "Drop satisfactory-export.json from Save Map / logistics-map for live geometry"
+}

@@ -27,6 +27,7 @@ describe('earth-chrome defaults', () => {
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('human-ages');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('live-rivers');
     expect(DEFAULT_OSINT_SOURCE_IDS).toContain('one-water-cycle');
+    expect(DEFAULT_OSINT_SOURCE_IDS).toContain('satisfactory-cad');
   });
 
   it('reports browser online flag', () => {

@@ -1,0 +1,17 @@
+{
+  "unit": "normalized",
+  "coord_mode": "normalized",
+  "span_m": 55,
+  "session": "Round23",
+  "buildings": [
+    {"x": 0, "y": 0, "name": "HUB", "kind": "hub"},
+    {"x": 0.4, "y": 0.2, "name": "Truck station", "kind": "truck-station"}
+  ],
+  "roads": [
+    {"name": "Belt spine", "kind": "belt", "points": [[-0.5, -0.2], [0, 0], [0.5, 0.3]]},
+    {"name": "Truck ring", "kind": "road", "points": [[-0.4, 0.3], [0.2, 0.4], [0.5, 0], [-0.4, 0.3]]}
+  ],
+  "vehicles": [
+    {"x": 0.3, "y": 0.35, "name": "Truck-A", "kind": "truck", "heading": 90}
+  ]
+}

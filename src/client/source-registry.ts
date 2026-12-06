@@ -68,6 +68,7 @@ import { registerDeepTimeEarthSource } from './sources/deep-time-earth.js';
 import { registerHumanAgesSource } from './sources/human-ages.js';
 import { registerLiveRiversSource } from './sources/live-rivers.js';
 import { registerOneWaterCycleSource } from './sources/one-water-cycle.js';
+import { registerSatisfactoryCadSource } from './sources/satisfactory-cad.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -140,6 +141,7 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerHumanAgesSource, endpointKeys: [], always: true },
   { register: registerLiveRiversSource, endpointKeys: [], always: true },
   { register: registerOneWaterCycleSource, endpointKeys: [], always: true },
+  { register: registerSatisfactoryCadSource, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;

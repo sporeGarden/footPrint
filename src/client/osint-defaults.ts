@@ -40,6 +40,7 @@ export const DEFAULT_OSINT_SOURCE_IDS: readonly string[] = [
   'cosmos-tri',
   'mesh-ears',
   'mercator-cad',
+  'satisfactory-cad',
   'eurasia-deeptime',
   'mi-cad',
   'website-atlas',

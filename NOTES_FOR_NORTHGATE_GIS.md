@@ -47,6 +47,7 @@ Canonical CAD: https://github.com/protoKarya/footPrint
 | `neighbor-privacy-pattern` | How neighbors plug in without leaking houses | `/data/reality/neighbor-privacy-pattern.json` |
 | `mercator-cad` | KenshiReborn Mercator gates · network as world | `/data/reality/mercator-cad.geojson` |
 | `kenshi-atlas` | Kenshi symbolic cities/sky (labels, not Earth) | `/data/reality/kenshi-atlas.geojson` |
+| `satisfactory-cad` | Satisfactory planner CAD — belts→roads · vehicles→cars · builds ON TOP of FootPrint | `/data/reality/satisfactory-cad.geojson` |
 | `kenshi-reborn-digest` | ORC mesh census (3277 meshes…) | `/data/game/kenshi-reborn-digest.json` |
 | desk globe | Corner Earth trackball · **triangulation web** · FOV · **SKY look↑** | UI `#globe-trackball` |
 | path follow | Click/dbl-click any CAD **line** → ride its path | `path-follow.ts` + source popups |

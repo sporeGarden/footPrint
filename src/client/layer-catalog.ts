@@ -43,6 +43,7 @@ export const TRI_WEB_SOURCE_IDS = [
   'osint-tri',
   'eurasia-deeptime',
   'mercator-cad',
+  'satisfactory-cad',
   'cosmos-tri',
   'hydrothermal-earth',
   'antarctica-south-pole',
@@ -319,6 +320,13 @@ const ENTRIES: readonly CatalogEntry[] = [
     label: 'Mercator CAD',
     surfaces: ['leaflet', 'globe'],
     packs: ['world'],
+  },
+  {
+    id: 'satisfactory-cad',
+    folder: 'Local',
+    label: 'Satisfactory CAD · roads · cars · buildings',
+    surfaces: ['leaflet', 'globe'],
+    packs: ['local', 'world'],
   },
   {
     id: 'eurasia-deeptime',

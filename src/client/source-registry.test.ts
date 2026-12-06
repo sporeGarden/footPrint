@@ -85,6 +85,7 @@ vi.mock('./sources/deep-time-earth.js', () => ({ registerDeepTimeEarthSource: vi
 vi.mock('./sources/human-ages.js', () => ({ registerHumanAgesSource: vi.fn() }));
 vi.mock('./sources/live-rivers.js', () => ({ registerLiveRiversSource: vi.fn() }));
 vi.mock('./sources/one-water-cycle.js', () => ({ registerOneWaterCycleSource: vi.fn() }));
+vi.mock('./sources/satisfactory-cad.js', () => ({ registerSatisfactoryCadSource: vi.fn() }));
 
 import { registerOSMSources } from './sources/osm.js';
 import { registerParcelSource } from './sources/parcels.js';
@@ -141,6 +142,7 @@ import { registerDeepTimeEarthSource } from './sources/deep-time-earth.js';
 import { registerHumanAgesSource } from './sources/human-ages.js';
 import { registerLiveRiversSource } from './sources/live-rivers.js';
 import { registerOneWaterCycleSource } from './sources/one-water-cycle.js';
+import { registerSatisfactoryCadSource } from './sources/satisfactory-cad.js';
 import { registerAllSources } from './source-registry.js';
 
 beforeEach(() => {
@@ -201,6 +203,7 @@ beforeEach(() => {
   vi.mocked(registerHumanAgesSource).mockClear();
   vi.mocked(registerLiveRiversSource).mockClear();
   vi.mocked(registerOneWaterCycleSource).mockClear();
+  vi.mocked(registerSatisfactoryCadSource).mockClear();
 });
 
 describe('registerAllSources', () => {
@@ -262,6 +265,7 @@ describe('registerAllSources', () => {
     expect(registerHumanAgesSource).toHaveBeenCalledTimes(1);
     expect(registerLiveRiversSource).toHaveBeenCalledTimes(1);
     expect(registerOneWaterCycleSource).toHaveBeenCalledTimes(1);
+    expect(registerSatisfactoryCadSource).toHaveBeenCalledTimes(1);
   });
 
   it('skips registrars whose endpoints are missing', () => {

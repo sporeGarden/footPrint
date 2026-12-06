@@ -585,6 +585,15 @@ export function registerDefaultManifests(): void {
     expectedSources: ['mercator-cad', 'lansing-privacy-triad', 'lan-wire-radio'],
   });
   registerKnownLocation({
+    id: 'satisfactory-cad',
+    name: 'Satisfactory CAD · roads · cars · buildings',
+    center: [42.6890292, -84.5431238],
+    zoom: 18,
+    description:
+      'Round23 factory planner ON TOP of FootPrint — belts/rails as roads, trucks as cars, builds as buildings. Drop satisfactory-export.json for live .sav geometry.',
+    expectedSources: ['satisfactory-cad', 'mercator-cad', 'street-ground'],
+  });
+  registerKnownLocation({
     id: 'kenshi-atlas',
     name: 'Kenshi Atlas · symbolic cities',
     center: [28.0, -20.0],
