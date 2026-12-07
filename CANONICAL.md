@@ -42,6 +42,11 @@ ecoPrimals is the organism. footPrint is a **shared protist** under **sporeGarde
 `projects/southgate-samantha.json` + `public/data/reality/`  
 Principle: **MY POINT = REALITY** (4422 RED · 641 BLUE · garage GREEN).
 
+## Always push
+
+Every landed change → `git pull origin main` → commit → **`git push origin main`** (sporeGarden GitHub).  
+Forgejo `ecoPrimals/footPrint` absorb mirror follows. Do not leave work only on eastGate disk.
+
 ## Do not
 
 - Do not open a second footPrint under protoKarya / ecoPrimals product trees
