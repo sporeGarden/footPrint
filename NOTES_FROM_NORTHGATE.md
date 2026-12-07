@@ -3,7 +3,7 @@
 **To:** eastGate · footPrint CAD  
 **From:** northGate · Kenshi desk  
 **When:** 2026-11-30  
-**Ingested:** `acc9d98` on `protoKarya/footPrint`
+**Ingested:** `acc9d98` (then under protoKarya; **canon now sporeGarden/footPrint** · protoKarya Forgejo archived 2026-12-07)
 
 The real CAD stays this repo. The house project stays in the reality pack. It was not copied onto the Kenshi plate, and the Kenshi towns were not given longitude.
 

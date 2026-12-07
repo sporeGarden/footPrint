@@ -11,43 +11,40 @@
 |------|----------|------|
 | **SHARED · CANONICAL** | **sporeGarden/footPrint** (GitHub) | Amalgamate **here** only |
 | Local clone | `protists/footPrint` | Only editable source tree |
-| Forgejo `ecoPrimals/footPrint` | mirror | Push-mirror · **do not diverge** |
-| Forgejo `protoKarya/footPrint` | mirror | Push-mirror · **do not diverge** |
+| Forgejo `ecoPrimals/footPrint` | absorb mirror | Push-mirror · **do not diverge** |
+| Forgejo `protoKarya/footPrint` | **ARCHIVED 2026-12-07** | Fossil only · **never push / never develop** |
+| GitHub `protoKarya/footPrint` | **gone** (org has no footPrint) | Use sporeGarden |
 | `pin/*/footPrint` | `REDUNDANT.md` stub | Never develop |
 | `/opt/Gaia/gardens/proto/footPrint` | **runtime stamp** | Built `dist/` + public data · not source |
 | Gaia `data/*footprint*` | absorb / sense | Consume canon plates · do not fork GIS |
 
 ecoPrimals is the organism. footPrint is a **shared protist** under **sporeGarden** so every gate pulls one map.
 
-## Scatter map (2026-12-06 audit)
+## Unify · archive (2026-12-07)
 
-| Kind | Count (approx) | Action |
-|------|---------------:|--------|
-| Canon source (`protists/footPrint`) | living | **edit here** |
-| Runtime stamp (`/opt/Gaia/gardens/proto/footPrint`) | build output | rsync from canon `dist/` + `public/` |
-| Data mirrors (Gaia/HUD/gut `*footprint*`) | ~37 | point at canon `public/data/` · no dual-edit |
-| Fleet absorb scripts | ~19 | keep · pull **from** sporeGarden |
-| nestGate/songBird/petalTongue hooks | few | keep · call canon APIs |
-| Pin trees | stubs | already `REDUNDANT.md` |
-| Fossil AARs | ~62 | leave in wateringHole |
+- **Canon org:** sporeGarden (GitHub `origin` + `github`)
+- **protoKarya Forgejo footPrint:** archived · description points here
+- **Pins:** `pin/protoKarya/footPrint` + `pin/ecoPrimals/footPrint` remain `REDUNDANT.md` stubs
+- **Remotes on this tree:** `origin`/`github` → sporeGarden · `forgejo` → ecoPrimals mirror · `forgejo-proto` **removed**
 
-### Do not treat as second homes
+## Scatter map (post-dedup)
 
-- `/opt/Gaia/data/gis-footprint.json` · `gut/house-footprint.json` — Nominatim-era; house coords rejected; BR lock lives in canon reality seed
-- `infra/hud/.../neutron/footprint.html` — HUD mouth, not GIS CAD
-- `static/js/redox/footprint-*.js` — HUD redox helpers; not the product
+| Kind | Action |
+|------|--------|
+| Canon source (`protists/footPrint`) | **edit here** · push sporeGarden |
+| Runtime stamp (`/opt/Gaia/gardens/proto/footPrint`) | rsync from canon `dist/` + `public/` |
+| Data mirrors (Gaia/HUD `*footprint*`) | point at canon `public/data/` |
+| Pin trees | stubs only |
+| Fossil AARs | wateringHole |
 
 ## Reality seed
 
 `projects/southgate-samantha.json` + `public/data/reality/`  
 Principle: **MY POINT = REALITY** (4422 RED · 641 BLUE · garage GREEN).
 
-## Learner phase (ACTIVE)
-
-[Three Modalities](https://protokarya.github.io/sporePrint/cogen/three-modalities/) — Wave·Photon·Reaction · plate `three-modalities` in this repo.
-
 ## Do not
 
-- Do not open a second footPrint under ecoPrimals / GaiaGate and develop there
+- Do not open a second footPrint under protoKarya / ecoPrimals product trees
+- Do not un-archive Forgejo `protoKarya/footPrint` to develop
 - Do not Nominatim-drift house coords
 - Do not push GIS reality plates only to Gaia without syncing **this** repo + `git push` sporeGarden

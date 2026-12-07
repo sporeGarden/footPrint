@@ -2,14 +2,17 @@
 
 **To:** northGate / KenshiReborn / ludoSpring  
 **From:** eastGate · Gaia · footPrint CAD  
-**When:** 2026-11-30  
+**When:** 2026-11-30 · **Canon update 2026-12-07**  
 **Law:** GIS in the game world and GIS in the real world cross-inform each other.
+
+**Canonical:** https://github.com/sporeGarden/footPrint · `protists/footPrint`  
+(`protoKarya/footPrint` Forgejo = **ARCHIVED** · do not push there)
 
 ---
 
-## What landed in `protoKarya/footPrint` (push this)
+## What landed in sporeGarden/footPrint (push this)
 
-Canonical CAD: https://github.com/protoKarya/footPrint
+Canonical CAD: https://github.com/sporeGarden/footPrint
 
 ### New live CAD sources (always-on / Michigan open)
 
@@ -146,7 +149,7 @@ HOUSES (private)  --wire·radio·land-->  LAN1↔LAN2 CAD (private · every line
 | Any gate | `GET http://127.0.0.1:8080/data/` **or** `http://192.168.4.248:8080/data/` (localhost = gaia@home) |
 | Heart-pull | `/data/heart-pull.json` → `footprint_gis` |
 | Manifest | `/data/footprint-osint-manifest.json` |
-| Git | https://github.com/protoKarya/footPrint · Forgejo `ecoPrimals/footPrint` |
+| Git | https://github.com/sporeGarden/footPrint · Forgejo mirror `ecoPrimals/footPrint` · protoKarya **archived** |
 
 Private never-publish: `gis-reality-seed`, `gis-br-lock`, `gis-corner-lock`, `lan-wire-radio-tri`, `local-cosmos-tri`, `neighbor-houses`, `gate-body`, `game-real-gis-bridge`, `house-inner-tri`, `house-beacon-rays`, garage/flint home receipts.
 
@@ -155,7 +158,7 @@ Private never-publish: `gis-reality-seed`, `gis-br-lock`, `gis-corner-lock`, `la
 ## Quick pull for northGate
 
 ```bash
-git clone https://github.com/protoKarya/footPrint.git
+git clone https://github.com/sporeGarden/footPrint.git
 cd footPrint
 # reality pack
 ls public/data/reality/

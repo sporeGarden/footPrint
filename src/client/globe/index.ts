@@ -74,6 +74,13 @@ export {
 } from './planet-bodies.js';
 export type { WalkBodyId, PlanetBodyMeta } from './planet-bodies.js';
 export {
+  PLANET_MYTHOLOGY,
+  planetMyth,
+  mythTag,
+  withMythNote,
+} from './planet-mythology.js';
+export type { PlanetMyth } from './planet-mythology.js';
+export {
   SOLAR_MOONS,
   moonsOf,
   walkableMoons,

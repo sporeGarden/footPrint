@@ -1,25 +1,30 @@
 {
-  "ts": "2026-12-06T18:02:00Z",
-  "canonical_repo": "https://github.com/sporeGarden/footPrint",
-  "canonical_org": "sporeGarden",
-  "local_tree": "ecoPrimals/protists/footPrint",
+  "stamp": "footprint-canon-sporeGarden",
+  "ts": "2026-12-07T16:24:55Z",
+  "canonical": {
+    "org": "sporeGarden",
+    "github": "https://github.com/sporeGarden/footPrint",
+    "working_tree": "ecoPrimals/protists/footPrint",
+    "live": "https://footprint.primals.eco"
+  },
+  "archived": {
+    "forgejo": "protoKarya/footPrint",
+    "archived": true,
+    "when": "2026-12-07",
+    "github_protoKarya_footPrint": "absent \u2014 org has no footPrint repo"
+  },
   "mirrors": {
-    "forgejo_ecoPrimals": "forgejo:ecoPrimals/footPrint.git",
-    "forgejo_protoKarya": "forgejo:protoKarya/footPrint.git"
+    "forgejo_ecoPrimals": "absorb only",
+    "pins": [
+      "pin/protoKarya/footPrint/REDUNDANT.md",
+      "pin/ecoPrimals/footPrint/REDUNDANT.md"
+    ]
   },
-  "runtime_stamp": "/opt/Gaia/gardens/proto/footPrint",
-  "live": ["https://footprint.primals.eco", "http://192.168.4.248:8096/footprint/"],
-  "law": "edit only sporeGarden/footPrint · Gaia stamps absorb · pins REDUNDANT",
-  "scatter": {
-    "canon_src": "protists/footPrint",
-    "runtime_stamp": "/opt/Gaia/gardens/proto/footPrint",
-    "data_mirrors_role": "consume canon public/data — do not fork",
-    "fleet_absorb_role": "pull from sporeGarden",
-    "pins": "REDUNDANT.md stubs only",
-    "fossils": "wateringHole AAR — leave"
-  },
-  "active_learner": {
-    "phase": "three-modalities",
-    "url": "https://protokarya.github.io/sporePrint/cogen/three-modalities/"
-  }
+  "remotes_living_tree": [
+    "origin\u2192sporeGarden",
+    "github\u2192sporeGarden",
+    "forgejo\u2192ecoPrimals",
+    "forgejo-proto REMOVED"
+  ],
+  "dedup": "wave182 continued 2026-12-07 \u2014 protoKarya archived, law rewritten"
 }

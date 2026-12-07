@@ -91,8 +91,9 @@ manifest = {
     "localhost_gate": "http://127.0.0.1:8443/data/reality/",
     "lan": "http://192.168.4.248:8080/data/reality/",
     "wan": "http://primals.eco/data/reality/",
-    "repo": "https://github.com/protoKarya/footPrint",
+    "repo": "https://github.com/sporeGarden/footPrint",
     "forgejo": "forgejo:ecoPrimals/footPrint",
+    "forgejo_proto_archived": "forgejo:protoKarya/footPrint (ARCHIVED 2026-12-07)",
     "notes": "NOTES_FOR_NORTHGATE_GIS.md in footPrint",
   },
   "amalgamate": {

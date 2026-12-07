@@ -1,0 +1,120 @@
+{
+  "stamp": "osint-planet-mythology",
+  "ts": "2026-12-07T16:21:44Z",
+  "note": "Roman planet names \u2194 Greek (Babylonian roots). Sun: Helios classical; Apollo Olympian solar. Linked to desert/tundra scrub \u2014 Mars/Ares cold desert.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Classical_planet",
+    "https://en.wikipedia.org/wiki/Planet#Mythology_and_naming",
+    "https://en.wikipedia.org/wiki/Name_of_Mars"
+  ],
+  "bodies": [
+    {
+      "id": "sun",
+      "body": "Sun",
+      "roman": "Sol",
+      "greek": "Helios",
+      "greekAlt": "Apollo",
+      "babylonian": "Shamash",
+      "domain": "sun \u00b7 light \u00b7 prophecy",
+      "weekday": "Sunday"
+    },
+    {
+      "id": "moon",
+      "body": "Moon",
+      "roman": "Luna",
+      "greek": "Selene",
+      "greekAlt": "Artemis",
+      "babylonian": "Sin",
+      "domain": "moon \u00b7 night \u00b7 hunt",
+      "weekday": "Monday"
+    },
+    {
+      "id": "mercury",
+      "body": "Mercury",
+      "roman": "Mercury",
+      "greek": "Hermes",
+      "babylonian": "Nabu",
+      "domain": "messenger \u00b7 trade \u00b7 wit",
+      "weekday": "Wednesday"
+    },
+    {
+      "id": "venus",
+      "body": "Venus",
+      "roman": "Venus",
+      "greek": "Aphrodite",
+      "babylonian": "Ishtar",
+      "domain": "love \u00b7 beauty",
+      "weekday": "Friday"
+    },
+    {
+      "id": "earth",
+      "body": "Earth",
+      "roman": "Terra",
+      "greek": "Gaia",
+      "greekAlt": "Gaea",
+      "domain": "earth \u00b7 living world"
+    },
+    {
+      "id": "mars",
+      "body": "Mars",
+      "roman": "Mars",
+      "greek": "Ares",
+      "babylonian": "Nergal",
+      "domain": "war \u00b7 iron \u00b7 blood-red",
+      "weekday": "Tuesday"
+    },
+    {
+      "id": "jupiter",
+      "body": "Jupiter",
+      "roman": "Jupiter",
+      "greek": "Zeus",
+      "babylonian": "Marduk",
+      "domain": "king of gods \u00b7 thunder",
+      "weekday": "Thursday"
+    },
+    {
+      "id": "saturn",
+      "body": "Saturn",
+      "roman": "Saturn",
+      "greek": "Cronus",
+      "babylonian": "Ninurta",
+      "domain": "time \u00b7 harvest \u00b7 Titans",
+      "weekday": "Saturday"
+    },
+    {
+      "id": "uranus",
+      "body": "Uranus",
+      "roman": "Uranus",
+      "greek": "Ouranos",
+      "babylonian": "Anu",
+      "domain": "sky father"
+    },
+    {
+      "id": "neptune",
+      "body": "Neptune",
+      "roman": "Neptune",
+      "greek": "Poseidon",
+      "domain": "sea \u00b7 quake"
+    },
+    {
+      "id": "pluto",
+      "body": "Pluto",
+      "roman": "Pluto",
+      "greek": "Hades",
+      "domain": "underworld \u00b7 wealth"
+    }
+  ],
+  "quick": {
+    "sun": "Helios/Apollo",
+    "moon": "Selene/Artemis",
+    "mercury": "Hermes",
+    "venus": "Aphrodite",
+    "earth": "Gaia/Gaea",
+    "mars": "Ares",
+    "jupiter": "Zeus",
+    "saturn": "Cronus",
+    "uranus": "Ouranos",
+    "neptune": "Poseidon",
+    "pluto": "Hades"
+  }
+}

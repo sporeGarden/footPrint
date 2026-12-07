@@ -4,6 +4,7 @@
  * Ganymede = Kenshi.Reborn, then the full named brood).
  */
 import type { OrreryBody } from './orrery.js';
+import { planetMyth, withMythNote } from './planet-mythology.js';
 import {
   isSolarMoonId,
   solarMoon,
@@ -28,6 +29,8 @@ export type PlanetBodyMeta = {
   alias?: string;
   parent?: string;
   kind: 'planet' | 'moon' | 'star';
+  /** Greek classical name — Ares, Helios/Apollo, … */
+  mythGreek?: string;
 };
 
 const PLANET_CORE: readonly PlanetBodyMeta[] = [
@@ -40,10 +43,11 @@ const PLANET_CORE: readonly PlanetBodyMeta[] = [
     radiusKm: 1737.4,
     walk: { lat: 0.67, lon: 23.47, zoom: 5 },
     walkable: true,
-    note: 'LUNA — first moon · Apollo walk',
+    note: withMythNote('moon', 'first moon · Apollo program walk'),
     alias: 'The Moon',
     parent: 'earth',
     kind: 'moon',
+    mythGreek: planetMyth('moon')?.greek,
   },
   {
     id: 'mars',
@@ -54,8 +58,9 @@ const PLANET_CORE: readonly PlanetBodyMeta[] = [
     radiusKm: 3389.5,
     walk: { lat: 18.44, lon: 77.45, zoom: 5 },
     walkable: true,
-    note: 'Olympus · Valles · Jezero',
+    note: withMythNote('mars', 'Olympus · Valles · Jezero'),
     kind: 'planet',
+    mythGreek: planetMyth('mars')?.greek,
   },
   {
     id: 'mercury',
@@ -66,8 +71,9 @@ const PLANET_CORE: readonly PlanetBodyMeta[] = [
     radiusKm: 2439.7,
     walk: { lat: 30, lon: -170, zoom: 4 },
     walkable: true,
-    note: 'Caloris · scarps',
+    note: withMythNote('mercury', 'Caloris · scarps'),
     kind: 'planet',
+    mythGreek: planetMyth('mercury')?.greek,
   },
   {
     id: 'neptune',
@@ -78,8 +84,9 @@ const PLANET_CORE: readonly PlanetBodyMeta[] = [
     radiusKm: 24622,
     walk: { lat: -20, lon: 0, zoom: 3 },
     walkable: true,
-    note: 'Dark Spot · Triton brood',
+    note: withMythNote('neptune', 'Dark Spot · Triton brood'),
     kind: 'planet',
+    mythGreek: planetMyth('neptune')?.greek,
   },
   {
     id: 'sun',
@@ -90,8 +97,9 @@ const PLANET_CORE: readonly PlanetBodyMeta[] = [
     radiusKm: 695700,
     walk: { lat: 0, lon: 0, zoom: 3 },
     walkable: true,
-    note: 'Photosphere · Skellig sun-dancer',
+    note: withMythNote('sun', 'Photosphere · Skellig sun-dancer'),
     kind: 'star',
+    mythGreek: planetMyth('sun')?.greekAlt ?? planetMyth('sun')?.greek,
   },
 ];
 
