@@ -45,7 +45,7 @@ export function mountFlatTimeCircle(
   const root = document.createElement('div');
   root.className = 'fp-flat-time';
   root.title =
-    'ONE FLAT CIRCLE OF TIME · NOW at N · clockwise = past sky → Ma / Pangaea · counter = future';
+    'ONE FLAT CIRCLE OF TIME · 2D↔3D bisect · NOW at N · clockwise = past sky → Ma / Pangaea (morphs the sphere) · from orrery/galaxy deep WHEN steps onto the globe';
 
   const canvas = document.createElement('canvas');
   canvas.width = 120;

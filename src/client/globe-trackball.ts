@@ -199,19 +199,40 @@ export function initGlobeTrackball(map: L.Map): void {
     skyYear = next.skyYear;
     whenMa = Math.max(0, Math.min(pangeaMa, next.whenMa));
     syncFlatTimeUi();
+    // Flat circle = 2D TIME+WHEN dial. Deep WHEN morphs the 3D Earth globe —
+    // that handoff IS the 2D↔3D bisect. From orrery/galaxy, step onto the globe.
+    if ((member === 'solar' || member === 'galaxy') && whenMa > 0.5) {
+      applyMember('globe');
+      if (announce) {
+        badge.textContent =
+          whenMa >= pangeaMa - 1
+            ? 'BISECT · PANGAEA · 2D→3D'
+            : `BISECT · ${whenMa.toFixed(0)} Ma · 2D→3D`;
+        hint.textContent = 'flat circle drove WHEN · now on the sphere · drag = roll Earth';
+      }
+      return;
+    }
     if (announce) {
       if (whenMa >= pangeaMa - 1) {
         badge.textContent = 'GLOBE · PANGAEA · flat time';
-        hint.textContent = 'circle → NOW · plates assembled';
+        hint.textContent = '2D circle → 3D plates assembled · circle → NOW';
       } else if (whenMa > 0.5) {
         badge.textContent = `GLOBE · ${whenMa.toFixed(0)} Ma · flat time`;
-        hint.textContent = 'deep WHEN on the circle · gold arc = sky';
+        hint.textContent = '2D↔3D bisect · deep WHEN morphs the sphere · gold = sky';
       } else if (Math.abs(skyYear - new Date().getFullYear()) < 1) {
-        badge.textContent = 'GLOBE · NOW · flat time';
-        hint.textContent = 'flat circle · TIME + WHEN · NOW at N';
+        badge.textContent =
+          member === 'solar'
+            ? 'ORRERY · NOW · flat time'
+            : member === 'galaxy'
+              ? 'GALAXY · NOW · flat time'
+              : 'GLOBE · NOW · flat time';
+        hint.textContent =
+          member === 'solar' || member === 'galaxy'
+            ? 'drag stage to spin · deep WHEN on circle → bisect to globe'
+            : 'flat circle · TIME + WHEN · NOW at N · bisect of 2D dial + 3D Earth';
       } else {
         badge.textContent = `GLOBE · ${formatSkyYear(skyYear)} · flat time`;
-        hint.textContent = 'sky / zodiac on the circle · cyan = Ma';
+        hint.textContent = 'sky / zodiac on the circle · cyan = Ma · bisect into deep Earth';
       }
     }
     draw();
@@ -368,7 +389,7 @@ export function initGlobeTrackball(map: L.Map): void {
       lookAlt = 0;
       host.classList.remove('globe-sky');
       badge.textContent = 'GALAXY · Oort → Milky Way';
-      hint.textContent = 'Oort Cloud nest · then every MW star · out = intergalactic';
+      hint.textContent = 'drag to spin · Oort → MW · deep WHEN on circle → globe bisect';
       void drawGalaxyFn();
       window.setTimeout(() => map.invalidateSize({ animate: false }), 80);
     } else {
@@ -379,8 +400,8 @@ export function initGlobeTrackball(map: L.Map): void {
         ? `ORRERY · ${meta.glyph} ${meta.name} · tap WALK`
         : 'ORRERY · sphere · ☉ · Skellig';
       hint.textContent = meta
-        ? `scroll-in → walk ${meta.glyph} ${meta.crs} · out → Oort · MW`
-        : 'tap ☾♂☿♆☉ · scroll-out → Oort Cloud · Milky Way';
+        ? `drag to spin · scroll-in → walk ${meta.glyph} ${meta.crs} · out → Oort · MW`
+        : 'drag to spin orrery · tap ☾♂☿♆☉ · deep WHEN on circle → globe bisect';
       window.setTimeout(() => map.invalidateSize({ animate: false }), 80);
     }
     syncHudDocks(member);
@@ -501,10 +522,14 @@ export function initGlobeTrackball(map: L.Map): void {
     lastX = e.clientX;
     lastY = e.clientY;
 
-    if (member === 'solar') {
-      // spin the solar stage by nudging "day" via lookAz reuse
-      lookAz = wrapLon(lookAz + dx * 0.6);
-      drawSolar();
+    // Orrery + galaxy own the stage — spin lookAz (must sync paint bag or spin is dead)
+    if (member === 'solar' || member === 'galaxy') {
+      lookAz = wrapLon(lookAz + dx * (member === 'solar' ? 0.65 : 0.45));
+      // mild altitude feel on galaxy (zoom of MW limb); solar stays ecliptic-flat
+      if (member === 'galaxy') {
+        lookAlt = Math.max(0, Math.min(75, lookAlt - dy * 0.25));
+      }
+      draw();
       return;
     }
 
@@ -712,8 +737,7 @@ export function initGlobeTrackball(map: L.Map): void {
   void refreshWeather();
   window.setInterval(() => {
     updateRealityLock();
-    if (member === 'solar') drawSolar();
-    if (member === 'galaxy') drawGalaxyFn();
+    if (member === 'solar' || member === 'galaxy') draw();
   }, 30_000);
   window.setInterval(() => {
     void refreshWeather();
