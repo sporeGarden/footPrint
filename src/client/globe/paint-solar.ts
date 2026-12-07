@@ -3,6 +3,9 @@
  * Orrery member paint — ☉ · ☾ · 9 planets (Schlyter = HUD gaiaSky).
  * Log-AU stage so Mercury…Pluto share one desk. Enmesh target: hud.primals.eco.
  * Focus ring = walkable body (☾ ♂ ☿ ♆ ☉) — Skellig sun-dancer dive.
+ *
+ * LUNA hugs ⊕ — true ~0.00257 AU (closest satellite). Never fake her out to
+ * planet-scale rings; she is the cislunar baseline that triangulates the rest.
  */
 import { moonAltAz, moonPhase, sunAltAz } from '../astro.js';
 import { HOME } from './constants.js';
@@ -36,6 +39,17 @@ export function lastOrreryBodies(): readonly OrreryBody[] {
 
 export function lastOrreryDpr(): number {
   return lastDpr;
+}
+
+/** True mean Earth–Moon distance (AU). Physics lives in orrery.ts; paint keeps her close. */
+export const LUNA_MEAN_AU = 0.00257;
+
+/**
+ * Cislunar ring in stage pixels — just outside Earth pin.
+ * Was wrongly `mapAuRadius(0.15 AU)` which threw Luna out toward Venus scale.
+ */
+export function lunaOrbitPx(earthPinR: number): number {
+  return Math.max(earthPinR + 7, earthPinR * 2.55);
 }
 
 function bodyRadiusPx(id: OrreryBody['id'], stageR: number): number {
@@ -238,7 +252,7 @@ export function drawSolar(g: GlobePaintBag): void {
   }
 
   // ── ALL moons as exaggerated broods around parents ──
-  // LUNA first (true Schlyter angle) · Galileans · Titan · Triton · Charon · named rest
+  // LUNA first — tight cislunar (Schlyter angle) · she baselines the system
   const tMs = now.getTime();
   const parentKeys: MoonParent[] = [
     'earth',
@@ -249,6 +263,25 @@ export function drawSolar(g: GlobePaintBag): void {
     'neptune',
     'pluto',
   ];
+  const earthPin = toXY(earth.xAu, earth.yAu);
+  const earthR = bodyRadiusPx('earth', R);
+  const lunaAng = Math.atan2(moon.yAu - earth.yAu, moon.xAu - earth.xAu) + spin;
+  const lunaOrbit = lunaOrbitPx(earthR);
+  // Triangulation ray: ⊕ through ☾ out into the desk — Luna ranges the orrery
+  {
+    const rayLen = R * 0.92;
+    ctx.strokeStyle = 'rgba(127,219,255,0.28)';
+    ctx.lineWidth = 1.2;
+    ctx.setLineDash([4, 6]);
+    ctx.beginPath();
+    ctx.moveTo(earthPin.x, earthPin.y);
+    ctx.lineTo(
+      earthPin.x + Math.cos(lunaAng) * rayLen,
+      earthPin.y + Math.sin(lunaAng) * rayLen * FORESHORT,
+    );
+    ctx.stroke();
+    ctx.setLineDash([]);
+  }
   for (const parent of parentKeys) {
     const pb = byId.get(parent);
     if (!pb) continue;
@@ -269,9 +302,9 @@ export function drawSolar(g: GlobePaintBag): void {
       let ang: number;
       let orbitPx: number;
       if (m.id === 'moon') {
-        // LUNA — keep Schlyter relative angle
-        ang = Math.atan2(moon.yAu - earth.yAu, moon.xAu - earth.xAu) + spin;
-        orbitPx = Math.max(pR + 10, mapAuRadius(0.15, OUTER_AU) * R * 0.12);
+        // LUNA — Schlyter angle · CLOSE to ⊕ (true ~0.00257 AU · closest satellite)
+        ang = lunaAng;
+        orbitPx = lunaOrbit;
       } else {
         ang = moonAngle(m.id, tMs) + spin;
         orbitPx = Math.max(pR + 6, pR * scale);
@@ -320,8 +353,8 @@ export function drawSolar(g: GlobePaintBag): void {
         const label =
           m.id === 'moon'
             ? focus === 'moon'
-              ? `☾ LUNA WALK ${phase.emoji}`
-              : `☾ LUNA ${phase.emoji}`
+              ? `☾ LUNA · BASELINE WALK ${phase.emoji}`
+              : `☾ LUNA · closest ${phase.emoji}`
             : m.id === 'ganymede'
               ? focus === 'ganymede'
                 ? 'Ganymede · Kenshi.Reborn · WALK'
@@ -335,7 +368,7 @@ export function drawSolar(g: GlobePaintBag): void {
   }
   lastPins = pinBuf;
 
-  // Earth–Moon true-ratio inset
+  // Earth–Moon true-ratio inset + triangulation reminder
   const insetCx = cx - R * 0.78;
   const insetCy = cy + R * 0.82;
   const insetE = 10;
@@ -353,7 +386,7 @@ export function drawSolar(g: GlobePaintBag): void {
   ctx.beginPath();
   ctx.arc(insetCx - 18, insetCy, insetMoonOrbit, 0, Math.PI * 2);
   ctx.stroke();
-  const mAng2 = Math.atan2(moon.yAu - earth.yAu, moon.xAu - earth.xAu) + spin;
+  const mAng2 = lunaAng;
   const imx = insetCx - 18 + Math.cos(mAng2) * insetMoonOrbit;
   const imy = insetCy + Math.sin(mAng2) * insetMoonOrbit;
   ctx.fillStyle = '#c0c8d4';
@@ -363,9 +396,9 @@ export function drawSolar(g: GlobePaintBag): void {
   ctx.fillStyle = '#7fdbff';
   ctx.font = `${Math.max(9, Math.round(R * 0.028))}px ui-monospace, monospace`;
   ctx.textAlign = 'center';
-  ctx.fillText('☾ LUNA MIRROR', insetCx + 28, insetCy - 10);
-  ctx.fillText('☉→⊕→☾ · Ptolemy', insetCx + 28, insetCy + 6);
-  ctx.fillText(`${phase.emoji} ${(phase.fraction * 100).toFixed(0)}% · celestial`, insetCx + 28, insetCy + 22);
+  ctx.fillText('☾ LUNA BASELINE', insetCx + 28, insetCy - 10);
+  ctx.fillText(`⊕→☾ ${LUNA_MEAN_AU} AU`, insetCx + 28, insetCy + 6);
+  ctx.fillText(`${phase.emoji} triangulate system`, insetCx + 28, insetCy + 22);
 
   // Legend strip
   const counts = moonCountByParent();
@@ -375,12 +408,12 @@ export function drawSolar(g: GlobePaintBag): void {
   ctx.textAlign = 'center';
   const focusLabel = focus
     ? ` · focus ${focus} · scroll-in WALK`
-    : ' · tap LUNA · Ganymede(Kenshi) · moons';
+    : ' · tap LUNA (closest) · Ganymede(Kenshi) · moons';
   ctx.fillText(`ORRERY · ${SOLAR_MOONS.length} moons · Skellig sun-dancer${focusLabel}`, cx, legendY);
   ctx.fillStyle = 'rgba(230,225,215,0.85)';
   ctx.font = `${Math.round(R * 0.026)}px ui-monospace, monospace`;
   ctx.fillText(
-    `⊕${counts.earth} ♂${counts.mars} ♃${counts.jupiter} ♄${counts.saturn} ♅${counts.uranus} ♆${counts.neptune} ♇${counts.pluto} · Lansing ☉ ${sunLocal.altDeg.toFixed(0)}° ☾ ${moonLocal.altDeg.toFixed(0)}° · ${phase.name}`,
+    `☾ hugs ⊕ · baseline for the system · ⊕${counts.earth} ♂${counts.mars} ♃${counts.jupiter} ♄${counts.saturn} ♅${counts.uranus} ♆${counts.neptune} ♇${counts.pluto} · Lansing ☉ ${sunLocal.altDeg.toFixed(0)}° ☾ ${moonLocal.altDeg.toFixed(0)}° · ${phase.name}`,
     cx,
     legendY + R * 0.075,
   );

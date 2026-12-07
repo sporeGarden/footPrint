@@ -43,7 +43,10 @@ const PLANET_CORE: readonly PlanetBodyMeta[] = [
     radiusKm: 1737.4,
     walk: { lat: 0.67, lon: 23.47, zoom: 5 },
     walkable: true,
-    note: withMythNote('moon', 'first moon · Apollo program walk'),
+    note: withMythNote(
+      'moon',
+      'closest satellite · ⊕→☾ baseline triangulates the system · Apollo walk',
+    ),
     alias: 'The Moon',
     parent: 'earth',
     kind: 'moon',

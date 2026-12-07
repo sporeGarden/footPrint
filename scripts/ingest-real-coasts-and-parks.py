@@ -49,8 +49,8 @@ def ring_bbox(ring: list) -> tuple[float, float, float, float]:
     return min(lons), min(lats), max(lons), max(lats)
 
 
-def ring_area(ring: list) -> float:
-    """Shoelace abs area in lon·lat² (relative ranking only)."""
+def signed_area(ring: list) -> float:
+    """Shoelace signed area in lon·lat²."""
     if len(ring) < 3:
         return 0.0
     a = 0.0
@@ -58,7 +58,12 @@ def ring_area(ring: list) -> float:
         x1, y1 = ring[i][0], ring[i][1]
         x2, y2 = ring[i + 1][0], ring[i + 1][1]
         a += x1 * y2 - x2 * y1
-    return abs(a) * 0.5
+    return a * 0.5
+
+
+def ring_area(ring: list) -> float:
+    """Shoelace abs area in lon·lat² (relative ranking only)."""
+    return abs(signed_area(ring))
 
 
 def simplify_ring(ring: list, max_pts: int = 120) -> list[list[float]]:
@@ -86,7 +91,12 @@ def exterior_rings(geom: dict) -> list[list]:
 
 
 def centroid(ring: list) -> tuple[float, float]:
-    a = ring_area(ring) or 1.0
+    # SIGNED area — abs(a) flipped Greenland/Australia/Philippines/Hawaii to mirrors
+    a = signed_area(ring)
+    if abs(a) < 1e-12:
+        cx = sum(p[0] for p in ring) / len(ring)
+        cy = sum(p[1] for p in ring) / len(ring)
+        return cx, cy
     cx = cy = 0.0
     for i in range(len(ring) - 1):
         x1, y1 = ring[i][0], ring[i][1]
@@ -96,7 +106,6 @@ def centroid(ring: list) -> tuple[float, float]:
         cy += (y1 + y2) * cross
     cx /= 6 * a
     cy /= 6 * a
-    # fallback mean if degenerate
     if not math.isfinite(cx):
         cx = sum(p[0] for p in ring) / len(ring)
         cy = sum(p[1] for p in ring) / len(ring)

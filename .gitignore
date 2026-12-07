@@ -32,3 +32,7 @@ public/data/cache/
 # Deep-well shards (merged plate is source of truth)
 public/data/reality/wikipedia-deep-well/
 scripts/__pycache__/
+
+# remake backups
+public/data/reality/*.bak.*
+public/data/reality/globe-land.json.bak.*

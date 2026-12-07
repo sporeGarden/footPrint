@@ -166,6 +166,11 @@ export function morphLandRing(
       Asia: -15,
       Oceania: 22,
       Antarctica: -10,
+      Greenland: 14,
+      Iceland: 4,
+      Australia: 22,
+      Philippines: 10,
+      Hawaii: -6,
     }[meta.continent] ?? 0) *
     a *
     (Math.PI / 180);

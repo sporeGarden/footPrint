@@ -8,12 +8,43 @@
     "pangea": 250,
     "note": "t=0 null epoch (now). Any WHEN slides 0\u2192250 Ma toward Pangaea."
   },
-  "updated": "2026-12-04T15:41:42.155789+00:00",
-  "source": "admin-nations.geojson eaten + simplified",
+  "updated": "2026-12-07T18:45:04.212072+00:00",
+  "source": "ne_50m_admin_0_countries remake \u00b7 signed centroids \u00b7 adaptive verts",
   "counts": {
-    "nations": 177,
-    "rings_now": 254,
-    "verts_now": 7780,
-    "pangea_lobes": 4
-  }
+    "rings_now": 560,
+    "verts_now": 51900,
+    "continents": {
+      "Antarctica": 12,
+      "Europe": 136,
+      "North America": 110,
+      "Asia": 105,
+      "South America": 41,
+      "Australia": 10,
+      "Greenland": 15,
+      "Africa": 58,
+      "Oceania": 45,
+      "Iceland": 1,
+      "Philippines": 23,
+      "Hawaii": 4
+    }
+  },
+  "probe_coverage": {
+    "Detroit": true,
+    "Florida": true,
+    "Mexico City": true,
+    "Unalaska": true,
+    "Anchorage": true,
+    "Yukon": true,
+    "Labrador": true,
+    "Hudson Bay": true,
+    "Baja": true,
+    "Sydney": true,
+    "Manila": true,
+    "Nuuk": true,
+    "Reykjavik": true
+  },
+  "fixes": [
+    "Florida/Alaska/Labrador holes from 100-pt admin-eat",
+    "signed-centroid for CW rings (Greenland/Australia/\u2026)"
+  ]
 }

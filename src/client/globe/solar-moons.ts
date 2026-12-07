@@ -56,8 +56,9 @@ export function moonAngle(id: string, tMs: number): number {
 /** Exaggerated ring radius in stage units from parent pin radius. */
 export function moonRingScale(orbitKm: number, parent: MoonParent): number {
   // compress real km into visible rings; Galileans / Titan get priority spacing
+  // Earth brood (Luna) uses paint-solar `lunaOrbitPx` — keep earth base tight if reused
   const log = Math.log10(Math.max(orbitKm, 1000));
-  const base = parent === 'earth' ? 2.4 : parent === 'mars' ? 1.8 : parent === 'jupiter' ? 2.8 : 2.2;
+  const base = parent === 'earth' ? 2.55 : parent === 'mars' ? 1.8 : parent === 'jupiter' ? 2.8 : 2.2;
   return base + (log - 5) * 0.55;
 }
 

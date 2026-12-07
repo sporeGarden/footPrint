@@ -19,7 +19,7 @@ export const SOLAR_MOONS_CHUNK: readonly SolarMoon[] = [
     walk: { lat: 0.67, lon: 23.47, zoom: 5 },
     designation: 'Earth I',
     alias: 'The Moon',
-    note: 'LUNA — first moon · Apollo walk · Skellig looks here',
+    note: 'LUNA — closest satellite · ⊕→☾ baseline triangulates the system · Apollo walk',
   },
 
   // ── MARS ──
