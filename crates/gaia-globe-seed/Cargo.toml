@@ -1,0 +1,12 @@
+[package]
+name = "gaia-globe-seed"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+description = "Wave 18 redox — HUD globe seed/PRNG/project (JS jelly → Rust primal path)"
+
+[lib]
+name = "gaia_globe_seed"
+path = "src/lib.rs"
+
+[dev-dependencies]

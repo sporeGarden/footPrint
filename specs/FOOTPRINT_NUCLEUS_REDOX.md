@@ -196,10 +196,12 @@ Law: P-side 0/1/null complete · NP intent unobservable · no fourth real axis.
 |------|--------|
 | Inventory | `data/js-redox-inventory.json` — **849** JS files · **42** OVER>1000 · roles sorted |
 | Law | MAX 1000 · targets **TS / Rust / primal** |
-| Wave **18** peel1–2 | `gaia-globe-core` **5096→4561** (−535) — seed · locality · project · **pins** |
-| TS src | `protists/footPrint/src/hud-redox/globe-core/` (`types`·`seed`·`locality`·`project`·`index`) |
-| Emitted | `static/js/redox/globe-core/gaia-globe-{seed,locality,project,boot,pins}.js` |
-| Next chassis peels | render-glass · blink-particles · input-keyboard · touch-metals (each ≤1000) |
+| Wave **18** DONE | `gaia-globe-core` **5096→392** (IN_BAND) — full peel to ≤1000 modules |
+| TS src | `hud-redox/globe-core/` + `paint.ts` |
+| Rust | `crates/gaia-globe-seed` (mulberry32 · project) |
+| Emitted | `redox/globe-core/gaia-globe-*.js` (12 peels, all ≤1000) |
+| Fossil | `wave183_js_redox_globe/` |
+| Next | wave **21** chipmunk → RUST_primal · paint typed TS · petal WASM |
 | Chipmunk | OVER queue → **RUST_primal** (commands/mind/talk/vis) — wave 21 |
 
 ## Next redox waves (queued)
@@ -208,7 +210,7 @@ Law: P-side 0/1/null complete · NP intent unobservable · no fourth real axis.
 |------|------|--------|
 | **16** | PY split→TS/rs | `ingest-wikipedia-deep-well.py` · `refresh-lan1-mountains.py` |
 | **17** | PY IN_BAND | ingest stack top-down (was-is-now → …) as rustscript/TS evidence |
-| **18** | HUD mega | **STARTED** peel1 — continue chassis → ≤1000 TS → petal |
+| **18** | HUD mega | **DONE** chassis 5096→392 · peels ≤1000 · Rust seed crate |
 | **19** | HUD OVER | systems · ouroboros · hud-interact · temporal · cosmic · mendeleev · membrane |
 | **20** | Gaia root | emit/point `gaia-pt-host` · `desk-globe` · `gaia-orrery`; crush root core |
 | **21** | chipmunk* | GaiaGate chipmunk-commands/mind/talk/vis → **Rust primal** |

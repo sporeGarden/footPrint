@@ -36,3 +36,7 @@ scripts/__pycache__/
 # remake backups
 public/data/reality/*.bak.*
 public/data/reality/globe-land.json.bak.*
+
+# Rust peel crates
+crates/*/target/
+
