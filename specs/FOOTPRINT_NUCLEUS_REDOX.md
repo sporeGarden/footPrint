@@ -190,14 +190,26 @@ Law: P-side 0/1/null complete · NP intent unobservable · no fourth real axis.
 | SPLIT | `solar-moons.ts` 1820 → types(32) · inner(613) · saturn(604) · ice(531) · barrel(68) |
 | Health | cycle **15** |
 
+## Cycle 16 — JS scan/sort + wave 18 peel1 (2026-12-07)
+
+| Peel | Result |
+|------|--------|
+| Inventory | `data/js-redox-inventory.json` — **849** JS files · **42** OVER>1000 · roles sorted |
+| Law | MAX 1000 · targets **TS / Rust / primal** |
+| Wave **18** peel1 | `gaia-globe-core` **5096→4916** (−180) — seed · locality · project → TS |
+| TS src | `protists/footPrint/src/hud-redox/globe-core/` (`types`·`seed`·`locality`·`project`·`index`) |
+| Emitted | `static/js/redox/globe-core/gaia-globe-{seed,locality,project,boot}.js` |
+| Next chassis peels | pins · render-glass · blink-particles · input-keyboard · touch-metals (each ≤1000) |
+| Chipmunk | OVER queue → **RUST_primal** (commands/mind/talk/vis) — wave 21 |
+
 ## Next redox waves (queued)
 
 | Wave | Kind | Target |
 |------|------|--------|
 | **16** | PY split→TS/rs | `ingest-wikipedia-deep-well.py` · `refresh-lan1-mountains.py` |
 | **17** | PY IN_BAND | ingest stack top-down (was-is-now → …) as rustscript/TS evidence |
-| **18** | HUD mega | peel `gaia-globe-core.js` (5050) into ≤1000 TS chunks → petal |
+| **18** | HUD mega | **STARTED** peel1 — continue chassis → ≤1000 TS → petal |
 | **19** | HUD OVER | systems · ouroboros · hud-interact · temporal · cosmic · mendeleev · membrane |
 | **20** | Gaia root | emit/point `gaia-pt-host` · `desk-globe` · `gaia-orrery`; crush root core |
-| **21** | chipmunk* | GaiaGate chipmunk-commands/mind/talk/vis (all OVER) |
+| **21** | chipmunk* | GaiaGate chipmunk-commands/mind/talk/vis → **Rust primal** |
 | — | wait | pluto absorb when `.100` wakes · re-point old-eon nav → SPA |
