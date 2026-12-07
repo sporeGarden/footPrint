@@ -29,7 +29,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
-    "check": "tsc --noEmit && eslint src/"
+    "check": "tsc --noEmit && eslint src/",
+    "build:hud-redox": "node scripts/build-hud-redox.mjs"
   },
   "keywords": [
     "home-improvement",

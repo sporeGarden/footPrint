@@ -40,3 +40,6 @@ public/data/reality/globe-land.json.bak.*
 # Rust peel crates
 crates/*/target/
 
+
+dist/hud-redox/
+

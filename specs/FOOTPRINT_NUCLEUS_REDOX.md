@@ -204,6 +204,16 @@ Law: P-side 0/1/null complete · NP intent unobservable · no fourth real axis.
 | Next | wave **21** chipmunk → RUST_primal · paint typed TS · petal WASM |
 | Chipmunk | OVER queue → **RUST_primal** (commands/mind/talk/vis) — wave 21 |
 
+
+## Cycle 17 — NO MORE JS JELLY (2026-12-07)
+
+| Peel | Result |
+|------|--------|
+| Law | Hand JS peels **forbidden** — TS/Rust source only; browser JS = **emit** |
+| Globe | `build:hud-redox` → `gaia-globe-redox.js`; fossils `wave184_no_js_jelly` |
+| Chipmunk | `squirrel-chipmunk-lexicon` **533** tokens; commands/mind/talk/vis fossil stubs |
+| Rust | `gaia-globe-seed` + `squirrel-chipmunk-lexicon` |
+
 ## Next redox waves (queued)
 
 | Wave | Kind | Target |
@@ -213,5 +223,5 @@ Law: P-side 0/1/null complete · NP intent unobservable · no fourth real axis.
 | **18** | HUD mega | **DONE** chassis 5096→392 · peels ≤1000 · Rust seed crate |
 | **19** | HUD OVER | systems · ouroboros · hud-interact · temporal · cosmic · mendeleev · membrane |
 | **20** | Gaia root | emit/point `gaia-pt-host` · `desk-globe` · `gaia-orrery`; crush root core |
-| **21** | chipmunk* | GaiaGate chipmunk-commands/mind/talk/vis → **Rust primal** |
+| **21** | chipmunk* | **STARTED** lexicon Rust 533 · JS OVER fossilized stubs |
 | — | wait | pluto absorb when `.100` wakes · re-point old-eon nav → SPA |
