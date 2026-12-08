@@ -3,12 +3,11 @@
   "name": "akida-footprint",
   "properties": {
     "kind": "akida-footprint",
-    "ts": "2026-12-08T15:08:37Z",
-    "principle": "UTILIZE \u00b7 live membrane RTTs scored on eastGate Akida \u00b7 FootPrint absorbs",
-    "law": "Akida stays eastGate \u00b7 FootPrint pulls pulse/geojson",
+    "ts": "2026-12-08T15:13:07Z",
+    "principle": "EVOLVE \u00b7 probe\u2192score\u2192history\u2192geojson \u00b7 FootPrint absorbs",
     "live_class": "hyper-local",
-    "hw_hz": 7955.020009908177,
-    "count": 13
+    "hw_hz": 7929.374252935244,
+    "count": 14
   },
   "features": [
     {
@@ -22,14 +21,14 @@
       },
       "properties": {
         "kind": "akida-npu",
-        "name": "eastGate AKD1000 \u00b7 UTILIZE",
+        "name": "eastGate AKD1000 \u00b7 EVOLVE",
         "role": "APEX NPU",
         "device": "/dev/akida0",
         "chip": "Akd1000",
-        "throughput_hz": 7955.020009908177,
-        "p50_us": 123,
+        "throughput_hz": 7929.374252935244,
+        "p50_us": 122,
         "live_class": "hyper-local",
-        "live_conf": 0.9806,
+        "live_conf": 0.9796,
         "mode": "utilize-live",
         "colorLock": "#e74c3c"
       }
@@ -49,19 +48,8 @@
         "label": "live-membrane",
         "sw_class": 0,
         "sw_class_name": "hyper-local",
-        "sw_score": 0.9806,
-        "esn_score": 0.11778067,
-        "sw_us": 11,
-        "features": [
-          0.97,
-          0.74,
-          0.86,
-          1.0,
-          1.0,
-          1.0,
-          0.0019400001,
-          0.0
-        ],
+        "sw_score": 0.9796,
+        "esn_score": 0.123334244,
         "colorLock": "#e74c3c"
       }
     },
@@ -80,19 +68,8 @@
         "label": "live:self",
         "sw_class": 0,
         "sw_class_name": "hyper-local",
-        "sw_score": 0.9806,
-        "esn_score": 0.20109752,
-        "sw_us": 4,
-        "features": [
-          0.97,
-          1.067,
-          1.164,
-          1.0,
-          1.0,
-          1.0,
-          0.0019400001,
-          0.0
-        ],
+        "sw_score": 0.9796,
+        "esn_score": 0.21082583,
         "colorLock": "#e74c3c"
       }
     },
@@ -111,19 +88,8 @@
         "label": "live:state",
         "sw_class": 0,
         "sw_class_name": "hyper-local",
-        "sw_score": 0.9852,
-        "esn_score": 0.23202762,
-        "sw_us": 4,
-        "features": [
-          0.74,
-          0.814,
-          0.8880001,
-          1.0,
-          1.0,
-          1.0,
-          0.00148,
-          1.0
-        ],
+        "sw_score": 0.982,
+        "esn_score": 0.25763598,
         "colorLock": "#e74c3c"
       }
     },
@@ -142,19 +108,8 @@
         "label": "live:manifest",
         "sw_class": 0,
         "sw_class_name": "hyper-local",
-        "sw_score": 0.9828,
-        "esn_score": 0.26719448,
-        "sw_us": 5,
-        "features": [
-          0.86,
-          0.94600004,
-          1.0320001,
-          1.0,
-          1.0,
-          1.0,
-          0.0017200001,
-          2.0
-        ],
+        "sw_score": 0.9888,
+        "esn_score": 0.24982697,
         "colorLock": "#e74c3c"
       }
     },
@@ -173,19 +128,8 @@
         "label": "live:footprint",
         "sw_class": 0,
         "sw_class_name": "hyper-local",
-        "sw_score": 0.985,
-        "esn_score": 0.2788754,
-        "sw_us": 3,
-        "features": [
-          0.75,
-          0.82500005,
-          0.90000004,
-          1.0,
-          1.0,
-          1.0,
-          0.0015,
-          2.0
-        ],
+        "sw_score": 0.9918,
+        "esn_score": 0.22661236,
         "colorLock": "#e74c3c"
       }
     },
@@ -200,23 +144,12 @@
       },
       "properties": {
         "kind": "akida-probe-class",
-        "name": "Akida \u00b7 live:hud",
-        "label": "live:hud",
+        "name": "Akida \u00b7 live:pulse",
+        "label": "live:pulse",
         "sw_class": 0,
         "sw_class_name": "hyper-local",
-        "sw_score": 0.9832,
-        "esn_score": 0.29817155,
-        "sw_us": 3,
-        "features": [
-          0.84,
-          0.92399997,
-          1.008,
-          1.0,
-          1.0,
-          1.0,
-          0.00168,
-          1.0
-        ],
+        "sw_score": 0.9878,
+        "esn_score": 0.23449072,
         "colorLock": "#e74c3c"
       }
     },
@@ -235,19 +168,8 @@
         "label": "live:forgejo",
         "sw_class": 0,
         "sw_class_name": "hyper-local",
-        "sw_score": 0.9882,
-        "esn_score": 0.28169474,
-        "sw_us": 3,
-        "features": [
-          0.59,
-          0.649,
-          0.708,
-          1.0,
-          1.0,
-          1.0,
-          0.0011799999,
-          2.0
-        ],
+        "sw_score": 0.9886,
+        "esn_score": 0.23474407,
         "colorLock": "#e74c3c"
       }
     },
@@ -266,19 +188,8 @@
         "label": "live:ollama",
         "sw_class": 0,
         "sw_class_name": "hyper-local",
-        "sw_score": 0.9382,
-        "esn_score": 0.55078727,
-        "sw_us": 4,
-        "features": [
-          3.09,
-          3.399,
-          3.708,
-          1.0,
-          1.0,
-          1.0,
-          0.00618,
-          0.0
-        ],
+        "sw_score": 0.93299997,
+        "esn_score": 0.5443853,
         "colorLock": "#e74c3c"
       }
     },
@@ -293,24 +204,13 @@
       },
       "properties": {
         "kind": "akida-probe-class",
-        "name": "Akida \u00b7 synth:hyper-local",
-        "label": "synth:hyper-local",
-        "sw_class": 1,
-        "sw_class_name": "sub-local",
-        "sw_score": 1,
-        "esn_score": 0.6251249,
-        "sw_us": 4,
-        "features": [
-          2.0,
-          5.0,
-          8.0,
-          1.0,
-          1.0,
-          1.0,
-          0.05,
-          0.0
-        ],
-        "colorLock": "#f39c12"
+        "name": "Akida \u00b7 live:spore",
+        "label": "live:spore",
+        "sw_class": 0,
+        "sw_class_name": "hyper-local",
+        "sw_score": 0.954,
+        "esn_score": 0.65023005,
+        "colorLock": "#e74c3c"
       }
     },
     {
@@ -324,24 +224,13 @@
       },
       "properties": {
         "kind": "akida-probe-class",
-        "name": "Akida \u00b7 synth:sub-local",
-        "label": "synth:sub-local",
-        "sw_class": 2,
-        "sw_class_name": "local",
-        "sw_score": 0.8333334,
-        "esn_score": 1.4141674,
-        "sw_us": 4,
-        "features": [
-          40.0,
-          55.0,
-          70.0,
-          1.0,
-          1.0,
-          1.0,
-          0.25,
-          1.0
-        ],
-        "colorLock": "#3498db"
+        "name": "Akida \u00b7 synth:hyper-local",
+        "label": "synth:hyper-local",
+        "sw_class": 1,
+        "sw_class_name": "sub-local",
+        "sw_score": 1,
+        "esn_score": 0.6947628,
+        "colorLock": "#f39c12"
       }
     },
     {
@@ -355,24 +244,13 @@
       },
       "properties": {
         "kind": "akida-probe-class",
-        "name": "Akida \u00b7 synth:local",
-        "label": "synth:local",
-        "sw_class": 3,
-        "sw_class_name": "remote/null",
-        "sw_score": 0.55,
-        "esn_score": 1.9175873,
-        "sw_us": 4,
-        "features": [
-          120.0,
-          180.0,
-          220.0,
-          1.0,
-          1.0,
-          0.0,
-          0.55,
-          2.0
-        ],
-        "colorLock": "#9b59b6"
+        "name": "Akida \u00b7 synth:sub-local",
+        "label": "synth:sub-local",
+        "sw_class": 2,
+        "sw_class_name": "local",
+        "sw_score": 0.8333334,
+        "esn_score": 1.4629346,
+        "colorLock": "#3498db"
       }
     },
     {
@@ -386,23 +264,32 @@
       },
       "properties": {
         "kind": "akida-probe-class",
+        "name": "Akida \u00b7 synth:local",
+        "label": "synth:local",
+        "sw_class": 3,
+        "sw_class_name": "remote/null",
+        "sw_score": 0.55,
+        "esn_score": 1.951722,
+        "colorLock": "#9b59b6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54364720000001,
+          42.68910425
+        ]
+      },
+      "properties": {
+        "kind": "akida-probe-class",
         "name": "Akida \u00b7 synth:remote/null",
         "label": "synth:remote/null",
         "sw_class": 3,
         "sw_class_name": "remote/null",
         "sw_score": 1,
-        "esn_score": 2.2719293,
-        "sw_us": 4,
-        "features": [
-          400.0,
-          500.0,
-          800.0,
-          0.0,
-          0.0,
-          0.0,
-          0.95,
-          3.0
-        ],
+        "esn_score": 2.2958236,
         "colorLock": "#9b59b6"
       }
     }

@@ -503,6 +503,43 @@ export function attach(global: any) {
       ctx.restore();
     }
 
+    // ═══ AKIDA READOUT — NPU locality score absorbed from eastGate ═══
+    // UTILIZE: window.GAIA_AKIDA_SCORE (probes.ts absorb). Neon on left under beacon.
+    if (window.GAIA_AKIDA_SCORE && window.GAIA_AKIDA_SCORE.present) {
+      var ak = window.GAIA_AKIDA_SCORE;
+      var akX = 14;
+      var akY = H - 78;
+      var akPulse = 0.55 + Math.sin(breathT * 0.45) * 0.2;
+      var akColors = {
+        'hyper-local': '231,76,60',
+        'sub-local': '243,156,18',
+        'local': '52,152,219',
+        'remote/null': '155,89,182'
+      };
+      var akRgb = akColors[ak.className] || '201,168,76';
+      ctx.save();
+      ctx.textAlign = 'left';
+      ctx.font = '11px "JetBrains Mono", monospace';
+      ctx.fillStyle = 'rgba(' + akRgb + ',' + Math.min(1, akPulse + 0.25).toFixed(3) + ')';
+      ctx.fillText('AKIDA', akX, akY);
+      ctx.beginPath();
+      ctx.arc(akX + 52, akY - 4, 3.5, 0, TAU);
+      ctx.fillStyle = 'rgba(' + akRgb + ',' + Math.min(1, akPulse * 1.4).toFixed(3) + ')';
+      ctx.fill();
+      ctx.font = '10px "JetBrains Mono", monospace';
+      ctx.fillStyle = '#c9d1d9';
+      ctx.fillText(String(ak.className || '?'), akX, akY + 14);
+      if (ak.conf != null) {
+        ctx.fillStyle = 'rgba(110,118,129,0.9)';
+        ctx.fillText('conf ' + Number(ak.conf).toFixed(2), akX + 88, akY + 14);
+      }
+      if (ak.hz != null) {
+        ctx.fillStyle = 'rgba(' + akRgb + ',0.75)';
+        ctx.fillText(Math.round(Number(ak.hz)) + ' Hz · p50 ' + (ak.p50us || '?') + 'µs', akX, akY + 28);
+      }
+      ctx.restore();
+    }
+
     // Binocular label
     ctx.font = '10px "JetBrains Mono", monospace';
     ctx.textAlign = 'center';

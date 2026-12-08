@@ -22,26 +22,28 @@ Feature layout (membrane):
 
 Classes: `hyper-local` · `sub-local` · `local` · `remote/null` (ZK edge).
 
-## How to run (EXECUTE · UTILIZE)
+## How to run (EVOLVE · DIRECT — no new cron)
 
 ```bash
-# 1) sample live membrane RTTs → /tmp/akida-play/live-probes.json
-# 2) score + HW burst → pulse plates
-cd springs/rustChip
-./target/release/examples/play_footprint_probe
-./target/release/examples/play_burst /tmp/akida-play/footprint_classifier.fbz 2000
+# One-shot organism evolve: probe → score → history → geojson → absorb
+springs/rustChip/scripts/akida-footprint-evolve.sh
+
+# Or via toadStool
+toadstool npu evolve
 ```
 
-`probes.ts` **absorbs** `/data/akida-footprint-pulse.json` every 20s into `window.GAIA_AKIDA_SCORE` and tints locality when remote.
+`probes.ts` absorbs pulse → `window.GAIA_AKIDA_SCORE`.  
+`paint-reach.ts` paints **AKIDA** readout on the globe (class · Hz · p50).
 
-Live proof (2026-12-08): membrane RTTs ~0.6–3 ms → class **hyper-local** · HW **~8 kHz** · p50 **~123 µs**.
+History: `/tmp/akida-play/history/membrane-scores.jsonl` + `akida-membrane-ema.json`.
+
+Live proof: RTTs ~0.4–3 ms → **hyper-local** · HW **~8 kHz** · p50 **~122 µs**.
 
 ## Next hooks
 
-1. Cron-free eastGate loop: probe → score → rewrite pulse (Gaia does it directly)
-2. `paint-reach` tint from `GAIA_AKIDA_SCORE`
-3. toadStool JSON-RPC `npu.score`
-4. Train ESN readout on probe history (on-chip mutate)
+1. toadStool JSON-RPC `npu.score` for nestGate peel
+2. Train ESN readout on membrane-scores.jsonl (on-chip mutate)
+3. paint-glass ZK anchors tint from dominant EMA class
 
 ## Plates
 
