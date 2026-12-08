@@ -1,26 +1,43 @@
 {
   "organ": "footprint-akida",
   "role": "membrane-probe-classifier",
-  "stamped_at_unix": "1796742052",
-  "law": "FootPrint probes → Akida score → globe locality/ZK anchors; NPU stays eastGate, FootPrint absorbs",
+  "mode": "utilize-live",
+  "stamped_at_unix": "1796742508",
+  "law": "LIVE probes → Akida score → FootPrint absorb; NPU eastGate only",
   "sw_esn": { "reservoir": 64, "inputs": 8, "classes": 4 },
+  "live": {
+    "present": true,
+    "sw_class": 0,
+    "sw_class_name": "hyper-local",
+    "sw_score": 0.9806,
+    "sw_us": 11,
+    "features": [0.97, 0.74, 0.86, 1.0, 1.0, 1.0, 0.0019400001, 0.0],
+    "hw_out_head": "[8599.984, -2.5644263e29, -2.562923e29, 1.1105618e-16, -2.0684183e-9, -3.7261235e19, 3.9102007e-34, 356616.06]"
+  },
   "rows": [
-  {"label":"hyper-local","sw_class":2,"sw_score":0.037408832,"sw_us":7,"features":[2.0, 5.0, 8.0, 1.0, 1.0, 1.0, 0.05, 0.0]},
-  {"label":"sub-local","sw_class":2,"sw_score":0.089450836,"sw_us":4,"features":[40.0, 55.0, 70.0, 1.0, 1.0, 1.0, 0.25, 1.0]},
-  {"label":"local","sw_class":2,"sw_score":0.13626292,"sw_us":5,"features":[120.0, 180.0, 220.0, 1.0, 1.0, 0.0, 0.55, 2.0]},
-  {"label":"remote/null","sw_class":2,"sw_score":0.17334959,"sw_us":4,"features":[400.0, 500.0, 800.0, 0.0, 0.0, 0.0, 0.95, 3.0]}
+  {"label":"live-membrane","sw_class":0,"sw_class_name":"hyper-local","sw_score":0.9806,"esn_score":0.11778067,"sw_us":11,"features":[0.97, 0.74, 0.86, 1.0, 1.0, 1.0, 0.0019400001, 0.0]},
+  {"label":"live:self","sw_class":0,"sw_class_name":"hyper-local","sw_score":0.9806,"esn_score":0.20109752,"sw_us":4,"features":[0.97, 1.067, 1.164, 1.0, 1.0, 1.0, 0.0019400001, 0.0]},
+  {"label":"live:state","sw_class":0,"sw_class_name":"hyper-local","sw_score":0.9852,"esn_score":0.23202762,"sw_us":4,"features":[0.74, 0.814, 0.8880001, 1.0, 1.0, 1.0, 0.00148, 1.0]},
+  {"label":"live:manifest","sw_class":0,"sw_class_name":"hyper-local","sw_score":0.9828,"esn_score":0.26719448,"sw_us":5,"features":[0.86, 0.94600004, 1.0320001, 1.0, 1.0, 1.0, 0.0017200001, 2.0]},
+  {"label":"live:footprint","sw_class":0,"sw_class_name":"hyper-local","sw_score":0.985,"esn_score":0.2788754,"sw_us":3,"features":[0.75, 0.82500005, 0.90000004, 1.0, 1.0, 1.0, 0.0015, 2.0]},
+  {"label":"live:hud","sw_class":0,"sw_class_name":"hyper-local","sw_score":0.9832,"esn_score":0.29817155,"sw_us":3,"features":[0.84, 0.92399997, 1.008, 1.0, 1.0, 1.0, 0.00168, 1.0]},
+  {"label":"live:forgejo","sw_class":0,"sw_class_name":"hyper-local","sw_score":0.9882,"esn_score":0.28169474,"sw_us":3,"features":[0.59, 0.649, 0.708, 1.0, 1.0, 1.0, 0.0011799999, 2.0]},
+  {"label":"live:ollama","sw_class":0,"sw_class_name":"hyper-local","sw_score":0.9382,"esn_score":0.55078727,"sw_us":4,"features":[3.09, 3.399, 3.708, 1.0, 1.0, 1.0, 0.00618, 0.0]},
+  {"label":"synth:hyper-local","sw_class":1,"sw_class_name":"sub-local","sw_score":1,"esn_score":0.6251249,"sw_us":4,"features":[2.0, 5.0, 8.0, 1.0, 1.0, 1.0, 0.05, 0.0]},
+  {"label":"synth:sub-local","sw_class":2,"sw_class_name":"local","sw_score":0.8333334,"esn_score":1.4141674,"sw_us":4,"features":[40.0, 55.0, 70.0, 1.0, 1.0, 1.0, 0.25, 1.0]},
+  {"label":"synth:local","sw_class":3,"sw_class_name":"remote/null","sw_score":0.55,"esn_score":1.9175873,"sw_us":4,"features":[120.0, 180.0, 220.0, 1.0, 1.0, 0.0, 0.55, 2.0]},
+  {"label":"synth:remote/null","sw_class":3,"sw_class_name":"remote/null","sw_score":1,"esn_score":2.2719293,"sw_us":4,"features":[400.0, 500.0, 800.0, 0.0, 0.0, 0.0, 0.95, 3.0]}
 ],
   "hw": {
     "model": "/tmp/akida-play/footprint_classifier.fbz",
-    "throughput_hz": 7562.086526377106,
-    "p50_us": 124,
+    "throughput_hz": 7955.020009908177,
+    "p50_us": 123,
     "device": "/dev/akida0",
     "chip": "Akd1000"
   },
   "footprint_hooks": [
-    "probes.ts membrane RTT vectors → feature[8]",
-    "paint-glass / paint-reach absorb scored anchors",
-    "public/data/akida-footprint-pulse.json plate",
-    "optional toadStool AkidaNpuDispatch /api later"
+    "probes.ts fetches /data/akida-footprint-pulse.json",
+    "GAIA_AKIDA_SCORE drives locality/ZK tint",
+    "reality/akida-footprint.geojson pins"
   ]
 }

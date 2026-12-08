@@ -95,6 +95,71 @@ export function attach(global: any) {
   window.GAIA_MEMBRANE_PROBES = membraneProbes;
 
   // ═══════════════════════════════════════════════════════════
+  // AKIDA ABSORB — eastGate NPU scores; FootPrint utilizes.
+  // Pulse plate rewritten by play_footprint_probe / live RTT loop.
+  // ═══════════════════════════════════════════════════════════
+  var akidaScore = {
+    present: false,
+    className: null,
+    classId: null,
+    conf: null,
+    hz: null,
+    p50us: null,
+    ts: null
+  };
+  function absorbAkidaPulse() {
+    var urls = [
+      '/data/akida-footprint-pulse.json',
+      '/footprint/data/akida-footprint-pulse.json'
+    ];
+    var i = 0;
+    function tryNext() {
+      if (i >= urls.length) return;
+      var url = urls[i++];
+      fetch(url, { cache: 'no-store' })
+        .then(function(r) { return r.ok ? r.json() : Promise.reject(); })
+        .then(function(j) {
+          var live = j && j.live ? j.live : null;
+          var hw = j && j.hw ? j.hw : {};
+          if (live && live.present) {
+            akidaScore.present = true;
+            akidaScore.className = live.sw_class_name || null;
+            akidaScore.classId = live.sw_class;
+            akidaScore.conf = live.sw_score;
+            akidaScore.hz = hw.throughput_hz || null;
+            akidaScore.p50us = hw.p50_us || null;
+            akidaScore.ts = j.stamped_at_unix || null;
+            window.GAIA_AKIDA_SCORE = akidaScore;
+            // Utilize: tint locality tier from NPU class when remote viewer
+            if (!IS_LOCAL && akidaScore.className) {
+              var map = {
+                'hyper-local': 0.05,
+                'sub-local': 0.25,
+                'local': 0.45,
+                'remote/null': 0.85
+              };
+              if (map[akidaScore.className] != null) {
+                LOCALITY_DEPTH = LOCALITY_DEPTH * 0.5 + map[akidaScore.className] * 0.5;
+                LOCALITY_TIER = akidaScore.className === 'remote/null' ? 'remote' : akidaScore.className;
+                locality.depth = LOCALITY_DEPTH;
+                locality.tier = LOCALITY_TIER;
+                syncDepth();
+              }
+            }
+            if (typeof console !== 'undefined' && console.debug) {
+              console.debug('[akida] absorb', akidaScore.className, 'hz=', akidaScore.hz);
+            }
+          }
+        })
+        .catch(tryNext);
+    }
+    tryNext();
+  }
+  absorbAkidaPulse();
+  setInterval(absorbAkidaPulse, 20000);
+  window.GAIA_AKIDA_SCORE = akidaScore;
+
+  // ═══════════════════════════════════════════════════════════
   // ZK ANCHOR SYSTEM — null values form new scatter points
   // Every null boundary discovered = new ZK pin = new anchor.
   // Probes go OUT, bounce off null, scatter back with edge data.

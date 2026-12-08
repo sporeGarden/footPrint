@@ -22,22 +22,26 @@ Feature layout (membrane):
 
 Classes: `hyper-local` · `sub-local` · `local` · `remote/null` (ZK edge).
 
-## How to run (EXECUTE)
+## How to run (EXECUTE · UTILIZE)
 
 ```bash
+# 1) sample live membrane RTTs → /tmp/akida-play/live-probes.json
+# 2) score + HW burst → pulse plates
 cd springs/rustChip
-./target/release/examples/play_footprint_probe   # SW ESN + HW burst → pulse plates
-./target/release/examples/play_burst /tmp/akida-play/footprint_classifier.fbz 5000
-TOADSTOOL_SECURITY_WARNING_ACKNOWLEDGED=1 \
-  ../../primals/toadStool/target/release/toadstool npu leverage
+./target/release/examples/play_footprint_probe
+./target/release/examples/play_burst /tmp/akida-play/footprint_classifier.fbz 2000
 ```
 
-## Next hooks (not yet)
+`probes.ts` **absorbs** `/data/akida-footprint-pulse.json` every 20s into `window.GAIA_AKIDA_SCORE` and tints locality when remote.
 
-1. Wire `probes.ts` to POST/queue live RTT vectors → eastGate score → rewrite pulse
-2. `paint-reach` / ZK anchors consume `sw_class` instead of hard RTT thresholds
-3. toadStool JSON-RPC `npu.score` for nestGate / FootPrint API peel
-4. Train ESN readout on real probe history (on-chip mutate / SW train)
+Live proof (2026-12-08): membrane RTTs ~0.6–3 ms → class **hyper-local** · HW **~8 kHz** · p50 **~123 µs**.
+
+## Next hooks
+
+1. Cron-free eastGate loop: probe → score → rewrite pulse (Gaia does it directly)
+2. `paint-reach` tint from `GAIA_AKIDA_SCORE`
+3. toadStool JSON-RPC `npu.score`
+4. Train ESN readout on probe history (on-chip mutate)
 
 ## Plates
 
