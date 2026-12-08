@@ -1,0 +1,152 @@
+{
+  "type": "FeatureCollection",
+  "name": "akida-footprint",
+  "properties": {
+    "kind": "akida-footprint",
+    "ts": "2026-12-08T15:01:05Z",
+    "principle": "MY POINT = REALITY \u00b7 NPU scores membrane probes \u00b7 FootPrint absorbs",
+    "law": "Akida stays on eastGate \u00b7 FootPrint pulls pulse/geojson \u00b7 no OSINT seep",
+    "pulse": "/data/akida-footprint-pulse.json",
+    "hw_hz": 7562.086526377106,
+    "count": 5
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5432722,
+          42.68860425
+        ]
+      },
+      "properties": {
+        "kind": "akida-npu",
+        "name": "eastGate AKD1000",
+        "role": "APEX NPU",
+        "device": "/dev/akida0",
+        "chip": "Akd1000",
+        "throughput_hz": 7562.086526377106,
+        "p50_us": 124,
+        "colorLock": "red",
+        "law": "FootPrint probes \u2192 Akida score \u2192 globe locality/ZK anchors; NPU stays eastGate, FootPrint absorbs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5431222,
+          42.68870425
+        ]
+      },
+      "properties": {
+        "kind": "akida-probe-class",
+        "name": "Akida \u00b7 hyper-local",
+        "label": "hyper-local",
+        "sw_class": 2,
+        "sw_score": 0.037408832,
+        "sw_us": 7,
+        "features": [
+          2.0,
+          5.0,
+          8.0,
+          1.0,
+          1.0,
+          1.0,
+          0.05,
+          0.0
+        ],
+        "colorLock": "#e74c3c"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5429222,
+          42.68840425
+        ]
+      },
+      "properties": {
+        "kind": "akida-probe-class",
+        "name": "Akida \u00b7 sub-local",
+        "label": "sub-local",
+        "sw_class": 2,
+        "sw_score": 0.089450836,
+        "sw_us": 4,
+        "features": [
+          40.0,
+          55.0,
+          70.0,
+          1.0,
+          1.0,
+          1.0,
+          0.25,
+          1.0
+        ],
+        "colorLock": "#f39c12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.54382220000001,
+          42.689004249999996
+        ]
+      },
+      "properties": {
+        "kind": "akida-probe-class",
+        "name": "Akida \u00b7 local",
+        "label": "local",
+        "sw_class": 2,
+        "sw_score": 0.13626292,
+        "sw_us": 5,
+        "features": [
+          120.0,
+          180.0,
+          220.0,
+          1.0,
+          1.0,
+          0.0,
+          0.55,
+          2.0
+        ],
+        "colorLock": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5420722,
+          42.687704249999996
+        ]
+      },
+      "properties": {
+        "kind": "akida-probe-class",
+        "name": "Akida \u00b7 remote/null",
+        "label": "remote/null",
+        "sw_class": 2,
+        "sw_score": 0.17334959,
+        "sw_us": 4,
+        "features": [
+          400.0,
+          500.0,
+          800.0,
+          0.0,
+          0.0,
+          0.0,
+          0.95,
+          3.0
+        ],
+        "colorLock": "#9b59b6"
+      }
+    }
+  ]
+}

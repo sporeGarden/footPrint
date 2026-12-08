@@ -1,0 +1,26 @@
+{
+  "organ": "footprint-akida",
+  "role": "membrane-probe-classifier",
+  "stamped_at_unix": "1796742052",
+  "law": "FootPrint probes → Akida score → globe locality/ZK anchors; NPU stays eastGate, FootPrint absorbs",
+  "sw_esn": { "reservoir": 64, "inputs": 8, "classes": 4 },
+  "rows": [
+  {"label":"hyper-local","sw_class":2,"sw_score":0.037408832,"sw_us":7,"features":[2.0, 5.0, 8.0, 1.0, 1.0, 1.0, 0.05, 0.0]},
+  {"label":"sub-local","sw_class":2,"sw_score":0.089450836,"sw_us":4,"features":[40.0, 55.0, 70.0, 1.0, 1.0, 1.0, 0.25, 1.0]},
+  {"label":"local","sw_class":2,"sw_score":0.13626292,"sw_us":5,"features":[120.0, 180.0, 220.0, 1.0, 1.0, 0.0, 0.55, 2.0]},
+  {"label":"remote/null","sw_class":2,"sw_score":0.17334959,"sw_us":4,"features":[400.0, 500.0, 800.0, 0.0, 0.0, 0.0, 0.95, 3.0]}
+],
+  "hw": {
+    "model": "/tmp/akida-play/footprint_classifier.fbz",
+    "throughput_hz": 7562.086526377106,
+    "p50_us": 124,
+    "device": "/dev/akida0",
+    "chip": "Akd1000"
+  },
+  "footprint_hooks": [
+    "probes.ts membrane RTT vectors → feature[8]",
+    "paint-glass / paint-reach absorb scored anchors",
+    "public/data/akida-footprint-pulse.json plate",
+    "optional toadStool AkidaNpuDispatch /api later"
+  ]
+}

@@ -66,4 +66,5 @@ export const PRIVATE_SOURCE_IDS: readonly string[] = [
   'lan1-inner-full',
   'lan1-mountains',
   'gate-body',
+  'akida-footprint',
 ];
