@@ -1,0 +1,37 @@
+{
+  "ts": "2026-12-09T17:56:04.765705+00:00",
+  "law": "KENSHI is a moon of Jupiter \u00b7 Ganymede \u00b7 tidally locked. FULL map = day face. Dark side = ocean pointing at Jupiter. Sky moons = Callisto + other Jovians. Life (squads/factions/beasts) spaced on day face.",
+  "moon": "Ganymede",
+  "designation": "Jupiter III",
+  "alias": "Kenshi.Reborn",
+  "tidal_lock": true,
+  "jupiter_face": "dark-ocean",
+  "kenshi_sky": "Callisto \u00b7 Io \u00b7 Europa \u00b7 siblings",
+  "seat": {
+    "lon": 180.0,
+    "lat": 30.0
+  },
+  "jupiter_dark": {
+    "lon": 158.0,
+    "lat": 30.0
+  },
+  "globe": {
+    "west": 161.0,
+    "east": 189.0,
+    "south": 20.0,
+    "north": 40.0
+  },
+  "day_face": {
+    "west": 171.0,
+    "east": 179.5,
+    "south": 25.5,
+    "north": 34.5
+  },
+  "plate_choice": "Ganymede",
+  "untaken": "Callisto",
+  "ssot": "data/reality/solar-moons.geojson",
+  "jovian": "data/reality/jovian-system.geojson",
+  "sky_map": "data/reality/jovian-kenshi-sky.json",
+  "life": "data/reality/kenshi-life.geojson",
+  "world": "N:\\Gaia\\data\\reality\\kenshi-world.geojson"
+}

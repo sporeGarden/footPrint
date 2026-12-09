@@ -1,0 +1,47 @@
+{
+  "ts": "2026-12-09",
+  "source": [
+    "Ganymede radius / triaxial: Wikipedia / JPL",
+    "biomemap.png land/water pixel audit after ocean-blue remap",
+    "lore: ancient ocean floor revealed · inverted tide toward Jupiter"
+  ],
+  "ganymede": {
+    "mean_radius_km": 2631.2,
+    "triaxial_diameters_km": [5271.48, 5264.76, 5258.56],
+    "surface_sphere_km2": 86999665.9,
+    "surface_triaxial_km2": 87083432.7
+  },
+  "egg_tidal": {
+    "shape": "egg-oval · tip toward Jupiter",
+    "inverted_tide": true,
+    "law": [
+      "Ocean mass is pulled TOWARD Jupiter — the tip of the egg — inverting the usual surface-tide picture.",
+      "The Jupiter-facing tip is deep water over the Old Empire (Atlantis under the dark ocean).",
+      "Kenshi landmass is revealed ancient seafloor: water drained toward the dark tip, exposing what was once undersea.",
+      "Surviving dry world ≈ ~20% of the globe; the rest stays waterlogged.",
+      "Day/night still from the Sun via Ganymede's orbit around Jupiter; the world does not spin for seasons of light."
+    ],
+    "jupiter_tip": "deep ocean · Old Empire Atlantis submerged",
+    "kenshi_body": "revealed seafloor · Flatland Mercator seat",
+    "far_side": "waterlogged shallows / drowned shelf"
+  },
+  "kenshi_seat": {
+    "frac_of_globe": 0.2,
+    "seat_km2": 17399933.2,
+    "biomemap_land_frac_inside_seat": 0.7338,
+    "biomemap_water_frac_inside_seat": 0.2662,
+    "dry_land_km2": 12768271.0,
+    "local_seas_km2": 4631662.0,
+    "note": "Flatland plate ≈ 20% of Ganymede surface. Inside that plate, biomemap is ~73% dry / 27% local water after green→blue remap."
+  },
+  "rest_of_globe": {
+    "frac": 0.8,
+    "km2": 69599732.7,
+    "character": "waterlogged · Jupiter-tip deep ocean + drowned shelves"
+  },
+  "old_empire_atlantis": {
+    "seat": "jupiter-facing egg tip · under dark ocean",
+    "wiki_echo": "Second Empire / Cat-Lon / Ashlands lore as drowned civilization under the pull",
+    "visible_to_kenshi": "eclipse · shadow reflection · ruins at the ocean lip"
+  }
+}

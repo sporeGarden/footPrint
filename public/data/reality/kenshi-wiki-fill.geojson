@@ -1,0 +1,4616 @@
+{
+  "type": "FeatureCollection",
+  "name": "kenshi-wiki-fill",
+  "meta": {
+    "ts": "2026-12-09T19:23:50.471160+00:00",
+    "principle": "REAL Kenshi Wiki \u2192 Ganymede day face \u00b7 cross-tri to Jovian moons",
+    "wiki": "https://kenshi.fandom.com/wiki",
+    "license": "CC BY-SA 3.0 Kenshi Wiki (labels + distilled blurbs)",
+    "towns": 84,
+    "zones": 71,
+    "factions": 14,
+    "features": 169,
+    "moon": "ganymede",
+    "orbit": {
+      "semi_major_km": 1070400.0,
+      "semi_major_au": 0.007155,
+      "period_d": 7.155,
+      "tidal_lock": true
+    },
+    "faction_sky": {
+      "Holy Nation": "io",
+      "Holy Nation Outlaws": "io",
+      "Shek Kingdom": "europa",
+      "United Cities": "callisto",
+      "Tech Hunters": "amalthea",
+      "Machinists": "amalthea",
+      "The Swamp": "himalia",
+      "Swampers": "himalia",
+      "Western Hive": "europa",
+      "Southern Hive": "europa",
+      "Skeletons": "callisto",
+      "Cannibals": "amalthea",
+      "Anti Slavers": "ganymede",
+      "Mongrel": "europa",
+      "Traders Guild": "callisto",
+      "Flotsam Ninjas": "io",
+      "Deadcat": "amalthea",
+      "Second Empire": "callisto"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          30.245454545454546
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-bad-teeth",
+        "name": "Bad Teeth",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": "Okran's Pride / Skinner's Roam pass",
+        "town_kind": "major",
+        "zx": 18.0,
+        "zy": 29.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Bad_Teeth",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Fortress city guarding the mountain pass between Okran's Pride and Skinner's Roam.",
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.2111111111111,
+          29.918181818181818
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-blister-hill",
+        "name": "Blister Hill",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": "Holy Nation capital",
+        "town_kind": "major",
+        "zx": 17.0,
+        "zy": 27.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Blister_Hill",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Capital of the Holy Nation and seat of Holy Lord Phoenix.",
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.5888888888889,
+          30.409090909090907
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-stack",
+        "name": "Stack",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": "Edge of Holy Nation",
+        "town_kind": "major",
+        "zx": 19.0,
+        "zy": 30.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Stack",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Large town on the edge of Holy Nation territory near Western Hive and The Hub.",
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.2111111111111,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-admag",
+        "name": "Admag",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Shek Kingdom",
+        "region": "Stenn Desert",
+        "town_kind": "major",
+        "zx": 17.0,
+        "zy": 36.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Admag",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Shek capital and home of the Stone Golem, northern Stenn Desert.",
+        "moon": "ganymede",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "celestial_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          31.227272727272727
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-squin",
+        "name": "Squin",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Shek Kingdom",
+        "region": "Border Zone",
+        "town_kind": "major",
+        "zx": 18.0,
+        "zy": 35.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Squin",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Town nestled in a narrow canyon in the western Border Zone.",
+        "moon": "ganymede",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "celestial_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.26666666666668,
+          32.372727272727275
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-drifter-s-last",
+        "name": "Drifter's Last",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": "The Hook",
+        "town_kind": "major",
+        "zx": 12.0,
+        "zy": 42.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Drifter%27s_Last",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Large UC town in The Hook with surrounding farms.",
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          31.71818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-catun",
+        "name": "Catun",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": "Bonefields",
+        "town_kind": "major",
+        "zx": 22.0,
+        "zy": 38.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Catun",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "City in Bonefields; Catun Scrapmasters weapons shop.",
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.88888888888889,
+          32.7
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-clownsteady",
+        "name": "Clownsteady",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": "The Hook",
+        "town_kind": "major",
+        "zx": 10.0,
+        "zy": 44.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Clownsteady",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Compact UC town in the southwest Hook.",
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.66666666666666,
+          30.081818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-bark",
+        "name": "Bark",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": "The Great Desert",
+        "town_kind": "major",
+        "zx": 30.0,
+        "zy": 28.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Bark",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Coastal UC city in The Great Desert.",
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.2888888888889,
+          29.427272727272726
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-brink",
+        "name": "Brink",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": "Stormgap Coast",
+        "town_kind": "major",
+        "zx": 28.0,
+        "zy": 24.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Brink",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "City on the western side of Stormgap Coast.",
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.04444444444445,
+          30.409090909090907
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-sho-battai",
+        "name": "Sho-Battai",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": "The Great Desert",
+        "town_kind": "major",
+        "zx": 32.0,
+        "zy": 30.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Sho-Battai",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "UC city in the central Great Desert.",
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.1,
+          30.9
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-stoat",
+        "name": "Stoat",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": "The Great Desert",
+        "town_kind": "major",
+        "zx": 27.0,
+        "zy": 33.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Stoat",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "UC city in the south-western Great Desert.",
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.2888888888889,
+          31.063636363636363
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-heft",
+        "name": "Heft",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": "The Great Desert",
+        "town_kind": "major",
+        "zx": 28.0,
+        "zy": 34.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Heft",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Capital of the United Cities; home of Emperor Tengu.",
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.66666666666666,
+          31.227272727272727
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-heng",
+        "name": "Heng",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": "Heng",
+        "town_kind": "major",
+        "zx": 30.0,
+        "zy": 35.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Heng",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Fortified trading city on a rocky plateau south of the Great Desert.",
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.61111111111111,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-black-scratch",
+        "name": "Black Scratch",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Tech Hunters",
+        "region": "The Outlands",
+        "town_kind": "major",
+        "zx": 35.0,
+        "zy": 40.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Black_Scratch",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Home of the Great Library at the base of an ancient tower.",
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.53333333333333,
+          30.081818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-flats-lagoon",
+        "name": "Flats Lagoon",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Tech Hunters",
+        "region": "Flats Lagoon",
+        "town_kind": "major",
+        "zx": 24.0,
+        "zy": 28.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Flats_Lagoon",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Tech Hunter fortress on an abandoned offshore platform.",
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.34444444444443,
+          31.881818181818183
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-mourn",
+        "name": "Mourn",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Tech Hunters",
+        "region": "Bonefields",
+        "town_kind": "major",
+        "zx": 23.0,
+        "zy": 39.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Mourn",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Ruined former UC mining town; Great White Gorillo in the central ruin.",
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.72222222222223,
+          29.1
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-world-s-end",
+        "name": "World's End",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Tech Hunters",
+        "region": "Northern Holy Nation mountains",
+        "town_kind": "major",
+        "zx": 25.0,
+        "zy": 22.0,
+        "wiki": "https://kenshi.fandom.com/wiki/World%27s_End",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "University of Machinists high in the northern mountains.",
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77777777777777,
+          30.81818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-the-hub",
+        "name": "The Hub",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation Outlaws",
+        "region": "Border Zone",
+        "town_kind": "major",
+        "zx": 20.0,
+        "zy": 32.5,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Hub",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Ruin-town of Holy Nation Outlaws; start for Wanderer / Retired Soldier.",
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.96666666666667,
+          29.754545454545454
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-mongrel",
+        "name": "Mongrel",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Mongrel",
+        "region": "Fog Islands",
+        "town_kind": "major",
+        "zx": 21.0,
+        "zy": 26.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Mongrel",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Sole Mongrel city in the Fog Islands, guarded against Fogmen.",
+        "moon": "ganymede",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "celestial_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-shark",
+        "name": "Shark",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "The Swamp",
+        "region": "The Swamp",
+        "town_kind": "major",
+        "zx": 22.0,
+        "zy": 40.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Shark",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Swamp capital; Hounds lead five gangs.",
+        "moon": "ganymede",
+        "celestial_anchor": "himalia",
+        "celestial_name": "Himalia",
+        "celestial_au": 0.076129,
+        "range_from_ganymede_km": 10318290.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.9111111111111,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-spring",
+        "name": "Spring",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Anti Slavers",
+        "region": "Stobe's Gamble",
+        "town_kind": "major",
+        "zx": 26.0,
+        "zy": 36.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Spring",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Major town in Stobe's Gamble; home of the Anti Slavers.",
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          30.409090909090907
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-black-desert-city",
+        "name": "Black Desert City",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Skeletons",
+        "region": "Deadlands",
+        "town_kind": "major",
+        "zx": 22.0,
+        "zy": 30.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Black_Desert_City",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Skeleton city in acid Deadlands; Robotics Shop and Scraphouse.",
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.83333333333334,
+          30.081818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-rebirth",
+        "name": "Rebirth",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": "Rebirth",
+        "town_kind": "major",
+        "zx": 15.0,
+        "zy": 28.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Rebirth",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Holy Nation slave camp \u2014 mark zero for many starts.",
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.0222222222222,
+          31.554545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-last-stand",
+        "name": "Last Stand",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Shek Kingdom",
+        "region": "Stenn Desert",
+        "town_kind": "major",
+        "zx": 16.0,
+        "zy": 37.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Last_Stand",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Shek Kingdom holdout.",
+        "moon": "ganymede",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "celestial_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.64444444444445,
+          28.445454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-cannibal-capital",
+        "name": "Cannibal Capital",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Cannibals",
+        "region": "Cannibal Plains",
+        "town_kind": "major",
+        "zx": 14.0,
+        "zy": 18.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Cannibal_Capital",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Largest Cannibal location; fallen home of Deadcat.",
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178.17777777777778,
+          33.35454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-cat-lon-s-exile",
+        "name": "Cat-Lon's Exile",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Second Empire",
+        "region": "Ashlands",
+        "town_kind": "major",
+        "zx": 38.0,
+        "zy": 48.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Cat-Lon%27s_Exile",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": "Ruin holdout of Cat-Lon and the Second Empire.",
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.1,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-holy-farm",
+        "name": "Holy Farm",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": "Scattered across Holy Nation land",
+        "town_kind": "minor",
+        "zx": 27,
+        "zy": 36,
+        "wiki": "https://kenshi.fandom.com/wiki/Holy_Farm",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.61111111111111,
+          28.772727272727273
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-holy-military-base",
+        "name": "Holy Military Base",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": "Edges of Holy Nation land",
+        "town_kind": "minor",
+        "zx": 35,
+        "zy": 20,
+        "wiki": "https://kenshi.fandom.com/wiki/Holy_Military_Base",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.26666666666668,
+          30.245454545454546
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-holy-mines",
+        "name": "Holy Mines",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": "Scattered across Holy Nation land",
+        "town_kind": "minor",
+        "zx": 12,
+        "zy": 29,
+        "wiki": "https://kenshi.fandom.com/wiki/Holy_Mines",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.83333333333334,
+          29.263636363636362
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-holy-mine-ruin",
+        "name": "Holy Mine Ruin",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": null,
+        "town_kind": "ruin",
+        "zx": 15,
+        "zy": 23,
+        "wiki": "https://kenshi.fandom.com/wiki/Holy_Mine_Ruin",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.2111111111111,
+          28.772727272727273
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-farm-ruins",
+        "name": "Farm Ruins",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": null,
+        "town_kind": "ruin",
+        "zx": 17,
+        "zy": 20,
+        "wiki": "https://kenshi.fandom.com/wiki/Farm_Ruins",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-ruined-farm",
+        "name": "Ruined Farm",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": null,
+        "town_kind": "ruin",
+        "zx": 22,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/Ruined_Farm",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.85555555555555,
+          30.736363636363635
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-ruined-holy-outpost",
+        "name": "Ruined Holy Outpost",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": null,
+        "town_kind": "ruin",
+        "zx": 31,
+        "zy": 32,
+        "wiki": "https://kenshi.fandom.com/wiki/Ruined_Holy_Outpost",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.66666666666666,
+          33.027272727272724
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-narko-s-trap",
+        "name": "Narko's Trap",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 30,
+        "zy": 46,
+        "wiki": "https://kenshi.fandom.com/wiki/Narko%27s_Trap",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          30.57272727272727
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-okran-s-fist",
+        "name": "Okran's Fist",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 18,
+        "zy": 31,
+        "wiki": "https://kenshi.fandom.com/wiki/Okran%27s_Fist",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.34444444444443,
+          32.372727272727275
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-okran-s-shield",
+        "name": "Okran's Shield",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 23,
+        "zy": 42,
+        "wiki": "https://kenshi.fandom.com/wiki/Okran%27s_Shield",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.0222222222222,
+          32.7
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-tiny-settlement",
+        "name": "Tiny Settlement",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "named by the Map of the Border Zone",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 16,
+        "zy": 44,
+        "wiki": "https://kenshi.fandom.com/wiki/Tiny_Settlement",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          32.372727272727275
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-watchtower",
+        "name": "Watchtower",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Holy Nation",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 18,
+        "zy": 42,
+        "wiki": "https://kenshi.fandom.com/wiki/Watchtower",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.61111111111111,
+          31.227272727272727
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-old-frontlines",
+        "name": "Old Frontlines",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Shek Kingdom",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 35,
+        "zy": 35,
+        "wiki": "https://kenshi.fandom.com/wiki/Old_Frontlines",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "celestial_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.7,
+          30.409090909090907
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-shek-ruins",
+        "name": "Shek Ruins",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Shek Kingdom",
+        "region": null,
+        "town_kind": "ruin",
+        "zx": 9,
+        "zy": 30,
+        "wiki": "https://kenshi.fandom.com/wiki/Shek_Ruins",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "celestial_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.61111111111111,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-the-great-fortress",
+        "name": "The Great Fortress",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Shek Kingdom",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 35,
+        "zy": 36,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Great_Fortress",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "celestial_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.1,
+          29.263636363636362
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-abandoned-town",
+        "name": "Abandoned Town",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": null,
+        "town_kind": "ruin",
+        "zx": 27,
+        "zy": 23,
+        "wiki": "https://kenshi.fandom.com/wiki/Abandoned_Town",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.7,
+          29.263636363636362
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-bast",
+        "name": "Bast",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 9,
+        "zy": 23,
+        "wiki": "https://kenshi.fandom.com/wiki/Bast",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.1,
+          28.445454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-drin",
+        "name": "Drin",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": "Bast",
+        "town_kind": "minor",
+        "zx": 27,
+        "zy": 18,
+        "wiki": "https://kenshi.fandom.com/wiki/Drin",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.45555555555555,
+          32.20909090909091
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-endin",
+        "name": "Endin",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 13,
+        "zy": 41,
+        "wiki": "https://kenshi.fandom.com/wiki/Endin",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.2888888888889,
+          29.427272727272726
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-farming-village",
+        "name": "Farming Village",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": "Stormgap Coast",
+        "town_kind": "minor",
+        "zx": 28,
+        "zy": 24,
+        "wiki": "https://kenshi.fandom.com/wiki/Farming_Village",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.72222222222223,
+          33.027272727272724
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-free-settlement",
+        "name": "Free Settlement",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 25,
+        "zy": 46,
+        "wiki": "https://kenshi.fandom.com/wiki/Free_Settlement",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.61111111111111,
+          33.027272727272724
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-tengu-s-vault",
+        "name": "Tengu's Vault",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "United Cities",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 35,
+        "zy": 46,
+        "wiki": "https://kenshi.fandom.com/wiki/Tengu%27s_Vault",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "celestial_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.04444444444445,
+          32.372727272727275
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-eyesocket",
+        "name": "Eyesocket",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Slave Traders",
+        "region": "Stormgap Coast",
+        "town_kind": "minor",
+        "zx": 32.0,
+        "zy": 42.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Eyesocket",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.23333333333332,
+          32.53636363636364
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-slave-markets",
+        "name": "Slave Markets",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Slave Traders",
+        "region": "South Wetlands",
+        "town_kind": "minor",
+        "zx": 33.0,
+        "zy": 43.0,
+        "wiki": "https://kenshi.fandom.com/wiki/Slave_Markets",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.64444444444445,
+          32.86363636363637
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-port-north",
+        "name": "Port North",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Slave Traders",
+        "region": null,
+        "town_kind": "camp",
+        "zx": 14,
+        "zy": 45,
+        "wiki": "https://kenshi.fandom.com/wiki/Port_North",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.88888888888889,
+          28.445454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-port-south",
+        "name": "Port South",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Slave Traders",
+        "region": null,
+        "town_kind": "camp",
+        "zx": 10,
+        "zy": 18,
+        "wiki": "https://kenshi.fandom.com/wiki/Port_South",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.26666666666668,
+          33.19090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-slave-farm",
+        "name": "Slave Farm",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Slave Traders",
+        "region": null,
+        "town_kind": "camp",
+        "zx": 12,
+        "zy": 47,
+        "wiki": "https://kenshi.fandom.com/wiki/Slave_Farm",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-slave-farm-south",
+        "name": "Slave Farm South",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Slave Traders",
+        "region": null,
+        "town_kind": "camp",
+        "zx": 18,
+        "zy": 36,
+        "wiki": "https://kenshi.fandom.com/wiki/Slave_Farm_South",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.5888888888889,
+          29.59090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-south-stone-camp",
+        "name": "South Stone Camp",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Slave Traders",
+        "region": null,
+        "town_kind": "camp",
+        "zx": 19,
+        "zy": 25,
+        "wiki": "https://kenshi.fandom.com/wiki/South_Stone_Camp",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.51111111111112,
+          28.936363636363637
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-stone-camp",
+        "name": "Stone Camp",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Slave Traders",
+        "region": null,
+        "town_kind": "camp",
+        "zx": 8,
+        "zy": 21,
+        "wiki": "https://kenshi.fandom.com/wiki/Stone_Camp",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77777777777777,
+          30.9
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-waystation-border-zone",
+        "name": "Waystation, Border Zone",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Tech Hunters",
+        "region": "Border Zone",
+        "town_kind": "minor",
+        "zx": 20,
+        "zy": 33,
+        "wiki": "https://kenshi.fandom.com/wiki/Waystation,_Border_Zone",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.23333333333332,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-waystation-grey-desert",
+        "name": "Waystation, Grey Desert",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Tech Hunters",
+        "region": "Grey Desert",
+        "town_kind": "minor",
+        "zx": 33,
+        "zy": 36,
+        "wiki": "https://kenshi.fandom.com/wiki/Waystation,_Grey_Desert",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.07777777777778,
+          32.53636363636364
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-waystation-the-hook",
+        "name": "Waystation, The Hook",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Tech Hunters",
+        "region": "The Hook",
+        "town_kind": "minor",
+        "zx": 11,
+        "zy": 43,
+        "wiki": "https://kenshi.fandom.com/wiki/Waystation,_The_Hook",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.0222222222222,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-waystation-stenn-desert",
+        "name": "Waystation, Stenn Desert",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Tech Hunters",
+        "region": "Stenn Desert",
+        "town_kind": "minor",
+        "zx": 16,
+        "zy": 36,
+        "wiki": "https://kenshi.fandom.com/wiki/Waystation,_Stenn_Desert",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-grayflayer-village",
+        "name": "Grayflayer Village",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Unknown",
+        "region": "The Swamp",
+        "town_kind": "minor",
+        "zx": 22,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/Grayflayer_Village",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-mud-town",
+        "name": "Mud Town",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Unknown",
+        "region": "The Swamp",
+        "town_kind": "minor",
+        "zx": 22,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/Mud_Town",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-red-sabre-hideout",
+        "name": "Red Sabre Hideout",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Unknown",
+        "region": "The Swamp",
+        "town_kind": "minor",
+        "zx": 22,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/Red_Sabre_Hideout",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-rot",
+        "name": "Rot",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Unknown",
+        "region": "The Swamp",
+        "town_kind": "minor",
+        "zx": 22,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/Rot",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-stone-rat-village",
+        "name": "Stone Rat Village",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Unknown",
+        "region": "The Swamp",
+        "town_kind": "minor",
+        "zx": 22,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/Stone_Rat_Village",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.51111111111112,
+          32.86363636363637
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-swamp-village",
+        "name": "Swamp Village",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Unknown",
+        "region": "Northwest of The Swamp",
+        "town_kind": "minor",
+        "zx": 8,
+        "zy": 45,
+        "wiki": "https://kenshi.fandom.com/wiki/Swamp_Village",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.72222222222223,
+          31.71818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-fishing-village",
+        "name": "Fishing Village",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Deadcat",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 25,
+        "zy": 38,
+        "wiki": "https://kenshi.fandom.com/wiki/Fishing_Village",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.42222222222222,
+          28.772727272727273
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-gatherer-village",
+        "name": "Gatherer Village",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Deadcat",
+        "region": "Northwest, past the Fog Islands",
+        "town_kind": "minor",
+        "zx": 34,
+        "zy": 20,
+        "wiki": "https://kenshi.fandom.com/wiki/Gatherer_Village",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.0222222222222,
+          28.60909090909091
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-ghost-village",
+        "name": "Ghost Village",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Deadcat",
+        "region": null,
+        "town_kind": "minor",
+        "zx": 16,
+        "zy": 19,
+        "wiki": "https://kenshi.fandom.com/wiki/Ghost_Village",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "celestial_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          29.1
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-flotsam-village",
+        "name": "Flotsam Village",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Flotsam Ninjas",
+        "region": "Hidden Forest",
+        "town_kind": "minor",
+        "zx": 18,
+        "zy": 22,
+        "wiki": "https://kenshi.fandom.com/wiki/Flotsam_Village",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          31.063636363636363
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-flotsam-safehouse",
+        "name": "Flotsam Safehouse",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Flotsam Ninjas",
+        "region": "North of Rebirth",
+        "town_kind": "minor",
+        "zx": 18,
+        "zy": 34,
+        "wiki": "https://kenshi.fandom.com/wiki/Flotsam_Safehouse",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          29.1
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-scout-post",
+        "name": "Scout Post",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Flotsam Ninjas",
+        "region": "Hidden Forest",
+        "town_kind": "minor",
+        "zx": 18,
+        "zy": 22,
+        "wiki": "https://kenshi.fandom.com/wiki/Scout_Post",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "celestial_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.8,
+          32.7
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-crab-town",
+        "name": "Crab Town",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Crab Raiders",
+        "region": "The Pits",
+        "town_kind": "minor",
+        "zx": 36,
+        "zy": 44,
+        "wiki": "https://kenshi.fandom.com/wiki/Crab_Town",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.2888888888889,
+          31.71818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-crab-village-stobe-s-garden",
+        "name": "Crab Village, Stobe's Garden",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Crab Raiders",
+        "region": "Stobe's Garden",
+        "town_kind": "minor",
+        "zx": 28,
+        "zy": 38,
+        "wiki": "https://kenshi.fandom.com/wiki/Crab_Village,_Stobe%27s_Garden",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.66666666666666,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-crab-village-greenbeach",
+        "name": "Crab Village, Greenbeach",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Crab Raiders",
+        "region": "Greenbeach",
+        "town_kind": "minor",
+        "zx": 30,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/Crab_Village,_Greenbeach",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.7,
+          31.71818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-hive-village",
+        "name": "Hive Village",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Western Hive",
+        "region": "Vain, Dreg, and Sinkuun",
+        "town_kind": "minor",
+        "zx": 9,
+        "zy": 38,
+        "wiki": "https://kenshi.fandom.com/wiki/Hive_Village",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "celestial_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.66666666666666,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-fish-isle",
+        "name": "Fish Isle",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Fishmen",
+        "region": null,
+        "town_kind": "ruin",
+        "zx": 30,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/Fish_Isle",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.8,
+          31.554545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-southern-hive",
+        "name": "Southern Hive",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Southern Hive",
+        "region": null,
+        "town_kind": "major",
+        "zx": 36,
+        "zy": 37,
+        "wiki": "https://kenshi.fandom.com/wiki/Southern_Hive",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "celestial_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.53333333333333,
+          30.9
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-ark",
+        "name": "Ark",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Unknown",
+        "region": "Southeast",
+        "town_kind": "minor",
+        "zx": 24,
+        "zy": 33,
+        "wiki": "https://kenshi.fandom.com/wiki/Ark",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.85555555555555,
+          29.918181818181818
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-iron-hq",
+        "name": "Iron HQ",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Unknown",
+        "region": "Southeast",
+        "town_kind": "minor",
+        "zx": 31,
+        "zy": 27,
+        "wiki": "https://kenshi.fandom.com/wiki/Iron_HQ",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.34444444444443,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-reaver-camp",
+        "name": "Reaver Camp",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Unknown",
+        "region": "Southeast",
+        "town_kind": "camp",
+        "zx": 23,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/Reaver_Camp",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.98888888888888,
+          33.027272727272724
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-skinhouse",
+        "name": "Skinhouse",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Unknown",
+        "region": "Southeast",
+        "town_kind": "minor",
+        "zx": 37,
+        "zy": 46,
+        "wiki": "https://kenshi.fandom.com/wiki/Skinhouse",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          28.60909090909091
+        ]
+      },
+      "properties": {
+        "id": "wiki-town-skinhouse-hq",
+        "name": "Skinhouse HQ",
+        "kind": "kenshi-town",
+        "life": "town",
+        "faction": "Unknown",
+        "region": "Southeast",
+        "town_kind": "minor",
+        "zx": 18,
+        "zy": 19,
+        "wiki": "https://kenshi.fandom.com/wiki/Skinhouse_HQ",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Major_Towns",
+        "blurb": null,
+        "moon": "ganymede",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "celestial_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki (labels/blurbs)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77777777777777,
+          30.9
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-border-zone",
+        "name": "Border Zone",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 20,
+        "zy": 33,
+        "wiki": "https://kenshi.fandom.com/wiki/Border_Zone",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.2111111111111,
+          30.081818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-okran-s-pride",
+        "name": "Okran's Pride",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 17,
+        "zy": 28,
+        "wiki": "https://kenshi.fandom.com/wiki/Okran%27s_Pride",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.5888888888889,
+          30.57272727272727
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-skinner-s-roam",
+        "name": "Skinner's Roam",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 19,
+        "zy": 31,
+        "wiki": "https://kenshi.fandom.com/wiki/Skinner%27s_Roam",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.0222222222222,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-stenn-desert",
+        "name": "Stenn Desert",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 16,
+        "zy": 36,
+        "wiki": "https://kenshi.fandom.com/wiki/Stenn_Desert",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.66666666666666,
+          30.409090909090907
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-great-desert",
+        "name": "The Great Desert",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 30,
+        "zy": 30,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Great_Desert",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.07777777777778,
+          32.53636363636364
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-hook",
+        "name": "The Hook",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 11,
+        "zy": 43,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Hook",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          31.71818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-bonefields",
+        "name": "Bonefields",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 22,
+        "zy": 38,
+        "wiki": "https://kenshi.fandom.com/wiki/Bonefields",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.96666666666667,
+          29.754545454545454
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-fog-islands",
+        "name": "Fog Islands",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 21,
+        "zy": 26,
+        "wiki": "https://kenshi.fandom.com/wiki/Fog_Islands",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-swamp",
+        "name": "The Swamp",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 22,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Swamp",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          30.409090909090907
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-deadlands",
+        "name": "Deadlands",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 22,
+        "zy": 30,
+        "wiki": "https://kenshi.fandom.com/wiki/Deadlands",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178.17777777777778,
+          33.35454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-ashlands",
+        "name": "Ashlands",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 38,
+        "zy": 48,
+        "wiki": "https://kenshi.fandom.com/wiki/Ashlands",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.64444444444445,
+          28.445454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-cannibal-plains",
+        "name": "Cannibal Plains",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 14,
+        "zy": 18,
+        "wiki": "https://kenshi.fandom.com/wiki/Cannibal_Plains",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.26666666666668,
+          31.063636363636363
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-vain",
+        "name": "Vain",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 12,
+        "zy": 34,
+        "wiki": "https://kenshi.fandom.com/wiki/Vain",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.88888888888889,
+          30.736363636363635
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-dreg",
+        "name": "Dreg",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 10,
+        "zy": 32,
+        "wiki": "https://kenshi.fandom.com/wiki/Dreg",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.53333333333333,
+          31.063636363636363
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-shem",
+        "name": "Shem",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 24,
+        "zy": 34,
+        "wiki": "https://kenshi.fandom.com/wiki/Shem",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.9111111111111,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-stobe-s-gamble",
+        "name": "Stobe's Gamble",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 26,
+        "zy": 36,
+        "wiki": "https://kenshi.fandom.com/wiki/Stobe%27s_Gamble",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.2888888888889,
+          31.71818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-stobe-s-garden",
+        "name": "Stobe's Garden",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 28,
+        "zy": 38,
+        "wiki": "https://kenshi.fandom.com/wiki/Stobe%27s_Garden",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.61111111111111,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-outlands",
+        "name": "The Outlands",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 35,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Outlands",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.53333333333333,
+          30.081818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-flats-lagoon",
+        "name": "Flats Lagoon",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 24,
+        "zy": 28,
+        "wiki": "https://kenshi.fandom.com/wiki/Flats_Lagoon",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.2888888888889,
+          29.427272727272726
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-stormgap-coast",
+        "name": "Stormgap Coast",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 28,
+        "zy": 24,
+        "wiki": "https://kenshi.fandom.com/wiki/Stormgap_Coast",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.66666666666666,
+          31.227272727272727
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-heng",
+        "name": "Heng",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 30,
+        "zy": 35,
+        "wiki": "https://kenshi.fandom.com/wiki/Heng",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.83333333333334,
+          30.081818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-rebirth",
+        "name": "Rebirth",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 15,
+        "zy": 28,
+        "wiki": "https://kenshi.fandom.com/wiki/Rebirth",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          29.1
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-hidden-forest",
+        "name": "Hidden Forest",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 18,
+        "zy": 22,
+        "wiki": "https://kenshi.fandom.com/wiki/Hidden_Forest",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.64444444444445,
+          29.427272727272726
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-floodlands",
+        "name": "Floodlands",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 14,
+        "zy": 24,
+        "wiki": "https://kenshi.fandom.com/wiki/Floodlands",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.51111111111112,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-spider-plains",
+        "name": "Spider Plains",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 8,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/Spider_Plains",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.7,
+          32.86363636363637
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-shun",
+        "name": "Shun",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 9,
+        "zy": 45,
+        "wiki": "https://kenshi.fandom.com/wiki/Shun",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.42222222222222,
+          32.372727272727275
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-venge",
+        "name": "Venge",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 34,
+        "zy": 42,
+        "wiki": "https://kenshi.fandom.com/wiki/Venge",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          30.409090909090907
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-black-desert",
+        "name": "The Black Desert",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 22,
+        "zy": 30,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Black_Desert",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.04444444444445,
+          28.445454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-leviathan-coast",
+        "name": "Leviathan Coast",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 32,
+        "zy": 18,
+        "wiki": "https://kenshi.fandom.com/wiki/Leviathan_Coast",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.9111111111111,
+          28.118181818181817
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-northern-coast",
+        "name": "Northern Coast",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 26,
+        "zy": 16,
+        "wiki": "https://kenshi.fandom.com/wiki/Northern_Coast",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.0222222222222,
+          29.754545454545454
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-arm-of-okran",
+        "name": "Arm of Okran",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 16,
+        "zy": 26,
+        "wiki": "https://kenshi.fandom.com/wiki/Arm_of_Okran",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.83333333333334,
+          29.918181818181818
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-okran-s-valley",
+        "name": "Okran's Valley",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 15,
+        "zy": 27,
+        "wiki": "https://kenshi.fandom.com/wiki/Okran%27s_Valley",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.2888888888889,
+          28.772727272727273
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-sinkuun",
+        "name": "Sinkuun",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 28,
+        "zy": 20,
+        "wiki": "https://kenshi.fandom.com/wiki/Sinkuun",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.85555555555555,
+          30.9
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-howler-maze",
+        "name": "Howler Maze",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 31,
+        "zy": 33,
+        "wiki": "https://kenshi.fandom.com/wiki/Howler_Maze",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.8,
+          32.7
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-pits",
+        "name": "The Pits",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 36,
+        "zy": 44,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Pits",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.42222222222222,
+          30.081818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-purple-sands",
+        "name": "Purple Sands",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 34,
+        "zy": 28,
+        "wiki": "https://kenshi.fandom.com/wiki/Purple_Sands",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.23333333333332,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-grey-desert",
+        "name": "Grey Desert",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 33,
+        "zy": 36,
+        "wiki": "https://kenshi.fandom.com/wiki/Grey_Desert",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.0222222222222,
+          31.063636363636363
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-burning-forest",
+        "name": "Burning Forest",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 16,
+        "zy": 34,
+        "wiki": "https://kenshi.fandom.com/wiki/Burning_Forest",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-shrieking-forest",
+        "name": "The Shrieking Forest",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 18,
+        "zy": 36,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Shrieking_Forest",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77777777777777,
+          32.372727272727275
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-gut",
+        "name": "Gut",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 20,
+        "zy": 42,
+        "wiki": "https://kenshi.fandom.com/wiki/Gut",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.13333333333333,
+          31.71818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-arach",
+        "name": "Arach",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 6,
+        "zy": 38,
+        "wiki": "https://kenshi.fandom.com/wiki/Arach",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.64444444444445,
+          28.772727272727273
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-iron-valleys",
+        "name": "Iron Valleys",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 14,
+        "zy": 20,
+        "wiki": "https://kenshi.fandom.com/wiki/Iron_Valleys",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.8,
+          29.1
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-watcher-s-rim",
+        "name": "Watcher's Rim",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 36,
+        "zy": 22,
+        "wiki": "https://kenshi.fandom.com/wiki/Watcher%27s_Rim",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77777777777777,
+          28.772727272727273
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-wend",
+        "name": "Wend",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 20,
+        "zy": 20,
+        "wiki": "https://kenshi.fandom.com/wiki/Wend",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.66666666666666,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-greenbeach",
+        "name": "Greenbeach",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 30,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/Greenbeach",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.4777777777778,
+          31.881818181818183
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-crags",
+        "name": "The Crags",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 29,
+        "zy": 39,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Crags",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.51111111111112,
+          33.027272727272724
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-crater",
+        "name": "The Crater",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 8,
+        "zy": 46,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Crater",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.23333333333332,
+          30.245454545454546
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-eye",
+        "name": "The Eye",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 33,
+        "zy": 29,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Eye",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.98888888888888,
+          33.027272727272724
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-grid",
+        "name": "The Grid",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 37,
+        "zy": 46,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Grid",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.8,
+          33.68181818181818
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-sonorous-dark",
+        "name": "Sonorous Dark",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 36,
+        "zy": 50,
+        "wiki": "https://kenshi.fandom.com/wiki/Sonorous_Dark",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.53333333333333,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-high-bonefields",
+        "name": "High Bonefields",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 24,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/High_Bonefields",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.88888888888889,
+          33.35454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-south-wetlands",
+        "name": "South Wetlands",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 10,
+        "zy": 48,
+        "wiki": "https://kenshi.fandom.com/wiki/South_Wetlands",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77777777777777,
+          33.35454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-fishman-island",
+        "name": "Fishman Island",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 20,
+        "zy": 48,
+        "wiki": "https://kenshi.fandom.com/wiki/Fishman_Island",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          27.79090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-forbidden-isle",
+        "name": "Forbidden Isle",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 22,
+        "zy": 14,
+        "wiki": "https://kenshi.fandom.com/wiki/Forbidden_Isle",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.4,
+          28.118181818181817
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-darkfinger",
+        "name": "Darkfinger",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 18,
+        "zy": 16,
+        "wiki": "https://kenshi.fandom.com/wiki/Darkfinger",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.5888888888889,
+          28.28181818181818
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-spine-canyon",
+        "name": "Spine Canyon",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 19,
+        "zy": 17,
+        "wiki": "https://kenshi.fandom.com/wiki/Spine_Canyon",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.1,
+          28.445454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-bast",
+        "name": "Bast",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 27,
+        "zy": 18,
+        "wiki": "https://kenshi.fandom.com/wiki/Bast",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.4777777777778,
+          29.754545454545454
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-skimsands",
+        "name": "Skimsands",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 29,
+        "zy": 26,
+        "wiki": "https://kenshi.fandom.com/wiki/Skimsands",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.72222222222223,
+          30.736363636363635
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-sniper-valley",
+        "name": "Sniper Valley",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 25,
+        "zy": 32,
+        "wiki": "https://kenshi.fandom.com/wiki/Sniper_Valley",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.53333333333333,
+          33.027272727272724
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-royal-valley",
+        "name": "Royal Valley",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 24,
+        "zy": 46,
+        "wiki": "https://kenshi.fandom.com/wiki/Royal_Valley",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178.17777777777778,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-greyshelf",
+        "name": "Greyshelf",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 38,
+        "zy": 36,
+        "wiki": "https://kenshi.fandom.com/wiki/Greyshelf",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.0222222222222,
+          30.409090909090907
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-obedience",
+        "name": "Obedience",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 16,
+        "zy": 30,
+        "wiki": "https://kenshi.fandom.com/wiki/Obedience",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.83333333333334,
+          29.59090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-okran-s-gulf",
+        "name": "Okran's Gulf",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 15,
+        "zy": 25,
+        "wiki": "https://kenshi.fandom.com/wiki/Okran%27s_Gulf",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.26666666666668,
+          30.081818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-cheaters-run",
+        "name": "Cheaters Run",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 12,
+        "zy": 28,
+        "wiki": "https://kenshi.fandom.com/wiki/Cheaters_Run",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.83333333333334,
+          31.71818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-berserker-country",
+        "name": "Berserker Country",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 15,
+        "zy": 38,
+        "wiki": "https://kenshi.fandom.com/wiki/Berserker_Country",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.26666666666668,
+          28.118181818181817
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-iron-trail",
+        "name": "The Iron Trail",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 12,
+        "zy": 16,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Iron_Trail",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178.55555555555554,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-the-unwanted-zone",
+        "name": "The Unwanted Zone",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 40,
+        "zy": 40,
+        "wiki": "https://kenshi.fandom.com/wiki/The_Unwanted_Zone",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178.93333333333334,
+          32.372727272727275
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-islands-of-none",
+        "name": "Islands of None",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 42,
+        "zy": 42,
+        "wiki": "https://kenshi.fandom.com/wiki/Islands_of_None",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178.55555555555554,
+          30.409090909090907
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-none-coast",
+        "name": "None Coast",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 40,
+        "zy": 30,
+        "wiki": "https://kenshi.fandom.com/wiki/None_Coast",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.9111111111111,
+          33.35454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-raptor-island",
+        "name": "Raptor Island",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 26,
+        "zy": 48,
+        "wiki": "https://kenshi.fandom.com/wiki/Raptor_Island",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.42222222222222,
+          34.00909090909091
+        ]
+      },
+      "properties": {
+        "id": "wiki-zone-sonorous-junk-reef",
+        "name": "Sonorous Junk Reef",
+        "kind": "kenshi-zone",
+        "life": "zone",
+        "zx": 34,
+        "zy": 52,
+        "wiki": "https://kenshi.fandom.com/wiki/Sonorous_Junk_Reef",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Category:Zones",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.2111111111111,
+          29.918181818181818
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-holy-nation",
+        "name": "Holy Nation",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "Blister Hill",
+        "wiki": "https://kenshi.fandom.com/wiki/Holy_Nation",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.2111111111111,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-shek-kingdom",
+        "name": "Shek Kingdom",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "Admag",
+        "wiki": "https://kenshi.fandom.com/wiki/Shek_Kingdom",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.2888888888889,
+          31.063636363636363
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-united-cities",
+        "name": "United Cities",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "Heft",
+        "wiki": "https://kenshi.fandom.com/wiki/United_Cities",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.72222222222223,
+          29.1
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-tech-hunters",
+        "name": "Tech Hunters",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "World's End",
+        "wiki": "https://kenshi.fandom.com/wiki/Tech_Hunters",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.26666666666668,
+          31.063636363636363
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-western-hive",
+        "name": "Western Hive",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": null,
+        "wiki": "https://kenshi.fandom.com/wiki/Western_Hive",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          32.04545454545455
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-the-swamp",
+        "name": "The Swamp",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "Shark",
+        "wiki": "https://kenshi.fandom.com/wiki/The_Swamp",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "himalia",
+        "celestial_name": "Himalia",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.9111111111111,
+          31.39090909090909
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-anti-slavers",
+        "name": "Anti Slavers",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "Spring",
+        "wiki": "https://kenshi.fandom.com/wiki/Anti_Slavers",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "ganymede",
+        "celestial_name": "Ganymede",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15555555555557,
+          30.409090909090907
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-skeletons",
+        "name": "Skeletons",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "Black Desert City",
+        "wiki": "https://kenshi.fandom.com/wiki/Skeletons",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.96666666666667,
+          29.754545454545454
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-mongrel",
+        "name": "Mongrel",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "Mongrel",
+        "wiki": "https://kenshi.fandom.com/wiki/Mongrel",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "europa",
+        "celestial_name": "Europa",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.64444444444445,
+          28.445454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-cannibals",
+        "name": "Cannibals",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "Cannibal Capital",
+        "wiki": "https://kenshi.fandom.com/wiki/Cannibals",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "amalthea",
+        "celestial_name": "Amalthea",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77777777777777,
+          30.81818181818182
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-holy-nation-outlaws",
+        "name": "Holy Nation Outlaws",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "The Hub",
+        "wiki": "https://kenshi.fandom.com/wiki/Holy_Nation_Outlaws",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178.17777777777778,
+          33.35454545454545
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-second-empire",
+        "name": "Second Empire",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "Cat-Lon's Exile",
+        "wiki": "https://kenshi.fandom.com/wiki/Second_Empire",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.66666666666666,
+          31.227272727272727
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-traders-guild",
+        "name": "Traders Guild",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": "Heng",
+        "wiki": "https://kenshi.fandom.com/wiki/Traders_Guild",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "callisto",
+        "celestial_name": "Callisto",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77777777777777,
+          30.736363636363635
+        ]
+      },
+      "properties": {
+        "id": "wiki-faction-flotsam-ninjas",
+        "name": "Flotsam Ninjas",
+        "kind": "kenshi-faction",
+        "life": "faction",
+        "capital": null,
+        "wiki": "https://kenshi.fandom.com/wiki/Flotsam_Ninjas",
+        "wiki_source": "https://kenshi.fandom.com/wiki/Factions",
+        "celestial_anchor": "io",
+        "celestial_name": "Io",
+        "moon": "ganymede",
+        "layer": "kenshi-wiki",
+        "license": "CC BY-SA 3.0 Kenshi Wiki"
+      }
+    }
+  ]
+}

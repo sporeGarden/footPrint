@@ -11,6 +11,7 @@ import {
 import { endpointKey, getEndpoint, getKnownLocations, resolveMapViewDefaults } from '../core/manifest.js';
 import { proxyGet } from './api.js';
 import { lockLocalHome, reorientNorthUp } from './orient-screen.js';
+import { isKenshiSeat, isTrueLocalOffline } from './kenshi-seat.js';
 
 let map: L.Map;
 
@@ -42,26 +43,57 @@ const tileLayers = {
   }),
 } as const;
 
+/** Local void pad — TRUE LOCAL / Ganymede (no internet basemap). */
+function localVoidBase(): L.GridLayer {
+  return L.gridLayer({
+    minZoom: 0,
+    maxZoom: 20,
+    noWrap: true,
+    attribution: 'Kenshi.Reborn · Ganymede · TRUE LOCAL',
+    createTile: () => {
+      const c = document.createElement('canvas');
+      c.width = 256;
+      c.height = 256;
+      const ctx = c.getContext('2d');
+      if (ctx) {
+        ctx.fillStyle = '#050a14';
+        ctx.fillRect(0, 0, 256, 256);
+      }
+      return c;
+    },
+  });
+}
+
 export function initMap(): L.Map {
   const startLocation = resolveStartLocation();
+  const kenshiSeat = isKenshiSeat();
+  const localSeat = kenshiSeat || isTrueLocalOffline();
+  const base = localSeat ? localVoidBase() : tileLayers.satelliteHd;
 
   map = L.map('map', {
     center: [...startLocation.center] as L.LatLngTuple,
     zoom: startLocation.zoom,
     maxZoom: MAP_MAX_ZOOM,
+    minZoom: kenshiSeat ? 3 : 2,
     zoomControl: true,
-    layers: [tileLayers.satelliteHd],
+    layers: [base],
   });
 
-  const baseLayers: Record<string, L.TileLayer> = {
-    'Satellite HD': tileLayers.satelliteHd,
-    Satellite: tileLayers.satellite,
-    Street: tileLayers.street,
-  };
-  const overlays: Record<string, L.TileLayer> = {
-    'Road Labels': tileLayers.labels,
-  };
-  L.control.layers(baseLayers, overlays, { position: 'topright' }).addTo(map);
+  if (kenshiSeat) {
+    const el = map.getContainer();
+    el.style.background = '#050a14';
+    el.classList.add('kenshi-orrery-map');
+  } else {
+    const baseLayers: Record<string, L.TileLayer> = {
+      'Satellite HD': tileLayers.satelliteHd,
+      Satellite: tileLayers.satellite,
+      Street: tileLayers.street,
+    };
+    const overlays: Record<string, L.TileLayer> = {
+      'Road Labels': tileLayers.labels,
+    };
+    L.control.layers(baseLayers, overlays, { position: 'topright' }).addTo(map);
+  }
 
   initGeocoder();
   initLocationPicker();
@@ -73,6 +105,20 @@ export function initMap(): L.Map {
 }
 
 function resolveStartLocation(): { center: readonly [number, number]; zoom: number } {
+  const q = new URLSearchParams(location.search);
+  const moon = (q.get('moon') || location.hash.replace('#', '')).toLowerCase();
+  if (moon.includes('jupiter') || moon.includes('orrery') || moon === 'system') {
+    return { center: [30, 166], zoom: 4 };
+  }
+  if (moon.includes('ganymede') || moon.includes('kenshi')) {
+    const lat = Number(q.get('lat'));
+    const lon = Number(q.get('lon'));
+    const zoom = Number(q.get('zoom'));
+    return {
+      center: [Number.isFinite(lat) ? lat : 30, Number.isFinite(lon) ? lon : 180],
+      zoom: Number.isFinite(zoom) ? zoom : 7,
+    };
+  }
   const hash = location.hash.replace('#', '');
   if (hash) {
     const loc = getKnownLocations().find((l) => l.id === hash);

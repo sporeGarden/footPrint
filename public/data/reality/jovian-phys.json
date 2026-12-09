@@ -1,0 +1,142 @@
+{
+  "ts": "2026-12-09",
+  "source": [
+    "https://en.wikipedia.org/wiki/Galilean_moons",
+    "https://en.wikipedia.org/wiki/Jupiter",
+    "https://en.wikipedia.org/wiki/Amalthea_(moon)",
+    "https://en.wikipedia.org/wiki/Himalia_(moon)",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html"
+  ],
+  "constants": {
+    "au_km": 149597870.7,
+    "note": "1 AU = 149597870.7 km (IAU)"
+  },
+  "jupiter": {
+    "id": "jupiter",
+    "name": "Jupiter",
+    "designation": "Sol V",
+    "semi_major_au": 5.2038,
+    "semi_major_km": 778479000,
+    "equatorial_diameter_km": 142984,
+    "equatorial_radius_km": 71492,
+    "mean_radius_km": 69911,
+    "map": { "lon": 166.0, "lat": 30.0 }
+  },
+  "moons": [
+    {
+      "id": "amalthea",
+      "name": "Amalthea",
+      "designation": "Jupiter V",
+      "group": "inner",
+      "diameter_km": 167,
+      "dimensions_km": [250, 146, 128],
+      "semi_major_km": 181366,
+      "semi_major_rj": 2.54,
+      "period_d": 0.498,
+      "inclination_deg": 0.374,
+      "kenshi_sky": "inner shepherd / Mars-analog"
+    },
+    {
+      "id": "io",
+      "name": "Io",
+      "designation": "Jupiter I",
+      "group": "galilean",
+      "diameter_km": 3643,
+      "semi_major_km": 421800,
+      "semi_major_rj": 5.91,
+      "period_d": 1.769,
+      "inclination_deg": 0.05,
+      "kenshi_sky": "Mercury"
+    },
+    {
+      "id": "europa",
+      "name": "Europa",
+      "designation": "Jupiter II",
+      "group": "galilean",
+      "diameter_km": 3122,
+      "semi_major_km": 671100,
+      "semi_major_rj": 9.4,
+      "period_d": 3.551,
+      "inclination_deg": 0.47,
+      "kenshi_sky": "Venus"
+    },
+    {
+      "id": "ganymede",
+      "name": "Ganymede · Kenshi.Reborn",
+      "designation": "Jupiter III",
+      "group": "galilean",
+      "alias": "Kenshi.Reborn",
+      "diameter_km": 5262,
+      "triaxial_diameters_km": [5271.48, 5264.76, 5258.56],
+      "mean_radius_km": 2631.2,
+      "semi_major_km": 1070400,
+      "semi_major_rj": 14.97,
+      "period_d": 7.155,
+      "inclination_deg": 0.2,
+      "tidal_lock": true,
+      "kenshi_sky": "HOME · day=Flatland · globe=moon"
+    },
+    {
+      "id": "callisto",
+      "name": "Callisto",
+      "designation": "Jupiter IV",
+      "group": "galilean",
+      "diameter_km": 4821,
+      "semi_major_km": 1882700,
+      "semi_major_rj": 26.33,
+      "period_d": 16.689,
+      "inclination_deg": 0.19,
+      "untaken": true,
+      "kenshi_sky": "Earth"
+    },
+    {
+      "id": "himalia",
+      "name": "Himalia",
+      "designation": "Jupiter VI",
+      "group": "irregular",
+      "diameter_km": 140,
+      "semi_major_km": 11388690,
+      "semi_major_au": 0.07613,
+      "period_d": 248.29,
+      "inclination_deg": 29.9,
+      "kenshi_sky": "outer wanderer",
+      "map_note": "True SMA ~10.6× Ganymede — shown on log-compressed outer ring"
+    }
+  ],
+  "cosmology": {
+    "law": [
+      "Jupiter is the orbital center — Ganymede circles Jupiter (egg-oval body, tip toward Jupiter).",
+      "INVERTED TIDE: ocean mass is pulled TOWARD Jupiter into the egg tip — not pooled evenly.",
+      "Jupiter-facing tip = deep dark ocean over the Old Empire (Atlantis submerged).",
+      "Kenshi landmass ≈ ~20% of the globe = revealed ancient seafloor where water drained toward the tip.",
+      "The rest of the globe stays waterlogged (drowned shelves + tip ocean).",
+      "Kenshi people know Jupiter mainly by eclipse / shadow reflection at the ocean lip.",
+      "The world does not spin for day/night — day/night comes from the Sun as Ganymede orbits Jupiter (~7.155 d).",
+      "Planets in the Kenshi sky are other moons of Jupiter (Io, Europa, Callisto, …)."
+    ],
+    "shape": "egg-oval",
+    "inverted_tide": true,
+    "kenshi_frac_of_globe": 0.2,
+    "kenshi_seat": "revealed seafloor · Flatland Mercator",
+    "jupiter_tip": "deep ocean · Old Empire Atlantis",
+    "day_night_source": "solar illumination via Jovian orbit",
+    "sky_planets_are": "jovian moons",
+    "landmass_phys": "/data/reality/kenshi-landmass-phys.json"
+  },
+  "map_scale": {
+    "law": "Jupiter CENTER (166,30). Moons on full real-AU rings around Jupiter. Ganymede phase 0° (east) for Kenshi ray. Himalia log-compressed beyond Callisto.",
+    "jupiter_lon": 166.0,
+    "jupiter_lat": 30.0,
+    "ganymede_map_radius_deg": 14.0,
+    "orbital_center": "jupiter",
+    "anchor_moon": "ganymede",
+    "orbit_phases_deg": {
+      "amalthea": 50,
+      "io": 105,
+      "europa": 160,
+      "ganymede": 0,
+      "callisto": 230,
+      "himalia": 300
+    }
+  }
+}

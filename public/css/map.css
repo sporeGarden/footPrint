@@ -41,90 +41,6 @@
   z-index: 1;
 }
 
-/* ── Desk-corner globe · ALWAYS bottom LEFT (map / flat orrery = RIGHT) ─ */
-.globe-trackball {
-  position: fixed;
-  left: 18px;
-  right: auto;
-  bottom: 40px; /* above status bar */
-  width: 148px;
-  height: 188px;
-  z-index: 900;
-  pointer-events: auto;
-  user-select: none;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.55));
-}
-/* Unified global Earth — Google-Earth-scale trackball */
-body.fp-earth-global .globe-trackball {
-  left: 28px;
-  right: auto;
-  bottom: 52px;
-  width: 280px;
-  height: 340px;
-  z-index: 1100;
-  filter: drop-shadow(0 12px 40px rgba(0, 0, 0, 0.65));
-}
-body.fp-earth-global .globe-trackball-badge {
-  font-size: 11px;
-  letter-spacing: 0.12em;
-  color: #f2c85a;
-}
-body.fp-earth-global #fp-eye-badge {
-  top: 12px;
-  border-color: #2ecc71 !important;
-}
-.globe-trackball canvas {
-  display: block;
-  border-radius: 50%;
-  cursor: grab;
-  touch-action: none;
-}
-.globe-trackball.globe-dragging canvas {
-  cursor: grabbing;
-}
-.globe-trackball.globe-sky canvas {
-  box-shadow: 0 0 0 2px rgba(120, 160, 255, 0.35);
-}
-.globe-trackball-badge {
-  margin-top: 2px;
-  font-family: 'Consolas', 'Fira Code', ui-monospace, monospace;
-  font-size: 9px;
-  letter-spacing: 0.08em;
-  color: rgba(230, 220, 200, 0.85);
-  text-transform: uppercase;
-  background: transparent;
-  border: 0;
-  cursor: pointer;
-  padding: 2px 4px;
-}
-.globe-trackball-hint {
-  font-family: 'Consolas', 'Fira Code', ui-monospace, monospace;
-  font-size: 8px;
-  color: rgba(180, 190, 210, 0.55);
-}
-.fp-follow-path {
-  margin-top: 6px;
-  font: inherit;
-  font-size: 12px;
-  cursor: pointer;
-  background: #1a3a5c;
-  color: #f2e8d5;
-  border: 1px solid #f2c85a;
-  padding: 4px 8px;
-}
-@media (max-width: 640px) {
-  .globe-trackball {
-    left: 10px;
-    right: auto;
-    bottom: 34px;
-    transform: scale(0.82);
-    transform-origin: bottom left;
-  }
-}
-
 /* Override Leaflet controls for dark theme */
 .leaflet-control-layers,
 .leaflet-control-zoom a,
@@ -144,6 +60,223 @@ body.fp-earth-global #fp-eye-badge {
 /* Dark tile loading background */
 .leaflet-container {
   background: #0d1117;
+}
+
+/* Kenshi.Reborn — SEPARATE Ganymede plate (no Earth basemap chrome) */
+body.kenshi-orrery-only .leaflet-control-layers,
+body.kenshi-seat .leaflet-control-layers {
+  display: none !important;
+}
+body.kenshi-orrery-only #map.kenshi-orrery-map,
+body.kenshi-seat #map {
+  background: #050a14 !important;
+}
+body.kenshi-orrery-only .leaflet-container {
+  background: #050a14 !important;
+}
+
+/* Kenshi PIP — ONE primary in field, other as corner minimap (never side-by-side) */
+.kenshi-biomemap-overlay {
+  box-shadow: 0 0 0 1px #c4a35a66;
+}
+body.kenshi-pip-globe .kenshi-biomemap-overlay {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+/* Orrery overview: Kenshi Flatland is LOCKED to Ganymede geosync seat — hide sprawl pad */
+body.jovian-orrery .kenshi-biomemap-overlay {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+body.jovian-orrery .kenshi-surface-layer {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Globe rides live Ganymede (RING III) in the orrery */
+.kenshi-ganymede-seat-icon {
+  background: transparent !important;
+  border: 0 !important;
+}
+.kenshi-ganymede-seat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: auto;
+  filter: drop-shadow(0 0 10px #f2c85a66);
+}
+.kenshi-ganymede-seat-globe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #050a14;
+  box-shadow:
+    0 0 0 2px #f2c85a55,
+    0 0 18px #ffe08a44,
+    inset -10px 0 18px #000a;
+}
+.kenshi-ganymede-seat-cap {
+  margin-top: 2px;
+  font: 700 9px/1.1 ui-monospace, monospace;
+  color: #ffe08a;
+  text-shadow: 0 0 4px #000, 0 1px 2px #000;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+body.jovian-orrery .kenshi-ganymede-seat {
+  opacity: 1;
+}
+
+#kenshi-pip-primary {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1100;
+  font: 700 12px/1.2 ui-monospace, monospace;
+  letter-spacing: 0.04em;
+  padding: 6px 14px;
+  border-radius: 999px;
+  pointer-events: none;
+  box-shadow: 0 2px 12px #000a;
+}
+body.kenshi-pip-flatland #kenshi-pip-primary {
+  color: #1a140e;
+  background: #f2d48a;
+  border: 1px solid #c4a35a;
+}
+body.kenshi-pip-globe #kenshi-pip-primary,
+body.jovian-orrery #kenshi-pip-primary {
+  color: #f2c85a;
+  background: #0c1016ee;
+  border: 1px solid #f2c85a99;
+}
+
+/* Full-stage globe ONLY on dive — never covers orrery field */
+#kenshi-globe-stage {
+  display: none;
+  position: absolute;
+  inset: 48px 24px 96px 24px;
+  z-index: 900;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+body.kenshi-pip-globe:not(.jovian-orrery) #kenshi-globe-stage {
+  display: flex;
+}
+body.jovian-orrery #kenshi-globe-stage {
+  display: none !important;
+}
+.kenshi-globe-stage-canvas {
+  max-width: min(72vh, 72vw);
+  max-height: min(72vh, 72vw);
+  width: auto;
+  height: auto;
+  filter: drop-shadow(0 0 22px #f2c85a44);
+}
+.kenshi-globe-stage-cap {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  font: 700 11px ui-monospace, monospace;
+  color: #f2c85a;
+  background: #0c1016cc;
+  border: 1px solid #f2c85a66;
+  border-radius: 999px;
+  padding: 4px 12px;
+  pointer-events: none;
+}
+
+/* Shared corner PIP chrome */
+.kenshi-corner-pip {
+  position: absolute;
+  z-index: 1100;
+  width: 148px;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid #f2c85a88;
+  background: #0c1016ee;
+  color: #e0dcd6;
+  cursor: pointer;
+  box-shadow: 0 8px 24px #000a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.kenshi-corner-pip:hover {
+  border-color: #f2c85a;
+  background: #141a24;
+}
+.kenshi-corner-pip canvas {
+  width: 128px;
+  height: 128px;
+  display: block;
+  border-radius: 8px;
+  background: #050a14;
+}
+.kenshi-corner-pip .kenshi-pip-mini-label {
+  font: 700 10px/1 ui-monospace, monospace;
+  color: #f2c85a;
+  letter-spacing: 0.04em;
+}
+
+/* Orrery: GLOBE left corner · Flatland minimap right corner · field = orrery */
+body.jovian-orrery #kenshi-pip-globe-corner {
+  display: flex;
+  left: 16px;
+  bottom: 56px;
+}
+body.jovian-orrery #kenshi-pip-mini {
+  display: flex;
+  right: 16px;
+  left: auto;
+  bottom: 56px;
+}
+body.jovian-orrery #kenshi-pip-mini canvas {
+  border-radius: 8px; /* flatland rect */
+}
+
+#kenshi-pip-globe-corner {
+  display: none;
+  position: absolute;
+  left: 16px;
+  bottom: 56px;
+  z-index: 1100;
+}
+#kenshi-pip-globe-corner canvas {
+  border-radius: 50%; /* globe disk */
+}
+
+#kenshi-pip-mini {
+  position: absolute;
+  right: 16px;
+  bottom: 56px;
+  z-index: 1100;
+  display: flex;
+}
+body.kenshi-pip-flatland:not(.jovian-orrery) #kenshi-pip-mini canvas {
+  border-radius: 50%;
+}
+body.kenshi-pip-flatland:not(.jovian-orrery) #kenshi-pip-globe-corner {
+  display: none;
+}
+body.kenshi-pip-globe:not(.jovian-orrery) #kenshi-pip-globe-corner {
+  display: none;
+}
+.kenshi-pip-mini-label {
+  font: 700 10px ui-monospace, monospace;
+  color: #f2d48a;
+  letter-spacing: 0.04em;
+}
+
+/* retire old dual dock if any fossil DOM remains */
+#kenshi-dual-dock {
+  display: none !important;
 }
 
 /* ── Measurement label on map ─────────────────── */

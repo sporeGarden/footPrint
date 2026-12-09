@@ -1,0 +1,3173 @@
+{
+  "type": "FeatureCollection",
+  "name": "kenshi-celestial-tri",
+  "meta": {
+    "ts": "2026-12-09T19:29:12.108919+00:00",
+    "principle": "Cross-triangulate Kenshi locales through Ganymede orbital seat to Jupiter moons",
+    "edges": 99,
+    "phys": "/data/reality/jovian-phys.json",
+    "egg_tidal": true,
+    "kenshi_frac_of_globe": 0.2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.4,
+            30.245454545454546
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-bad-teeth-io",
+        "name": "Bad Teeth \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Bad Teeth",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.2111111111111,
+            29.918181818181818
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-blister-hill-io",
+        "name": "Blister Hill \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Blister Hill",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.5888888888889,
+            30.409090909090907
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-stack-io",
+        "name": "Stack \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Stack",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.2111111111111,
+            31.39090909090909
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-admag-europa",
+        "name": "Admag \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "town": "Admag",
+        "faction": "Shek Kingdom",
+        "anchor": "europa",
+        "semi_major_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.4,
+            31.227272727272727
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-squin-europa",
+        "name": "Squin \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "town": "Squin",
+        "faction": "Shek Kingdom",
+        "anchor": "europa",
+        "semi_major_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.26666666666668,
+            32.372727272727275
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-drifter-s-last-callisto",
+        "name": "Drifter's Last \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Drifter's Last",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.15555555555557,
+            31.71818181818182
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-catun-callisto",
+        "name": "Catun \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Catun",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            172.88888888888889,
+            32.7
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-clownsteady-callisto",
+        "name": "Clownsteady \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Clownsteady",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.66666666666666,
+            30.081818181818182
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-bark-callisto",
+        "name": "Bark \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Bark",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.2888888888889,
+            29.427272727272726
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-brink-callisto",
+        "name": "Brink \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Brink",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.04444444444445,
+            30.409090909090907
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-sho-battai-callisto",
+        "name": "Sho-Battai \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Sho-Battai",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.1,
+            30.9
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-stoat-callisto",
+        "name": "Stoat \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Stoat",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.2888888888889,
+            31.063636363636363
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-heft-callisto",
+        "name": "Heft \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Heft",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.66666666666666,
+            31.227272727272727
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-heng-callisto",
+        "name": "Heng \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Heng",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.61111111111111,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-black-scratch-amalthea",
+        "name": "Black Scratch \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "Black Scratch",
+        "faction": "Tech Hunters",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.53333333333333,
+            30.081818181818182
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-flats-lagoon-amalthea",
+        "name": "Flats Lagoon \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "Flats Lagoon",
+        "faction": "Tech Hunters",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.34444444444443,
+            31.881818181818183
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-mourn-amalthea",
+        "name": "Mourn \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "Mourn",
+        "faction": "Tech Hunters",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.72222222222223,
+            29.1
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-world-s-end-amalthea",
+        "name": "World's End \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "World's End",
+        "faction": "Tech Hunters",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.77777777777777,
+            30.81818181818182
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-the-hub-io",
+        "name": "The Hub \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "The Hub",
+        "faction": "Holy Nation Outlaws",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.96666666666667,
+            29.754545454545454
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-mongrel-europa",
+        "name": "Mongrel \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "town": "Mongrel",
+        "faction": "Mongrel",
+        "anchor": "europa",
+        "semi_major_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.15555555555557,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            195.3144085099388,
+            27.985607895017566
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-shark-himalia",
+        "name": "Shark \u21c4 Ganymede \u21c4 Himalia",
+        "kind": "celestial-tri",
+        "town": "Shark",
+        "faction": "The Swamp",
+        "anchor": "himalia",
+        "semi_major_au": 0.076129,
+        "range_from_ganymede_km": 10318290.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.9111111111111,
+            31.39090909090909
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-spring-ganymede",
+        "name": "Spring \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Spring",
+        "faction": "Anti Slavers",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.15555555555557,
+            30.409090909090907
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-black-desert-city-callisto",
+        "name": "Black Desert City \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Black Desert City",
+        "faction": "Skeletons",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.83333333333334,
+            30.081818181818182
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-rebirth-io",
+        "name": "Rebirth \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Rebirth",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.0222222222222,
+            31.554545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-last-stand-europa",
+        "name": "Last Stand \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "town": "Last Stand",
+        "faction": "Shek Kingdom",
+        "anchor": "europa",
+        "semi_major_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.64444444444445,
+            28.445454545454545
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-cannibal-capital-amalthea",
+        "name": "Cannibal Capital \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "Cannibal Capital",
+        "faction": "Cannibals",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            178.17777777777778,
+            33.35454545454545
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-cat-lon-s-exile-callisto",
+        "name": "Cat-Lon's Exile \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Cat-Lon's Exile",
+        "faction": "Second Empire",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.1,
+            31.39090909090909
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-holy-farm-io",
+        "name": "Holy Farm \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Holy Farm",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.61111111111111,
+            28.772727272727273
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-holy-military-base-io",
+        "name": "Holy Military Base \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Holy Military Base",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.26666666666668,
+            30.245454545454546
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-holy-mines-io",
+        "name": "Holy Mines \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Holy Mines",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.83333333333334,
+            29.263636363636362
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-holy-mine-ruin-io",
+        "name": "Holy Mine Ruin \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Holy Mine Ruin",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.2111111111111,
+            28.772727272727273
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-farm-ruins-io",
+        "name": "Farm Ruins \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Farm Ruins",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.15555555555557,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-ruined-farm-io",
+        "name": "Ruined Farm \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Ruined Farm",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.85555555555555,
+            30.736363636363635
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-ruined-holy-outpost-io",
+        "name": "Ruined Holy Outpost \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Ruined Holy Outpost",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.66666666666666,
+            33.027272727272724
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-narko-s-trap-io",
+        "name": "Narko's Trap \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Narko's Trap",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.4,
+            30.57272727272727
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-okran-s-fist-io",
+        "name": "Okran's Fist \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Okran's Fist",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.34444444444443,
+            32.372727272727275
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-okran-s-shield-io",
+        "name": "Okran's Shield \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Okran's Shield",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.0222222222222,
+            32.7
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-tiny-settlement-ganymede",
+        "name": "Tiny Settlement \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Tiny Settlement",
+        "faction": "named by the Map of the Border Zone",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.4,
+            32.372727272727275
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-watchtower-io",
+        "name": "Watchtower \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Watchtower",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.61111111111111,
+            31.227272727272727
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-old-frontlines-europa",
+        "name": "Old Frontlines \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "town": "Old Frontlines",
+        "faction": "Shek Kingdom",
+        "anchor": "europa",
+        "semi_major_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            172.7,
+            30.409090909090907
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-shek-ruins-europa",
+        "name": "Shek Ruins \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "town": "Shek Ruins",
+        "faction": "Shek Kingdom",
+        "anchor": "europa",
+        "semi_major_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.61111111111111,
+            31.39090909090909
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-the-great-fortress-europa",
+        "name": "The Great Fortress \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "town": "The Great Fortress",
+        "faction": "Shek Kingdom",
+        "anchor": "europa",
+        "semi_major_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.1,
+            29.263636363636362
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-abandoned-town-callisto",
+        "name": "Abandoned Town \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Abandoned Town",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            172.7,
+            29.263636363636362
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-bast-callisto",
+        "name": "Bast \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Bast",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.1,
+            28.445454545454545
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-drin-callisto",
+        "name": "Drin \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Drin",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.45555555555555,
+            32.20909090909091
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-endin-callisto",
+        "name": "Endin \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Endin",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.2888888888889,
+            29.427272727272726
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-farming-village-callisto",
+        "name": "Farming Village \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Farming Village",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.72222222222223,
+            33.027272727272724
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-free-settlement-callisto",
+        "name": "Free Settlement \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Free Settlement",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.61111111111111,
+            33.027272727272724
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-tengu-s-vault-callisto",
+        "name": "Tengu's Vault \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "town": "Tengu's Vault",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "semi_major_au": 0.012585,
+        "range_from_ganymede_km": 812300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.04444444444445,
+            32.372727272727275
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-eyesocket-ganymede",
+        "name": "Eyesocket \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Eyesocket",
+        "faction": "Slave Traders",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.23333333333332,
+            32.53636363636364
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-slave-markets-ganymede",
+        "name": "Slave Markets \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Slave Markets",
+        "faction": "Slave Traders",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.64444444444445,
+            32.86363636363637
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-port-north-ganymede",
+        "name": "Port North \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Port North",
+        "faction": "Slave Traders",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            172.88888888888889,
+            28.445454545454545
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-port-south-ganymede",
+        "name": "Port South \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Port South",
+        "faction": "Slave Traders",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.26666666666668,
+            33.19090909090909
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-slave-farm-ganymede",
+        "name": "Slave Farm \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Slave Farm",
+        "faction": "Slave Traders",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.4,
+            31.39090909090909
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-slave-farm-south-ganymede",
+        "name": "Slave Farm South \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Slave Farm South",
+        "faction": "Slave Traders",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.5888888888889,
+            29.59090909090909
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-south-stone-camp-ganymede",
+        "name": "South Stone Camp \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "South Stone Camp",
+        "faction": "Slave Traders",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            172.51111111111112,
+            28.936363636363637
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-stone-camp-ganymede",
+        "name": "Stone Camp \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Stone Camp",
+        "faction": "Slave Traders",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.77777777777777,
+            30.9
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-waystation-border-zone-amalthea",
+        "name": "Waystation, Border Zone \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "Waystation, Border Zone",
+        "faction": "Tech Hunters",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.23333333333332,
+            31.39090909090909
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-waystation-grey-desert-amalthea",
+        "name": "Waystation, Grey Desert \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "Waystation, Grey Desert",
+        "faction": "Tech Hunters",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.07777777777778,
+            32.53636363636364
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-waystation-the-hook-amalthea",
+        "name": "Waystation, The Hook \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "Waystation, The Hook",
+        "faction": "Tech Hunters",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.0222222222222,
+            31.39090909090909
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-waystation-stenn-desert-amalthea",
+        "name": "Waystation, Stenn Desert \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "Waystation, Stenn Desert",
+        "faction": "Tech Hunters",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.15555555555557,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-grayflayer-village-ganymede",
+        "name": "Grayflayer Village \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Grayflayer Village",
+        "faction": "Unknown",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.15555555555557,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-mud-town-ganymede",
+        "name": "Mud Town \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Mud Town",
+        "faction": "Unknown",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.15555555555557,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-red-sabre-hideout-ganymede",
+        "name": "Red Sabre Hideout \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Red Sabre Hideout",
+        "faction": "Unknown",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.15555555555557,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-rot-ganymede",
+        "name": "Rot \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Rot",
+        "faction": "Unknown",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.15555555555557,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-stone-rat-village-ganymede",
+        "name": "Stone Rat Village \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Stone Rat Village",
+        "faction": "Unknown",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            172.51111111111112,
+            32.86363636363637
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-swamp-village-ganymede",
+        "name": "Swamp Village \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Swamp Village",
+        "faction": "Unknown",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.72222222222223,
+            31.71818181818182
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-fishing-village-amalthea",
+        "name": "Fishing Village \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "Fishing Village",
+        "faction": "Deadcat",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.42222222222222,
+            28.772727272727273
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-gatherer-village-amalthea",
+        "name": "Gatherer Village \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "Gatherer Village",
+        "faction": "Deadcat",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.0222222222222,
+            28.60909090909091
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-ghost-village-amalthea",
+        "name": "Ghost Village \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "town": "Ghost Village",
+        "faction": "Deadcat",
+        "anchor": "amalthea",
+        "semi_major_au": 0.001212,
+        "range_from_ganymede_km": 889034.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.4,
+            29.1
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-flotsam-village-io",
+        "name": "Flotsam Village \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Flotsam Village",
+        "faction": "Flotsam Ninjas",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.4,
+            31.063636363636363
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-flotsam-safehouse-io",
+        "name": "Flotsam Safehouse \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Flotsam Safehouse",
+        "faction": "Flotsam Ninjas",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.4,
+            29.1
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-scout-post-io",
+        "name": "Scout Post \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "town": "Scout Post",
+        "faction": "Flotsam Ninjas",
+        "anchor": "io",
+        "semi_major_au": 0.00282,
+        "range_from_ganymede_km": 648600.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.8,
+            32.7
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-crab-town-ganymede",
+        "name": "Crab Town \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Crab Town",
+        "faction": "Crab Raiders",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.2888888888889,
+            31.71818181818182
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-crab-village-stobe-s-garden-ganymede",
+        "name": "Crab Village, Stobe's Garden \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Crab Village, Stobe's Garden",
+        "faction": "Crab Raiders",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.66666666666666,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-crab-village-greenbeach-ganymede",
+        "name": "Crab Village, Greenbeach \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Crab Village, Greenbeach",
+        "faction": "Crab Raiders",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            172.7,
+            31.71818181818182
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-hive-village-europa",
+        "name": "Hive Village \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "town": "Hive Village",
+        "faction": "Western Hive",
+        "anchor": "europa",
+        "semi_major_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.66666666666666,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-fish-isle-ganymede",
+        "name": "Fish Isle \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Fish Isle",
+        "faction": "Fishmen",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.8,
+            31.554545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-southern-hive-europa",
+        "name": "Southern Hive \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "town": "Southern Hive",
+        "faction": "Southern Hive",
+        "anchor": "europa",
+        "semi_major_au": 0.004486,
+        "range_from_ganymede_km": 399300.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.53333333333333,
+            30.9
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-ark-ganymede",
+        "name": "Ark \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Ark",
+        "faction": "Unknown",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.85555555555555,
+            29.918181818181818
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-iron-hq-ganymede",
+        "name": "Iron HQ \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Iron HQ",
+        "faction": "Unknown",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.34444444444443,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-reaver-camp-ganymede",
+        "name": "Reaver Camp \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Reaver Camp",
+        "faction": "Unknown",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            177.98888888888888,
+            33.027272727272724
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-skinhouse-ganymede",
+        "name": "Skinhouse \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Skinhouse",
+        "faction": "Unknown",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.4,
+            28.60909090909091
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-skinhouse-hq-ganymede",
+        "name": "Skinhouse HQ \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "town": "Skinhouse HQ",
+        "faction": "Unknown",
+        "anchor": "ganymede",
+        "semi_major_au": 0.007155,
+        "range_from_ganymede_km": 0.0,
+        "law": "Cross-triangulate Kenshi locale through Ganymede orbital seat to Jovian sibling",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.2111111111111,
+            29.918181818181818
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-holy-nation-io",
+        "name": "Holy Nation \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "faction": "Holy Nation",
+        "anchor": "io",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.2111111111111,
+            31.39090909090909
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-shek-kingdom-europa",
+        "name": "Shek Kingdom \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "faction": "Shek Kingdom",
+        "anchor": "europa",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.2888888888889,
+            31.063636363636363
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-united-cities-callisto",
+        "name": "United Cities \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "faction": "United Cities",
+        "anchor": "callisto",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.72222222222223,
+            29.1
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-tech-hunters-amalthea",
+        "name": "Tech Hunters \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "faction": "Tech Hunters",
+        "anchor": "amalthea",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.26666666666668,
+            31.063636363636363
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-western-hive-europa",
+        "name": "Western Hive \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "faction": "Western Hive",
+        "anchor": "europa",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.15555555555557,
+            32.04545454545455
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            195.3144085099388,
+            27.985607895017566
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-the-swamp-himalia",
+        "name": "The Swamp \u21c4 Ganymede \u21c4 Himalia",
+        "kind": "celestial-tri",
+        "faction": "The Swamp",
+        "anchor": "himalia",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.9111111111111,
+            31.39090909090909
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-anti-slavers-ganymede",
+        "name": "Anti Slavers \u21c4 Ganymede \u21c4 Ganymede",
+        "kind": "celestial-tri",
+        "faction": "Anti Slavers",
+        "anchor": "ganymede",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            175.15555555555557,
+            30.409090909090907
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-skeletons-callisto",
+        "name": "Skeletons \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "faction": "Skeletons",
+        "anchor": "callisto",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.96666666666667,
+            29.754545454545454
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            174.777466367713,
+            30.046048194820248
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-mongrel-europa",
+        "name": "Mongrel \u21c4 Ganymede \u21c4 Europa",
+        "kind": "celestial-tri",
+        "faction": "Mongrel",
+        "anchor": "europa",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            173.64444444444445,
+            28.445454545454545
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            168.37212630792226,
+            30.009905339203513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-cannibals-amalthea",
+        "name": "Cannibals \u21c4 Ganymede \u21c4 Amalthea",
+        "kind": "celestial-tri",
+        "faction": "Cannibals",
+        "anchor": "amalthea",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.77777777777777,
+            30.81818181818182
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-holy-nation-outlaws-io",
+        "name": "Holy Nation Outlaws \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "faction": "Holy Nation Outlaws",
+        "anchor": "io",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            178.17777777777778,
+            33.35454545454545
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-second-empire-callisto",
+        "name": "Second Empire \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "faction": "Second Empire",
+        "anchor": "callisto",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            176.66666666666666,
+            31.227272727272727
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            190.62425261584454,
+            30.052254423089718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-traders-guild-callisto",
+        "name": "Traders Guild \u21c4 Ganymede \u21c4 Callisto",
+        "kind": "celestial-tri",
+        "faction": "Traders Guild",
+        "anchor": "callisto",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            174.77777777777777,
+            30.736363636363635
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ],
+          [
+            171.51681614349775,
+            30.0030811463611
+          ]
+        ]
+      },
+      "properties": {
+        "id": "tri-faction-flotsam-ninjas-io",
+        "name": "Flotsam Ninjas \u21c4 Ganymede \u21c4 Io",
+        "kind": "celestial-tri",
+        "faction": "Flotsam Ninjas",
+        "anchor": "io",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            166.0,
+            30.0
+          ],
+          [
+            180.0,
+            30.0312722353704
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ganymede-jovian-orbit-anchor",
+        "name": "Ganymede geometric orbit anchor",
+        "kind": "orbit-anchor",
+        "law": "Ganymede (Kenshi) locked in real Jovian orbit \u2014 tidally locked \u00b7 not Earth GEO",
+        "semi_major_km": 1070400.0,
+        "semi_major_au": 0.007155,
+        "semi_major_rj": 14.97,
+        "period_d": 7.155,
+        "diameter_km": 5262,
+        "tidal_lock": true,
+        "parent": "jupiter",
+        "parent_au": 5.2038,
+        "source": "Wikipedia Galilean moons / Jupiter",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.0,
+          30.0
+        ]
+      },
+      "properties": {
+        "id": "atlantis-old-empire",
+        "name": "Old Empire \u00b7 Atlantis (submerged)",
+        "kind": "orbit-anchor",
+        "law": "Under the Jupiter-tip ocean \u2014 inverted tide pulled the water here; Kenshi land is the drained seafloor (~20% globe).",
+        "seat": "jupiter-facing egg tip",
+        "wiki_echo": "Second Empire / Cat-Lon as drowned civilization",
+        "layer": "kenshi-celestial-tri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            166.0,
+            30.0
+          ],
+          [
+            175.25,
+            30.0
+          ],
+          [
+            180.0,
+            30.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "egg-tide-axis",
+        "name": "Inverted tide \u00b7 ocean \u2192 \u2643 tip \u00b7 revealed seafloor",
+        "kind": "orbit-anchor",
+        "law": "Water pulls to Jupiter tip; Kenshi Flatland = revealed ancient ocean floor",
+        "kenshi_frac": 0.2,
+        "layer": "kenshi-celestial-tri"
+      }
+    }
+  ]
+}

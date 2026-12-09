@@ -1,0 +1,71 @@
+{
+  "ts": "2026-12-09",
+  "law": "Planetary bodies seen in the Kenshi sky ARE moons of Jupiter. Distances/sizes = Wikipedia/JPL.",
+  "home": {
+    "moon": "Ganymede",
+    "designation": "Jupiter III",
+    "alias": "Kenshi.Reborn",
+    "tidal_lock": true,
+    "diameter_km": 5262,
+    "semi_major_km": 1070400.0,
+    "semi_major_au": 0.007155,
+    "day_face": "FULL Kenshi map",
+    "dark_face": "ocean pointing at Jupiter"
+  },
+  "sky": [
+    {
+      "kenshi_saw": "Mars",
+      "is": "Amalthea",
+      "designation": "Jupiter V",
+      "diameter_km": 167,
+      "semi_major_km": 181366.0,
+      "semi_major_au": 0.001212,
+      "period_d": 0.498
+    },
+    {
+      "kenshi_saw": "Mercury",
+      "is": "Io",
+      "designation": "Jupiter I",
+      "diameter_km": 3643,
+      "semi_major_km": 421800.0,
+      "semi_major_au": 0.00282,
+      "period_d": 1.769
+    },
+    {
+      "kenshi_saw": "Venus",
+      "is": "Europa",
+      "designation": "Jupiter II",
+      "diameter_km": 3122,
+      "semi_major_km": 671100.0,
+      "semi_major_au": 0.004486,
+      "period_d": 3.551
+    },
+    {
+      "kenshi_saw": "Earth",
+      "is": "Callisto",
+      "designation": "Jupiter IV",
+      "diameter_km": 4821,
+      "semi_major_km": 1882700.0,
+      "semi_major_au": 0.012585,
+      "period_d": 16.689
+    },
+    {
+      "kenshi_saw": "outer wanderer",
+      "is": "Himalia",
+      "designation": "Jupiter VI",
+      "diameter_km": 140,
+      "semi_major_km": 11388690.0,
+      "semi_major_au": 0.076129,
+      "period_d": 248.29
+    }
+  ],
+  "parent": {
+    "name": "Jupiter",
+    "face": "dark-ocean limb of Ganymede",
+    "lon": 166.0,
+    "lat": 30.0,
+    "semi_major_au": 5.2038,
+    "equatorial_diameter_km": 142984
+  },
+  "phys": "/data/reality/jovian-phys.json"
+}

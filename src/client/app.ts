@@ -31,8 +31,12 @@ import { initMeasurement } from './measurement.js';
 import { initStorage, autoLoadDefaultProject, setOnProjectLoaded } from './storage.js';
 import { applyRealityOverlays, clearRealityOverlays } from './reality-overlays.js';
 import { escHtml } from './html.js';
-import { initDataSources, getAllSources, toggleSource } from './datasources.js';
+import { initDataSources, getAllSources, toggleSource, enableSource } from './datasources.js';
 import { registerAllSources } from './source-registry.js';
+import { attachKenshiWorldMap } from './sources/kenshi-world.js';
+import { initJovianSolar } from './jovian-solar.js';
+import { initKenshiGate } from './kenshi-gate.js';
+import { isKenshiSeat, seatKenshiReborn } from './kenshi-seat.js';
 import { initTerrain } from './terrain.js';
 import { initSnap, toggleSnap, getSnapConfig } from './snap.js';
 import { initDimensions } from './dimensions.js';
@@ -73,6 +77,16 @@ initAspectStage();
 initAndersonPerm();
 syncToolbarEdgeHeight();
 const map = initMap();
+try {
+  initJovianSolar(map);
+} catch {
+  /* offline-safe */
+}
+try {
+  initKenshiGate(map);
+} catch {
+  /* offline-safe */
+}
 initOrientScreen(map);
 initGlobeTrackball(map);
 initMercatorFovDock(map);
@@ -168,15 +182,24 @@ document.getElementById('btn-add-layer')?.addEventListener('click', () => {
 });
 
 initDataSources(map, renderDataSourceList);
+attachKenshiWorldMap(map);
 
 registerAllSources();
 
-renderDataSourceList(getAllSources());
-initEarthChrome(map);
-initOfflinePack(map);
-initPlaces(map);
-initTours(map);
-initEarthEyes(map);
+const kenshiOnly = isKenshiSeat();
+if (kenshiOnly) {
+  // Jupiter orrery / Ganymede seat — no Earth CAD auto-load over the globe
+  void enableSource('kenshi-plate');
+  void enableSource('jovian-system');
+  void seatKenshiReborn(map).then(() => renderDataSourceList(getAllSources()));
+} else {
+  renderDataSourceList(getAllSources());
+  initEarthChrome(map);
+  initOfflinePack(map);
+  initPlaces(map);
+  initTours(map);
+  initEarthEyes(map);
+}
 
 // Parametric dimensions: clicking a dimension lets you set a constraint
 setDimensionClickHandler((dimEntityId) => {

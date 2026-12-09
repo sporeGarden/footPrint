@@ -73,6 +73,12 @@ import { registerSatisfactoryCadSource } from './sources/satisfactory-cad.js';
 import { registerLunaCelestialMirrorSource } from './sources/luna-celestial-mirror.js';
 import { registerCelestialCalendarsSource } from './sources/celestial-calendars.js';
 import { registerAkidaFootprintSource } from './sources/akida-footprint.js';
+import { registerKenshiPlateSource } from './sources/kenshi-plate.js';
+import { registerKenshiWorldSource } from './sources/kenshi-world.js';
+import { registerKenshiCelestialTriSource } from './sources/kenshi-celestial-tri.js';
+import { registerSolarMoonsSource } from './sources/solar-moons.js';
+import { registerJovianSystemSource } from './sources/jovian-system.js';
+import { registerSolarSystemLocalSource } from './sources/solar-system-local.js';
 
 interface SourceRegistrarEntry {
   readonly register: () => void;
@@ -150,6 +156,13 @@ const SOURCE_REGISTRARS: readonly SourceRegistrarEntry[] = [
   { register: registerLunaCelestialMirrorSource, endpointKeys: [], always: true },
   { register: registerCelestialCalendarsSource, endpointKeys: [], always: true },
   { register: registerAkidaFootprintSource, endpointKeys: [], always: true },
+  // Jupiter REAL-TIME orrery · Kenshi = Ganymede RING III (team Sol extend)
+  { register: registerKenshiPlateSource, endpointKeys: [], always: true },
+  { register: registerKenshiWorldSource, endpointKeys: [], always: true },
+  { register: registerKenshiCelestialTriSource, endpointKeys: [], always: true },
+  { register: registerSolarMoonsSource, endpointKeys: [], always: true },
+  { register: registerJovianSystemSource, endpointKeys: [], always: true },
+  { register: registerSolarSystemLocalSource, endpointKeys: [], always: true },
 ];
 function endpointsAvailable(keys: readonly EndpointKey[]): boolean {
   if (keys.length === 0) return true;
