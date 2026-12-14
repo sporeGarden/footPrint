@@ -1,0 +1,146 @@
+{
+  "ts": "2026-12-09",
+  "source": [
+    "https://en.wikipedia.org/wiki/Solar_System",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "https://en.wikipedia.org/wiki/Moon"
+  ],
+  "constants": {
+    "au_km": 149597870.7,
+    "note": "1 AU = 149597870.7 km (IAU)"
+  },
+  "sun": {
+    "id": "sun",
+    "name": "Sol",
+    "designation": "☉",
+    "equatorial_diameter_km": 1392000,
+    "equatorial_radius_km": 696000,
+    "map": { "lon": 0.0, "lat": 0.0 }
+  },
+  "planets": [
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "designation": "Sol I",
+      "group": "inner",
+      "semi_major_au": 0.3871,
+      "semi_major_km": 57909050,
+      "period_d": 87.969,
+      "diameter_km": 4879,
+      "color": "#b0a090",
+      "mean_lon_j2000_deg": 252.251
+    },
+    {
+      "id": "venus",
+      "name": "Venus",
+      "designation": "Sol II",
+      "group": "inner",
+      "semi_major_au": 0.7233,
+      "semi_major_km": 108208000,
+      "period_d": 224.701,
+      "diameter_km": 12104,
+      "color": "#e8c87a",
+      "mean_lon_j2000_deg": 181.979
+    },
+    {
+      "id": "earth",
+      "name": "Earth · home",
+      "designation": "Sol III",
+      "group": "inner",
+      "semi_major_au": 1.0,
+      "semi_major_km": 149597870.7,
+      "period_d": 365.256,
+      "diameter_km": 12756,
+      "color": "#4a9fd4",
+      "mean_lon_j2000_deg": 100.464,
+      "home": true,
+      "moons": [
+        {
+          "id": "luna",
+          "name": "Luna · The Moon",
+          "designation": "Earth I",
+          "semi_major_km": 384400,
+          "semi_major_au": 0.00257,
+          "period_d": 27.322,
+          "diameter_km": 3474,
+          "tidal_lock": true,
+          "mean_lon_j2000_deg": 218.316,
+          "display_map_radius_deg": 1.2,
+          "note": "True a 0.00257 AU — ring display-floored for visibility"
+        }
+      ]
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "designation": "Sol IV",
+      "group": "inner",
+      "semi_major_au": 1.5237,
+      "semi_major_km": 227939200,
+      "period_d": 686.98,
+      "diameter_km": 6792,
+      "color": "#c45a3a",
+      "mean_lon_j2000_deg": 355.453
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "designation": "Sol V",
+      "group": "giant",
+      "semi_major_au": 5.2038,
+      "semi_major_km": 778479000,
+      "period_d": 4332.59,
+      "diameter_km": 142984,
+      "color": "#c4a35a",
+      "mean_lon_j2000_deg": 34.404,
+      "dive": "jovian-system",
+      "note": "Parent of Kenshi · dive → Jupiter REAL-TIME orrery"
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "designation": "Sol VI",
+      "group": "outer",
+      "semi_major_au": 9.537,
+      "semi_major_km": 1426666422,
+      "period_d": 10759.22,
+      "diameter_km": 120536,
+      "color": "#e0d090",
+      "mean_lon_j2000_deg": 49.944
+    },
+    {
+      "id": "uranus",
+      "name": "Uranus",
+      "designation": "Sol VII",
+      "group": "outer",
+      "semi_major_au": 19.191,
+      "semi_major_km": 2870658186,
+      "period_d": 30685.4,
+      "diameter_km": 51118,
+      "color": "#7ec8e3",
+      "mean_lon_j2000_deg": 313.232
+    },
+    {
+      "id": "neptune",
+      "name": "Neptune",
+      "designation": "Sol VIII",
+      "group": "outer",
+      "semi_major_au": 30.069,
+      "semi_major_km": 4498396441,
+      "period_d": 60189.0,
+      "diameter_km": 49528,
+      "color": "#3a6fd4",
+      "mean_lon_j2000_deg": 304.88
+    }
+  ],
+  "map_scale": {
+    "law": "ORIGIN = Sol (0,0). Linear AU rings through Jupiter (Kenshi path). Log-compress beyond Jupiter so Saturn…Neptune fit. Luna display-floored around Earth. REAL TIME mean longitude.",
+    "sun_lon": 0.0,
+    "sun_lat": 0.0,
+    "earth_map_radius_deg": 8.0,
+    "orbital_center": "sun",
+    "anchor_planet": "earth",
+    "linear_through": "jupiter",
+    "outer_log_k": 12.0
+  }
+}

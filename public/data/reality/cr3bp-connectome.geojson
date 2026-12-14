@@ -1,0 +1,73 @@
+{
+  "type": "FeatureCollection",
+  "name": "cr3bp-connectome",
+  "properties": {
+    "kind": "cr3bp-connectome",
+    "ts": "2026-12-10T18:42:00Z",
+    "ethic": "borrowed_never_stolen",
+    "paper": "Costi et al. Biomimetics 2025 10:341",
+    "absorb": "ingested/snn/costi2025-drosophila-connectome-reservoir-rerun",
+    "task": "CR3BP_xyz_prediction",
+    "law": "status plate only · no full connectome in GIS · NPU seats + three-body task"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5432722, 42.68860425] },
+      "properties": {
+        "kind": "npu-seat",
+        "name": "eastGate Akida · CR3BP read-out path",
+        "seat": "eastGate_akida0",
+        "device": "/dev/akida0",
+        "role": "NPU reservoir offload (research)",
+        "colorLock": "#c45a3a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5430, 42.6889] },
+      "properties": {
+        "kind": "npu-seat",
+        "name": "barraCuda ESN · NODE Atomic",
+        "seat": "barraCuda_esn",
+        "role": "ml.esn_predict smoke · subsampled W",
+        "colorLock": "#4a9fd4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5427, 42.6884] },
+      "properties": {
+        "kind": "npu-seat",
+        "name": "Frame NPU pattern · ft-npud (borrowed)",
+        "seat": "frame_ft-npud_pattern",
+        "role": "fixed reservoir on NPU · CPU fallback",
+        "colorLock": "#9b59b6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5434, 42.6882] },
+      "properties": {
+        "kind": "cr3bp-task",
+        "name": "Three-body CR3BP · xyz predict",
+        "task": "circular_restricted_three_body",
+        "trajectories": "audit/results/trajectories.npz",
+        "horizons": [1, 3, 7, 10],
+        "colorLock": "#f5c542"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-84.5431, 42.6881] },
+      "properties": {
+        "kind": "connectome-absorb",
+        "name": "Drosophila connectome reservoir",
+        "absorb": "costi2025-drosophila-connectome-reservoir-rerun",
+        "arch": ["classic", "fly", "dist", "scramble", "shuffle"],
+        "N_range": "50…1500",
+        "colorLock": "#2ecc71"
+      }
+    }
+  ]
+}

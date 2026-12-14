@@ -209,9 +209,15 @@ function ensurePanel(): HTMLElement {
       b.className = 'jv-btn';
       b.textContent = s.name;
       b.addEventListener('click', () => {
+        if (s.name.includes('Solar out') || s.name.includes('☉ Sol')) {
+          leaveOrreryMode();
+          document.getElementById('btn-solar-orrery')?.click();
+          return;
+        }
         host?.setView([s.lat, s.lon], s.zoom);
         void enableSource('solar-system-local');
         void enableSource('solar-moons');
+        void enableSource('solar-orrery');
         if (s.name.includes('Jupiter')) goJovianOverview();
       });
       planets.appendChild(b);

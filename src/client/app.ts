@@ -35,6 +35,7 @@ import { initDataSources, getAllSources, toggleSource, enableSource } from './da
 import { registerAllSources } from './source-registry.js';
 import { attachKenshiWorldMap } from './sources/kenshi-world.js';
 import { initJovianSolar } from './jovian-solar.js';
+import { initSolarOrrery } from './solar-orrery.js';
 import { initKenshiGate } from './kenshi-gate.js';
 import { isKenshiSeat, seatKenshiReborn } from './kenshi-seat.js';
 import { initTerrain } from './terrain.js';
@@ -79,6 +80,11 @@ syncToolbarEdgeHeight();
 const map = initMap();
 try {
   initJovianSolar(map);
+} catch {
+  /* offline-safe */
+}
+try {
+  initSolarOrrery(map);
 } catch {
   /* offline-safe */
 }

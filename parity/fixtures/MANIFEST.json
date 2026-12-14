@@ -1,0 +1,25 @@
+{
+  "organ": "footprint-parity",
+  "wave": "G",
+  "law": "parity fixtures · illustrative mean-longitude ≠ ephemeris until ladder says so",
+  "ts": "2026-12-09",
+  "coordinate_frames": {
+    "time": "UTC wall clock mapped to J2000.0 TT approximation Date.UTC(2000,0,1,12,0,0)",
+    "orbital": "mean longitude deg · schematic Meeus-class seeds",
+    "map": "leaflet lat/lon degrees · ORIGIN = Sol at sunLat/sunLon seat (not ECEF)"
+  },
+  "tolerances": {
+    "mean_lon_deg": 1e-6,
+    "phase_rad": 1e-9,
+    "latlon_deg": 1e-6
+  },
+  "fixtures": [
+    "solar-mean-longitude-j2000.json",
+    "geo-latlon-identity.json"
+  ],
+  "non_claims": [
+    "not JPL Horizons parity",
+    "not barraCuda native execution yet",
+    "not fossil JS numerical lock until Wave G runner expands"
+  ]
+}

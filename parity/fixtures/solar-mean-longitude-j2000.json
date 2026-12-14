@@ -1,0 +1,60 @@
+{
+  "id": "solar-mean-longitude-j2000",
+  "class": "illustrative-mean-longitude",
+  "source_impl": "gardens/proto/footPrint/src/client/solar-orrery.ts#realPhaseRad",
+  "j2000_ms": 946728000000,
+  "formula": "mean_deg = (seed_deg + 360 * (t_ms - j2000_ms) / 86400000 / period_d) % 360; phase_rad = mean_deg * pi / 180",
+  "cases": [
+    {
+      "id": "earth-j2000-noon",
+      "body": "earth",
+      "t_utc": "2000-01-01T12:00:00Z",
+      "t_ms": 946728000000,
+      "period_d": 365.256,
+      "seed_deg": 100.464,
+      "expect_mean_deg": 100.464,
+      "expect_phase_rad": 1.7534275797235832
+    },
+    {
+      "id": "earth-2026-12-09T00Z",
+      "body": "earth",
+      "t_utc": "2026-12-09T00:00:00Z",
+      "t_ms": 1796774400000,
+      "period_d": 365.256,
+      "seed_deg": 100.464,
+      "expect_mean_deg": 77.38889651094178,
+      "expect_phase_rad": 1.350691048601086
+    },
+    {
+      "id": "jupiter-2026-12-09T00Z",
+      "body": "jupiter",
+      "t_utc": "2026-12-09T00:00:00Z",
+      "t_ms": 1796774400000,
+      "period_d": 4332.59,
+      "seed_deg": 34.404,
+      "expect_mean_deg": 131.8965391047849,
+      "expect_phase_rad": 2.3020288793639505
+    },
+    {
+      "id": "luna-2026-12-09T00Z",
+      "body": "luna",
+      "t_utc": "2026-12-09T00:00:00Z",
+      "t_ms": 1796774400000,
+      "period_d": 27.322,
+      "seed_deg": 218.316,
+      "expect_mean_deg": 252.3105831198336,
+      "expect_phase_rad": 4.403650413067923
+    },
+    {
+      "id": "mercury-2026-12-09T00Z",
+      "body": "mercury",
+      "t_utc": "2026-12-09T00:00:00Z",
+      "t_ms": 1796774400000,
+      "period_d": 87.969,
+      "seed_deg": 252.251,
+      "expect_mean_deg": 194.84350417761016,
+      "expect_phase_rad": 3.4006606740226237
+    }
+  ],
+  "note": "expect_* computed by scripts/footprint_parity_check.py --emit once; re-lock only with documented formula change"
+}

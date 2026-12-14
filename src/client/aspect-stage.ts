@@ -1,11 +1,12 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
  * FootPrint stage ratios follow ORIENTATION (device-agnostic):
- *   landscape · 16:9  — monitors often · phones when rotated
- *   portrait  · 9:16  — phones often · monitors when stood up
+ *   R / landscape · 16:9  — desk browser · monitors often · phones when rotated
+ *   L / portrait  · 9:16  — mobile browser · phones often · monitors when stood up
+ *   Gaia square   · 1:1   — 9:9 ≡ 16:16 (same square, counted in L or R units)
  *
  * Same frame, reoriented. Force with ?aspect=landscape|portrait or tap the chip.
- * Aliases: desktop→landscape · mobile→portrait.
+ * Aliases: desktop→landscape · mobile→portrait · gaia→square (HUD triad; FootPrint stage stays L/R).
  */
 export const LANDSCAPE_ASPECT = 16 / 9;
 export const PORTRAIT_ASPECT = 9 / 16; // 90° cant of 16:9

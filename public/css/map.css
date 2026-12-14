@@ -83,6 +83,9 @@ body.kenshi-pip-globe .kenshi-biomemap-overlay {
   opacity: 0 !important;
   pointer-events: none !important;
 }
+/* Sol-centered orrery — keep map chrome quiet */
+body.solar-orrery #solar-orrery-panel { pointer-events: auto; }
+
 /* Orrery overview: Kenshi Flatland is LOCKED to Ganymede geosync seat — hide sprawl pad */
 body.jovian-orrery .kenshi-biomemap-overlay {
   opacity: 0 !important;

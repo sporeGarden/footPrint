@@ -1,0 +1,35 @@
+{
+  "id": "geo-latlon-identity",
+  "class": "schematic-map-seat",
+  "source_impl": "gardens/proto/footPrint/src/client/solar-orrery.ts#heliocentricLatLon",
+  "sun_seat": { "lat": 0.0, "lon": 0.0, "note": "fixture normalizes sun seat to 0,0 for identity; live desk may use other seat" },
+  "formula": "lat = sunLat + rDeg * sin(phase); lon = sunLon + rDeg * cos(phase)",
+  "cases": [
+    {
+      "id": "phase-0-east",
+      "r_deg": 10.0,
+      "phase_rad": 0.0,
+      "expect_lat": 0.0,
+      "expect_lon": 10.0
+    },
+    {
+      "id": "phase-pi2-north",
+      "r_deg": 10.0,
+      "phase_rad": 1.5707963267948966,
+      "expect_lat": 10.0,
+      "expect_lon": 0.0
+    },
+    {
+      "id": "phase-pi-west",
+      "r_deg": 5.0,
+      "phase_rad": 3.141592653589793,
+      "expect_lat": 0.0,
+      "expect_lon": -5.0
+    }
+  ],
+  "compass": {
+    "id": "one-north-polaris-law",
+    "say": "screen UP · Polaris far · shared north cue — visual law, not geodetic azimuth fixture yet",
+    "status": "deferred-wave-g2"
+  }
+}

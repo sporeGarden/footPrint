@@ -334,30 +334,38 @@ async function createWindow() {
     process.argv.includes('--kenshi') ||
     seatRaw === 'ganymede' ||
     seatRaw === 'kenshi';
-  // Default desk = Jupiter CENTER + moons on real-AU rings (--ganymede dives Flatland)
+  const wantSol =
+    process.argv.includes('--sol') ||
+    process.argv.includes('--solar') ||
+    seatRaw === 'sol' ||
+    seatRaw === 'solar';
+  // Default desk = Jupiter CENTER + moons on real-AU rings (--ganymede dives Flatland; --sol = heliocentric)
   const wantJupiter =
-    process.argv.includes('--jupiter') ||
-    process.argv.includes('--orrery') ||
-    seatRaw === 'jupiter' ||
-    seatRaw === 'orrery' ||
-    !wantGanymedeDive;
-  const moon = wantGanymedeDive ? 'ganymede' : wantJupiter ? 'jupiter' : seatRaw || 'jupiter';
+    !wantSol &&
+    (process.argv.includes('--jupiter') ||
+      process.argv.includes('--orrery') ||
+      seatRaw === 'jupiter' ||
+      seatRaw === 'orrery' ||
+      !wantGanymedeDive);
+  const moon = wantGanymedeDive ? 'ganymede' : wantSol ? 'sol' : wantJupiter ? 'jupiter' : seatRaw || 'jupiter';
   const query = {
     port: String(port),
     mode,
     moon,
-    lat: '30',
-    lon: moon === 'jupiter' ? '166' : '180',
-    zoom: moon === 'jupiter' ? '4' : '5',
+    lat: moon === 'sol' ? '0' : '30',
+    lon: moon === 'jupiter' ? '166' : moon === 'sol' ? '0' : '180',
+    zoom: moon === 'jupiter' ? '4' : moon === 'sol' ? '2' : '5',
   };
-  // Kenshi.Reborn / Jupiter orrery: load CAD directly (no file:// shell iframe — that was black).
+  // Kenshi.Reborn / Jupiter orrery / Sol orrery: load CAD directly (no file:// shell iframe — that was black).
   // Triad shell remains for --tri / non-kenshi seats.
   const wantTri = process.argv.includes('--tri') || process.argv.includes('--triad');
-  if ((wantGanymedeDive || wantJupiter) && !wantTri) {
+  if ((wantGanymedeDive || wantJupiter || wantSol) && !wantTri) {
     const cad =
-      moon === 'jupiter'
-        ? `http://127.0.0.1:${port}/?moon=jupiter&lat=30&lon=166&zoom=4&offline=1&trueLocal=1&agent=1#jupiter-system`
-        : `http://127.0.0.1:${port}/?moon=ganymede&lat=30&lon=180&zoom=7&offline=1&trueLocal=1&agent=1#ganymede-kenshi`;
+      moon === 'sol'
+        ? `http://127.0.0.1:${port}/?orrery=solar&lat=0&lon=0&zoom=2&offline=1&trueLocal=1&agent=1#solar-orrery`
+        : moon === 'jupiter'
+          ? `http://127.0.0.1:${port}/?moon=jupiter&lat=30&lon=166&zoom=4&offline=1&trueLocal=1&agent=1#jupiter-system`
+          : `http://127.0.0.1:${port}/?moon=ganymede&lat=30&lon=180&zoom=7&offline=1&trueLocal=1&agent=1#ganymede-kenshi`;
     await mainWindow.loadURL(cad);
   } else {
     await mainWindow.loadFile(SHELL, { query });
@@ -370,18 +378,20 @@ async function createWindow() {
     mode,
     seat: moon,
     map: {
-      lat: 30,
-      lon: moon === 'jupiter' ? 166 : 180,
-      zoom: moon === 'jupiter' ? 4 : 5,
+      lat: moon === 'sol' ? 0 : 30,
+      lon: moon === 'jupiter' ? 166 : moon === 'sol' ? 0 : 180,
+      zoom: moon === 'jupiter' ? 4 : moon === 'sol' ? 2 : 5,
       moon,
     },
   });
   mainWindow.setTitle(
-    moon === 'jupiter'
-      ? 'FootPrint — Jupiter · moons · real AU · TRUE LOCAL'
-      : moon === 'ganymede'
-        ? 'FootPrint — Kenshi.Reborn · Ganymede · TRUE LOCAL'
-        : `FootPrint — ${moon} · TRUE LOCAL`,
+    moon === 'sol'
+      ? 'FootPrint — Sol orrery · Mercury…Neptune · REAL TIME'
+      : moon === 'jupiter'
+        ? 'FootPrint — Jupiter · moons · real AU · TRUE LOCAL'
+        : moon === 'ganymede'
+          ? 'FootPrint — Kenshi.Reborn · Ganymede · TRUE LOCAL'
+          : `FootPrint — ${moon} · TRUE LOCAL`,
   );
 
   mainWindow.on('close', () => {
