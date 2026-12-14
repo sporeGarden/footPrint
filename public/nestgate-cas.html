@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>NestGate content round trip — static</title>
+</head>
+<body>
+  <h1>NestGate content round trip</h1>
+  <p>Provider: the existing NestGate JSON-RPC methods <code>content.put</code> and <code>content.get</code> in <code>nestgate-rpc</code> <code>content_handlers/cas.rs</code>. The hash function is <code>blake3::hash(data).to_hex()</code>. This page does not start a service.</p>
+  <p><a href="harvest.html">Harvest</a> · <a href="primal.html">Primal projection</a></p>
+  <h2>FAO-56 receipt, 14 Dec 2026</h2>
+  <table>
+    <tbody>
+      <tr><th>Bytes</th><td>1,612</td></tr>
+      <tr><th>Local BLAKE3</th><td><code>b4dac017796b970f5047b5b42635443a27bd4be691d1788013a806727cc1d227</code></td></tr>
+      <tr><th>Probe before the write</th><td><code>health.liveness</code> returned a JSON-RPC result.</td></tr>
+      <tr><th>content.put</th><td><code>stored</code> true, <code>deduplicated</code> false, hash equal to the local digest.</td></tr>
+      <tr><th>content.get</th><td>Returned 1,612 bytes identical to the file. Hash field matched.</td></tr>
+    </tbody>
+  </table>
+  <h2>Stages that this round trip does not establish</h2>
+  <ul>
+    <li>DAG insertion (rhizoCrypt).</li>
+    <li>Session commit or ledger write (loamSpine).</li>
+    <li>Signature, witness, or braid (sweetGrass).</li>
+    <li>Replication to another store.</li>
+  </ul>
+  <p>The earlier local fingerprint and this retrieval are the same digest. Retrieval is one stage. It is not the seven-stage chain.</p>
+</body>
+</html>

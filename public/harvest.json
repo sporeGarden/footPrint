@@ -1,0 +1,42 @@
+{
+  "surface": "capability-harvest",
+  "level": "L0",
+  "executes": false,
+  "corpus_source_count_2026_12_14": {
+    "science_markdown_excluding_index": 149,
+    "science_filenames_starting_with_a_number": 145,
+    "content_section_directories": 25
+  },
+  "historical_totals_file": "sporePrint/config.toml",
+  "historical_totals_measured_date": "2026-09-27",
+  "historical_papers_reproduced": "175+",
+  "string_905_papers_on_fetched_lab_hub_cogen": false,
+  "capabilities": [
+    {
+      "id": "fao56-penman-monteith",
+      "owner": "airSpring compose_fao56",
+      "current_validation": "python 64/64 and native reports 005.715 003.880 004.560",
+      "nestgate": "content.put and content.get matched 1612 bytes",
+      "package_status": "pending"
+    },
+    {
+      "id": "ltee-fitness",
+      "owner": "groundSpring validate_ltee_fitness",
+      "fixture_bytes": 3331,
+      "data": "synthetic from published parameters",
+      "executed_this_harvest": true,
+      "result": "10/10 PASS on the synthetic fixture",
+      "package_status": "pending"
+    },
+    {
+      "id": "su3-plaquette",
+      "owner": "hotSpring pseudoSpore_hotSpring-QCD-Lattice_v1.0.0-rung1",
+      "recorded": ["su3_beta_scan 6/6", "su3_dual_gpu_cross_vendor 3/3", "su3_performance_scaling 6/6"],
+      "executed_this_harvest": false
+    }
+  ],
+  "event_sources_observed": {
+    "eastgate_pulse": "HTTP 200 at 2026-12-14T22:32:57Z",
+    "primals_heart": "https://primals.eco/api/heart HTTP 200 faces_live 2"
+  }
+}

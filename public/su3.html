@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SU(3) plaquette receipt</title>
+</head>
+<body>
+  <h1>SU(3) plaquette receipt</h1>
+  <p>Recorded hotSpring package <code>pseudoSpore_hotSpring-QCD-Lattice_v1.0.0-rung1</code>. These numbers are copied from <code>validation_results.json</code>. This page does not run a lattice, a GPU, or a browser kernel.</p>
+  <p><a href="harvest.html#su3-plaquette">Back to the harvest</a></p>
+  <h2>su3_beta_scan — 6/6 PASS</h2>
+  <table>
+    <thead><tr><th>Check</th><th>Expected</th><th>Observed</th><th>Tolerance</th><th>Unit</th></tr></thead>
+    <tbody>
+      <tr><td>beta 2.0</td><td>0.111</td><td>0.128862</td><td>0.03</td><td>plaquette</td></tr>
+      <tr><td>beta 2.3</td><td>0.15</td><td>0.151206</td><td>0.03</td><td>plaquette</td></tr>
+      <tr><td>beta 3.0</td><td>0.22</td><td>0.204844</td><td>0.03</td><td>plaquette</td></tr>
+      <tr><td>beta 5.5</td><td>0.505</td><td>0.495752</td><td>0.0505</td><td>plaquette</td></tr>
+      <tr><td>beta 5.7</td><td>0.546</td><td>0.538092</td><td>0.0546</td><td>plaquette</td></tr>
+      <tr><td>beta 6.0</td><td>0.593</td><td>0.58623</td><td>0.0593</td><td>plaquette</td></tr>
+    </tbody>
+  </table>
+  <h2>su3_dual_gpu_cross_vendor — 3/3 PASS</h2>
+  <p>Recorded as a group pass in the same file. The individual rows were not copied into this table. The check was not repeated.</p>
+  <h2>su3_performance_scaling — 6/6 PASS</h2>
+  <p>Recorded as a group pass. Throughput was not remeasured. A browser does not host this GPU run.</p>
+  <p>Archive on disk: 6,912 bytes. Checksums in <code>receipts/checksums.blake3</code> name three data files. Derivation instructions are <code>TRANSLATE.md</code> in the package. Package completeness is that directory. Historical validation success is the JSON above. They are not the same claim.</p>
+</body>
+</html>

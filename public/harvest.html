@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Capability harvest — static</title>
+  <link rel="alternate" type="application/json" href="harvest.json" title="Agent discovery">
+</head>
+<body>
+  <h1>Capability harvest</h1>
+  <p>This page names evidence that already exists. It does not start a map, a worker, WASM, or a live poll. Opening it runs nothing.</p>
+  <p><a href="membrane.html">Back to the membrane</a> · <a href="right-foot.html">Right Foot</a></p>
+
+  <h2>Corpus, counted from source</h2>
+  <p>The files under <code>sporePrint/content</code> were counted on 14 Dec 2026. Science holds 149 markdown pages besides its index, and 145 of those filenames start with a number. The other content sections are lab, architecture, cogen, methodology, philosophy, outreach, thesis, data, and smaller sections: 25 section directories in total. That count is pages, not a claim that each page is a reproduced paper.</p>
+  <p><code>sporePrint/config.toml</code> <code>[extra.totals]</code> is a different snapshot, dated 2026-09-27: <code>papers_reproduced = "175+"</code>, <code>basecamp_papers = 30</code>, <code>content_pages = 338</code>, <code>gates_online = 12</code>, <code>data_volume = "3.3 TB"</code>. The thesis sources in the same tree say 70+ papers and 11,161+ checks across 8 domains, and also 376 groundSpring checks across 10 domains. These figures were not re-added. A search of the live lab, hub, and cogen pages retrieved today did not find the string "905 papers" or "26 domains".</p>
+  <p>Existing navigation, already on the live lab HTML: campfire, minimap, and a corpus stylesheet. Routes that answered HTTP 200 today: <a href="https://sporeprint.primals.eco/">sporeprint.primals.eco</a>, <a href="https://sporeprint.primals.eco/hub">/hub</a> (10,227 bytes), <a href="https://sporeprint.primals.eco/sporeprint/cogen/README">/sporeprint/cogen/README</a> rendered as the cogen readme (12,054 bytes), and <a href="https://totality.primals.eco/sporeprint/lab">totality.primals.eco/sporeprint/lab</a> (56,085 bytes, title Lab).</p>
+
+  <h2 id="fao56">FAO-56 Penman-Monteith</h2>
+  <p>Owner: airSpring <code>compose_fao56</code>. Purpose: reference evapotranspiration for three FAO chapter examples. Inputs are the benchmark temperatures, humidity, wind, sunshine, and altitude. Reports use thousandths. The Python comparison was 64/64. Native reports: 005.715, 003.880, 004.560. Receipt file 1,612 bytes, BLAKE3 <code>b4dac017796b970f5047b5b42635443a27bd4be691d1788013a806727cc1d227</code>. The existing NestGate service stored those bytes and returned them. <a href="nestgate-cas.html">nestgate-cas.html</a> records that round trip. The airSpring pseudoSpore package is still pending. This method is one row inside it, not the whole package.</p>
+
+  <h2 id="ltee-fitness">LTEE fitness model selection</h2>
+  <p>Owner: groundSpring <code>validate_ltee_fitness</code>. The fixture is synthetic, 3,331 bytes, from published Wiser 2013 parameters, not the laboratory tables. Executed 14 Dec 2026 on this desk: <code>TOTAL: 10/10 PASS, 0/10 FAIL</code>. Power-law won AIC and BIC. Jackknife SE(b) stayed inside the fixture bounds. The same seed repeated. The other four LTEE modules were not run, and the package archive is absent, so the pseudoSpore stays pending. The lithoSpore name <code>ltee-fitness</code> and the hotSpring fitness-landscape sentence in the fixture are recorded relationships. This run was groundSpring alone.</p>
+
+  <h2 id="su3-plaquette">SU(3) plaquette receipt</h2>
+  <p>Owner: hotSpring package <code>pseudoSpore_hotSpring-QCD-Lattice_v1.0.0-rung1</code>. <code>validation_results.json</code> records <code>su3_beta_scan</code> 6/6 PASS, <code>su3_dual_gpu_cross_vendor</code> 3/3 PASS, and <code>su3_performance_scaling</code> 6/6 PASS. The beta-scan table is on <a href="su3.html">su3.html</a>. The archive beside the package is 6,912 bytes. Those checks were not re-run, and a browser does not host the GPU. CompChem is PARTIAL, 7 of 8. Its tar was not in the lithoSpore directory. <code>litho ingest-pseudospore</code> marks COMPLETE only when every module passes, so the registry row is now PARTIAL. Two offline tests of that function passed: one pass and one pending became PARTIAL, and two passes became COMPLETE. The CompChem package was not re-ingested.</p>
+
+  <h2>Cross-spring composition that already exists</h2>
+  <p>The LTEE fitness fixture names its own cross-spring link: lithoSpore module <code>ltee-fitness</code>, and a hotSpring analogy for the fitness landscape. That link is in the fixture. It is not a new joint run. The FAO-56 path is airSpring plus its Python control in the same spring, which is a language comparison, not a second spring.</p>
+
+  <h2 id="census">Validator census, 14 Dec 2026</h2>
+  <p>Source tree <code>gardens/springs</code>, excluding <code>target</code>. A source file is an implementation. It is not a passing experiment. Live <code>validate_*.rs</code> files: 606. Fossil files, all under wetSpring <code>fossilRecord</code>: 319. Live files by spring: neuralSpring 242, hotSpring 182, airSpring 96, groundSpring 51, wetSpring 22, ludoSpring 8, healthSpring 2, primalSpring 2, rustChip 1. Distinct method-name keys among the live files: 489. 97 keys have more than one program, including <code>validate_all</code> in six springs and separate CPU/GPU parity programs. Keyword families overlap, so their file counts are not a partition: matrix 135, neural 119, lattice 95, spectral 74, population 63, scalar 54, sweep 49, time series 45, spatial 32, uncertainty 30, inference 14, molecular 9, and 165 files matched none of those words.</p>
+  <p>Declared capability lists, separate from the validator files: airSpring <code>niche.rs</code> 57 entries, wetSpring 54, neuralSpring 51, ludoSpring 33, hotSpring <code>niche/tables.rs</code> <code>LOCAL_CAPABILITIES</code> 20, healthSpring 16, groundSpring <code>niche/mod.rs</code> 16. groundSpring and hotSpring have no file named <code>niche.rs</code>. They have these modules. sporePrint git HEAD for the corpus count below is <code>ca9afa8</code>.</p>
+  <h2 id="fossils">Drug-repurposing fossils</h2>
+  <p>The five bins named in the parity brief live under wetSpring <code>fossilRecord/bin</code>: pathway, matrix pharmacophenomics, NMF repurposing, RepoDB NMF, and knowledge-graph embedding. February 2026 handoffs record historical passes such as 9/9 and 7/7. Those passes were not repeated. Live successors are <code>ops::transe_score_f64</code>, <code>ipc/handlers/drug.rs</code>, and the experiment modules <code>exp_matrix_pharmacophenomics</code>, <code>exp_knowledge_graph_embedding</code>, and <code>exp_metalforge_drug_repurposing</code>. The fossil bins were not restored.</p>
+  <h2 id="composition">Cross-spring execution</h2>
+  <p><code>validate_cross_spring_s62</code> documents shaders that moved through ToadStool. Its own header requires <code>cargo run --features gpu</code>. That command was not run. The map is a recorded lineage, not a joint execution from this harvest. The LTEE run above is one spring.</p>
+  <h2>Capability source</h2>
+  <p>Those seven lists are 247 declared entries. A declared entry is not a validator file, and a repeated method-name key is not a second implementation. groundSpring and hotSpring keep their niche modules. The drug-repurposing successors are registered as experiment scenarios. They were not executed in this pass, and they are not a clinical recommendation. Primal declarations are on <a href="primal.html">primal.html</a>. The LTEE numbers are on <a href="ltee-recorded.html">ltee-recorded.html</a>.</p>
+
+  <h2>Live event, separate from the old gate count</h2>
+  <p>The eastGate pulse returned HTTP 200 at 2026-12-14T22:32:57Z. The body reported uptime 171,085 seconds and heart total beats 3,097,847. <code>https://primals.eco/api/heart</code> returned HTTP 200, 343 bytes, <code>faces_live</code> 2 of <code>faces_total</code> 5, origin <code>golgiSydney</code>. The config value <code>gates_online = 12</code> remains the 2026-09-27 snapshot. This page does not poll either source.</p>
+</body>
+</html>

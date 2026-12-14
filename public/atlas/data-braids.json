@@ -1,0 +1,68 @@
+{
+  "kind": "catalog-metadata",
+  "drawn": false,
+  "westgate_required": false,
+  "retrieved": "2026-12-14",
+  "note": "Agency URLs and offline identities from the sporePrint Data Braids pages. Geometry is included only where this tree already holds coordinates. No digest was invented. The publication JSON blocks that contain a literal ellipsis are illustrative, not signed attestations.",
+  "datasets": [
+    {
+      "id": "noaa-ghcnd",
+      "agency": "NOAA",
+      "title": "GHCND daily",
+      "source": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/",
+      "source_checked": "HTTP 200 on 2026-12-14",
+      "rejected_host": "www.ncbi.noaa.gov does not resolve",
+      "crs": null,
+      "geometry": "unavailable",
+      "geometry_reason": "The braid page does not list station coordinates.",
+      "offline_identity": "urn:braid:noaa-ghcnd-westgate-20260729",
+      "attestation": "illustrative",
+      "blake3": null,
+      "right_foot": "../right-foot.html#noaa-ghcnd",
+      "publication": "https://protokarya.github.io/sporePrint/data/environmental/#noaa-ghcnd"
+    },
+    {
+      "id": "usgs-earthquake-monthly",
+      "agency": "USGS",
+      "title": "FDSN event catalog",
+      "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+      "crs": "EPSG:4326",
+      "geometry": "unavailable",
+      "geometry_reason": "The service can return coordinates. This catalog does not copy an event.",
+      "offline_identity": "urn:braid:usgs-earthquake-westgate-20260729",
+      "attestation": "illustrative",
+      "blake3": null,
+      "right_foot": "../right-foot.html#usgs-earthquake-monthly",
+      "publication": "https://protokarya.github.io/sporePrint/data/environmental/#usgs-earthquake"
+    },
+    {
+      "id": "usda-nass-census-2017",
+      "agency": "USDA",
+      "title": "NASS Census of Agriculture 2017",
+      "source": "https://www.nass.usda.gov/AgCensus/",
+      "crs": null,
+      "geometry": "unavailable",
+      "geometry_reason": "The braid page does not list county or station coordinates.",
+      "offline_identity": null,
+      "attestation": "illustrative",
+      "blake3": null,
+      "right_foot": "../right-foot.html#usda-nass-census-2017",
+      "publication": "https://protokarya.github.io/sporePrint/data/agriculture/#usda-nass"
+    },
+    {
+      "id": "neon-field-sites",
+      "agency": "NEON",
+      "title": "NEON field sites",
+      "source": "https://data.neonscience.org/api/v0/sites",
+      "crs": "EPSG:4326",
+      "geometry": "present",
+      "geometry_href": "neon-sites.json",
+      "feature_count": 81,
+      "offline_identity": null,
+      "attestation": "metadata cache already in this tree",
+      "blake3": null,
+      "right_foot": "../right-foot.html#neon-field-sites",
+      "publication": null
+    }
+  ]
+}

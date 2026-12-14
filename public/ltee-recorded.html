@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>LTEE fitness — recorded synthetic result</title>
+</head>
+<body>
+  <h1>LTEE fitness, recorded result</h1>
+  <p>The trajectories are synthetic. They were generated from published Wiser, Ribeck, and Lenski 2013 parameters. They are not the laboratory tables. Real accession in the fixture: N/A.</p>
+  <p><a href="harvest.html">Harvest</a> · <a href="right-foot.html#ltee-fitness">Right Foot</a></p>
+  <h2>Published parameters used by the fixture</h2>
+  <table>
+    <tbody>
+      <tr><th>Model</th><td>w(t) = (1 + alpha * t) ^ beta</td></tr>
+      <tr><th>alpha</th><td>6.25e-4</td></tr>
+      <tr><th>beta</th><td>0.505</td></tr>
+      <tr><th>noise sigma</th><td>0.02</td></tr>
+      <tr><th>populations</th><td>12</td></tr>
+      <tr><th>seed</th><td>42</td></tr>
+      <tr><th>jackknife resamples</th><td>12</td></tr>
+      <tr><th>exponent range required</th><td>0.40 to 0.70</td></tr>
+      <tr><th>jackknife SE maximum</th><td>0.10</td></tr>
+    </tbody>
+  </table>
+  <h2>Execution, 14 Dec 2026</h2>
+  <p><code>validate_ltee_fitness</code> printed <code>TOTAL: 10/10 PASS, 0/10 FAIL</code>. Power-law won AIC and BIC. The jackknife standard error on the exponent was inside the fixture bound. The same seed repeated. The other four LTEE modules were not run. The pseudoSpore archive is absent, so the five-module package stays pending.</p>
+  <h2>Representation</h2>
+  <p>petalTongue already exports <code>render_grammar</code> and <code>render_binding</code> to SVG, and <code>render_binding_svg</code> on the native runtime. Those functions were not called for this table. The numbers above are the validator receipt and the fixture, written as HTML.</p>
+</body>
+</html>

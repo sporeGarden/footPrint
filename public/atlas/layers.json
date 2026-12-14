@@ -25,6 +25,14 @@
       "note": "Ten-station sample. Not the full NWS catalog and not observations."
     },
     {
+      "id": "data-braids",
+      "domain": "catalog",
+      "features": 4,
+      "href": "data-braids.json",
+      "enabled": false,
+      "note": "Agency metadata. NOAA, USGS, and USDA have no coordinates in this file. NEON coordinates stay in neon-sites.json."
+    },
+    {
       "id": "us-national-parks",
       "domain": "geographic-reference",
       "href": "../data/reality/us-national-parks.geojson",
