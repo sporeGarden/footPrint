@@ -1,0 +1,34 @@
+{
+  "reuses": "Existing FootPrint source manifests and reality plates. Nothing in this list is registered or drawn.",
+  "auto_enabled": false,
+  "layers": [
+    {
+      "id": "fao56-reference-sites",
+      "domain": "agriculture",
+      "features": 3,
+      "href": "fao56-sites.json",
+      "enabled": false
+    },
+    {
+      "id": "neon-field-sites",
+      "domain": "ecology",
+      "features": 81,
+      "href": "neon-sites.json",
+      "enabled": false
+    },
+    {
+      "id": "nws-stations-sample",
+      "domain": "climate",
+      "features": 10,
+      "href": "nws-stations-sample.json",
+      "enabled": false,
+      "note": "Ten-station sample. Not the full NWS catalog and not observations."
+    },
+    {
+      "id": "us-national-parks",
+      "domain": "geographic-reference",
+      "href": "../data/reality/us-national-parks.geojson",
+      "enabled": false
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "surface": "footprint",
+  "level": "L0",
+  "purpose": "Earth-facing geographic catalog. Opening this document does not start the GIS.",
+  "canonical": "https://github.com/sporeGarden/footPrint",
+  "desk_checkout": "gardens/proto/footPrint",
+  "desk_revision": "c6fd2d13599083ad700ee4225cee2b7be58957ba",
+  "public_entry_still_boots_gis": "https://footprint.primals.eco/footprint/",
+  "public_bundle": "/footprint/assets/index-BPbQ--99.js",
+  "activation": {
+    "L0": "membrane.html",
+    "L4": "gis",
+    "note": "L4 loads Leaflet, Turf, the globe, and every registered source."
+  },
+  "measured_script_bytes_before_tiles": {
+    "document": 10653,
+    "index-BPbQ--99.js": 457316,
+    "vendor-leaflet-Dn9YrUTg.js": 427058,
+    "vendor-turf-BQZrV7xc.js": 314654,
+    "chrome-wire.js": 14054,
+    "sum": 1223735
+  },
+  "public_face_observed": {
+    "hash_fly": "yellowstone moved imagery tiles",
+    "address_search": "did not move tiles",
+    "status_bar": "remained on placeholder dashes",
+    "ext_proxy": 503,
+    "api_health": 404,
+    "api_cas": 404
+  },
+  "artifacts": [
+    "fao56-example-17-bangkok",
+    "fao56-example-18-uccle",
+    "fao56-example-20-lyon"
+  ],
+  "artifact_catalog": "atlas/fao56-sites.json",
+  "right_foot": "right-foot.html",
+  "neon_sites": "atlas/neon-sites.json",
+  "neon_site_count": 81,
+  "et0_report": {
+    "fao56-example-17-bangkok": "005.715",
+    "fao56-example-18-uccle": "003.880",
+    "fao56-example-20-lyon": "004.560"
+  },
+  "layers": "atlas/layers.json",
+  "wasm": false,
+  "webgl": false,
+  "webgpu": false
+}

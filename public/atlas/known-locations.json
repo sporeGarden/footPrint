@@ -1,0 +1,1008 @@
+{
+  "sites": [
+    {
+      "id": "msu-campus",
+      "name": "MSU Campus",
+      "latitude_deg": 42.7249,
+      "longitude_deg": -84.4815,
+      "zoom": 17,
+      "description": "Michigan State University \u2014 buildings, parcels, power infrastructure",
+      "expected_sources": [
+        "osm-buildings",
+        "osm-power",
+        "parcels",
+        "osm-fences"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "el-downtown",
+      "name": "Downtown East Lansing",
+      "latitude_deg": 42.7369,
+      "longitude_deg": -84.4838,
+      "zoom": 18,
+      "description": "East Lansing downtown \u2014 zoning, parcels, dense OSM coverage",
+      "expected_sources": [
+        "osm-buildings",
+        "parcels",
+        "lansing-zoning"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "red-cedar",
+      "name": "Red Cedar River",
+      "latitude_deg": 42.7271,
+      "longitude_deg": -84.4747,
+      "zoom": 17,
+      "description": "Red Cedar floodplain \u2014 FEMA flood zones, water features, terrain",
+      "expected_sources": [
+        "fema-flood",
+        "osm-water",
+        "usgs-elevation"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "meridian-twp",
+      "name": "Meridian Township",
+      "latitude_deg": 42.712,
+      "longitude_deg": -84.423,
+      "zoom": 17,
+      "description": "Suburban residential \u2014 parcels, soils, road network",
+      "expected_sources": [
+        "parcels",
+        "nrcs-soils",
+        "mi-roads"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "haslett-farms",
+      "name": "Haslett Agriculture",
+      "latitude_deg": 42.748,
+      "longitude_deg": -84.396,
+      "zoom": 16,
+      "description": "Agricultural area \u2014 soil types, terrain contours, large parcels",
+      "expected_sources": [
+        "nrcs-soils",
+        "usgs-elevation",
+        "parcels"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "john-bean-building",
+      "name": "John Bean Building (Lansing Scuffle)",
+      "latitude_deg": 42.7184,
+      "longitude_deg": -84.544,
+      "zoom": 17,
+      "description": "1305 S Cedar St \u2014 464K SF industrial, solarpunk sovereign campus target",
+      "expected_sources": [
+        "osm-buildings",
+        "parcels",
+        "mi-roads"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "us-national-parks",
+      "name": "US National Parks \u2014 Nationwide",
+      "latitude_deg": 39.8,
+      "longitude_deg": -98.5,
+      "zoom": 4,
+      "description": "All US National Parks (OSINT centroids) \u2014 Yellowstone to Isle Royale to Hawai\u02bbi. ",
+      "expected_sources": [
+        "us-national-parks",
+        "mi-cad"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "yellowstone",
+      "name": "Yellowstone \u2014 Hot Springs",
+      "latitude_deg": 44.525,
+      "longitude_deg": -110.838,
+      "zoom": 14,
+      "description": "ZOOM IN \u00b7 Old Faithful gush UP \u00b7 runoff DOWN \u00b7 Grand Prismatic color bands \u00b7 microbes.",
+      "expected_sources": [
+        "yellowstone-taq",
+        "hydrothermal-earth",
+        "us-national-parks"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "yellowstone-taq",
+      "name": "Yellowstone \u2014 Thermus \u2192 Taq",
+      "latitude_deg": 44.5387,
+      "longitude_deg": -110.7978,
+      "zoom": 18,
+      "description": "Mushroom Spring \u00b7 FIND Thermus aquaticus \u2192 Taq polymerase (heat-stable DNA enzyme \u00b7 PCR).",
+      "expected_sources": [
+        "yellowstone-taq",
+        "hydrothermal-earth"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "old-faithful",
+      "name": "Old Faithful \u2014 Gush UP",
+      "latitude_deg": 44.4605,
+      "longitude_deg": -110.8281,
+      "zoom": 16,
+      "description": "Old Faithful eruption UP \u00b7 runoff trickles DOWN the slope.",
+      "expected_sources": [
+        "yellowstone-taq",
+        "hydrothermal-earth"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "depth-height",
+      "name": "Depth \u00b7 Height \u2014 Canyon Peak Cave",
+      "latitude_deg": 36.5,
+      "longitude_deg": -108.5,
+      "zoom": 5,
+      "description": "DEPTH+HEIGHT CAD \u2014 Grand Canyon \u00b7 Bryce \u00b7 Smokies \u00b7 Rockies \u00b7 Sandia \u00b7 Carlsbad. ",
+      "expected_sources": [
+        "depth-height",
+        "us-national-parks"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "grand-canyon",
+      "name": "Grand Canyon \u2014 Depth+Height",
+      "latitude_deg": 36.1,
+      "longitude_deg": -112.1,
+      "zoom": 11,
+      "description": "Grand Canyon \u2014 South/North Rim HEIGHT vs Colorado River DEPTH (EPQS relief).",
+      "expected_sources": [
+        "depth-height",
+        "us-national-parks",
+        "usgs-elevation"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "bryce-canyon",
+      "name": "Bryce Canyon \u2014 Depth+Height",
+      "latitude_deg": 37.62,
+      "longitude_deg": -112.16,
+      "zoom": 13,
+      "description": "Bryce Canyon \u2014 plateau rim HEIGHT vs amphitheater floor DEPTH.",
+      "expected_sources": [
+        "depth-height",
+        "us-national-parks"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "great-smoky",
+      "name": "Great Smoky Mountains \u2014 Height",
+      "latitude_deg": 35.56,
+      "longitude_deg": -83.5,
+      "zoom": 11,
+      "description": "Great Smokies \u2014 Clingmans Dome HEIGHT vs valley relief.",
+      "expected_sources": [
+        "depth-height",
+        "us-national-parks"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "rocky-mountain",
+      "name": "Rocky Mountain \u2014 Height",
+      "latitude_deg": 40.35,
+      "longitude_deg": -105.65,
+      "zoom": 11,
+      "description": "Rocky Mountain \u2014 Longs Peak / Trail Ridge HEIGHT vs Estes valley.",
+      "expected_sources": [
+        "depth-height",
+        "us-national-parks"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "sandia-mountains",
+      "name": "Sandia Mountains \u2014 Height",
+      "latitude_deg": 35.21,
+      "longitude_deg": -106.45,
+      "zoom": 11,
+      "description": "Sandia Crest HEIGHT vs Albuquerque foothills face relief.",
+      "expected_sources": [
+        "depth-height"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "carlsbad-caverns",
+      "name": "Carlsbad Caverns \u2014 Depth",
+      "latitude_deg": 32.175,
+      "longitude_deg": -104.444,
+      "zoom": 13,
+      "description": "Carlsbad \u2014 surface HEIGHT + cavern DEPTH (~750 ft to Big Room).",
+      "expected_sources": [
+        "depth-height",
+        "us-national-parks"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "water-flow",
+      "name": "Water Flow \u2014 Lakes \u00b7 Divide \u00b7 Seas",
+      "latitude_deg": 40.0,
+      "longitude_deg": -95.0,
+      "zoom": 3,
+      "description": "WATER FLOW CAD \u2014 Great Lakes \u00b7 Mississippi \u00b7 Continental Divide \u00b7 ",
+      "expected_sources": [
+        "water-flow",
+        "depth-height"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "great-lakes",
+      "name": "Great Lakes \u2014 Water Flow",
+      "latitude_deg": 45.0,
+      "longitude_deg": -84.0,
+      "zoom": 5,
+      "description": "All five Great Lakes \u2192 Niagara \u2192 St. Lawrence \u2192 Atlantic.",
+      "expected_sources": [
+        "water-flow"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "mississippi-river",
+      "name": "Mississippi \u2014 Headwaters to Gulf",
+      "latitude_deg": 37.0,
+      "longitude_deg": -91.0,
+      "zoom": 5,
+      "description": "Mississippi + Missouri + Ohio \u2192 Gulf of Mexico.",
+      "expected_sources": [
+        "water-flow"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "continental-divide",
+      "name": "Continental Divide",
+      "latitude_deg": 42.0,
+      "longitude_deg": -110.0,
+      "zoom": 4,
+      "description": "HEIGHT ridge \u2014 rain east\u2192Atlantic/Gulf \u00b7 rain west\u2192Pacific.",
+      "expected_sources": [
+        "water-flow",
+        "depth-height"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "colorado-canyon-ocean",
+      "name": "Colorado \u2014 Canyon \u2192 Ocean",
+      "latitude_deg": 36.5,
+      "longitude_deg": -112.0,
+      "zoom": 5,
+      "description": "Rockies HEIGHT \u2192 Grand Canyon DEPTH \u2192 Gulf of California / Pacific.",
+      "expected_sources": [
+        "water-flow",
+        "depth-height",
+        "us-national-parks"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "seven-seas",
+      "name": "Seven Seas",
+      "latitude_deg": 10.0,
+      "longitude_deg": -20.0,
+      "zoom": 2,
+      "description": "Arctic \u00b7 North/South Atlantic \u00b7 North/South Pacific \u00b7 Indian \u00b7 Southern \u2014 world ocean.",
+      "expected_sources": [
+        "water-flow"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "body-knn",
+      "name": "Body KNN 3D \u2014 Distance \u00b7 Type",
+      "latitude_deg": 39.5,
+      "longitude_deg": -98.0,
+      "zoom": 4,
+      "description": "Full 3D body grid \u2014 parks \u00b7 rivers \u00b7 mountains \u00b7 canyons \u00b7 divide \u00b7 lakes \u00b7 seas. ",
+      "expected_sources": [
+        "body-knn",
+        "water-flow",
+        "depth-height",
+        "us-national-parks"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "admin-boundaries",
+      "name": "Artificial Boundaries \u2014 Nations\u00b7States\u00b7Counties\u00b7ZIP",
+      "latitude_deg": 39.8,
+      "longitude_deg": -98.5,
+      "zoom": 4,
+      "description": "ARTIFICIAL BOUNDARIES \u2014 world nations \u00b7 US states \u00b7 US counties \u00b7 MI/metro ZIP centroids.",
+      "expected_sources": [
+        "admin-nations",
+        "admin-us-states",
+        "admin-us-counties",
+        "admin-zip-codes"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "admin-nations",
+      "name": "Nations \u2014 World",
+      "latitude_deg": 20.0,
+      "longitude_deg": 0.0,
+      "zoom": 2,
+      "description": "World nations \u2014 Natural Earth 110m artificial borders.",
+      "expected_sources": [
+        "admin-nations"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "admin-us-states",
+      "name": "US States",
+      "latitude_deg": 39.8,
+      "longitude_deg": -98.5,
+      "zoom": 4,
+      "description": "Fifty states + DC/PR \u2014 artificial state boundaries.",
+      "expected_sources": [
+        "admin-us-states",
+        "admin-nations"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "admin-us-counties",
+      "name": "US Counties",
+      "latitude_deg": 44.3,
+      "longitude_deg": -85.5,
+      "zoom": 6,
+      "description": "US counties (Census FIPS) \u2014 zoom Michigan for county mesh.",
+      "expected_sources": [
+        "admin-us-counties",
+        "admin-us-states",
+        "mi-counties"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "admin-zip-codes",
+      "name": "ZIP Codes \u2014 MI \u00b7 Metro",
+      "latitude_deg": 42.73,
+      "longitude_deg": -84.55,
+      "zoom": 9,
+      "description": "Michigan ZCTA centroids + curated metro ZIP markers (Lansing/MSU\u2026).",
+      "expected_sources": [
+        "admin-zip-codes",
+        "admin-us-counties"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "osint-tri",
+      "name": "OSINT Tri Beacons \u2014 Floating Mesh",
+      "latitude_deg": 39.5,
+      "longitude_deg": -98.0,
+      "zoom": 4,
+      "description": "Floating public triangulation beacons \u2014 metro\u00b7hydro\u00b7park\u00b7relief\u00b7far\u00b7ancient. ",
+      "expected_sources": [
+        "osint-tri",
+        "water-flow",
+        "depth-height"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "lansing-privacy-triad",
+      "name": "Lansing Privacy Triad \u00b7 Kendon\u00b7Hawk\u00b7MSU",
+      "latitude_deg": 42.695,
+      "longitude_deg": -84.517,
+      "zoom": 12,
+      "description": "PUBLIC privacy firewall \u2014 Kendon Park \u00b7 Hawk Island \u00b7 MSU. World CAD attaches HERE. Houses never on this plate.",
+      "expected_sources": [
+        "lansing-privacy-triad",
+        "osint-tri",
+        "lansing-city-parks"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "house-inner-privacy",
+      "name": "Houses Inner Tri \u00b7 wire\u00b7radio\u00b7land (private)",
+      "latitude_deg": 42.6886,
+      "longitude_deg": -84.5433,
+      "zoom": 18,
+      "description": "PRIVATE \u2014 houses cross-triangle over wire \u00b7 radio \u00b7 land, then exit ONLY through Kendon\u00b7Hawk\u00b7MSU. Tether cut from world.",
+      "expected_sources": [
+        "house-inner-tri",
+        "house-beacon-rays",
+        "lansing-privacy-triad"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "lan-wire-radio",
+      "name": "LAN1\u2194LAN2 Wire\u00b7Radio CAD (private)",
+      "latitude_deg": 42.6886,
+      "longitude_deg": -84.5433,
+      "zoom": 19,
+      "description": "PRIVATE \u2014 RADIO straight ~50 ft \u00b7 WIRE meander ~80 m fiber. Track\u00b7count\u00b7time every line. OSINT self-anchored via triad.",
+      "expected_sources": [
+        "lan-wire-radio",
+        "house-inner-tri",
+        "lansing-privacy-triad"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "mercator-cad",
+      "name": "Mercator Gates \u00b7 KenshiReborn ORC",
+      "latitude_deg": 42.6886,
+      "longitude_deg": -84.5433,
+      "zoom": 17,
+      "description": "Network as world \u2014 Mercator gates from KenshiReborn Wave 245. Crosswalk with footPrint CAD + HUD kenshi-reborn.",
+      "expected_sources": [
+        "mercator-cad",
+        "lansing-privacy-triad",
+        "lan-wire-radio"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "satisfactory-cad",
+      "name": "Satisfactory CAD \u00b7 roads \u00b7 cars \u00b7 buildings",
+      "latitude_deg": 42.6890292,
+      "longitude_deg": -84.5431238,
+      "zoom": 18,
+      "description": "Round23 factory planner ON TOP of FootPrint \u2014 belts/rails as roads, trucks as cars, builds as buildings. Drop satisfactory-export.json for live .sav geometry.",
+      "expected_sources": [
+        "satisfactory-cad",
+        "mercator-cad",
+        "street-ground"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "luna-celestial-mirror",
+      "name": "\u263e LUNA MIRROR \u00b7 Greenwich remote time",
+      "latitude_deg": 51.4769,
+      "longitude_deg": -0.0015,
+      "zoom": 14,
+      "description": "Celestial mirror law \u2014 \u2609\u2192\u2295\u2192\u263e (Ptolemy). MW crescent counter-imposes Luna. Sea lunar-distance = remote timekeeping before/beside chronometers.",
+      "expected_sources": [
+        "luna-celestial-mirror",
+        "solar-celestial-triad",
+        "human-ages"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "celestial-calendars",
+      "name": "ALMANAC \u00b7 lunar \u00b7 solar \u00b7 celestial",
+      "latitude_deg": 51.4769,
+      "longitude_deg": -0.0015,
+      "zoom": 14,
+      "description": "Astral navigation almanac \u2014 lunar phases \u00b7 tropical solar year \u00b7 sidereal/zodiac calendars. Plan by stars and moon for all time.",
+      "expected_sources": [
+        "celestial-calendars",
+        "luna-celestial-mirror",
+        "zodiac-far-anchors"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "kenshi-atlas",
+      "name": "Kenshi Atlas \u00b7 symbolic cities",
+      "latitude_deg": 28.0,
+      "longitude_deg": -20.0,
+      "zoom": 4,
+      "description": "Kenshi city/faction labels on a symbolic ocean pad \u2014 not real Earth. ORC digest ingested alongside.",
+      "expected_sources": [
+        "kenshi-atlas"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "house-beacon-link",
+      "name": "House \u2192 Privacy Triad (private)",
+      "latitude_deg": 42.6886,
+      "longitude_deg": -84.5433,
+      "zoom": 13,
+      "description": "PRIVATE house\u2192Kendon\u00b7Hawk\u00b7MSU rays only. Direct world links CUT. Local only \u2014 not published UP.",
+      "expected_sources": [
+        "house-beacon-rays",
+        "lansing-privacy-triad",
+        "osint-tri"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "unesco-heritage",
+      "name": "UNESCO World Heritage \u2014 Height+Depth",
+      "latitude_deg": 20.0,
+      "longitude_deg": 10.0,
+      "zoom": 2,
+      "description": "ALL UNESCO World Heritage (1247) \u2014 Cultural\u00b7Natural\u00b7Mixed with full elevation HEIGHT/DEPTH. Folded into the BODY.",
+      "expected_sources": [
+        "unesco-heritage",
+        "body-knn",
+        "osint-tri"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "world-cad",
+      "name": "WORLD CAD \u2014 All Continents & Countries",
+      "latitude_deg": 10.0,
+      "longitude_deg": 15.0,
+      "zoom": 2,
+      "description": "WORLD CAD \u2014 7 continents \u00b7 177 countries triangulated via parks\u00b7mountains\u00b7caves\u00b7lakes\u00b7buildings. OSINT eat-all.",
+      "expected_sources": [
+        "world-cad",
+        "admin-nations",
+        "unesco-heritage"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "world-south-america",
+      "name": "South America \u2014 World CAD",
+      "latitude_deg": -60.0,
+      "longitude_deg": -15.0,
+      "zoom": 3,
+      "description": "South America \u2014 countries \u00b7 parks \u00b7 mountains \u00b7 caves \u00b7 lakes.",
+      "expected_sources": [
+        "world-cad",
+        "unesco-heritage"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "world-africa",
+      "name": "Africa \u2014 World CAD",
+      "latitude_deg": 20.0,
+      "longitude_deg": 5.0,
+      "zoom": 3,
+      "description": "Africa \u2014 countries \u00b7 parks \u00b7 mountains \u00b7 caves \u00b7 lakes.",
+      "expected_sources": [
+        "world-cad",
+        "unesco-heritage"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "world-australia",
+      "name": "Australia / Oceania \u2014 World CAD",
+      "latitude_deg": 134.0,
+      "longitude_deg": -25.0,
+      "zoom": 3,
+      "description": "Australia & Oceania \u2014 countries \u00b7 parks \u00b7 Uluru \u00b7 Barrier Reef \u00b7 caves.",
+      "expected_sources": [
+        "world-cad",
+        "unesco-heritage"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "world-india",
+      "name": "India \u2014 World CAD",
+      "latitude_deg": 78.9,
+      "longitude_deg": 22.5,
+      "zoom": 4,
+      "description": "India \u2014 parks \u00b7 mountains \u00b7 heritage \u00b7 lakes.",
+      "expected_sources": [
+        "world-cad",
+        "unesco-heritage",
+        "admin-nations"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "world-china",
+      "name": "China \u2014 World CAD",
+      "latitude_deg": 104.0,
+      "longitude_deg": 35.0,
+      "zoom": 3,
+      "description": "China \u2014 parks \u00b7 mountains \u00b7 heritage \u00b7 lakes.",
+      "expected_sources": [
+        "world-cad",
+        "unesco-heritage",
+        "admin-nations"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "mi-state-parks",
+      "name": "Michigan State Parks",
+      "latitude_deg": 44.3,
+      "longitude_deg": -85.5,
+      "zoom": 7,
+      "description": "Michigan State Parks + Recreation Areas \u2014 DNR OSINT plate across LP and UP.",
+      "expected_sources": [
+        "mi-state-parks",
+        "mi-counties",
+        "mi-cad"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "lansing-metro",
+      "name": "Lansing Metro \u2014 Capital CAD",
+      "latitude_deg": 42.72,
+      "longitude_deg": -84.53,
+      "zoom": 12,
+      "description": "Lansing + East Lansing metro \u2014 Capitol, Red Cedar, city parks, CATA, zoning, PFAS. ",
+      "expected_sources": [
+        "lansing-city-parks",
+        "mi-cad",
+        "mi-counties",
+        "mi-pfas",
+        "lansing-zoning",
+        "cata-stops"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "msu-wide",
+      "name": "MSU Campus \u2014 Wide CAD",
+      "latitude_deg": 42.7249,
+      "longitude_deg": -84.4815,
+      "zoom": 14,
+      "description": "Michigan State University wide plate \u2014 OSM campus ingest + parcels + power. ",
+      "expected_sources": [
+        "mi-cad",
+        "osm-buildings",
+        "osm-power",
+        "parcels",
+        "mi-roads"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "lower-peninsula",
+      "name": "Lower Peninsula \u2014 Statewide CAD",
+      "latitude_deg": 43.5,
+      "longitude_deg": -84.55,
+      "zoom": 7,
+      "description": "Lower Peninsula organism view \u2014 counties, PFAS, hydro, rail, CAD spine from 4422. ",
+      "expected_sources": [
+        "mi-cad",
+        "mi-counties",
+        "mi-pfas",
+        "mi-rail",
+        "mi-lakes"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "upper-peninsula",
+      "name": "Upper Peninsula \u2014 Superior CAD",
+      "latitude_deg": 46.5,
+      "longitude_deg": -87.5,
+      "zoom": 7,
+      "description": "Upper Peninsula \u2014 Marquette, Houghton/MTU, Pictured Rocks, Isle Royale, Soo. ",
+      "expected_sources": [
+        "mi-cad",
+        "mi-counties",
+        "mi-pfas",
+        "mi-lakes",
+        "osm-water"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "detroit",
+      "name": "Detroit \u2014 Metro Anchor",
+      "latitude_deg": 42.3314,
+      "longitude_deg": -83.0458,
+      "zoom": 12,
+      "description": "Detroit metro \u2014 Wayne State, Campus Martius, Belle Isle, riverfront. ",
+      "expected_sources": [
+        "mi-cad",
+        "mi-counties",
+        "mi-roads",
+        "osm-buildings",
+        "mi-pfas"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "flint",
+      "name": "Flint \u2014 Genesee CAD",
+      "latitude_deg": 43.0125,
+      "longitude_deg": -83.6875,
+      "zoom": 12,
+      "description": "Flint \u2014 Kettering \u00b7 UM-Flint \u00b7 tour stop Detroit\u2192Lansing. ",
+      "expected_sources": [
+        "mi-cad",
+        "mi-counties",
+        "mi-roads",
+        "osm-buildings",
+        "mi-pfas"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "mackinaw-city",
+      "name": "Mackinaw City \u2014 Straits Gate",
+      "latitude_deg": 45.8686,
+      "longitude_deg": -84.9553,
+      "zoom": 12,
+      "description": "Mackinaw City \u2014 tip of Lower Peninsula before the Bridge. ",
+      "expected_sources": [
+        "mi-cad",
+        "mi-counties",
+        "mi-roads",
+        "osm-water"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "sault-ste-marie",
+      "name": "Sault Ste. Marie \u2014 Soo Locks",
+      "latitude_deg": 46.4953,
+      "longitude_deg": -84.3456,
+      "zoom": 12,
+      "description": "Sault Ste. Marie \u2014 Soo Locks \u00b7 International Bridge \u00b7 UP east gate. ",
+      "expected_sources": [
+        "mi-cad",
+        "mi-counties",
+        "mi-lakes",
+        "osm-water",
+        "osm-buildings"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "marquette",
+      "name": "Marquette \u2014 UP Heart",
+      "latitude_deg": 46.5436,
+      "longitude_deg": -87.3954,
+      "zoom": 12,
+      "description": "Marquette + NMU \u2014 Upper Peninsula heart city on Superior.",
+      "expected_sources": [
+        "mi-cad",
+        "mi-counties",
+        "osm-buildings",
+        "mi-lakes"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "mackinac",
+      "name": "Mackinac Bridge \u2014 LP\u2194UP Hinge",
+      "latitude_deg": 45.8178,
+      "longitude_deg": -84.7267,
+      "zoom": 11,
+      "description": "Mackinac Bridge \u2014 Lower\u2194Upper Peninsula hinge on the organism spine.",
+      "expected_sources": [
+        "mi-cad",
+        "mi-counties",
+        "mi-roads",
+        "osm-water"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "watering-hole",
+      "name": "The Watering Hole \u2014 Pictured Rocks",
+      "latitude_deg": 46.5434,
+      "longitude_deg": -86.3097,
+      "zoom": 14,
+      "description": "Pictured Rocks, Lake Superior \u2014 where all primals meet. ",
+      "expected_sources": [
+        "mi-cad",
+        "osm-water",
+        "usgs-elevation",
+        "osm-buildings"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "polaris-basecamp",
+      "name": "Polaris Basecamp \u2014 House 1 (Brain Side)",
+      "latitude_deg": 42.6885563,
+      "longitude_deg": -84.543208,
+      "zoom": 21,
+      "description": "4422 Southgate Ave (RED) \u2014 ~1920s corner \u00b7 OSM 737634273 \u00b7 eastGate brain. ",
+      "expected_sources": [
+        "osm-buildings",
+        "parcels",
+        "osm-power",
+        "street-ground",
+        "meteorology"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "south-pole",
+      "name": "South Pole \u2014 House 2 (Extension Side)",
+      "latitude_deg": 42.6885621,
+      "longitude_deg": -84.5435265,
+      "zoom": 21,
+      "description": "641 Samantha Ave (BLUE) \u2014 ~1920s \u00b7 OSM 737634274 \u00b7 one lot west of 4422. ",
+      "expected_sources": [
+        "osm-buildings",
+        "parcels",
+        "osm-power",
+        "street-ground",
+        "meteorology"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "geographic-south-pole",
+      "name": "Geographic South Pole \u00b7 Antarctica",
+      "latitude_deg": -90.0,
+      "longitude_deg": 0.0,
+      "zoom": 3,
+      "description": "90\u00b0S \u00b7 Amundsen\u2013Scott \u00b7 McMurdo corridor \u00b7 COMNAP research stations \u00b7 ice shelves. ",
+      "expected_sources": [
+        "antarctica-south-pole",
+        "hydrothermal-earth",
+        "world-cad",
+        "lithosphere-plates"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "southgate-samantha",
+      "name": "Southgate \u00d7 Samantha \u2014 Reality Seed Corner",
+      "latitude_deg": 42.6886042,
+      "longitude_deg": -84.5432722,
+      "zoom": 22,
+      "description": "4422 Southgate RED/GREEN cosmos control \u00b7 BR mid House1+garage (not SE curb artifact). ",
+      "expected_sources": [
+        "osm-buildings",
+        "parcels",
+        "osm-power",
+        "street-ground",
+        "meteorology"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "greenland",
+      "name": "Greenland \u00b7 ice sheet",
+      "latitude_deg": 72.0,
+      "longitude_deg": -40.0,
+      "zoom": 3,
+      "description": "REAL NE 50m coast \u00b7 ice continent on globe.",
+      "expected_sources": [
+        "real-coasts-targets",
+        "national-parks-world"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "iceland",
+      "name": "Iceland",
+      "latitude_deg": 64.96,
+      "longitude_deg": -19.02,
+      "zoom": 5,
+      "description": "REAL NE 50m coast \u00b7 North Atlantic.",
+      "expected_sources": [
+        "real-coasts-targets",
+        "national-parks-world"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "australia",
+      "name": "Australia",
+      "latitude_deg": -25.27,
+      "longitude_deg": 133.78,
+      "zoom": 3,
+      "description": "REAL NE 50m continent + major isles.",
+      "expected_sources": [
+        "real-coasts-targets",
+        "national-parks-world",
+        "unesco-heritage"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "philippines",
+      "name": "Philippines",
+      "latitude_deg": 12.88,
+      "longitude_deg": 121.77,
+      "zoom": 5,
+      "description": "REAL NE 50m archipelago \u00b7 top islands.",
+      "expected_sources": [
+        "real-coasts-targets",
+        "national-parks-world"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    },
+    {
+      "id": "hawaii",
+      "name": "Hawai\u02bbi",
+      "latitude_deg": 20.8,
+      "longitude_deg": -156.5,
+      "zoom": 6,
+      "description": "REAL Hawaiian chain from NE USA multipolygon.",
+      "expected_sources": [
+        "real-coasts-targets",
+        "us-national-parks",
+        "national-parks-world"
+      ],
+      "crs": "EPSG:4326",
+      "class": "known-location"
+    }
+  ]
+}

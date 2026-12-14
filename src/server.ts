@@ -115,7 +115,16 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
     void sendDesktopShell('shell-tri.html', res);
   });
 
-  // Cycle 12: petalTongue is SPA truth — Express serves plates + API only (no client husk).
+  // Cycle 12: petalTongue is SPA truth — Express serves plates + API.
+  // TRUE LOCAL / desk: fall back to dist/client husk when petalTongue is down.
+  // Built index references /footprint/assets/* — mount client under BOTH roots.
+  const clientDir = join(root, 'dist', 'client');
+  const trueLocal =
+    process.env['FOOTPRINT_TRUE_LOCAL'] === '1' || process.env['FOOTPRINT_OFFLINE'] === '1';
+  if (trueLocal && existsSync(clientDir)) {
+    app.use('/footprint', express.static(clientDir));
+    app.use(express.static(clientDir));
+  }
   app.use('/footprint', express.static(publicDir));
   app.use(express.static(publicDir));
 
@@ -217,12 +226,45 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
   registerEyesHttp(app);
   registerIntelligenceRoutes(app, join(root, 'data'));
 
-  // No Express SPA catch-all — petalTongue or 503
-  app.get('{*path}', (_req: Request, res: Response) => {
+  // L0 membrane. The fat GIS is /gis only.
+  const sendMembrane = async (res: Response): Promise<void> => {
+    const html = await readFile(join(publicDir, 'membrane.html'), 'utf8');
+    res.type('html').send(html);
+  };
+  app.get(['/', '/membrane', '/footprint', '/footprint/'], (req: Request, res: Response, next: () => void) => {
+    if (req.query['activate'] === 'gis') {
+      next();
+      return;
+    }
+    void sendMembrane(res);
+  });
+  app.get(['/gis', '/footprint/gis'], async (_req: Request, res: Response) => {
+    const husk = join(clientDir, 'index.html');
+    const devIndex = join(root, 'index.html');
+    const chosen = existsSync(husk) ? husk : devIndex;
+    if (!existsSync(chosen)) {
+      res.status(503).type('text/plain').send('GIS entry is not built.');
+      return;
+    }
+    res.type('html').send(await readFile(chosen, 'utf8'));
+  });
+
+  // SPA catch-all: TRUE LOCAL husk index.html · else petalTongue 503
+  app.get('{*path}', async (req: Request, res: Response) => {
+    if (trueLocal && existsSync(join(clientDir, 'index.html'))) {
+      try {
+        const html = await readFile(join(clientDir, 'index.html'), 'utf8');
+        res.type('html').send(html);
+        return;
+      } catch {
+        /* fall through */
+      }
+    }
     res.status(503).json({
       error: 'SPA crushed off Express — drink petalTongue',
       petalSpa: `${petalSpaOrigin()}/footprint/`,
       hint: 'systemctl --user start footprint-petal.service',
+      path: req.path,
     });
   });
 

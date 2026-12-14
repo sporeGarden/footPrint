@@ -1,0 +1,68 @@
+{
+  "crs": "The benchmark stores latitude_deg_n and altitude_m only. Longitude is absent and is not filled in.",
+  "precision": "city-level reference location from a published example, not a surveyed station coordinate",
+  "source": "FAO Irrigation and Drainage Paper 56, Allen et al. 1998, Chapter 4",
+  "source_url": "https://www.fao.org/4/X0490E/x0490e08.htm",
+  "benchmark": "gardens/springs/airSpring/control/fao56/benchmark_fao56.json",
+  "method": "airSpring compose_fao56",
+  "wasm_export": "fao56_execute",
+  "equation_copied": false,
+  "temperature_convention": {
+    "python_notebook": "T+273",
+    "airspring": "T+273.15",
+    "python_64_of_64": "paper printed precision, historical Python reference",
+    "native_and_wasm": "separate f64 receipt"
+  },
+  "recorded_native_et0_mm_day": {
+    "fao56-example-17-bangkok": 5.7152653679955385,
+    "fao56-example-18-uccle": 3.8797046391079664,
+    "fao56-example-20-lyon": 4.559707801568142
+  },
+  "recorded_native_et0_report": {
+    "rule": "half away from zero, 1000 units per millimetre",
+    "fao56-example-17-bangkok": "005.715",
+    "fao56-example-18-uccle": "003.880",
+    "fao56-example-20-lyon": "004.560"
+  },
+  "sites": [
+    {
+      "id": "fao56-example-17-bangkok",
+      "name": "Bangkok",
+      "example": 17,
+      "latitude_deg_n": 13.73,
+      "longitude_deg": null,
+      "altitude_m": 2,
+      "domain": "agriculture",
+      "instrument": "fao56_execute",
+      "notebook": "sporePrint/content/lab/notebooks/001-fao56-penman-monteith.md",
+      "left_foot": "membrane.html#fao56-example-17-bangkok",
+      "right_foot": "right-foot.html#fao56-example-17-bangkok"
+    },
+    {
+      "id": "fao56-example-18-uccle",
+      "name": "Uccle",
+      "example": 18,
+      "latitude_deg_n": 50.8,
+      "longitude_deg": null,
+      "altitude_m": 100,
+      "domain": "agriculture",
+      "instrument": "fao56_execute",
+      "notebook": "sporePrint/content/lab/notebooks/001-fao56-penman-monteith.md",
+      "left_foot": "membrane.html#fao56-example-18-uccle",
+      "right_foot": "right-foot.html#fao56-example-18-uccle"
+    },
+    {
+      "id": "fao56-example-20-lyon",
+      "name": "Lyon",
+      "example": 20,
+      "latitude_deg_n": 45.72,
+      "longitude_deg": null,
+      "altitude_m": 200,
+      "domain": "agriculture",
+      "instrument": "fao56_execute",
+      "notebook": "sporePrint/content/lab/notebooks/001-fao56-penman-monteith.md",
+      "left_foot": "membrane.html#fao56-example-20-lyon",
+      "right_foot": "right-foot.html#fao56-example-20-lyon"
+    }
+  ]
+}

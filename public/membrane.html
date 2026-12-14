@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>FootPrint — static membrane</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="alternate" type="application/json" href="membrane.json" title="Agent discovery">
+</head>
+<body>
+  <h1>FootPrint</h1>
+  <p>Earth-facing geographic catalog. This document is the static entry. It does not start the map, the globe, drawing tools, or any live layer.</p>
+
+  <h2>Identity</h2>
+  <p>Canonical source is <a href="https://github.com/sporeGarden/footPrint">sporeGarden/footPrint</a>. This document is the default. The full application is a separate file.</p>
+
+  <h2>Activation</h2>
+  <ol>
+    <li>L0 — this page. No JavaScript, no WASM, no WebGL.</li>
+    <li>L1 — read the catalog and the discovery file.</li>
+    <li>L4 — the full GIS, only from the link below. Globe, CAD, and live layers are not separate bundles yet. They start together with that one load.</li>
+  </ol>
+  <ul>
+    <li>Lightweight map: not split out. There is no map bundle on this page.</li>
+    <li><a href="gis">Full GIS on the app server</a> · <a href="gis.html">Full GIS on the static mirror</a>. Explicit. This page does not preload either one.</li>
+    <li>Scientific instrument: the FAO-56 page loads WASM only after Activate computation.</li>
+    <li>Live data: the public /ext proxy returned 503. No weather is filled in.</li>
+    <li>Agent connection: not opened from this document.</li>
+  </ul>
+
+  <h2>What the full application contains</h2>
+  <ul>
+    <li>A Leaflet map and an address search that depends on the /ext proxy.</li>
+    <li>Known-location jumps, places, tours, and offline packs.</li>
+    <li>Drawing, measurement, and a constraint solver.</li>
+    <li>Globe, orrery, and galaxy views.</li>
+    <li>Agent and CAS connections. Those endpoints were not answering on the public face.</li>
+  </ul>
+
+  <h2>Recorded public load, before this membrane</h2>
+  <p>Measured with HTTP headers on 14 Dec 2026, without opening the page in this browser:</p>
+  <ul>
+    <li>Document /footprint/ — 10,653 bytes, four script tags.</li>
+    <li>Application bundle index-BPbQ--99.js — 457,316 bytes.</li>
+    <li>Leaflet vendor-leaflet-Dn9YrUTg.js — 427,058 bytes.</li>
+    <li>Turf vendor-turf-BQZrV7xc.js — 314,654 bytes.</li>
+    <li>HUD chrome-wire.js — 14,054 bytes, and it injects further HUD scripts after parse.</li>
+  </ul>
+  <p>That is 1,223,735 bytes of script before map tiles. A prior browser session then created a Leaflet map at zoom 18, requested imagery tiles, and, after the Globe control, held five canvases. The status line stayed on placeholder dashes. Address search did not move the map. /ext returned 503. /api/health and /api/cas returned 404.</p>
+
+  <h2 id="fao56">FAO-56 reference sites</h2>
+  <p>Bangkok, Uccle, and Lyon are city-level examples from FAO-56 Chapter 4. The benchmark gives latitude and altitude. It does not give longitude, so this catalog does not invent one. The equation is not copied here. Execution remains airSpring <code>compose_fao56</code> and the WASM export <code>fao56_execute</code>.</p>
+  <ul>
+    <li id="fao56-example-17-bangkok">Bangkok, example 17. 13.73°N, altitude 2 m. Artifact <code>fao56-example-17-bangkok</code>.</li>
+    <li id="fao56-example-18-uccle">Uccle, example 18. 50.8°N, altitude 100 m. Artifact <code>fao56-example-18-uccle</code>.</li>
+    <li id="fao56-example-20-lyon">Lyon, example 20. 45.72°N, altitude 200 m. Artifact <code>fao56-example-20-lyon</code>.</li>
+  </ul>
+  <p>Recorded native ET₀, not a new run: Bangkok 5.7152653679955385, Uccle 3.8797046391079664, Lyon 4.559707801568142 mm/day. The reporting fields are 005.715, 003.880, and 004.560. The Python 64/64 benchmark is a different comparison and still uses T+273. The historical airSpring path uses 273.15. Both can select either offset.</p>
+  <p><a href="atlas/fao56-sites.json">fao56-sites.json</a> · <a href="right-foot.html#fao56-example-17-bangkok">Open the same artifacts on the Right Foot</a> · <a href="atlas/neon-sites.json">NEON field-site metadata</a> · <a href="atlas/nws-stations-sample.json">NWS station sample</a> · <a href="atlas/layers.json">Layer list, none enabled</a></p>
+  <p>The execution receipt has a local BLAKE3 digest. NestGate did not accept or return it. No content hash is claimed as stored.</p>
+
+  <h2>Agent discovery</h2>
+  <p><a href="membrane.json">membrane.json</a> lists the same facts for an agent. Reading it does not start the GIS.</p>
+</body>
+</html>

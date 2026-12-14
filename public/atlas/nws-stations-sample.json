@@ -1,0 +1,131 @@
+{
+  "source": "https://api.weather.gov/stations?limit=10",
+  "retrieved": "2026-12-14",
+  "license_note": "NWS API data. Terms were not copied into this file. This is a 10-station sample, not the full station catalog.",
+  "raw_bytes": 12412,
+  "site_count": 10,
+  "observation": "none",
+  "execution_authorized": false,
+  "sites": [
+    {
+      "station_id": "0007W",
+      "name": "Montford Middle",
+      "geometry_type": "Point",
+      "coordinates": [
+        -84.1787,
+        30.53099
+      ],
+      "crs": "EPSG:4326",
+      "elevation_m": 49.0728,
+      "forecast_office": null
+    },
+    {
+      "station_id": "000PG",
+      "name": "Southside Road",
+      "geometry_type": "Point",
+      "coordinates": [
+        -121.33943,
+        36.78921
+      ],
+      "crs": "EPSG:4326",
+      "elevation_m": 129.2352,
+      "forecast_office": null
+    },
+    {
+      "station_id": "000SE",
+      "name": "SCE South Hills Park",
+      "geometry_type": "Point",
+      "coordinates": [
+        -117.8552,
+        34.11814
+      ],
+      "crs": "EPSG:4326",
+      "elevation_m": 243.5352,
+      "forecast_office": null
+    },
+    {
+      "station_id": "001AS",
+      "name": "Poloa_Wx",
+      "geometry_type": "Point",
+      "coordinates": [
+        -170.83,
+        -14.319
+      ],
+      "crs": "EPSG:4326",
+      "elevation_m": 142.9512,
+      "forecast_office": null
+    },
+    {
+      "station_id": "001AV",
+      "name": "Wellesley Ave",
+      "geometry_type": "Point",
+      "coordinates": [
+        -117.1416,
+        47.699
+      ],
+      "crs": "EPSG:4326",
+      "elevation_m": 629.1072,
+      "forecast_office": null
+    },
+    {
+      "station_id": "001BH",
+      "name": "Tilford",
+      "geometry_type": "Point",
+      "coordinates": [
+        -103.44237,
+        44.28004
+      ],
+      "crs": "EPSG:4326",
+      "elevation_m": 1207.3128,
+      "forecast_office": null
+    },
+    {
+      "station_id": "001CE",
+      "name": "83 Crosby",
+      "geometry_type": "Point",
+      "coordinates": [
+        -95.06369,
+        29.9032
+      ],
+      "crs": "EPSG:4326",
+      "elevation_m": 14.0208,
+      "forecast_office": null
+    },
+    {
+      "station_id": "001HE",
+      "name": "MECO Kealaloloa Ridge",
+      "geometry_type": "Point",
+      "coordinates": [
+        -156.54018,
+        20.80393
+      ],
+      "crs": "EPSG:4326",
+      "elevation_m": 571.1952,
+      "forecast_office": null
+    },
+    {
+      "station_id": "001HI",
+      "name": "Kula Ag",
+      "geometry_type": "Point",
+      "coordinates": [
+        -156.32,
+        20.7579
+      ],
+      "crs": "EPSG:4326",
+      "elevation_m": 964.0824,
+      "forecast_office": null
+    },
+    {
+      "station_id": "001ID",
+      "name": "E2T13",
+      "geometry_type": "Point",
+      "coordinates": [
+        -113.68215,
+        45.02195
+      ],
+      "crs": "EPSG:4326",
+      "elevation_m": 1458.7728,
+      "forecast_office": null
+    }
+  ]
+}
