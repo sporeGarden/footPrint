@@ -81,14 +81,14 @@ test('FootPrint provision integration', async t => {
     const w=dom.window, doc=w.document, el=id=>doc.getElementById(id);
     t.after(()=>{w.dispatchEvent(new w.Event('pagehide'));w.close()});
     assert.equal(doc.querySelectorAll('[id=provision]').length,1);
-    assert.deepEqual([...doc.scripts].map(s=>s.getAttribute('src')),['vendor/leaflet/leaflet.js','vendor/footprint-map.js']);
+    assert.deepEqual([...doc.scripts].map(s=>s.getAttribute('src')),['vendor/leaflet/leaflet.js','vendor/footprint-map.js?globe=2']);
     assert.equal(doc.querySelectorAll('canvas').length,0);
     assert.match(el('static-map').outerHTML,/world.svg/);
     Object.defineProperties(el('map'),{clientWidth:{value:1024},clientHeight:{value:600}});
     let calls=0,offline=false,hold=false,release;
     w.AbortController=globalThis.AbortController; // Use the same realm as Node fetch.
     w.fetch=async(url,options)=>{
-      if(url==='atlas/places.json')return fetch(base+url);
+      if(url==='atlas/places.json'||url==='atlas/world.svg')return fetch(base+url);
       assert(url.startsWith('provision?'));
       calls++;
       if(offline) throw Error('offline');
@@ -101,6 +101,11 @@ test('FootPrint provision integration', async t => {
       for(let i=0;i<80;i++){if(predicate())return;await wait(50)}
       assert.fail(el('provision-status').textContent);
     };
+    assert(el('stage').classList.contains('globe'));
+    assert(!el('stage').classList.contains('live'));
+    assert.equal(calls,0);
+    el('zoom-in').click();
+    await until(()=>el('stage').classList.contains('live'));
     el('layer-neon').click();el('layer-globe').click();
     await until(()=>!el('provision-globe').hidden);
     assert.equal(calls,1);
@@ -126,7 +131,7 @@ test('FootPrint provision integration', async t => {
     assert.equal(doc.querySelectorAll('canvas').length,0);
     offline=false;
     w.fetch=async(url,options)=>{
-      if(url==='atlas/places.json')return fetch(base+url);
+      if(url==='atlas/places.json'||url==='atlas/world.svg')return fetch(base+url);
       const live=await fetch(base+url,options);
       const body=await live.json();
       delete body.slice; delete body.corpus; delete body.drawn;

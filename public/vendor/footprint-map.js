@@ -11,13 +11,14 @@
     shadowUrl: 'vendor/leaflet/images/marker-shadow.png'
   });
 
-  stage.classList.add('live');
+  var MAP_FLOOR = 3;
+  stage.classList.add('globe');
   var map = L.map(mapEl, {
     worldCopyJump: true,
-    minZoom: 2,
+    minZoom: MAP_FLOOR,
     maxZoom: 12,
-    zoomControl: true
-  }).setView([20, 0], 2);
+    zoomControl: false
+  }).setView([20, 0], MAP_FLOOR);
 
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 12,
@@ -53,7 +54,7 @@
       if (note) note.textContent = place.name + ' has latitude ' + place.lat + ' and no recorded longitude.';
       return;
     }
-    map.flyTo([place.lat, place.lon], place.zoom || 8);
+    showMap(place.lat, place.lon, place.zoom || 8);
   }
 
   function fillPicker() {
@@ -101,6 +102,7 @@
     catalog = data.places.concat(data.unlocated || []);
     data.places.forEach(function (place) { addPlace(groups.places, place, '#e94560'); });
     fillPicker();
+    if (stage.classList.contains('globe')) drawGlobe();
     var hash = location.hash.replace('#place-', '').replace('#', '');
     var selected = catalog.find(function (place) { return place.id === hash; });
     if (selected) flyTo(selected);
@@ -160,7 +162,7 @@
   document.querySelectorAll('[data-read-view]').forEach(function (button) {
     button.addEventListener('click',function () {
       var view = button.dataset.readView.split(',').map(Number);
-      map.setView([view[0],view[1]],view[2]);
+      showMap(view[0], view[1], view[2]);
     });
   });
   function resetSlice() {
@@ -209,6 +211,7 @@
       (data.created ? new Date(data.created*1000).toISOString() : '');
   }
   async function requestSlice(number) {
+    if (!stage.classList.contains('live')) return;
     var b = map.getBounds(), zoom = map.getZoom();
     var west = b.getWest(), east = b.getEast();
     function wrap(lon) { return ((lon + 180) % 360 + 360) % 360 - 180; }
@@ -255,9 +258,19 @@
   optional.forEach(function (key) {
     document.getElementById('layer-'+key).addEventListener('change',scheduleSlice);
   });
-  map.on('moveend',scheduleSlice);
+  map.on('moveend', function () { if (stage.classList.contains('live')) scheduleSlice(); });
   document.getElementById('refresh-provision').addEventListener('click',scheduleSlice);
-  scheduleSlice();
+  var zoomOut = map.zoomOut.bind(map);
+  map.zoomOut = function (delta, options) {
+    if (map.getZoom() <= MAP_FLOOR) { showGlobe(); return map; }
+    return zoomOut(delta, options);
+  };
+  map.getContainer().addEventListener('wheel', function (event) {
+    if (event.deltaY > 0 && map.getZoom() <= MAP_FLOOR) {
+      event.preventDefault();
+      showGlobe();
+    }
+  }, true);
 
   var coords = document.getElementById('coords');
   map.on('mousemove', function (event) {
@@ -265,7 +278,112 @@
     coords.textContent = event.latlng.lat.toFixed(5) + ', ' + event.latlng.lng.toFixed(5) + ' · zoom ' + map.getZoom();
   });
 
-  function goWorld() { map.setView([20, 0], 2); }
+  var look = { lat: 20, lon: 0 };
+  var landRings = [];
+  var earth = document.getElementById('earth-globe');
+  var earthLand = document.getElementById('earth-land');
+  var earthPlaces = document.getElementById('earth-places');
+
+  function project(lon, lat) {
+    var lambda = lon * Math.PI / 180, phi = lat * Math.PI / 180;
+    var lambda0 = look.lon * Math.PI / 180, phi0 = look.lat * Math.PI / 180;
+    var facing = Math.sin(phi0) * Math.sin(phi) + Math.cos(phi0) * Math.cos(phi) * Math.cos(lambda - lambda0);
+    if (facing < 0) return null;
+    return [
+      Math.cos(phi) * Math.sin(lambda - lambda0),
+      -(Math.cos(phi0) * Math.sin(phi) - Math.sin(phi0) * Math.cos(phi) * Math.cos(lambda - lambda0))
+    ];
+  }
+
+  function drawGlobe() {
+    if (!earthLand) return;
+    var drawn = '';
+    landRings.forEach(function (ring) {
+      var pen = false;
+      ring.forEach(function (point) {
+        var projected = project(point[0], point[1]);
+        if (!projected) { pen = false; return; }
+        drawn += (pen ? 'L' : 'M') + projected[0].toFixed(3) + ' ' + projected[1].toFixed(3);
+        pen = true;
+      });
+    });
+    earthLand.setAttribute('d', drawn);
+    if (!earthPlaces) return;
+    earthPlaces.replaceChildren();
+    catalog.forEach(function (place) {
+      if (place.lon === null || place.lon === undefined) return;
+      var projected = project(place.lon, place.lat);
+      if (!projected) return;
+      var dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      dot.setAttribute('cx', projected[0].toFixed(3));
+      dot.setAttribute('cy', projected[1].toFixed(3));
+      dot.setAttribute('r', '0.018');
+      dot.setAttribute('fill', '#e94560');
+      earthPlaces.appendChild(dot);
+    });
+  }
+
+  function showGlobe() {
+    cancelSlice();
+    stage.classList.remove('live');
+    stage.classList.add('globe');
+    drawGlobe();
+    if (status) status.textContent = 'Globe. Zoom in for the map.';
+  }
+
+  function showMap(lat, lon, zoom) {
+    var entering = !stage.classList.contains('live');
+    stage.classList.remove('globe');
+    stage.classList.add('live');
+    map.setView([lat, lon], Math.max(MAP_FLOOR, zoom), { animate: false });
+    if (entering) {
+      map.invalidateSize();
+      scheduleSlice();
+    }
+  }
+
+  if (earth) {
+    fetch('atlas/world.svg').then(function (response) { return response.text(); }).then(function (text) {
+      text.split('Z').forEach(function (chunk) {
+        var ring = [], match, pattern = /[ML]\s*(-?\d*\.?\d+)\s+(-?\d*\.?\d+)/g;
+        while ((match = pattern.exec(chunk))) ring.push([Number(match[1]) / 960 * 360 - 180, 90 - Number(match[2]) / 480 * 180]);
+        if (ring.length > 2) landRings.push(ring);
+      });
+      if (stage.classList.contains('globe')) drawGlobe();
+    }).catch(function () { if (status && stage.classList.contains('globe')) status.textContent = 'Globe outline unavailable. Zoom in for the map.'; });
+    earth.addEventListener('wheel', function (event) {
+      if (event.deltaY < 0) {
+        event.preventDefault();
+        showMap(look.lat, look.lon, MAP_FLOOR);
+      }
+    });
+    var drag = null;
+    earth.addEventListener('pointerdown', function (event) {
+      drag = { x: event.clientX, y: event.clientY, lon: look.lon, lat: look.lat };
+      if (earth.setPointerCapture) earth.setPointerCapture(event.pointerId);
+    });
+    earth.addEventListener('pointermove', function (event) {
+      if (!drag) return;
+      look.lon = drag.lon - (event.clientX - drag.x) * 0.35;
+      look.lat = Math.max(-80, Math.min(80, drag.lat + (event.clientY - drag.y) * 0.25));
+      drawGlobe();
+    });
+    earth.addEventListener('pointerup', function () { drag = null; });
+    earth.addEventListener('pointercancel', function () { drag = null; });
+  }
+  var zoomIn = document.getElementById('zoom-in');
+  var zoomOutBtn = document.getElementById('zoom-out');
+  if (zoomIn) zoomIn.addEventListener('click', function () {
+    if (stage.classList.contains('globe')) showMap(look.lat, look.lon, MAP_FLOOR);
+    else map.zoomIn();
+  });
+  if (zoomOutBtn) zoomOutBtn.addEventListener('click', function () {
+    if (stage.classList.contains('live') && map.getZoom() > MAP_FLOOR) map.zoomOut();
+    else showGlobe();
+  });
+  if (stage.classList.contains('globe') && status) status.textContent = 'Globe. Zoom in for the map.';
+
+  function goWorld() { look.lat = 20; look.lon = 0; showGlobe(); }
   function goYellowstone() {
     var place = catalog.find(function (item) { return item.id === 'yellowstone'; });
     if (place) flyTo(place);
@@ -278,6 +396,17 @@
   document.addEventListener('keydown', function (event) {
     var tag = event.target && event.target.tagName;
     if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+    if (stage.classList.contains('globe')) {
+      if (event.key === '+' || event.key === '=') showMap(look.lat, look.lon, MAP_FLOOR);
+      else if (event.key === 'ArrowLeft') { look.lon -= 12; drawGlobe(); }
+      else if (event.key === 'ArrowRight') { look.lon += 12; drawGlobe(); }
+      else if (event.key === 'ArrowUp') { look.lat = Math.min(80, look.lat + 8); drawGlobe(); }
+      else if (event.key === 'ArrowDown') { look.lat = Math.max(-80, look.lat - 8); drawGlobe(); }
+      else if (event.key === '0') goWorld();
+      else return;
+      event.preventDefault();
+      return;
+    }
     if (event.key === '+' || event.key === '=') map.zoomIn();
     else if (event.key === '-' || event.key === '_') map.zoomOut();
     else if (event.key === 'ArrowLeft') map.panBy([-80, 0]);
@@ -302,7 +431,7 @@
       var link = document.createElement('button');
       link.type = 'button';
       link.textContent = book.name;
-      link.addEventListener('click', function () { map.setView([book.lat, book.lon], book.zoom); });
+      link.addEventListener('click', function () { showMap(book.lat, book.lon, book.zoom); });
       item.appendChild(link);
       list.appendChild(item);
     });
