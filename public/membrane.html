@@ -23,11 +23,12 @@
     main { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) 18rem; min-height: 0; }
     #stage { position: relative; min-height: 70vh; background: #0b1d36; }
     #static-map { display: block; width: 100%; height: 100%; object-fit: contain; }
-    #earth-globe { display: none; position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; }
+    #earth-globe, #sky-stage { display: none; position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; }
     #map { display: none; position: absolute; inset: 0; }
     .zoom { display: flex; position: absolute; z-index: 1000; top: 0.6rem; left: 0.6rem; flex-direction: column; gap: 0.3rem; }
-    #stage.globe #static-map, #stage.live #static-map { display: none; }
+    #stage.globe #static-map, #stage.live #static-map, #stage.solar #static-map, #stage.galaxy #static-map, #stage.universe #static-map { display: none; }
     #stage.globe #earth-globe { display: block; }
+    #stage.solar #sky-stage, #stage.galaxy #sky-stage, #stage.universe #sky-stage { display: block; }
     #stage.live #map { display: block; }
     aside { overflow: auto; padding: 0.8rem 1rem; background: var(--panel); border-left: 1px solid var(--line); }
     aside h2 { font-size: 0.95rem; margin: 0.8rem 0 0.3rem; }
@@ -72,7 +73,13 @@
       <svg id="earth-globe" viewBox="-1.2 -1.2 2.4 2.4" role="img" aria-label="Globe. Zoom in for the map.">
         <circle cx="0" cy="0" r="1" fill="#16324f"></circle>
         <path id="earth-land" fill="#1f6b4a" stroke="#143d2c" stroke-width="0.003"></path>
+        <g id="earth-lines"></g>
         <g id="earth-places"></g>
+      </svg>
+      <svg id="sky-stage" viewBox="-1.2 -1.2 2.4 2.4" role="img" aria-label="Sky. Zoom out from the globe for the solar orrery, the galaxy, and the universes.">
+        <circle cx="0" cy="0" r="1.15" fill="#070b16"></circle>
+        <g id="sky-rings"></g>
+        <g id="sky-bodies"></g>
       </svg>
       <div class="zoom">
         <button id="zoom-in" type="button">Zoom in</button>
@@ -136,7 +143,7 @@
       <button id="bookmark-save" type="button">Save this view</button>
       <ul id="bookmark-list"></ul>
       <p><a href="atlas/data-braids.json">NOAA, USGS, USDA, and NEON catalog</a>. That file is metadata. It does not add dots. Only the selected NEON sites are sent as map markers.</p>
-      <p id="map-note">Zoomed out, the frame is a globe. Zoom in and the map replaces it. Zoom out from the map to return to the globe.</p>
+      <p id="map-note">Zoom in from the globe to the map. Zoom out from the globe to the solar orrery, then the galaxy, then the universes. Public points and triangulation arcs are drawn on the map and the globe.</p>
       <h2>Science library</h2>
       <p>These references are independent of the current view. The FAO examples have no recorded longitude.</p>
       <ul>
@@ -154,6 +161,6 @@
     <a href="membrane.json">Discovery file</a>
   </footer>
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="vendor/footprint-map.js?globe=2"></script>
+  <script src="vendor/footprint-map.js?continuum=1"></script>
 </body>
 </html>

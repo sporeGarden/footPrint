@@ -81,7 +81,7 @@ test('FootPrint provision integration', async t => {
     const w=dom.window, doc=w.document, el=id=>doc.getElementById(id);
     t.after(()=>{w.dispatchEvent(new w.Event('pagehide'));w.close()});
     assert.equal(doc.querySelectorAll('[id=provision]').length,1);
-    assert.deepEqual([...doc.scripts].map(s=>s.getAttribute('src')),['vendor/leaflet/leaflet.js','vendor/footprint-map.js?globe=2']);
+    assert.deepEqual([...doc.scripts].map(s=>s.getAttribute('src')),['vendor/leaflet/leaflet.js','vendor/footprint-map.js?continuum=1']);
     assert.equal(doc.querySelectorAll('canvas').length,0);
     assert.match(el('static-map').outerHTML,/world.svg/);
     Object.defineProperties(el('map'),{clientWidth:{value:1024},clientHeight:{value:600}});
@@ -89,6 +89,7 @@ test('FootPrint provision integration', async t => {
     w.AbortController=globalThis.AbortController; // Use the same realm as Node fetch.
     w.fetch=async(url,options)=>{
       if(url==='atlas/places.json'||url==='atlas/world.svg')return fetch(base+url);
+      if(String(url).startsWith('data/reality/'))return new Response(JSON.stringify({type:'FeatureCollection',features:[]}),{headers:{'content-type':'application/json'}});
       assert(url.startsWith('provision?'));
       calls++;
       if(offline) throw Error('offline');
@@ -132,6 +133,7 @@ test('FootPrint provision integration', async t => {
     offline=false;
     w.fetch=async(url,options)=>{
       if(url==='atlas/places.json'||url==='atlas/world.svg')return fetch(base+url);
+      if(String(url).startsWith('data/reality/'))return new Response(JSON.stringify({type:'FeatureCollection',features:[]}),{headers:{'content-type':'application/json'}});
       const live=await fetch(base+url,options);
       const body=await live.json();
       delete body.slice; delete body.corpus; delete body.drawn;
