@@ -10,6 +10,7 @@ import { mkdir, readFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { existsSync } from 'node:fs';
+import { execFile } from 'node:child_process';
 import type { ErrorResponse } from './types/project.js';
 import { parseCommandPayload } from './agent/protocol.js';
 import {
@@ -121,10 +122,84 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
   const clientDir = join(root, 'dist', 'client');
   const trueLocal =
     process.env['FOOTPRINT_TRUE_LOCAL'] === '1' || process.env['FOOTPRINT_OFFLINE'] === '1';
-  if (trueLocal && existsSync(clientDir)) {
-    app.use('/footprint', express.static(clientDir));
-    app.use(express.static(clientDir));
+  const assetsDir = join(clientDir, 'assets');
+  if (existsSync(assetsDir)) {
+    app.use('/footprint/assets', express.static(assetsDir));
+    app.use('/assets', express.static(assetsDir));
   }
+
+  const sendMembrane = async (res: Response): Promise<void> => {
+    const html = await readFile(join(publicDir, 'membrane.html'), 'utf8');
+    res.type('html').send(html);
+  };
+  const sendGis = async (res: Response): Promise<void> => {
+    const husk = join(clientDir, 'index.html');
+    const devIndex = join(root, 'index.html');
+    const chosen = existsSync(husk) ? husk : devIndex;
+    if (!existsSync(chosen)) {
+      res.status(503).type('text/plain').send('GIS entry is not built.');
+      return;
+    }
+    res.type('html').send(await readFile(chosen, 'utf8'));
+  };
+  app.get(['/', '/membrane', '/footprint', '/footprint/'], (req: Request, res: Response) => {
+    if (req.query['activate'] === 'gis') {
+      void sendGis(res);
+      return;
+    }
+    void sendMembrane(res);
+  });
+  app.get(['/gis', '/gis.html', '/footprint/gis', '/footprint/gis.html'], (_req: Request, res: Response) => {
+    void sendGis(res);
+  });
+
+  let activeProvisions = 0;
+  const provisionScript = join(root, 'scripts', 'provision_mouth.py');
+  app.get(['/provision', '/footprint/provision'], (req: Request, res: Response) => {
+    res.set('Cache-Control', 'no-store');
+    if (activeProvisions >= 2) {
+      res.set('Retry-After','1').status(503).json({error:'Provider busy',executed:[],validated:false});
+      return;
+    }
+    const q = req.query;
+    if (Object.entries(q).some(([k,v]) => !['west','south','east','north','z','layers'].includes(k)
+        || typeof v !== 'string' || !v || v.length > 96)) {
+      res.status(400).json({error:'Invalid viewport',executed:[],validated:false});
+      return;
+    }
+    const pick = (key: string, fallback: string): string => {
+      const value = q[key];
+      return typeof value === 'string' && value.length > 0 ? value : fallback;
+    };
+    activeProvisions++;
+    execFile(
+      process.platform === 'win32' ? 'python' : 'python3',
+      [
+        provisionScript,
+        'once',
+        '--seat', 'footprint-express',
+        '--west', pick('west', '-180'),
+        '--south', pick('south', '-85'),
+        '--east', pick('east', '180'),
+        '--north', pick('north', '85'),
+        '--z', pick('z', '2'),
+        '--layers', pick('layers', 'places'),
+      ],
+      { encoding:'utf8', windowsHide:true, maxBuffer:160000, timeout:4000 },
+      (error, stdout) => {
+        activeProvisions--;
+        if (error) {
+          const invalid = error.code === 2;
+          res.status(invalid ? 400 : 503).json({
+            error:invalid ? 'Invalid viewport or layer' : 'Provider unavailable',executed:[],validated:false
+          });
+          return;
+        }
+        res.type('json').send(stdout.trim());
+      },
+    );
+  });
+
   app.use('/footprint', express.static(publicDir));
   app.use(express.static(publicDir));
 
@@ -225,29 +300,6 @@ export async function createApp(options: ServerOptions = {}): Promise<express.Ap
   registerOfflinePackRoutes(app, cacheDir);
   registerEyesHttp(app);
   registerIntelligenceRoutes(app, join(root, 'data'));
-
-  // L0 membrane. The fat GIS is /gis only.
-  const sendMembrane = async (res: Response): Promise<void> => {
-    const html = await readFile(join(publicDir, 'membrane.html'), 'utf8');
-    res.type('html').send(html);
-  };
-  app.get(['/', '/membrane', '/footprint', '/footprint/'], (req: Request, res: Response, next: () => void) => {
-    if (req.query['activate'] === 'gis') {
-      next();
-      return;
-    }
-    void sendMembrane(res);
-  });
-  app.get(['/gis', '/footprint/gis'], async (_req: Request, res: Response) => {
-    const husk = join(clientDir, 'index.html');
-    const devIndex = join(root, 'index.html');
-    const chosen = existsSync(husk) ? husk : devIndex;
-    if (!existsSync(chosen)) {
-      res.status(503).type('text/plain').send('GIS entry is not built.');
-      return;
-    }
-    res.type('html').send(await readFile(chosen, 'utf8'));
-  });
 
   // SPA catch-all: TRUE LOCAL husk index.html · else petalTongue 503
   app.get('{*path}', async (req: Request, res: Response) => {

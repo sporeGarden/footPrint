@@ -2,64 +2,146 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>FootPrint — static membrane</title>
+  <title>FootPrint</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/footprint/">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="alternate" type="application/json" href="membrane.json" title="Agent discovery">
+  <style>
+    :root { --bg: #1a1a2e; --panel: #16213e; --ink: #eaeaea; --muted: #8a8a9a; --line: #2a2a4a; --accent: #e94560; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font: 16px/1.4 "Segoe UI", system-ui, sans-serif; }
+    body { display: flex; flex-direction: column; min-height: 100%; }
+    header, footer { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; padding: 0.6rem 1rem; background: var(--panel); border-bottom: 1px solid var(--line); }
+    footer { border-bottom: 0; border-top: 1px solid var(--line); color: var(--muted); }
+    h1 { font-size: 1.15rem; margin: 0; }
+    a { color: #ff8fa3; }
+    form, .tools { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+    input, select, button { background: #0f3460; color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 0.4rem 0.6rem; }
+    button { cursor: pointer; }
+    main { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) 18rem; min-height: 0; }
+    #stage { position: relative; min-height: 70vh; background: #0b1d36; }
+    #static-map { display: block; width: 100%; height: 100%; object-fit: contain; }
+    #map { display: none; position: absolute; inset: 0; }
+    #stage.live #static-map { display: none; }
+    #stage.live #map { display: block; }
+    aside { overflow: auto; padding: 0.8rem 1rem; background: var(--panel); border-left: 1px solid var(--line); }
+    aside h2 { font-size: 0.95rem; margin: 0.8rem 0 0.3rem; }
+    ul { margin: 0; padding-left: 1.1rem; }
+    label { display: block; margin: 0.25rem 0; }
+    #provision-status { line-height: 1.45; margin: .45rem 0; }
+    #provision-globe:not([hidden]) { display: block; max-width: 100%; height: auto; margin: .65rem auto; }
+    #provision-detail { display:block; margin: .45rem 0; overflow-wrap: anywhere; }
+    #reading { padding-left:1rem; max-height:19rem; overflow:auto; }
+    #reading li { margin:0 0 .8rem; }
+    #reading small { display:block; line-height:1.45; margin-top:.2rem; }
+    #reading-note { font-size:.85rem; }
+    #provision-records { max-height: 13rem; overflow: auto; }
+    @media (max-width: 800px) {
+      main { grid-template-columns: 1fr; }
+      aside { border-left: 0; border-top: 1px solid var(--line); }
+    }
+  </style>
 </head>
 <body>
-  <h1>FootPrint</h1>
-  <p>Earth-facing geographic catalog. This document is the static entry. It does not start the map, the globe, drawing tools, or any live layer.</p>
-
-  <h2>Identity</h2>
-  <p>Canonical source is <a href="https://github.com/sporeGarden/footPrint">sporeGarden/footPrint</a>. This document is the default. The full application is a separate file.</p>
-
-  <h2>Activation</h2>
-  <ol>
-    <li>L0 — this page. No JavaScript, no WASM, no WebGL.</li>
-    <li>L1 — read the catalog and the discovery file.</li>
-    <li>L4 — the full GIS, only from the link below. Globe, CAD, and live layers are not separate bundles yet. They start together with that one load.</li>
-  </ol>
-  <ul>
-    <li>Lightweight map: not split out. There is no map bundle on this page.</li>
-    <li><a href="gis">Full GIS on the app server</a> · <a href="gis.html">Full GIS on the static mirror</a>. Explicit. This page does not preload either one.</li>
-    <li>Scientific instrument: the FAO-56 page loads WASM only after Activate computation.</li>
-    <li>Live data: the public /ext proxy returned 503. No weather is filled in.</li>
-    <li>Agent connection: not opened from this document.</li>
-  </ul>
-
-  <h2>What the full application contains</h2>
-  <ul>
-    <li>A Leaflet map and an address search that depends on the /ext proxy.</li>
-    <li>Known-location jumps, places, tours, and offline packs.</li>
-    <li>Drawing, measurement, and a constraint solver.</li>
-    <li>Globe, orrery, and galaxy views.</li>
-    <li>Agent and CAS connections. Those endpoints were not answering on the public face.</li>
-  </ul>
-
-  <h2>Recorded public load, before this membrane</h2>
-  <p>Measured with HTTP headers on 14 Dec 2026, without opening the page in this browser:</p>
-  <ul>
-    <li>Document /footprint/ — 10,653 bytes, four script tags.</li>
-    <li>Application bundle index-BPbQ--99.js — 457,316 bytes.</li>
-    <li>Leaflet vendor-leaflet-Dn9YrUTg.js — 427,058 bytes.</li>
-    <li>Turf vendor-turf-BQZrV7xc.js — 314,654 bytes.</li>
-    <li>HUD chrome-wire.js — 14,054 bytes, and it injects further HUD scripts after parse.</li>
-  </ul>
-  <p>That is 1,223,735 bytes of script before map tiles. A prior browser session then created a Leaflet map at zoom 18, requested imagery tiles, and, after the Globe control, held five canvases. The status line stayed on placeholder dashes. Address search did not move the map. /ext returned 503. /api/health and /api/cas returned 404.</p>
-
-  <h2 id="fao56">FAO-56 reference sites</h2>
-  <p>Bangkok, Uccle, and Lyon are city-level examples from FAO-56 Chapter 4. The benchmark gives latitude and altitude. It does not give longitude, so this catalog does not invent one. The equation is not copied here. Execution remains airSpring <code>compose_fao56</code> and the WASM export <code>fao56_execute</code>.</p>
-  <ul>
-    <li id="fao56-example-17-bangkok">Bangkok, example 17. 13.73°N, altitude 2 m. Artifact <code>fao56-example-17-bangkok</code>.</li>
-    <li id="fao56-example-18-uccle">Uccle, example 18. 50.8°N, altitude 100 m. Artifact <code>fao56-example-18-uccle</code>.</li>
-    <li id="fao56-example-20-lyon">Lyon, example 20. 45.72°N, altitude 200 m. Artifact <code>fao56-example-20-lyon</code>.</li>
-  </ul>
-  <p>Recorded native ET₀, not a new run: Bangkok 5.7152653679955385, Uccle 3.8797046391079664, Lyon 4.559707801568142 mm/day. The reporting fields are 005.715, 003.880, and 004.560. The Python 64/64 benchmark is a different comparison and still uses T+273. The historical airSpring path uses 273.15. Both can select either offset.</p>
-  <p><a href="atlas/fao56-sites.json">fao56-sites.json</a> · <a href="right-foot.html#fao56-example-17-bangkok">Open the same artifacts on the Right Foot</a> · <a href="atlas/neon-sites.json">NEON field-site metadata</a> · <a href="atlas/nws-stations-sample.json">NWS station sample</a> · <a href="atlas/data-braids.json">NOAA, USGS, USDA, and NEON catalog</a> · <a href="atlas/layers.json">Layer list, none enabled</a></p>
-  <p>The execution receipt has a local BLAKE3 digest. NestGate did not accept or return it. No content hash is claimed as stored.</p>
-
-  <h2>Agent discovery</h2>
-  <p><a href="membrane.json">membrane.json</a> lists the same facts for an agent. Reading it does not start the GIS.</p>
-  <p><a href="harvest.html">Capability harvest</a> names the FAO-56 receipt, the LTEE 10/10 synthetic run, and the SU(3) plaquette receipt. <a href="su3.html">su3.html</a>, <a href="primal.html">primal.html</a>, <a href="nestgate-cas.html">nestgate-cas.html</a>, and <a href="ltee-recorded.html">ltee-recorded.html</a> are static tables. Opening them runs nothing.</p>
+  <header>
+    <h1>FootPrint</h1>
+    <form>
+      <label class="sr-only" for="place-search" style="position:absolute;left:-999px">Search places</label>
+      <input id="place-search" type="search" placeholder="Search places" autocomplete="off">
+      <button id="place-search-btn" type="button">Search</button>
+      <label class="sr-only" for="place-picker" style="position:absolute;left:-999px">Places</label>
+      <select id="place-picker" aria-label="Places">
+        <option value="">Places</option>
+      </select>
+    </form>
+    <nav class="tools">
+      <button id="nav-world" type="button">World</button>
+      <button id="nav-local" type="button">Yellowstone</button>
+      <a href="#provision">Map layers</a>
+      <a href="diagnostics.html">Diagnostics</a>
+    </nav>
+  </header>
+  <main>
+    <div id="stage">
+      <img id="static-map" src="atlas/world.svg" width="960" height="480" alt="World map. Land is drawn from Natural Earth country outlines. Red marks are recorded public places.">
+      <div id="map" role="application" aria-label="Interactive map"></div>
+    </div>
+    <aside>
+      <h2>Places</h2>
+      <ul>
+        <li><a href="#place-yellowstone">Yellowstone</a> 44.525 N, 110.838 W</li>
+        <li><a href="#place-old-faithful">Old Faithful</a> 44.4605 N, 110.8281 W</li>
+        <li><a href="#place-grand-canyon">Grand Canyon</a> 36.1 N, 112.1 W</li>
+        <li><a href="#place-bryce-canyon">Bryce Canyon</a> 37.62 N, 112.16 W</li>
+        <li><a href="#place-great-smoky">Great Smoky Mountains</a> 35.56 N, 83.50 W</li>
+        <li><a href="#place-rocky-mountain">Rocky Mountain</a> 40.35 N, 105.65 W</li>
+        <li><a href="#place-sandia-mountains">Sandia Mountains</a> 35.21 N, 106.45 W</li>
+        <li><a href="#place-carlsbad-caverns">Carlsbad Caverns</a> 32.175 N, 104.444 W</li>
+        <li><a href="atlas/neon-sites.json">Abby Road NEON</a> 45.762439 N, 122.330317 W</li>
+        <li><a href="atlas/nws-stations-sample.json">NWS 0007W</a> 30.53099 N, 84.1787 W</li>
+      </ul>
+      <h2>Latitude only</h2>
+      <p>FAO-56 records latitude and altitude. Longitude is absent, so these sites are not drawn.</p>
+      <ul>
+        <li id="fao56-example-17-bangkok">Bangkok, example 17. 13.73 N, altitude 2 m.</li>
+        <li id="fao56-example-18-uccle">Uccle, example 18. 50.8 N, altitude 100 m.</li>
+        <li id="fao56-example-20-lyon">Lyon, example 20. 45.72 N, altitude 200 m.</li>
+      </ul>
+      <h2 id="provision">Layers</h2>
+      <label><input id="layer-places" type="checkbox" checked disabled> Known places</label>
+      <label><input id="layer-neon" type="checkbox" data-color="#2ecc71"> NEON field sites</label>
+      <label><input id="layer-nws" type="checkbox" data-color="#5dade2"> Check NWS availability</label>
+      <label><input type="checkbox" id="layer-globe"> Globe locator</label>
+      <details><summary>Check availability</summary>
+        <label><input type="checkbox" id="layer-live-weather"> Live weather</label>
+        <label><input type="checkbox" id="layer-terrain"> Terrain</label>
+        <label><input type="checkbox" id="layer-cad"> CAD</label>
+      </details>
+      <h2>View receipt</h2>
+      <p id="provision-status" role="status">Static view. Extra layers need JavaScript and a map provider.</p>
+      <button id="refresh-provision" type="button">Refresh this view</button>
+      <img id="provision-globe" hidden width="224" height="224" alt="Natural Earth globe. Gold dot marks the view center.">
+      <small id="provision-detail"></small>
+      <details><summary>Site records in this view</summary><ul id="provision-records"></ul></details>
+      <h2>Right Foot · Read this view</h2>
+      <div aria-label="Research locations">
+        <button type="button" data-read-view="42.753,-84.53,10">Lansing</button>
+        <button type="button" data-read-view="44.525,-110.838,8">Yellowstone</button>
+        <button type="button" data-read-view="37.71,-89.22,8">Seismic model</button>
+      </div>
+      <p id="reading-note" role="status">Open the Right Foot library below for static links.</p>
+      <ul id="reading"></ul>
+      <h2>Legend</h2>
+      <ul>
+        <li>Red — recorded places</li>
+        <li>Green — NEON, after the checkbox</li>
+        <li>NWS — station metadata only</li>
+      </ul>
+      <p id="coords">Move across the map to read coordinates. Keys: arrows pan, plus and minus zoom, 0 returns to the world.</p>
+      <h2>Saved views</h2>
+      <button id="bookmark-save" type="button">Save this view</button>
+      <ul id="bookmark-list"></ul>
+      <p><a href="atlas/data-braids.json">NOAA, USGS, USDA, and NEON catalog</a>. That file is metadata. It does not add dots. Only the selected NEON sites are sent as map markers.</p>
+      <p id="map-note">The picture is the map. With JavaScript, the same frame pans and zooms.</p>
+      <h2>Science library</h2>
+      <p>These references are independent of the current view. The FAO examples have no recorded longitude.</p>
+      <ul>
+        <li><a href="https://protokarya.github.io/sporePrint/lab/notebooks/001-fao56-penman-monteith/">FAO-56 notebook</a> · <a href="https://protokarya.github.io/sporePrint/instrument/index.html">Instrument</a></li>
+        <li><a href="https://protokarya.github.io/sporePrint/lab/spores/hotspring-compchem-guidestone/">CompChem gallery</a></li>
+        <li><a href="harvest.html">Scientific harvest</a></li>
+        <li><a href="ltee-recorded.html">LTEE synthetic validation</a></li>
+        <li><a href="su3.html">SU(3) table</a></li>
+        <li><a href="right-foot.html">Right Foot</a></li>
+      </ul>
+    </aside>
+  </main>
+  <footer>
+    <span>Left Foot. Geographic.</span>
+    <a href="membrane.json">Discovery file</a>
+  </footer>
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="vendor/footprint-map.js"></script>
 </body>
 </html>

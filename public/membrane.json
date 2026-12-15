@@ -1,48 +1,33 @@
 {
   "surface": "footprint",
   "level": "L0",
-  "purpose": "Earth-facing geographic catalog. Opening this document does not start the GIS.",
+  "purpose": "Geographic entry. The document contains a static world map. JavaScript replaces that picture with a Leaflet map.",
   "canonical": "https://github.com/sporeGarden/footPrint",
-  "desk_checkout": "gardens/proto/footPrint",
-  "desk_revision": "c6fd2d13599083ad700ee4225cee2b7be58957ba",
-  "public_entry_measured_2026_12_14": "https://footprint.primals.eco/footprint/ returned the static membrane, 4541 bytes, zero script tags. gis.html kept the previous application.",
-  "public_bundle": "/footprint/assets/index-BPbQ--99.js",
+  "entry": "membrane.html",
+  "static_map": "atlas/world.svg",
+  "static_map_source": "public/data/reality/admin-nations.geojson",
+  "places": "atlas/places.json",
+  "interactive": "vendor/leaflet/leaflet.js",
   "activation": {
-    "L0": "membrane.html",
-    "L4": "gis",
-    "note": "L4 loads Leaflet, Turf, the globe, and every registered source."
+    "L0": "atlas/world.svg",
+    "L1": "vendor/footprint-map.js",
+    "L2": "gis.html drawing and measurement",
+    "L3": "gis.html globe, terrain, orrery, CAD",
+    "L4": "gis.html live connections"
   },
-  "measured_script_bytes_before_tiles": {
-    "document": 10653,
-    "index-BPbQ--99.js": 457316,
-    "vendor-leaflet-Dn9YrUTg.js": 427058,
-    "vendor-turf-BQZrV7xc.js": 314654,
-    "chrome-wire.js": 14054,
-    "sum": 1223735
-  },
-  "public_face_observed": {
-    "hash_fly": "yellowstone moved imagery tiles",
-    "address_search": "did not move tiles",
-    "status_bar": "remained on placeholder dashes",
-    "ext_proxy": 503,
-    "api_health": 404,
-    "api_cas": 404
+  "full_gis": ["gis.html", "gis"],
+  "diagnostics": "diagnostics.html",
+  "nestgate_fao56_receipt": {
+    "bytes": 1612,
+    "content_put": true,
+    "content_get": true,
+    "blake3": "b4dac017796b970f5047b5b42635443a27bd4be691d1788013a806727cc1d227"
   },
   "artifacts": [
     "fao56-example-17-bangkok",
     "fao56-example-18-uccle",
     "fao56-example-20-lyon"
   ],
-  "artifact_catalog": "atlas/fao56-sites.json",
-  "right_foot": "right-foot.html",
-  "neon_sites": "atlas/neon-sites.json",
-  "neon_site_count": 81,
-  "et0_report": {
-    "fao56-example-17-bangkok": "005.715",
-    "fao56-example-18-uccle": "003.880",
-    "fao56-example-20-lyon": "004.560"
-  },
-  "layers": "atlas/layers.json",
   "wasm": false,
   "webgl": false,
   "webgpu": false

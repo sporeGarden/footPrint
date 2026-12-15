@@ -7,8 +7,39 @@
 </head>
 <body>
   <h1>Right Foot</h1>
-  <p>Corpus navigation for the FAO-56 artifacts. This page uses semantic identities. It does not place the notebook on a map, and it does not start the GIS.</p>
-  <p><a href="membrane.html#fao56">Back to the Left Foot catalog</a></p>
+  <p>Scientific reading for FootPrint. This page uses semantic identities. It does not place the notebook on a map, and it does not start the GIS.</p>
+  <p><a href="membrane.html#provision">Back to the Left Foot catalog</a></p>
+  <h2 id="reading">Read by evidence</h2>
+  <p>The map uses clipped references from these sources. Selecting a link opens the document separately. Only the FAO instrument offers an explicit computation step here.</p>
+  <h3>Michigan · catalog and methods</h3>
+  <ul>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/notebooks/018-michigan-crop-water-atlas/">Michigan Crop Water Atlas — 100 Stations, 80 Years</a> — Catalog coverage only. No station results or 80-year series inferred.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/notebooks/exp-002-observation-gap/">Experiment 002 — Observation Gap Analysis</a> — ERA5 grid versus airport station. The notebook also includes synthetic fallbacks.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/notebooks/021-thornthwaite-et0/">Thornthwaite (1948) Monthly Evapotranspiration</a> — East Lansing example. City context only, not a point observation.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/thesis/09-results-airspring/">Chapter 9: Results — airSpring</a> — Regional airSpring results, independent of this location index.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/spores/airspring-agricultural-meteorology/">airSpring Agricultural Meteorology</a> · PENDING  — Package metadata, not a validation receipt.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/notebooks/05-domain-deep-dive/">Domain Deep Dive — airSpring</a> — Background on the Michigan pipeline.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/airspring-validation-summary/">airSpring Validation Summary</a> — Published summary, not an execution in this view.</li>
+  </ul>
+  <h3>Yellowstone · regional literature</h3>
+  <ul>
+    <li><a href="https://protokarya.github.io/sporePrint/thesis/02-literature-review/">Chapter 2: Literature Review</a> — Historical discussion of Yellowstone hot springs.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/thesis/03-theoretical-framework/">Chapter 3: Theoretical Framework</a> — Regional example in the theoretical framework.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/thesis/14-biological-validation/">Chapter 14: Biological Validation</a> — Proposal mentioning Yellowstone. No local validation inferred.</li>
+  </ul>
+  <h3>New Madrid · synthetic scenario</h3>
+  <ul>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/notebooks/exp-005-seismic/">Experiment 005 — Seismic Wave Propagation</a> — Synthetic New Madrid scenario. No recorded event or live waveforms.</li>
+  </ul>
+  <h3>Methods and packages without a geographic assignment</h3>
+  <ul>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/notebooks/001-fao56-penman-monteith/">FAO-56 Penman-Monteith Reference Evapotranspiration (ET₀)</a> — Method reference. Latitude-only examples are not plotted.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/instrument/index.html">FAO-56 instrument</a> — Opens separately. Runs only on activation.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/notebooks/13-ltee-anderson-fitness/">LTEE B2 — Anderson Disorder Analogy for Fitness Dynamics</a> — Research model. No geographic association assigned.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/spores/groundspring-ltee-measurement/">groundSpring LTEE Measurement</a> · PENDING  — Package status is distinct from one synthetic module.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/lithospore/">lithoSpore — LTEE Reproduction and Portable Validation</a> — LTEE research package. No geographic assignment.</li>
+    <li><a href="https://protokarya.github.io/sporePrint/lab/spores/hotspring-compchem-guidestone/">hotSpring CompChem GuideStone</a> · PARTIAL 7/8 — One module remains pending.</li>
+  </ul>
   <h2 id="fao56-example-17-bangkok">fao56-example-17-bangkok</h2>
   <p>Bangkok, FAO-56 example 17. City-level reference. Latitude 13.73°N. Altitude 2 m. Longitude was not in the benchmark.</p>
   <p>Recorded native ET₀ 5.7152653679955385 mm/day. Method <code>compose_fao56</code>. Instrument <code>fao56_execute</code>.</p>
@@ -26,7 +57,7 @@
   <h2 id="usda-nass-census-2017">usda-nass-census-2017</h2>
   <p>USDA NASS Census of Agriculture. No county geometry is attached.</p>
   <h2 id="ltee-fitness">ltee-fitness</h2>
-  <p>groundSpring fitness model selection. The fixture is synthetic. It is not a map feature. The gallery row is still pending because the validator was not run in this harvest.</p>
+  <p>groundSpring fitness model selection. The fixture is synthetic. It is not a map feature. The recorded synthetic fitness run passed 10 of 10 checks. The five-module package remains pending.</p>
   <h2 id="su3-plaquette">su3-plaquette</h2>
   <p>hotSpring SU(3) plaquette receipt. Three recorded PASS groups. Not a geographic layer and not a browser execution.</p>
   <h2 id="neon-field-sites">neon-field-sites</h2>

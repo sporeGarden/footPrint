@@ -1,0 +1,21 @@
+{
+  "crs": "EPSG:4326",
+  "source": "Existing FootPrint known locations and the public scientific catalogs. FAO-56 sites are listed without a marker because the benchmark has no longitude.",
+  "places": [
+    {"id": "yellowstone", "name": "Yellowstone", "lat": 44.525, "lon": -110.838, "zoom": 8, "kind": "known-location"},
+    {"id": "old-faithful", "name": "Old Faithful", "lat": 44.4605, "lon": -110.8281, "zoom": 12, "kind": "known-location"},
+    {"id": "grand-canyon", "name": "Grand Canyon", "lat": 36.1, "lon": -112.1, "zoom": 9, "kind": "known-location"},
+    {"id": "bryce-canyon", "name": "Bryce Canyon", "lat": 37.62, "lon": -112.16, "zoom": 11, "kind": "known-location"},
+    {"id": "great-smoky", "name": "Great Smoky Mountains", "lat": 35.56, "lon": -83.5, "zoom": 9, "kind": "known-location"},
+    {"id": "rocky-mountain", "name": "Rocky Mountain", "lat": 40.35, "lon": -105.65, "zoom": 9, "kind": "known-location"},
+    {"id": "sandia-mountains", "name": "Sandia Mountains", "lat": 35.21, "lon": -106.45, "zoom": 9, "kind": "known-location"},
+    {"id": "carlsbad-caverns", "name": "Carlsbad Caverns", "lat": 32.175, "lon": -104.444, "zoom": 11, "kind": "known-location"},
+    {"id": "neon-abby", "name": "Abby Road NEON", "lat": 45.762439, "lon": -122.330317, "zoom": 10, "kind": "ecology", "href": "atlas/neon-sites.json"},
+    {"id": "nws-0007W", "name": "NWS 0007W Montford Middle", "lat": 30.53099, "lon": -84.1787, "zoom": 10, "kind": "climate", "href": "atlas/nws-stations-sample.json"}
+  ],
+  "unlocated": [
+    {"id": "fao56-example-17-bangkok", "name": "Bangkok", "lat": 13.73, "lon": null, "altitude_m": 2, "href": "harvest.html"},
+    {"id": "fao56-example-18-uccle", "name": "Uccle", "lat": 50.8, "lon": null, "altitude_m": 100, "href": "harvest.html"},
+    {"id": "fao56-example-20-lyon", "name": "Lyon", "lat": 45.72, "lon": null, "altitude_m": 200, "href": "harvest.html"}
+  ]
+}

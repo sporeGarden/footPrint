@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>FootPrint diagnostics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/footprint/">
+</head>
+<body>
+  <p><a href="./">Back to the map</a></p>
+  <h1>FootPrint diagnostics</h1>
+  <p>This page keeps the measurements. The map is the front page.</p>
+
+  <h2>Activation</h2>
+  <ol>
+    <li>L0 — the front page picture. No JavaScript required. Source outline: <code>public/data/reality/admin-nations.geojson</code>, Natural Earth 110m.</li>
+    <li>L1 — the same page loads Leaflet from <code>vendor/leaflet</code> and pans a street-tile map. Maximum zoom 12. Turf is not loaded.</li>
+    <li>L2 — drawing, measurement, and the scientific plates live in the full GIS.</li>
+    <li>L3 — globe, terrain, orrery, and CAD start with the full GIS, from the explicit link.</li>
+    <li>L4 — live connections stay inside that full GIS. This page does not open them.</li>
+  </ol>
+  <ul>
+    <li><a href="gis.html">Full GIS</a> and <a href="gis">/footprint/gis</a> serve the built application on the app server. A static host uses <code>gis.html</code>, and <code>gis/index.html</code> forwards to it.</li>
+    <li>NEON and the NWS sample stay off until their checkboxes are used.</li>
+    <li>Live weather remains the public /ext observation of 503. No weather is filled in.</li>
+  </ul>
+
+  <h2>Recorded public load, before the map entry</h2>
+  <p>Measured with HTTP headers on 14 Dec 2026:</p>
+  <ul>
+    <li>Document /footprint/ — 10,653 bytes, four script tags, before this page replaced it.</li>
+    <li>Application bundle index-BPbQ--99.js — 457,316 bytes.</li>
+    <li>Leaflet vendor-leaflet-Dn9YrUTg.js — 427,058 bytes.</li>
+    <li>Turf vendor-turf-BQZrV7xc.js — 314,654 bytes.</li>
+    <li>HUD chrome-wire.js — 14,054 bytes.</li>
+  </ul>
+  <p>That was 1,223,735 bytes of script before map tiles. The L1 page loads the Leaflet file in <code>vendor/leaflet/leaflet.js</code> and <code>vendor/footprint-map.js</code>.</p>
+  <p>On 15 Dec 2026 a Home Planner camera requested Clarity imagery at zoom 22. That tile returned HTTP 404. A zoom-19 Clarity tile returned HTTP 200 and a JPEG. A zoom-4 World Imagery tile and a zoom-4 OpenStreetMap tile also returned HTTP 200. Satellite layers now stop native requests at zoom 19 and scale those tiles if the camera goes closer. The full GIS link <code>gis.html?map=1</code> opens the mercator map at world zoom 3 and does not load the desk project.</p>
+
+  <h2 id="fao56">FAO-56 reference sites</h2>
+  <p>Bangkok, Uccle, and Lyon are city-level examples from FAO-56 Chapter 4. The benchmark gives latitude and altitude. It does not give longitude. Execution remains airSpring <code>compose_fao56</code> and the WASM export <code>fao56_execute</code>.</p>
+  <ul>
+    <li id="fao56-example-17-bangkok">Bangkok, example 17. 13.73°N, altitude 2 m.</li>
+    <li id="fao56-example-18-uccle">Uccle, example 18. 50.8°N, altitude 100 m.</li>
+    <li id="fao56-example-20-lyon">Lyon, example 20. 45.72°N, altitude 200 m.</li>
+  </ul>
+  <p>Recorded native ET₀: Bangkok 5.7152653679955385, Uccle 3.8797046391079664, Lyon 4.559707801568142 mm/day. Reports 005.715, 003.880, and 004.560.</p>
+  <p>NestGate <code>content.put</code> stored the 1,612-byte receipt and <code>content.get</code> returned those same bytes. Digest <code>b4dac017796b970f5047b5b42635443a27bd4be691d1788013a806727cc1d227</code>.</p>
+  <p><a href="atlas/fao56-sites.json">fao56-sites.json</a> · <a href="nestgate-cas.html">Round-trip note</a> · <a href="harvest.html">Harvest</a></p>
+</body>
+</html>

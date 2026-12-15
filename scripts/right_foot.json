@@ -1,0 +1,1964 @@
+{
+  "documents": {
+    "air": {
+      "href": "https://protokarya.github.io/sporePrint/lab/spores/airspring-agricultural-meteorology/",
+      "kind": "Gallery",
+      "scope": "Package metadata, not a validation receipt.",
+      "sha256": "3067b7b7672d9fe87e90819ca1e842010bc71e97ba692a1670785769a5fb539e",
+      "source": "content/lab/spores/airspring-agricultural-meteorology.md",
+      "status": "PENDING",
+      "title": "airSpring Agricultural Meteorology"
+    },
+    "atlas": {
+      "href": "https://protokarya.github.io/sporePrint/lab/notebooks/018-michigan-crop-water-atlas/",
+      "kind": "Notebook",
+      "scope": "Catalog coverage only. No station results or 80-year series inferred.",
+      "sha256": "748052e9572f7805c0a792e19c80c6f83ac967f2a6ba676268ea8bc0027b7728",
+      "source": "content/lab/notebooks/018-michigan-crop-water-atlas.md",
+      "title": "Michigan Crop Water Atlas — 100 Stations, 80 Years"
+    },
+    "chem": {
+      "href": "https://protokarya.github.io/sporePrint/lab/spores/hotspring-compchem-guidestone/",
+      "kind": "Gallery",
+      "modules": "7/8",
+      "scope": "One module remains pending.",
+      "sha256": "6e281ea03ba951190a9560e1bc795e68b85cd31fbae4d3b240c16fa346ddf26a",
+      "source": "content/lab/spores/hotspring-compchem-guidestone.md",
+      "status": "PARTIAL",
+      "title": "hotSpring CompChem GuideStone"
+    },
+    "domain": {
+      "href": "https://protokarya.github.io/sporePrint/lab/notebooks/05-domain-deep-dive/",
+      "kind": "Notebook",
+      "scope": "Background on the Michigan pipeline.",
+      "sha256": "9ccc6d7c2c2c615763ac8c78b974f6594beec288e2d51fb6c629419bded57123",
+      "source": "content/lab/notebooks/05-domain-deep-dive.md",
+      "title": "Domain Deep Dive — airSpring"
+    },
+    "fao": {
+      "href": "https://protokarya.github.io/sporePrint/lab/notebooks/001-fao56-penman-monteith/",
+      "kind": "Notebook",
+      "scope": "Method reference. Latitude-only examples are not plotted.",
+      "sha256": "af343d391ecb01b14bedb6d79ce18eb0b13c23ed5686437cef254c5398a440ec",
+      "source": "content/lab/notebooks/001-fao56-penman-monteith.md",
+      "title": "FAO-56 Penman-Monteith Reference Evapotranspiration (ET₀)"
+    },
+    "gap": {
+      "href": "https://protokarya.github.io/sporePrint/lab/notebooks/exp-002-observation-gap/",
+      "kind": "Notebook",
+      "scope": "ERA5 grid versus airport station. The notebook also includes synthetic fallbacks.",
+      "sha256": "fdbdc3b615a577f3c51a2693b634132a4e8dbbf7aa96400acd62593b3abe6504",
+      "source": "content/lab/notebooks/exp-002-observation-gap.md",
+      "title": "Experiment 002 — Observation Gap Analysis"
+    },
+    "ground": {
+      "href": "https://protokarya.github.io/sporePrint/lab/spores/groundspring-ltee-measurement/",
+      "kind": "Gallery",
+      "scope": "Package status is distinct from one synthetic module.",
+      "sha256": "4b916d7191d8d7a0960cd46030d781bf8205be8f2584c6e46444d42422d51aec",
+      "source": "content/lab/spores/groundspring-ltee-measurement.md",
+      "status": "PENDING",
+      "title": "groundSpring LTEE Measurement"
+    },
+    "instrument": {
+      "href": "https://protokarya.github.io/sporePrint/instrument/index.html",
+      "kind": "Instrument",
+      "scope": "Opens separately. Runs only on activation.",
+      "sha256": "088e0094475e194f7e8297bcf3786249a76d56198a7dfaa64b7d3c46fc48eca9",
+      "source": "static/instrument/index.html",
+      "title": "FAO-56 instrument"
+    },
+    "litho": {
+      "href": "https://protokarya.github.io/sporePrint/lab/lithospore/",
+      "kind": "Lab",
+      "scope": "LTEE research package. No geographic assignment.",
+      "sha256": "114f63a3cea56a6cfad009a74394c93a3763af9fd853b26f5366f96b36bfdcc1",
+      "source": "content/lab/lithospore.md",
+      "title": "lithoSpore — LTEE Reproduction and Portable Validation"
+    },
+    "ltee": {
+      "href": "https://protokarya.github.io/sporePrint/lab/notebooks/13-ltee-anderson-fitness/",
+      "kind": "Notebook",
+      "scope": "Research model. No geographic association assigned.",
+      "sha256": "149a54686f6c5d3b0d190454f5800069630e89847199eba6e1035d153dfbdf19",
+      "source": "content/lab/notebooks/13-ltee-anderson-fitness.md",
+      "title": "LTEE B2 — Anderson Disorder Analogy for Fitness Dynamics"
+    },
+    "quake": {
+      "href": "https://protokarya.github.io/sporePrint/lab/notebooks/exp-005-seismic/",
+      "kind": "Notebook",
+      "scope": "Synthetic New Madrid scenario. No recorded event or live waveforms.",
+      "sha256": "23f18e9c67689fe4f5ad3745be06ed7a800a178225900782fe442cc479640d8b",
+      "source": "content/lab/notebooks/exp-005-seismic.md",
+      "title": "Experiment 005 — Seismic Wave Propagation"
+    },
+    "results": {
+      "href": "https://protokarya.github.io/sporePrint/thesis/09-results-airspring/",
+      "kind": "Thesis",
+      "scope": "Regional airSpring results, independent of this location index.",
+      "sha256": "0531e2010fe04991c8119ef03645b8d1d5f8e880fc546489ab7c4df5bf9112af",
+      "source": "content/thesis/09_results_airspring.md",
+      "title": "Chapter 9: Results — airSpring"
+    },
+    "review": {
+      "href": "https://protokarya.github.io/sporePrint/thesis/02-literature-review/",
+      "kind": "Thesis",
+      "scope": "Historical discussion of Yellowstone hot springs.",
+      "sha256": "13bb1741bcd23b105c2c4111303278a1b9d006266c6ad4db05703bd755244283",
+      "source": "content/thesis/02_literature_review.md",
+      "title": "Chapter 2: Literature Review"
+    },
+    "summary": {
+      "href": "https://protokarya.github.io/sporePrint/lab/airspring-validation-summary/",
+      "kind": "Lab",
+      "scope": "Published summary, not an execution in this view.",
+      "sha256": "44cab4b06ca34885a7a1399d3d354c3fc37e81a19a271a471b683269b41cf4e7",
+      "source": "content/lab/airspring-validation-summary.md",
+      "title": "airSpring Validation Summary"
+    },
+    "theory": {
+      "href": "https://protokarya.github.io/sporePrint/thesis/03-theoretical-framework/",
+      "kind": "Thesis",
+      "scope": "Regional example in the theoretical framework.",
+      "sha256": "3aa28287b758511f139e201f16a6bac4bfb0642786f780b8fc116e4d07e043b8",
+      "source": "content/thesis/03_theoretical_framework.md",
+      "title": "Chapter 3: Theoretical Framework"
+    },
+    "thorn": {
+      "href": "https://protokarya.github.io/sporePrint/lab/notebooks/021-thornthwaite-et0/",
+      "kind": "Notebook",
+      "scope": "East Lansing example. City context only, not a point observation.",
+      "sha256": "dd0398faf2797b3b6db0c043df40ee44d3047bda5887309fb0d05cd38ccf8165",
+      "source": "content/lab/notebooks/021-thornthwaite-et0.md",
+      "title": "Thornthwaite (1948) Monthly Evapotranspiration"
+    },
+    "validation": {
+      "href": "https://protokarya.github.io/sporePrint/thesis/14-biological-validation/",
+      "kind": "Thesis",
+      "scope": "Proposal mentioning Yellowstone. No local validation inferred.",
+      "sha256": "603f2921bf9c0fd42778d4e8de79a8f2594e9d1397207cd4561cdac3ed0d0909",
+      "source": "content/thesis/14_biological_validation.md",
+      "title": "Chapter 14: Biological Validation"
+    }
+  },
+  "places": {
+    "yellowstone": [
+      "review",
+      "theory",
+      "validation"
+    ]
+  },
+  "points": [
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:adrian",
+      "label": "Adrian",
+      "lat": 41.897,
+      "lon": -84.037,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:allegan",
+      "label": "Allegan",
+      "lat": 42.529,
+      "lon": -85.855,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:alma",
+      "label": "Alma",
+      "lat": 43.379,
+      "lon": -84.66,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:alpena",
+      "label": "Alpena",
+      "lat": 45.062,
+      "lon": -83.433,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:ann_arbor",
+      "label": "Ann Arbor",
+      "lat": 42.281,
+      "lon": -83.748,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:bad_axe",
+      "label": "Bad Axe",
+      "lat": 43.802,
+      "lon": -83.001,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:battle_creek",
+      "label": "Battle Creek",
+      "lat": 42.321,
+      "lon": -85.18,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:bay_city",
+      "label": "Bay City",
+      "lat": 43.594,
+      "lon": -83.889,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:belding",
+      "label": "Belding",
+      "lat": 43.098,
+      "lon": -85.228,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:bellaire",
+      "label": "Bellaire",
+      "lat": 44.98,
+      "lon": -85.212,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:benton_harbor",
+      "label": "Benton Harbor",
+      "lat": 42.117,
+      "lon": -86.454,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:big_rapids",
+      "label": "Big Rapids",
+      "lat": 43.698,
+      "lon": -85.484,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:blissfield",
+      "label": "Blissfield",
+      "lat": 41.831,
+      "lon": -83.862,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:cadillac",
+      "label": "Cadillac",
+      "lat": 44.252,
+      "lon": -85.401,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:caro",
+      "label": "Caro",
+      "lat": 43.49,
+      "lon": -83.398,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:charlevoix",
+      "label": "Charlevoix",
+      "lat": 45.318,
+      "lon": -85.259,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:charlotte",
+      "label": "Charlotte",
+      "lat": 42.564,
+      "lon": -84.836,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:cheboygan",
+      "label": "Cheboygan",
+      "lat": 45.647,
+      "lon": -84.475,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:clare",
+      "label": "Clare",
+      "lat": 43.82,
+      "lon": -84.768,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:coldwater",
+      "label": "Coldwater",
+      "lat": 41.94,
+      "lon": -85.001,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:comstock_park",
+      "label": "Comstock Park",
+      "lat": 43.037,
+      "lon": -85.67,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:crystal_falls",
+      "label": "Crystal Falls",
+      "lat": 46.098,
+      "lon": -88.334,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:dowagiac",
+      "label": "Dowagiac",
+      "lat": 41.984,
+      "lon": -86.108,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:dundee",
+      "label": "Dundee",
+      "lat": 41.957,
+      "lon": -83.659,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "thorn",
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:east_lansing",
+      "label": "East Lansing (MSU)",
+      "lat": 42.727,
+      "lon": -84.474,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:eaton_rapids",
+      "label": "Eaton Rapids",
+      "lat": 42.509,
+      "lon": -84.656,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:elk_rapids",
+      "label": "Elk Rapids",
+      "lat": 44.897,
+      "lon": -85.417,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:escanaba",
+      "label": "Escanaba",
+      "lat": 45.745,
+      "lon": -87.064,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:fennville",
+      "label": "Fennville",
+      "lat": 42.594,
+      "lon": -86.102,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:flint",
+      "label": "Flint",
+      "lat": 43.013,
+      "lon": -83.688,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:fowlerville",
+      "label": "Fowlerville",
+      "lat": 42.66,
+      "lon": -84.073,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:fremont",
+      "label": "Fremont",
+      "lat": 43.468,
+      "lon": -85.942,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:gladstone",
+      "label": "Gladstone",
+      "lat": 45.852,
+      "lon": -87.022,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:gladwin",
+      "label": "Gladwin",
+      "lat": 43.982,
+      "lon": -84.486,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:grand_haven",
+      "label": "Grand Haven",
+      "lat": 43.064,
+      "lon": -86.229,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:grand_junction",
+      "label": "Grand Junction",
+      "lat": 42.375,
+      "lon": -86.06,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:grand_rapids",
+      "label": "Grand Rapids",
+      "lat": 42.964,
+      "lon": -85.668,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:grayling",
+      "label": "Grayling",
+      "lat": 44.662,
+      "lon": -84.715,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:greenville",
+      "label": "Greenville",
+      "lat": 43.178,
+      "lon": -85.253,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:hart",
+      "label": "Hart",
+      "lat": 43.698,
+      "lon": -86.364,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:hastings",
+      "label": "Hastings",
+      "lat": 42.648,
+      "lon": -85.291,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:hillsdale",
+      "label": "Hillsdale",
+      "lat": 41.92,
+      "lon": -84.631,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:holland",
+      "label": "Holland",
+      "lat": 42.788,
+      "lon": -86.109,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:houghton",
+      "label": "Houghton",
+      "lat": 47.122,
+      "lon": -88.569,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:houghton_lake",
+      "label": "Houghton Lake",
+      "lat": 44.314,
+      "lon": -84.765,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:howell",
+      "label": "Howell",
+      "lat": 42.607,
+      "lon": -83.929,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:ionia",
+      "label": "Ionia",
+      "lat": 42.987,
+      "lon": -85.071,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:iron_mountain",
+      "label": "Iron Mountain",
+      "lat": 45.82,
+      "lon": -88.066,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:ironwood",
+      "label": "Ironwood",
+      "lat": 46.455,
+      "lon": -90.171,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:jackson",
+      "label": "Jackson",
+      "lat": 42.246,
+      "lon": -84.401,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:kalamazoo",
+      "label": "Kalamazoo",
+      "lat": 42.292,
+      "lon": -85.587,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:kalkaska",
+      "label": "Kalkaska",
+      "lat": 44.734,
+      "lon": -85.176,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:lake_city",
+      "label": "Lake City",
+      "lat": 44.336,
+      "lon": -85.214,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:lansing",
+      "label": "Lansing",
+      "lat": 42.733,
+      "lon": -84.556,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:lapeer",
+      "label": "Lapeer",
+      "lat": 43.051,
+      "lon": -83.319,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:lowell",
+      "label": "Lowell",
+      "lat": 42.935,
+      "lon": -85.342,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:ludington",
+      "label": "Ludington",
+      "lat": 43.953,
+      "lon": -86.453,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:manchester",
+      "label": "Manchester",
+      "lat": 42.153,
+      "lon": -84.037,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:manistee",
+      "label": "Manistee",
+      "lat": 44.244,
+      "lon": -86.324,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:manistique",
+      "label": "Manistique",
+      "lat": 45.958,
+      "lon": -86.247,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:manton",
+      "label": "Manton",
+      "lat": 44.412,
+      "lon": -85.398,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:marquette",
+      "label": "Marquette",
+      "lat": 46.544,
+      "lon": -87.396,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:mason",
+      "label": "Mason",
+      "lat": 42.579,
+      "lon": -84.444,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:menominee",
+      "label": "Menominee",
+      "lat": 45.108,
+      "lon": -87.614,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:midland",
+      "label": "Midland",
+      "lat": 43.616,
+      "lon": -84.247,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:monroe",
+      "label": "Monroe",
+      "lat": 41.916,
+      "lon": -83.398,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:mount_pleasant",
+      "label": "Mt Pleasant",
+      "lat": 43.598,
+      "lon": -84.775,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:munising",
+      "label": "Munising",
+      "lat": 46.411,
+      "lon": -86.649,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:muskegon",
+      "label": "Muskegon",
+      "lat": 43.234,
+      "lon": -86.249,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:newaygo",
+      "label": "Newaygo",
+      "lat": 43.418,
+      "lon": -85.8,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:newberry",
+      "label": "Newberry",
+      "lat": 46.354,
+      "lon": -85.509,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:niles",
+      "label": "Niles",
+      "lat": 41.83,
+      "lon": -86.254,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:northport",
+      "label": "Northport",
+      "lat": 45.126,
+      "lon": -85.615,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:owosso",
+      "label": "Owosso",
+      "lat": 42.998,
+      "lon": -84.176,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:paw_paw",
+      "label": "Paw Paw",
+      "lat": 42.218,
+      "lon": -85.891,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:pentwater",
+      "label": "Pentwater",
+      "lat": 43.783,
+      "lon": -86.434,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:petoskey",
+      "label": "Petoskey",
+      "lat": 45.373,
+      "lon": -84.956,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:port_huron",
+      "label": "Port Huron",
+      "lat": 42.971,
+      "lon": -82.425,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:reed_city",
+      "label": "Reed City",
+      "lat": 43.876,
+      "lon": -85.51,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:rogers_city",
+      "label": "Rogers City",
+      "lat": 45.421,
+      "lon": -83.818,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:roscommon",
+      "label": "Roscommon",
+      "lat": 44.498,
+      "lon": -84.592,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:saginaw",
+      "label": "Saginaw",
+      "lat": 43.42,
+      "lon": -83.951,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:saline",
+      "label": "Saline",
+      "lat": 42.167,
+      "lon": -83.782,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:sandusky",
+      "label": "Sandusky",
+      "lat": 43.42,
+      "lon": -82.83,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:sault_ste_marie",
+      "label": "Sault Ste Marie",
+      "lat": 46.495,
+      "lon": -84.346,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:shelby",
+      "label": "Shelby",
+      "lat": 43.609,
+      "lon": -86.364,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:south_haven",
+      "label": "South Haven",
+      "lat": 42.403,
+      "lon": -86.274,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:sparta",
+      "label": "Sparta",
+      "lat": 43.16,
+      "lon": -85.71,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:st_ignace",
+      "label": "St Ignace",
+      "lat": 45.872,
+      "lon": -84.727,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:st_johns",
+      "label": "St Johns",
+      "lat": 43.001,
+      "lon": -84.559,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:stephenson",
+      "label": "Stephenson",
+      "lat": 45.417,
+      "lon": -87.612,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:sturgis",
+      "label": "Sturgis",
+      "lat": 41.799,
+      "lon": -85.419,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:suttons_bay",
+      "label": "Suttons Bay",
+      "lat": 44.976,
+      "lon": -85.649,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:tecumseh",
+      "label": "Tecumseh",
+      "lat": 42.004,
+      "lon": -83.945,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:three_rivers",
+      "label": "Three Rivers",
+      "lat": 41.944,
+      "lon": -85.632,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:traverse_city",
+      "label": "Traverse City",
+      "lat": 44.763,
+      "lon": -85.621,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:west_branch",
+      "label": "West Branch",
+      "lat": 44.276,
+      "lon": -84.239,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:west_olive",
+      "label": "West Olive",
+      "lat": 42.917,
+      "lon": -86.167,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:whitehall",
+      "label": "Whitehall",
+      "lat": 43.411,
+      "lon": -86.349,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "atlas",
+        "air",
+        "domain",
+        "results",
+        "summary",
+        "fao",
+        "instrument"
+      ],
+      "id": "atlas:zeeland",
+      "label": "Zeeland",
+      "lat": 42.813,
+      "lon": -86.019,
+      "role": "ERA5 atlas reference",
+      "source": "atlas"
+    },
+    {
+      "docs": [
+        "gap"
+      ],
+      "id": "gap:grid",
+      "label": "East Lansing / MSU",
+      "lat": 42.727,
+      "lon": -84.474,
+      "role": "ERA5 grid point",
+      "source": "gap"
+    },
+    {
+      "docs": [
+        "gap"
+      ],
+      "id": "gap:USW00014836",
+      "label": "Lansing Capital City Airport",
+      "lat": 42.779,
+      "lon": -84.587,
+      "role": "GHCND reference station",
+      "source": "gap"
+    },
+    {
+      "docs": [
+        "quake"
+      ],
+      "id": "seismic:WVT",
+      "label": "WVT",
+      "lat": 36.13,
+      "lon": -87.83,
+      "role": "Synthetic scenario station",
+      "source": "seismic"
+    },
+    {
+      "docs": [
+        "quake"
+      ],
+      "id": "seismic:CCM",
+      "label": "CCM",
+      "lat": 38.06,
+      "lon": -91.24,
+      "role": "Synthetic scenario station",
+      "source": "seismic"
+    },
+    {
+      "docs": [
+        "quake"
+      ],
+      "id": "seismic:SIUC",
+      "label": "SIUC",
+      "lat": 37.71,
+      "lon": -89.22,
+      "role": "Synthetic scenario station",
+      "source": "seismic"
+    },
+    {
+      "docs": [
+        "quake"
+      ],
+      "id": "seismic:SLM",
+      "label": "SLM",
+      "lat": 38.63,
+      "lon": -90.24,
+      "role": "Synthetic scenario station",
+      "source": "seismic"
+    },
+    {
+      "docs": [
+        "quake"
+      ],
+      "id": "seismic:USIN",
+      "label": "USIN",
+      "lat": 37.97,
+      "lon": -87.35,
+      "role": "Synthetic scenario station",
+      "source": "seismic"
+    },
+    {
+      "docs": [
+        "quake"
+      ],
+      "id": "seismic:PLAL",
+      "label": "PLAL",
+      "lat": 34.98,
+      "lon": -88.08,
+      "role": "Synthetic scenario station",
+      "source": "seismic"
+    },
+    {
+      "docs": [
+        "quake"
+      ],
+      "id": "seismic:WCI",
+      "label": "WCI",
+      "lat": 38.23,
+      "lon": -86.29,
+      "role": "Synthetic scenario station",
+      "source": "seismic"
+    }
+  ],
+  "revisions": {
+    "airSpring": "aae33789dbcd0d81fdd72a1d54555e9f269e5e84",
+    "groundSpring": "cddc85580c1d0980813c3616c9b3599ade9bfce0",
+    "sporePrint": "9347be57e21ffbcd7df47df8df815d400b72a0b2"
+  },
+  "schema": 1,
+  "sources": {
+    "atlas": "airSpring/scripts/atlas_stations.json",
+    "gap": "groundSpring/control/observation_gap/benchmark_observation_gap.json",
+    "seismic": "groundSpring/control/seismic/benchmark_seismic.json"
+  }
+}
